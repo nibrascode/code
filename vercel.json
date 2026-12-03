@@ -12,6 +12,11 @@
       "permanent": true
     },
     {
+      "source": "/privacy/nibras-qr-zh.html",
+      "destination": "/zh/privacy/nibras-qr",
+      "permanent": false
+    },
+    {
       "source": "/nibraspdf/:lang(en|tr|ar|ru)/:rest*",
       "destination": "/:lang/apps/nibras-pdf",
       "permanent": true

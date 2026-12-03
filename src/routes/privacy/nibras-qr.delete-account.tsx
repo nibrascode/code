@@ -41,6 +41,7 @@ function NibrasQrDeleteAccountPage() {
           </InfoCard>
         ))}
         <InfoCard icon={ShieldCheck} href="/privacy/nibras-qr" title={lang === "az" ? "Məxfilik siyasəti — Nibras QR" : "Privacy policy — Nibras QR"} />
+        <InfoCard icon={ShieldCheck} href="/zh/privacy/nibras-qr/delete-account" title="简体中文 — 删除账户 (Chinese)" />
       </InfoCards>
     </main>
   );

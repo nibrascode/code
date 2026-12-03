@@ -383,17 +383,23 @@ function SeoLinks() {
         <link key={code} rel="alternate" {...{ hreflang: code }} href={pageUrl(path, code)} />
       ))}
       <link rel="alternate" {...{ hreflang: "x-default" }} href={pageUrl(path, "az")} />
-      {ZH_PRIVACY[path.replace(/\/$/, "")] ? (
-        <link rel="alternate" {...{ hreflang: "zh-Hans" }} href={`${SITE}${ZH_PRIVACY[path.replace(/\/$/, "")]}`} />
+      {ZH_PRIVACY[path.replace(/^\/(en|tr|ar|ru)(?=\/)/, "").replace(/\/$/, "")] ? (
+        <link
+          rel="alternate"
+          {...{ hreflang: "zh-CN" }}
+          href={`${SITE}${ZH_PRIVACY[path.replace(/^\/(en|tr|ar|ru)(?=\/)/, "").replace(/\/$/, "")]}`}
+        />
       ) : null}
     </>
   );
 }
 
-/** Static Simplified Chinese privacy policies (public/privacy/*-zh.html). */
+/** Simplified Chinese privacy policies (static /zh/... or public/privacy/*-zh.html). */
 const ZH_PRIVACY: Record<string, string> = {
   "/privacy/nibras-nova": "/privacy/nibras-nova-zh.html",
   "/privacy/nibras-scan": "/privacy/nibras-scan-zh.html",
+  "/privacy/nibras-qr": "/zh/privacy/nibras-qr",
+  "/privacy/nibras-qr/delete-account": "/zh/privacy/nibras-qr/delete-account",
 };
 
 function RootDocument() {
@@ -403,10 +409,12 @@ function RootDocument() {
   const isStudio = pathname.startsWith("/nx-studio");
   const isPlanner = /(?:^|\/)planner\/?$/.test(pathname);
   const isPlay = /\/oyun\/[^/]+\/?$/.test(pathname);
+  const isZhPrivacy = pathname.startsWith("/zh/privacy/nibras-qr");
   const lang = langFromLocation(pathname, searchStr);
+  const htmlLang = isZhPrivacy ? "zh-CN" : lang;
 
   return (
-    <html lang={lang} dir={lang === "ar" ? "rtl" : "ltr"} suppressHydrationWarning>
+    <html lang={htmlLang} dir={lang === "ar" && !isZhPrivacy ? "rtl" : "ltr"} suppressHydrationWarning>
       <head>
         <HeadContent />
         <SeoLinks />

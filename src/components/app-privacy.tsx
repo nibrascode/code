@@ -195,6 +195,10 @@ export function AppPrivacyView({ slug, rows }: { slug: string; rows: StudioPriva
           <a href={localeHref(lang, "/privacy/nibras-qr/delete-account")}>
             {lang === "az" ? "Hesabın silinməsi — Nibras QR" : "Delete your account — Nibras QR"}
           </a>
+          {" · "}
+          <a href="/zh/privacy/nibras-qr" lang="zh-CN" hrefLang="zh-CN">
+            简体中文版隐私政策 (Chinese privacy policy)
+          </a>
         </p>
       ) : null}
     </main>
