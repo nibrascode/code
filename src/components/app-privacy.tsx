@@ -22,6 +22,7 @@ import { NOTE_PRIVACY } from "@/lib/note-privacy";
 import { NOVA_PRIVACY } from "@/lib/nova-privacy";
 import { PLANS_PRIVACY } from "@/lib/plans-privacy";
 import { QR_PRIVACY } from "@/lib/qr-privacy";
+import { SYSTEMX_PRIVACY } from "@/lib/systemx-privacy";
 import { MUSHAFUK_PRIVACY } from "@/lib/mushafuk-privacy";
 import { TERMINAL_PRIVACY } from "@/lib/terminal-privacy";
 import type { Lang } from "@/lib/i18n";
@@ -60,6 +61,7 @@ const NAMES: Record<string, string> = {
   "nibras-pdf": "Nibras PDF",
   "nibras-qr": "Nibras QR",
   "nibras-scan": "Nibras Scan",
+  "nibras-system-x": "Nibras System X",
   "nibras-note": "Nibras Note",
   "nibras-nova": "Nibras Nova",
   "nibras-docs": "Nibras Docs",
@@ -136,7 +138,7 @@ export function AppPrivacyView({ slug, rows }: { slug: string; rows: StudioPriva
   const { lang } = useI18n();
   // Nibras PDF / QR / Docs ship policy with the code so the page always matches
   // the released app; studio rows apply to other apps.
-  const codePolicy = slug === "nibras-pdf" || slug === "nibras-qr" || slug === "nibras-docs" || slug === "nibras-scan" || slug === "nibras-note" || slug === "nibras-nova" || slug === "nibras-plans" || slug === "mushafuk" || slug === "nibras-terminal";
+  const codePolicy = slug === "nibras-pdf" || slug === "nibras-qr" || slug === "nibras-docs" || slug === "nibras-scan" || slug === "nibras-note" || slug === "nibras-nova" || slug === "nibras-plans" || slug === "mushafuk" || slug === "nibras-terminal" || slug === "nibras-system-x";
   const live = codePolicy ? undefined : rows.find((row) => row.slug === slug && row.lang === lang);
   const bundled: Record<string, PolicyTable> = {
     "nibras-pdf": PDF_PRIVACY,
@@ -148,6 +150,7 @@ export function AppPrivacyView({ slug, rows }: { slug: string; rows: StudioPriva
     "nibras-terminal": TERMINAL_PRIVACY,
     "nibras-docs": DOCS_PRIVACY,
     "nibras-qr": { az: QR_PRIVACY.az, en: QR_PRIVACY.en },
+    "nibras-system-x": { az: SYSTEMX_PRIVACY.az, en: SYSTEMX_PRIVACY.en },
   };
   const fallback =
     slug === "nibras-arabic"
@@ -197,6 +200,13 @@ export function AppPrivacyView({ slug, rows }: { slug: string; rows: StudioPriva
           </a>
           {" · "}
           <a href="/zh/privacy/nibras-qr" lang="zh-CN" hrefLang="zh-CN">
+            简体中文版隐私政策 (Chinese privacy policy)
+          </a>
+        </p>
+      ) : null}
+      {slug === "nibras-system-x" ? (
+        <p>
+          <a href="/zh/privacy/nibras-system-x" lang="zh-CN" hrefLang="zh-CN">
             简体中文版隐私政策 (Chinese privacy policy)
           </a>
         </p>
