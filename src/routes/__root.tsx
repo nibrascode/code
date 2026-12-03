@@ -400,6 +400,7 @@ const ZH_PRIVACY: Record<string, string> = {
   "/privacy/nibras-scan": "/privacy/nibras-scan-zh.html",
   "/privacy/nibras-qr": "/zh/privacy/nibras-qr",
   "/privacy/nibras-qr/delete-account": "/zh/privacy/nibras-qr/delete-account",
+  "/privacy/nibras-system-x": "/zh/privacy/nibras-system-x",
 };
 
 function RootDocument() {
@@ -409,7 +410,7 @@ function RootDocument() {
   const isStudio = pathname.startsWith("/nx-studio");
   const isPlanner = /(?:^|\/)planner\/?$/.test(pathname);
   const isPlay = /\/oyun\/[^/]+\/?$/.test(pathname);
-  const isZhPrivacy = pathname.startsWith("/zh/privacy/nibras-qr");
+  const isZhPrivacy = pathname.startsWith("/zh/privacy/");
   const lang = langFromLocation(pathname, searchStr);
   const htmlLang = isZhPrivacy ? "zh-CN" : lang;
 

@@ -17,6 +17,41 @@
       "permanent": false
     },
     {
+      "source": "/privacy/nibras-system-x-zh.html",
+      "destination": "/zh/privacy/nibras-system-x",
+      "permanent": false
+    },
+    {
+      "source": "/systemx/privacy",
+      "destination": "/privacy/nibras-system-x",
+      "permanent": false
+    },
+    {
+      "source": "/systemx/privacy/",
+      "destination": "/privacy/nibras-system-x",
+      "permanent": false
+    },
+    {
+      "source": "/:lang(en|tr|ar|ru)/systemx/privacy",
+      "destination": "/:lang/privacy/nibras-system-x",
+      "permanent": false
+    },
+    {
+      "source": "/:lang(en|tr|ar|ru)/systemx/privacy/",
+      "destination": "/:lang/privacy/nibras-system-x",
+      "permanent": false
+    },
+    {
+      "source": "/zh/systemx/privacy",
+      "destination": "/zh/privacy/nibras-system-x",
+      "permanent": false
+    },
+    {
+      "source": "/zh/systemx/privacy/",
+      "destination": "/zh/privacy/nibras-system-x",
+      "permanent": false
+    },
+    {
       "source": "/nibraspdf/:lang(en|tr|ar|ru)/:rest*",
       "destination": "/:lang/apps/nibras-pdf",
       "permanent": true
