@@ -12,6 +12,11 @@
       "permanent": true
     },
     {
+      "source": "/privacy/nibras-scan-zh.html",
+      "destination": "/zh/privacy/nibras-scan",
+      "permanent": false
+    },
+    {
       "source": "/privacy/nibras-qr-zh.html",
       "destination": "/zh/privacy/nibras-qr",
       "permanent": false

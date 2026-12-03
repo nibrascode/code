@@ -397,7 +397,7 @@ function SeoLinks() {
 /** Simplified Chinese privacy policies (static /zh/... or public/privacy/*-zh.html). */
 const ZH_PRIVACY: Record<string, string> = {
   "/privacy/nibras-nova": "/privacy/nibras-nova-zh.html",
-  "/privacy/nibras-scan": "/privacy/nibras-scan-zh.html",
+  "/privacy/nibras-scan": "/zh/privacy/nibras-scan",
   "/privacy/nibras-qr": "/zh/privacy/nibras-qr",
   "/privacy/nibras-qr/delete-account": "/zh/privacy/nibras-qr/delete-account",
 };
@@ -409,7 +409,7 @@ function RootDocument() {
   const isStudio = pathname.startsWith("/nx-studio");
   const isPlanner = /(?:^|\/)planner\/?$/.test(pathname);
   const isPlay = /\/oyun\/[^/]+\/?$/.test(pathname);
-  const isZhPrivacy = pathname.startsWith("/zh/privacy/nibras-qr");
+  const isZhPrivacy = pathname.startsWith("/zh/privacy/nibras-qr") || pathname.startsWith("/zh/privacy/nibras-scan");
   const lang = langFromLocation(pathname, searchStr);
   const htmlLang = isZhPrivacy ? "zh-CN" : lang;
 
