@@ -2,15 +2,12 @@ import { syncedPlayUrl } from "@/lib/apps";
 import type { StudioApp } from "@/lib/apps";
 import { useI18n } from "@/lib/i18n-context";
 import { countDownload } from "@/components/visit-meter";
+import { StoreMark } from "@/components/store-marks";
 import { storeLinks, type StudioAppRow } from "@/lib/studio";
 
 function Mark({ id }: { id: string }) {
-  if (id === "huawei_url") {
-    return (
-      <svg viewBox="0 0 24 24" className="play-btn-mark" aria-hidden="true">
-        <path fill="currentColor" d="M12 2.2 13.6 8l5.8-2.2-2.2 5.8 5.8 1.6-5.8 1.6 2.2 5.8L13.6 16 12 21.8 10.4 16l-5.8 2.4 2.2-5.8L1 11.2l5.8-1.6L4.6 3.8 10.4 8 12 2.2Z" />
-      </svg>
-    );
+  if (id === "huawei_url" || id === "play_url" || id === "play" || id === "huawei") {
+    return <StoreMark kind={id} className="play-btn-mark" />;
   }
   if (id === "appstore_url") {
     return (
@@ -69,7 +66,7 @@ export function AppDownload({ app, live }: { app: StudioApp; live?: StudioAppRow
         {stores.map((store) => (
           <a
             key={store.id}
-            className={`play-btn store-${store.id}`}
+            className={`play-btn store-${store.id} store-keep-colors`}
             href={store.href}
             target="_blank"
             rel="noopener noreferrer"
