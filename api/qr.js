@@ -6,7 +6,7 @@ function textOf(req) {
   const direct = req.query?.text;
   if (direct) return String(direct).trim();
   try {
-    const url = new URL(req.url || "", "https://www.nibrascode.com");
+    const url = new URL(req.url || "", "https://nibrascode.com");
     return String(url.searchParams.get("text") || "").trim();
   } catch {
     return "";

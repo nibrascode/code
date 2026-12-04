@@ -18,7 +18,7 @@ const LIST = {
   ru: "Сервисы открыты. Напиши название и текст, например «формат JSON: {\"a\":1}» или «создай UUID».",
 };
 
-const SITE = "https://www.nibrascode.com/tools";
+const SITE = "https://nibrascode.com/tools";
 const SECRET = new Set(["password", "md5", "sha256", "hash", "jwt", "base64"]);
 
 const TOOLS = [
@@ -170,7 +170,7 @@ export function toolsReply(message) {
   if (!text || text.length > 5000) return null;
   const lang = langOf(text);
   if (/xidmətlər|xidmetler|hansı alət|hansi alet|services|hizmetler|خدمات|услуги|tools list/i.test(text) && text.length < 70) {
-    return `${LIST[lang]}\n\n${LINK[lang]}: https://www.nibrascode.com${prefixOf(lang)}/tools`;
+    return `${LIST[lang]}\n\n${LINK[lang]}: https://nibrascode.com${prefixOf(lang)}/tools`;
   }
   if (/nədir|nedir|what is|necə işləyir|ne ise yarar|nasıl çalışır|что такое|ما هو|ما هي/i.test(text) && !/[:：]/.test(text) && text.length < 90) return null;
   const tool = TOOLS.find((item) => item.test.test(text));
@@ -181,7 +181,7 @@ export function toolsReply(message) {
     let out = tool.run(body, text, lang);
     if (out == null || out === false) return null;
     if (typeof out === "object") out = JSON.stringify(out, null, 2);
-    const bodyText = `${out}\n\n${LINK[lang]}: https://www.nibrascode.com${prefixOf(lang)}/tools/${tool.slug}`;
+    const bodyText = `${out}\n\n${LINK[lang]}: https://nibrascode.com${prefixOf(lang)}/tools/${tool.slug}`;
     return SECRET.has(tool.id) ? `::vault::\n${bodyText}` : bodyText;
   } catch {
     return null;

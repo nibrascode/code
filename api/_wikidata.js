@@ -1,7 +1,7 @@
 // Nibras AI bəzi faktları özü Wikidata-dan oxuyur. Model və başqa axtarış aləti çağırılmır.
 // wikidataReply(message) -> mətn və ya null.
 
-const UA = "NibrasAI/1.0 (https://www.nibrascode.com; nibrascode@gmail.com)";
+const UA = "NibrasAI/1.0 (https://nibrascode.com; nibrascode@gmail.com)";
 
 const LABEL = {
   az: { country: "Ölkə", capital: "Paytaxt", lang: "Rəsmi dil", born: "Doğum", died: "Vəfat", birthplace: "Doğum yeri", job: "Peşə", citizen: "Vətəndaşlıq", people: "Əhali", started: "Yaranma", kind: "Növ", place: "Yer", area: "Sahə", source: "Mənbə" },

@@ -1,4 +1,4 @@
-const SITE = "https://www.nibrascode.com";
+const SITE = "https://nibrascode.com";
 
 function fold(text) {
   return String(text || "")
