@@ -3,6 +3,8 @@ import { useI18n } from "@/lib/i18n-context";
 import { localeHref, stripLocalePrefix } from "@/lib/locale-path";
 
 const CARDS = [
+  { slug: "mushafuk", name: "Mushafuk – Quran", icon: "/apps/mushafuk.webp" },
+  { slug: "nibras-tercume", name: "Quran Tərcümə", icon: "/apps/nibras-tercume-v2.webp" },
   { slug: "nibras-arabic", name: "Nibras Arabic", icon: "/apps/nibras-arabic-v2.webp" },
   { slug: "nibras-pdf", name: "Nibras PDF", icon: "/apps/nibras-pdf.webp" },
   { slug: "nibras-docs", name: "Nibras Docs", icon: "/apps/nibras-docs.webp" },
@@ -11,7 +13,6 @@ const CARDS = [
   { slug: "nibras-nova", name: "Nibras Nova Browser", icon: "/apps/nibras-nova.webp" },
   { slug: "nibras-scan", name: "Nibras Scan", icon: "/apps/nibras-scan.webp" },
   { slug: "nibras-terminal", name: "Nibras Terminal Linux", icon: "/apps/nibras-terminal.webp" },
-  { slug: "mushafuk", name: "Mushafuk – Quran", icon: "/apps/mushafuk.webp" },
 ] as const;
 
 const LABEL = {
