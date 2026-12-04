@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF xassələri (metadata)» aləti PDF faylının daxili məlumatlarını göstərir və dəyişir: başlıq, müəllif, mövzu, açar sözlər, yaradan proqram və PDF istehsalçısı. Səhifə sayı, yaradılma və dəyişdirilmə tarixi də görünür. Səhifələrin özünə toxunulmur.",
+   "Bu məlumatlar faylı açanda görünmür, amma brauzer sekmesində başlıq kimi, axtarış sistemlərində və sənəd arxivlərində istifadə olunur. Faylı göndərməzdən əvvəl köhnə müəllif adını silmək və ya düzgün başlıq yazmaq üçün işə yarayır. Emal brauzerdə gedir."
+  ],
+  "steps": [
+   "PDF faylını seçin; mövcud xassələr göstərilir.",
+   "Başlıq, müəllif, mövzu və açar sözləri (vergüllə) dəyişin.",
+   "«Başla» basın.",
+   "Yeni xassəli PDF-i yükləyin."
+  ],
+  "uses": [
+   "Sayta qoyulacaq PDF-ə düzgün başlıq yazmaq ki, brauzer sekmesində «Untitled» görünməsin.",
+   "Şablondan qalan başqasının adını müəllif sahəsindən silmək.",
+   "Arxivdə axtarışı asanlaşdırmaq üçün açar sözlər əlavə etmək.",
+   "Faylın nə vaxt və hansı proqramla yaradıldığını yoxlamaq."
+  ],
+  "faq": [
+   [
+    "Metadata nədir?",
+    "Faylın içində saxlanan, səhifədə görünməyən məlumatdır: başlıq, müəllif, tarixlər və proqram adı."
+   ],
+   [
+    "Səhifələr dəyişir?",
+    "Xeyr. Yalnız xassələr yenilənir və dəyişdirilmə tarixi bugünkü tarix olur."
+   ],
+   [
+    "Başlıq axtarışda kömək edir?",
+    "PDF sayta qoyulanda axtarış sistemləri başlığı istifadə edə bilər. Mənalı başlıq yazmaq faydalıdır."
+   ],
+   [
+    "Müəllif adını tam silmək olar?",
+    "Bəli. Sahəni boş saxlayıb faylı yenidən yaradın."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The PDF metadata tool shows and changes a PDF's internal information: title, author, subject, keywords, creator app and producer. The page count and the created and modified dates are shown too. The pages themselves are not touched.",
+   "This information is not visible on the page, but it is used as the title in a browser tab, by search engines and by document archives. It helps you remove an old author name or set a proper title before sending a file. Processing happens in your browser."
+  ],
+  "steps": [
+   "Choose a PDF; its current properties are shown.",
+   "Change the title, author, subject and keywords (comma separated).",
+   "Press Start.",
+   "Download the PDF with the new properties."
+  ],
+  "uses": [
+   "Giving a PDF for your website a proper title so the browser tab doesn't say \"Untitled\".",
+   "Removing someone else's name left in the author field by a template.",
+   "Adding keywords to make archive search easier.",
+   "Checking when and with which program a file was created."
+  ],
+  "faq": [
+   [
+    "What is metadata?",
+    "Information stored inside the file that doesn't appear on the page: title, author, dates and program name."
+   ],
+   [
+    "Are the pages changed?",
+    "No. Only the properties are updated, and the modified date becomes today."
+   ],
+   [
+    "Does the title help with search?",
+    "When a PDF is on a website, search engines can use its title, so a meaningful title is useful."
+   ],
+   [
+    "Can I remove the author name completely?",
+    "Yes. Leave the field empty and create the file again."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF meta verisi» aracı PDF dosyasının iç bilgilerini gösterir ve değiştirir: başlık, yazar, konu, anahtar kelimeler, oluşturan uygulama ve üretici. Sayfa sayısı ile oluşturulma ve değiştirilme tarihleri de görünür. Sayfaların kendisine dokunulmaz.",
+   "Bu bilgiler sayfada görünmez ama tarayıcı sekmesinde başlık olarak, arama motorlarında ve belge arşivlerinde kullanılır. Dosyayı göndermeden önce eski yazar adını silmek veya doğru başlık yazmak için işe yarar. İşlem tarayıcıda yapılır."
+  ],
+  "steps": [
+   "PDF dosyasını seçin; mevcut özellikler gösterilir.",
+   "Başlık, yazar, konu ve anahtar kelimeleri (virgülle) değiştirin.",
+   "«Başla»ya basın.",
+   "Yeni özellikli PDF'i indirin."
+  ],
+  "uses": [
+   "Siteye konacak PDF'e doğru başlık yazmak, sekmede «Untitled» görünmesin.",
+   "Şablondan kalan başkasının adını yazar alanından silmek.",
+   "Arşiv aramasını kolaylaştırmak için anahtar kelime eklemek.",
+   "Dosyanın ne zaman ve hangi programla oluşturulduğunu kontrol etmek."
+  ],
+  "faq": [
+   [
+    "Meta veri nedir?",
+    "Dosyanın içinde saklanan, sayfada görünmeyen bilgidir: başlık, yazar, tarihler ve program adı."
+   ],
+   [
+    "Sayfalar değişir mi?",
+    "Hayır. Yalnızca özellikler güncellenir ve değiştirilme tarihi bugün olur."
+   ],
+   [
+    "Başlık aramada yardımcı olur mu?",
+    "PDF bir sitede olduğunda arama motorları başlığını kullanabilir; anlamlı başlık yazmak faydalıdır."
+   ],
+   [
+    "Yazar adını tamamen silebilir miyim?",
+    "Evet. Alanı boş bırakıp dosyayı yeniden oluşturun."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تعرض أداة «بيانات PDF الوصفية» المعلومات الداخلية لملف PDF وتغيّرها: العنوان والمؤلف والموضوع والكلمات المفتاحية والتطبيق المنشئ والمنتِج. ويظهر أيضًا عدد الصفحات وتاريخا الإنشاء والتعديل. لا تُمس الصفحات نفسها.",
+   "هذه المعلومات لا تظهر في الصفحة، لكنها تُستخدم عنوانًا في تبويب المتصفح، ولدى محركات البحث وأرشيفات المستندات. تفيد في حذف اسم مؤلف قديم أو كتابة عنوان صحيح قبل إرسال الملف. تتم المعالجة داخل المتصفح."
+  ],
+  "steps": [
+   "اختر ملف PDF؛ تظهر خصائصه الحالية.",
+   "غيّر العنوان والمؤلف والموضوع والكلمات المفتاحية (بفواصل).",
+   "اضغط «ابدأ».",
+   "نزّل ملف PDF بالخصائص الجديدة."
+  ],
+  "uses": [
+   "إعطاء ملف PDF لموقعك عنوانًا صحيحًا حتى لا يظهر «Untitled» في التبويب.",
+   "حذف اسم شخص آخر بقي في حقل المؤلف من قالب.",
+   "إضافة كلمات مفتاحية لتسهيل البحث في الأرشيف.",
+   "معرفة متى وبأي برنامج أُنشئ الملف."
+  ],
+  "faq": [
+   [
+    "ما البيانات الوصفية؟",
+    "معلومات محفوظة داخل الملف لا تظهر في الصفحة: العنوان والمؤلف والتواريخ واسم البرنامج."
+   ],
+   [
+    "هل تتغير الصفحات؟",
+    "لا. تُحدَّث الخصائص فقط ويصبح تاريخ التعديل هو تاريخ اليوم."
+   ],
+   [
+    "هل يساعد العنوان في البحث؟",
+    "عند نشر PDF على موقع قد تستخدم محركات البحث عنوانه، لذا يفيد عنوان واضح."
+   ],
+   [
+    "هل يمكن حذف اسم المؤلف تمامًا؟",
+    "نعم. اترك الحقل فارغًا وأنشئ الملف من جديد."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Метаданные PDF» показывает и меняет внутренние сведения файла: заголовок, автора, тему, ключевые слова, программу-создателя и производителя PDF. Также видны число страниц и даты создания и изменения. Сами страницы не меняются.",
+   "Эти сведения не видны на странице, но используются как заголовок во вкладке браузера, поисковыми системами и архивами документов. Инструмент помогает убрать старое имя автора или задать правильный заголовок перед отправкой файла. Обработка идёт в браузере."
+  ],
+  "steps": [
+   "Выберите PDF — будут показаны текущие свойства.",
+   "Измените заголовок, автора, тему и ключевые слова (через запятую).",
+   "Нажмите «Начать».",
+   "Скачайте PDF с новыми свойствами."
+  ],
+  "uses": [
+   "Задать PDF для сайта правильный заголовок, чтобы во вкладке не было «Untitled».",
+   "Убрать чужое имя, оставшееся в поле автора от шаблона.",
+   "Добавить ключевые слова для удобного поиска в архиве.",
+   "Проверить, когда и в какой программе создан файл."
+  ],
+  "faq": [
+   [
+    "Что такое метаданные?",
+    "Сведения внутри файла, которые не видны на странице: заголовок, автор, даты и название программы."
+   ],
+   [
+    "Меняются ли страницы?",
+    "Нет. Обновляются только свойства, а дата изменения становится сегодняшней."
+   ],
+   [
+    "Помогает ли заголовок в поиске?",
+    "Если PDF лежит на сайте, поисковики могут использовать его заголовок, поэтому осмысленный заголовок полезен."
+   ],
+   [
+    "Можно полностью убрать имя автора?",
+    "Да. Оставьте поле пустым и создайте файл заново."
+   ]
+  ]
+ }
+}

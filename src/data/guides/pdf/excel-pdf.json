@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«Excel/CSV-dən PDF» aləti XLSX və ya CSV cədvəlini xətli, oxunaqlı PDF cədvəlinə çevirir. Faylda bir neçə vərəq varsa, lazım olanı seçirsiniz. Birinci sətri başlıq kimi qalın göstərmək olar və uzun cədvəl avtomatik yeni səhifələrə keçir.",
+   "Səhifə istiqaməti avtomatik seçilə bilər: 6-dan çox sütun olanda səhifə üfüqi (landşaft) olur, çox sütunda yazı kiçilir. Bu, qiymət siyahısını, davamiyyət cədvəlini və ya inventarı Excel olmayan adama göndərmək və çap etmək üçün rahatdır. Fayl brauzerdə emal olunur."
+  ],
+  "steps": [
+   "XLSX və ya CSV faylını seçin.",
+   "Bir neçə vərəq varsa, lazım olan vərəqi seçin.",
+   "Başlıq sətrini və səhifə istiqamətini (avtomatik, üfüqi, şaquli) seçin.",
+   "«Başla» basın və PDF-i yükləyin."
+  ],
+  "uses": [
+   "Qiymət siyahısını müştəriyə dəyişdirilməz PDF kimi göndərmək.",
+   "Sinif jurnalı və ya davamiyyət cədvəlini çap etmək.",
+   "Anbar inventarını arxiv üçün PDF-də saxlamaq.",
+   "CSV ixracını (məsələn, onlayn mağazadan) oxunaqlı hesabata çevirmək."
+  ],
+  "faq": [
+   [
+    "Düsturlar PDF-də necə görünür?",
+    "Xanadakı dəyər göstərilir, düstur yox."
+   ],
+   [
+    "Rənglər və birləşmiş xanalar qalır?",
+    "Xeyr. Nəticə sadə xətli cədvəldir: mətn, başlıq və sətir xətləri."
+   ],
+   [
+    "Cədvəl səhifəyə sığmır, nə edim?",
+    "Səhifəni üfüqi seçin. Çox sütunda yazı avtomatik kiçilir; lazımsız sütunları Excel-də silmək də kömək edir."
+   ],
+   [
+    "CSV-də ayırıcı vergül deyil, nöqtəli vergüldür. Olar?",
+    "Bəli. Vergül, nöqtəli vergül və tab avtomatik tanınır."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Excel/CSV to PDF tool turns an XLSX or CSV sheet into a ruled, readable PDF table. If the file has several sheets, you pick the one you need. The first row can be shown as a bold header, and a long table continues onto new pages automatically.",
+   "Page orientation can be automatic: with more than 6 columns the page turns landscape, and the text gets smaller when there are many columns. It is handy for sending a price list, attendance sheet or inventory to someone without Excel, and for printing. The file is processed in your browser."
+  ],
+  "steps": [
+   "Choose an XLSX or CSV file.",
+   "If there are several sheets, pick the one you need.",
+   "Choose the header row and the orientation (auto, landscape, portrait).",
+   "Press Start and download the PDF."
+  ],
+  "uses": [
+   "Sending a price list to a client as a PDF they can't edit.",
+   "Printing a class register or attendance sheet.",
+   "Keeping a stock inventory as a PDF for the archive.",
+   "Turning a CSV export (for example from an online shop) into a readable report."
+  ],
+  "faq": [
+   [
+    "How do formulas appear in the PDF?",
+    "The cell's value is shown, not the formula."
+   ],
+   [
+    "Are colours and merged cells kept?",
+    "No. The result is a plain ruled table: text, header and row lines."
+   ],
+   [
+    "The table doesn't fit the page. What can I do?",
+    "Choose landscape. With many columns the text shrinks automatically; deleting unneeded columns in Excel also helps."
+   ],
+   [
+    "My CSV uses semicolons, not commas. Is that fine?",
+    "Yes. Commas, semicolons and tabs are detected automatically."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«Excel/CSV'den PDF» aracı XLSX veya CSV tablosunu çizgili, okunaklı bir PDF tablosuna çevirir. Dosyada birden çok sayfa varsa gerekeni seçersiniz. İlk satır kalın başlık olarak gösterilebilir ve uzun tablo otomatik olarak yeni sayfalara geçer.",
+   "Sayfa yönü otomatik seçilebilir: 6'dan fazla sütun olduğunda sayfa yatay olur, çok sütunda yazı küçülür. Fiyat listesini, yoklama çizelgesini veya envanteri Excel'i olmayan birine göndermek ve yazdırmak için kullanışlıdır. Dosya tarayıcıda işlenir."
+  ],
+  "steps": [
+   "XLSX veya CSV dosyasını seçin.",
+   "Birden çok sayfa varsa gerekeni seçin.",
+   "Başlık satırını ve yönü (otomatik, yatay, dikey) seçin.",
+   "«Başla»ya basın ve PDF'i indirin."
+  ],
+  "uses": [
+   "Fiyat listesini müşteriye düzenlenemez PDF olarak göndermek.",
+   "Sınıf listesi veya yoklama çizelgesini yazdırmak.",
+   "Depo envanterini arşiv için PDF olarak saklamak.",
+   "CSV dışa aktarımını (örneğin bir e-ticaret sitesinden) okunaklı rapora çevirmek."
+  ],
+  "faq": [
+   [
+    "Formüller PDF'te nasıl görünür?",
+    "Hücrenin değeri gösterilir, formül değil."
+   ],
+   [
+    "Renkler ve birleştirilmiş hücreler kalır mı?",
+    "Hayır. Sonuç sade çizgili bir tablodur: metin, başlık ve satır çizgileri."
+   ],
+   [
+    "Tablo sayfaya sığmıyor, ne yapayım?",
+    "Yatay yönü seçin. Çok sütunda yazı otomatik küçülür; gereksiz sütunları Excel'de silmek de yardımcı olur."
+   ],
+   [
+    "CSV'de ayırıcı virgül değil noktalı virgül. Olur mu?",
+    "Evet. Virgül, noktalı virgül ve sekme otomatik tanınır."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «من Excel/CSV إلى PDF» ورقة XLSX أو CSV إلى جدول PDF مسطّر وسهل القراءة. إذا كان في الملف عدة أوراق فاختر ما تحتاجه. يمكن عرض الصف الأول كعنوان عريض، وينتقل الجدول الطويل تلقائيًا إلى صفحات جديدة.",
+   "يمكن اختيار اتجاه الصفحة تلقائيًا: مع أكثر من 6 أعمدة تصبح الصفحة أفقية، ويصغر الخط عند كثرة الأعمدة. يفيد ذلك في إرسال قائمة أسعار أو كشف حضور أو جرد إلى شخص لا يملك Excel، وفي الطباعة. تتم المعالجة داخل المتصفح."
+  ],
+  "steps": [
+   "اختر ملف XLSX أو CSV.",
+   "إن وُجدت عدة أوراق فاختر الورقة المطلوبة.",
+   "حدّد صف العنوان والاتجاه (تلقائي، أفقي، عمودي).",
+   "اضغط «ابدأ» ونزّل ملف PDF."
+  ],
+  "uses": [
+   "إرسال قائمة أسعار إلى عميل كملف PDF لا يُعدَّل.",
+   "طباعة سجل الصف أو كشف الحضور.",
+   "حفظ جرد المخزن كملف PDF للأرشيف.",
+   "تحويل ملف CSV مُصدَّر (من متجر إلكتروني مثلًا) إلى تقرير مقروء."
+  ],
+  "faq": [
+   [
+    "كيف تظهر الصيغ في PDF؟",
+    "تظهر قيمة الخلية وليس الصيغة."
+   ],
+   [
+    "هل تبقى الألوان والخلايا المدموجة؟",
+    "لا. النتيجة جدول مسطّر بسيط: نص وعنوان وخطوط صفوف."
+   ],
+   [
+    "الجدول لا يتسع في الصفحة، ماذا أفعل؟",
+    "اختر الاتجاه الأفقي. مع كثرة الأعمدة يصغر الخط تلقائيًا، وحذف الأعمدة غير اللازمة في Excel يساعد أيضًا."
+   ],
+   [
+    "الفاصل في ملف CSV فاصلة منقوطة لا فاصلة. هل يعمل؟",
+    "نعم. تُكتشف الفاصلة والفاصلة المنقوطة والجدولة تلقائيًا."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Excel/CSV в PDF» превращает лист XLSX или CSV в аккуратную PDF-таблицу с линиями. Если в файле несколько листов, вы выбираете нужный. Первую строку можно сделать жирным заголовком, а длинная таблица сама продолжается на новых страницах.",
+   "Ориентацию можно выбрать автоматически: при более чем 6 столбцах страница становится альбомной, а при большом числе столбцов шрифт уменьшается. Это удобно, чтобы отправить прайс, табель посещаемости или инвентарную ведомость человеку без Excel, а также для печати. Файл обрабатывается в браузере."
+  ],
+  "steps": [
+   "Выберите файл XLSX или CSV.",
+   "Если листов несколько, выберите нужный.",
+   "Укажите строку заголовка и ориентацию (авто, альбомная, книжная).",
+   "Нажмите «Начать» и скачайте PDF."
+  ],
+  "uses": [
+   "Отправить клиенту прайс-лист в виде PDF, который нельзя изменить.",
+   "Распечатать классный журнал или табель посещаемости.",
+   "Сохранить складскую ведомость в PDF для архива.",
+   "Превратить выгрузку CSV (например, из интернет-магазина) в читаемый отчёт."
+  ],
+  "faq": [
+   [
+    "Как в PDF выглядят формулы?",
+    "Показывается значение ячейки, а не формула."
+   ],
+   [
+    "Сохраняются цвета и объединённые ячейки?",
+    "Нет. Результат — простая таблица с линиями: текст, заголовок и строки."
+   ],
+   [
+    "Таблица не помещается на страницу. Что делать?",
+    "Выберите альбомную ориентацию. При многих столбцах шрифт уменьшается сам; помогает и удаление лишних столбцов в Excel."
+   ],
+   [
+    "В моём CSV разделитель — точка с запятой. Подойдёт?",
+    "Да. Запятая, точка с запятой и табуляция определяются автоматически."
+   ]
+  ]
+ }
+}

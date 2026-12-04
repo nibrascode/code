@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Şəkli kəs və döndər» aləti şəklin lazım olan hissəsini kəsir, onu 90° döndərir və güzgü kimi çevirir. Kəsmə çərçivəsini şəklin üstündə dartırsınız; sərbəst və ya 1:1, 4:3, 3:2, 16:9, 9:16, 3:4 nisbətlərindən birini seçmək olar. PNG-də keyfiyyət düşmür, JPG-də keyfiyyəti özünüz seçirsiniz.",
+   "Şəkil bu brauzerdə emal olunur və serverə yüklənmir. Hesab və ödəniş yoxdur."
+  ],
+  "steps": [
+   "Şəkli seçin.",
+   "Nisbəti seçib çərçivəni dartın.",
+   "Lazım olsa döndərin və ya güzgü kimi çevirin.",
+   "Hazır şəkli yükləyin."
+  ],
+  "uses": [
+   "Qrup fotosundan öz portretinizi kəsib profil şəkli etmək.",
+   "Yan çəkilmiş sənəd fotosunu düz döndərmək.",
+   "Ekran görüntüsündən yalnız lazım olan hissəni saxlamaq.",
+   "Instagram üçün kvadrat 1:1 şəkil hazırlamaq."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Crop and rotate image tool cuts out the part of an image you need, rotates it by 90° and flips it like a mirror. You drag the crop frame on the image and can choose free or one of the 1:1, 4:3, 3:2, 16:9, 9:16 and 3:4 ratios. PNG keeps full quality; for JPG you choose the quality yourself.",
+   "The image is processed in this browser and is not uploaded to a server. There is no account or payment."
+  ],
+  "steps": [
+   "Choose the image.",
+   "Pick a ratio and drag the frame.",
+   "Rotate or flip it if needed.",
+   "Download the finished image."
+  ],
+  "uses": [
+   "Cropping your portrait out of a group photo for a profile picture.",
+   "Rotating a sideways document photo upright.",
+   "Keeping only the part you need from a screenshot.",
+   "Making a square 1:1 image for Instagram."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Görseli kırp ve döndür» aracı görselin gereken kısmını keser, 90° döndürür ve ayna gibi çevirir. Kırpma çerçevesini görselin üzerinde sürüklersiniz; serbest veya 1:1, 4:3, 3:2, 16:9, 9:16, 3:4 oranlarından biri seçilebilir. PNG'de kalite düşmez, JPG'de kaliteyi siz seçersiniz.",
+   "Görsel bu tarayıcıda işlenir ve sunucuya yüklenmez. Hesap ve ödeme yoktur."
+  ],
+  "steps": [
+   "Görseli seçin.",
+   "Oranı seçip çerçeveyi sürükleyin.",
+   "Gerekirse döndürün veya ayna gibi çevirin.",
+   "Hazır görseli indirin."
+  ],
+  "uses": [
+   "Grup fotoğrafından kendi portrenizi kesip profil fotoğrafı yapmak.",
+   "Yan çekilmiş belge fotoğrafını düz çevirmek.",
+   "Ekran görüntüsünden yalnızca gereken kısmı bırakmak.",
+   "Instagram için kare 1:1 görsel hazırlamak."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تقص أداة «قص الصورة وتدويرها» الجزء الذي تحتاجه من الصورة، وتديرها 90°، وتقلبها كالمرآة. تسحب إطار القص على الصورة ويمكنك اختيار قص حر أو إحدى النسب 1:1 و4:3 و3:2 و16:9 و9:16 و3:4. لا تنخفض الجودة في PNG، أما في JPG فتختار الجودة بنفسك.",
+   "تُعالَج الصورة داخل هذا المتصفح ولا تُرفع إلى خادم. لا حساب ولا دفع."
+  ],
+  "steps": [
+   "اختر الصورة.",
+   "اختر النسبة واسحب الإطار.",
+   "دوّر الصورة أو اقلبها عند الحاجة.",
+   "نزّل الصورة الجاهزة."
+  ],
+  "uses": [
+   "قص صورتك من صورة جماعية لاستخدامها في الملف الشخصي.",
+   "تعديل صورة مستند التُقطت بشكل جانبي.",
+   "الإبقاء على الجزء المطلوب فقط من لقطة شاشة.",
+   "إعداد صورة مربعة 1:1 لـ Instagram."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Обрезать и повернуть изображение» вырезает нужную часть картинки, поворачивает её на 90° и отражает зеркально. Рамку обрезки вы тянете по изображению; можно выбрать свободную форму или пропорции 1:1, 4:3, 3:2, 16:9, 9:16 и 3:4. В PNG качество не теряется, для JPG качество выбираете сами.",
+   "Изображение обрабатывается в этом браузере и не загружается на сервер. Без аккаунта и оплаты."
+  ],
+  "steps": [
+   "Выберите изображение.",
+   "Выберите пропорции и протяните рамку.",
+   "При необходимости поверните или отразите.",
+   "Скачайте готовое изображение."
+  ],
+  "uses": [
+   "Вырезать свой портрет из группового фото для аватарки.",
+   "Повернуть боком снятое фото документа.",
+   "Оставить на скриншоте только нужную часть.",
+   "Сделать квадратную картинку 1:1 для Instagram."
+  ],
+  "faq": []
+ }
+}

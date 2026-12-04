@@ -71,8 +71,18 @@ export function checkSitemap(locs, baseline, maxGrowth = MAX_GROWTH) {
 }
 
 // ---- sampling (thin / near-duplicate) ----
+/** Səhifə bələdçisi <main>-dən kənarda göstərilir; onu da mətnə qatırıq. */
+export function guideText(html) {
+  const at = html.search(/<div class="page-guide-wrap"/i);
+  if (at < 0) return "";
+  const rest = html.slice(at);
+  const end = rest.search(/<footer[\s>]|<\/body>/i);
+  return end < 0 ? rest : rest.slice(0, end);
+}
+
 export function mainText(html) {
-  const main = html.match(/<main[\s>][\s\S]*?<\/main>/i)?.[0] ?? html.match(/<body[\s>][\s\S]*?<\/body>/i)?.[0] ?? html;
+  const found = html.match(/<main[\s>][\s\S]*?<\/main>/i)?.[0];
+  const main = found ? `${found} ${guideText(html)}` : (html.match(/<body[\s>][\s\S]*?<\/body>/i)?.[0] ?? html);
   return main
     .replace(/<(script|style|noscript|svg|nav|header|footer)[\s\S]*?<\/\1>/gi, " ")
     .replace(/<[^>]+>/g, " ")

@@ -1,0 +1,172 @@
+{
+  "az": {
+    "about": [
+      "Nibras QR brauzerdə işləyən pulsuz QR kod generatoru və skanerdir. Link, mətn, Wi-Fi, vizit kartı (vCard), e-poçt, telefon, SMS, WhatsApp və tədbir üçün QR kod yaratmaq olar. Rəngi, qradiyenti, nöqtə formasını dəyişmək və ortaya loqo qoymaq mümkündür.",
+      "Kod bu cihazda yaranır və məlumat serverə göndərilmir. Yaranan QR statikdir: məlumat kodun içindədir, yönləndirmə yoxdur, ona görə də kodun vaxtı bitmir. Hazır kodu PNG, SVG, JPEG və ya PDF kimi yükləmək olar. Kamera ilə və ya şəkil faylından QR oxumaq, EAN, UPC və Code128 barkodları yaratmaq da var."
+    ],
+    "steps": [
+      "QR növünü seçin: link, Wi-Fi, vCard, WhatsApp və s.",
+      "Məlumatı yazın; önizləmə dərhal yenilənir.",
+      "İstəsəniz rəngi, nöqtə formasını dəyişin və loqo əlavə edin.",
+      "Çapdan əvvəl kodu telefon kamerası ilə skan edib yoxlayın.",
+      "Çap üçün SVG və ya PDF, sayt və mesaj üçün PNG yükləyin."
+    ],
+    "uses": [
+      "Menyu, broşür və ya afişaya sayt linkinin QR kodunu qoymaq.",
+      "Vizit kartına vCard QR əlavə etmək ki, nömrə bir toxunuşla yadda saxlansın.",
+      "Qonaqlara Wi-Fi şifrəsini demədən QR ilə vermək.",
+      "Məhsul etiketinə EAN və ya Code128 barkodu çıxarmaq.",
+      "Kağızdakı və ya ekran şəklindəki QR kodu kamerasız, şəkil faylından oxumaq."
+    ],
+    "faq": [
+      [
+        "QR kodun vaxtı bitəcək?",
+        "Xeyr. Kod statikdir, məlumat birbaşa kodun içindədir və heç bir serverdən asılı deyil."
+      ],
+      [
+        "Loqo qoyanda kod oxunmaya bilər?",
+        "Loqo çox böyük olanda və ya rənglər arasında kontrast az olanda oxunma çətinləşir. Loqonu kiçik saxlayın, tünd kodu açıq fonda istifadə edin və çapdan əvvəl skan edib yoxlayın."
+      ],
+      [
+        "Çap üçün hansı format yaxşıdır?",
+        "SVG və PDF vektordur, istənilən ölçüdə kəskin qalır. PNG ekran və mesaj üçün rahatdır."
+      ]
+    ]
+  },
+  "en": {
+    "about": [
+      "Nibras QR is a free QR code generator and scanner that runs in your browser. You can make QR codes for a link, plain text, Wi-Fi, a contact card (vCard), email, phone, SMS, WhatsApp or an event, change colors, gradient and dot style, and put a logo in the middle.",
+      "The code is created on your device and the data is not sent to a server. The QR is static: the data is inside the code with no redirect, so it never expires. Download it as PNG, SVG, JPEG or PDF. You can also read a QR code with the camera or from an image file, and make EAN, UPC and Code128 barcodes."
+    ],
+    "steps": [
+      "Pick the QR type: link, Wi-Fi, vCard, WhatsApp and so on.",
+      "Enter the data; the preview updates right away.",
+      "Optionally change the colors and dot style and add a logo.",
+      "Scan the code with a phone camera before printing.",
+      "Download SVG or PDF for print, PNG for websites and messages."
+    ],
+    "uses": [
+      "Put a QR code for your website on a menu, flyer or poster.",
+      "Add a vCard QR to a business card so your number saves in one tap.",
+      "Give guests the Wi-Fi password through a QR code.",
+      "Print an EAN or Code128 barcode on a product label.",
+      "Read a QR code from a screenshot or photo without a camera."
+    ],
+    "faq": [
+      [
+        "Will the QR code expire?",
+        "No. It is a static code: the data is stored directly in the code and does not depend on any server."
+      ],
+      [
+        "Can a logo stop the code from scanning?",
+        "A very large logo or low contrast can make it hard to read. Keep the logo small, use a dark code on a light background and test-scan before printing."
+      ],
+      [
+        "Which format is best for printing?",
+        "SVG and PDF are vector formats and stay sharp at any size. PNG is handy for screens and messages."
+      ]
+    ]
+  },
+  "tr": {
+    "about": [
+      "Nibras QR, tarayıcıda çalışan ücretsiz bir QR kod oluşturucu ve okuyucudur. Bağlantı, metin, Wi-Fi, kartvizit (vCard), e-posta, telefon, SMS, WhatsApp veya etkinlik için QR kod oluşturabilir; rengi, geçişi ve nokta şeklini değiştirip ortaya logo koyabilirsiniz.",
+      "Kod cihazınızda oluşur, veriler sunucuya gönderilmez. QR statiktir: veri kodun içindedir, yönlendirme yoktur, bu yüzden süresi dolmaz. PNG, SVG, JPEG veya PDF olarak indirebilirsiniz. Kamerayla ya da resim dosyasından QR okuyabilir, EAN, UPC ve Code128 barkodları da oluşturabilirsiniz."
+    ],
+    "steps": [
+      "QR türünü seçin: bağlantı, Wi-Fi, vCard, WhatsApp vb.",
+      "Bilgileri girin; önizleme hemen güncellenir.",
+      "İsterseniz rengi ve nokta şeklini değiştirip logo ekleyin.",
+      "Yazdırmadan önce kodu telefon kamerasıyla okutup deneyin.",
+      "Baskı için SVG veya PDF, site ve mesaj için PNG indirin."
+    ],
+    "uses": [
+      "Menü, broşür veya afişe web sitenizin QR kodunu koymak.",
+      "Kartvizite vCard QR eklemek; numara tek dokunuşla kaydedilir.",
+      "Misafirlere Wi-Fi şifresini QR kodla vermek.",
+      "Ürün etiketine EAN veya Code128 barkod basmak.",
+      "Ekran görüntüsündeki QR kodu kamera olmadan okumak."
+    ],
+    "faq": [
+      [
+        "QR kodun süresi dolar mı?",
+        "Hayır. Kod statiktir; veri doğrudan kodun içindedir ve hiçbir sunucuya bağlı değildir."
+      ],
+      [
+        "Logo kodun okunmasını engeller mi?",
+        "Çok büyük logo veya düşük kontrast okumayı zorlaştırır. Logoyu küçük tutun, açık zemin üzerinde koyu kod kullanın ve baskıdan önce deneyin."
+      ],
+      [
+        "Baskı için en iyi format hangisi?",
+        "SVG ve PDF vektördür, her boyutta net kalır. PNG ekran ve mesajlar için pratiktir."
+      ]
+    ]
+  },
+  "ar": {
+    "about": [
+      "Nibras QR مولّد وقارئ مجاني لرموز QR يعمل في المتصفح. يمكنك إنشاء رمز لرابط أو نص أو شبكة Wi-Fi أو بطاقة اتصال (vCard) أو بريد إلكتروني أو هاتف أو SMS أو واتساب أو حدث، وتغيير الألوان والتدرّج وشكل النقاط ووضع شعار في المنتصف.",
+      "يُنشأ الرمز على جهازك ولا تُرسل البيانات إلى خادم. الرمز ثابت: البيانات داخل الرمز نفسه بلا إعادة توجيه، لذلك لا تنتهي صلاحيته. يمكنك تنزيله بصيغة PNG أو SVG أو JPEG أو PDF، وقراءة رمز QR بالكاميرا أو من ملف صورة، وإنشاء باركود EAN وUPC وCode128."
+    ],
+    "steps": [
+      "اختر نوع الرمز: رابط، Wi-Fi، vCard، واتساب وغيرها.",
+      "أدخل البيانات؛ تتحدث المعاينة فورًا.",
+      "غيّر الألوان وشكل النقاط وأضف شعارًا إن أردت.",
+      "امسح الرمز بكاميرا الهاتف قبل الطباعة للتأكد.",
+      "نزّل SVG أو PDF للطباعة، وPNG للمواقع والرسائل."
+    ],
+    "uses": [
+      "وضع رمز QR لموقعك على قائمة طعام أو منشور أو ملصق.",
+      "إضافة vCard QR إلى بطاقة العمل ليُحفظ رقمك بلمسة واحدة.",
+      "إعطاء الضيوف كلمة مرور Wi-Fi عبر رمز QR.",
+      "طباعة باركود EAN أو Code128 على ملصق منتج.",
+      "قراءة رمز QR من لقطة شاشة أو صورة دون كاميرا."
+    ],
+    "faq": [
+      [
+        "هل تنتهي صلاحية رمز QR؟",
+        "لا. الرمز ثابت، والبيانات مخزنة فيه مباشرة ولا يعتمد على أي خادم."
+      ],
+      [
+        "هل يمنع الشعار قراءة الرمز؟",
+        "الشعار الكبير جدًا أو التباين الضعيف يصعّب القراءة. اجعل الشعار صغيرًا واستخدم رمزًا داكنًا على خلفية فاتحة وجرّب المسح قبل الطباعة."
+      ],
+      [
+        "ما أفضل صيغة للطباعة؟",
+        "SVG وPDF صيغتان متجهيتان تبقيان واضحتين بأي حجم. أما PNG فمناسبة للشاشات والرسائل."
+      ]
+    ]
+  },
+  "ru": {
+    "about": [
+      "Nibras QR — бесплатный генератор и сканер QR-кодов, работающий в браузере. Можно создать QR-код для ссылки, текста, Wi-Fi, визитки (vCard), e-mail, телефона, SMS, WhatsApp или события, изменить цвета, градиент и форму точек, добавить логотип в центр.",
+      "Код создаётся на вашем устройстве, данные не отправляются на сервер. QR статический: данные внутри кода, без переадресации, поэтому срок действия не истекает. Скачать можно в PNG, SVG, JPEG или PDF. Также можно считать QR-код камерой или из файла изображения и создать штрихкоды EAN, UPC и Code128."
+    ],
+    "steps": [
+      "Выберите тип QR: ссылка, Wi-Fi, vCard, WhatsApp и т. д.",
+      "Введите данные — превью обновляется сразу.",
+      "При желании измените цвета, форму точек и добавьте логотип.",
+      "Перед печатью отсканируйте код камерой телефона.",
+      "Для печати скачайте SVG или PDF, для сайта и сообщений — PNG."
+    ],
+    "uses": [
+      "Разместить QR-код сайта на меню, листовке или афише.",
+      "Добавить vCard QR на визитку, чтобы номер сохранялся одним касанием.",
+      "Дать гостям пароль от Wi-Fi через QR-код.",
+      "Напечатать штрихкод EAN или Code128 на этикетке товара.",
+      "Считать QR-код со скриншота или фото без камеры."
+    ],
+    "faq": [
+      [
+        "Истечёт ли срок действия QR-кода?",
+        "Нет. Код статический: данные записаны прямо в нём и не зависят от сервера."
+      ],
+      [
+        "Может ли логотип помешать сканированию?",
+        "Слишком большой логотип или слабый контраст затрудняют чтение. Делайте логотип небольшим, используйте тёмный код на светлом фоне и проверяйте перед печатью."
+      ],
+      [
+        "Какой формат лучше для печати?",
+        "SVG и PDF — векторные, остаются чёткими при любом размере. PNG удобен для экранов и сообщений."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Wi-Fi QR» aləti şəbəkə adını və şifrəni QR koda çevirir. Qonaq telefon kamerasını QR koda tutanda şəbəkə adı və şifrə özü dolur və o, şifrəni soruşmadan qoşulur. WPA, WEP və şifrəsiz şəbəkələr dəstəklənir.",
+   "QR kod bu brauzerdə yaranır, şifrə serverə göndərilmir. Kodu çap edib divara, masaya və ya menyuya qoymaq olar."
+  ],
+  "steps": [
+   "Şəbəkə adını (SSID) dəqiq yazın.",
+   "Şifrəni və qoruma növünü seçin.",
+   "QR kodu yükləyin və ya çap edin.",
+   "Telefonla skan edib qoşulmanı yoxlayın."
+  ],
+  "uses": [
+   "Kafe və ya restoranda müştərilərə Wi-Fi-ı şifrə demədən vermək.",
+   "Evdə qonaqlar üçün QR-i soyuducuya yapışdırmaq.",
+   "Ofisdə qonaq şəbəkəsinin QR-ini qəbul masasına qoymaq.",
+   "Kirayə mənzildə və ya oteldə otağa Wi-Fi kartı qoymaq."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Wi-Fi QR tool turns a network name and password into a QR code. When a guest points a phone camera at it, the network name and password fill in by themselves and they connect without asking for the password. WPA, WEP and open networks are supported.",
+   "The QR code is created in this browser and the password is not sent to a server. You can print the code and put it on a wall, a table or a menu."
+  ],
+  "steps": [
+   "Type the network name (SSID) exactly.",
+   "Enter the password and choose the security type.",
+   "Download or print the QR code.",
+   "Scan it with a phone to check the connection."
+  ],
+  "uses": [
+   "Giving customers Wi-Fi in a café or restaurant without saying the password.",
+   "Sticking the QR on the fridge for guests at home.",
+   "Placing the guest network QR at an office reception desk.",
+   "Leaving a Wi-Fi card in a rental flat or hotel room."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Wi-Fi QR» aracı ağ adını ve şifreyi QR koda çevirir. Misafir telefon kamerasını QR koda tuttuğunda ağ adı ve şifre kendiliğinden dolar ve şifre sormadan bağlanır. WPA, WEP ve şifresiz ağlar desteklenir.",
+   "QR kod bu tarayıcıda oluşur, şifre sunucuya gönderilmez. Kodu yazdırıp duvara, masaya veya menüye koyabilirsiniz."
+  ],
+  "steps": [
+   "Ağ adını (SSID) tam olarak yazın.",
+   "Şifreyi girip güvenlik türünü seçin.",
+   "QR kodu indirin veya yazdırın.",
+   "Telefonla tarayıp bağlantıyı kontrol edin."
+  ],
+  "uses": [
+   "Kafede veya restoranda müşterilere şifre söylemeden Wi-Fi vermek.",
+   "Evde misafirler için QR'ı buzdolabına yapıştırmak.",
+   "Ofiste misafir ağının QR'ını resepsiyona koymak.",
+   "Kiralık dairede veya otel odasında Wi-Fi kartı bırakmak."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «QR للواي فاي» اسم الشبكة وكلمة المرور إلى رمز QR. عندما يوجّه الضيف كاميرا هاتفه إليه يُملأ اسم الشبكة وكلمة المرور تلقائيًا ويتصل دون أن يسأل عن كلمة المرور. تدعم الأداة شبكات WPA وWEP والشبكات المفتوحة.",
+   "يُنشأ رمز QR داخل هذا المتصفح ولا تُرسل كلمة المرور إلى خادم. يمكنك طباعة الرمز ووضعه على جدار أو طاولة أو قائمة طعام."
+  ],
+  "steps": [
+   "اكتب اسم الشبكة (SSID) بدقة.",
+   "أدخل كلمة المرور واختر نوع الحماية.",
+   "نزّل رمز QR أو اطبعه.",
+   "امسحه بالهاتف للتحقق من الاتصال."
+  ],
+  "uses": [
+   "منح الزبائن الواي فاي في مقهى أو مطعم دون قول كلمة المرور.",
+   "لصق الرمز على الثلاجة للضيوف في المنزل.",
+   "وضع رمز شبكة الضيوف على مكتب الاستقبال في الشركة.",
+   "ترك بطاقة واي فاي في شقة مؤجرة أو غرفة فندق."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Wi-Fi QR» превращает имя сети и пароль в QR-код. Когда гость наводит на него камеру телефона, имя сети и пароль подставляются сами, и он подключается, не спрашивая пароль. Поддерживаются сети WPA, WEP и без пароля.",
+   "QR-код создаётся в этом браузере, пароль не отправляется на сервер. Код можно распечатать и повесить на стену, поставить на стол или добавить в меню."
+  ],
+  "steps": [
+   "Точно введите имя сети (SSID).",
+   "Введите пароль и выберите тип защиты.",
+   "Скачайте или распечатайте QR-код.",
+   "Отсканируйте его телефоном и проверьте подключение."
+  ],
+  "uses": [
+   "Дать посетителям кафе или ресторана Wi-Fi, не называя пароль.",
+   "Повесить QR на холодильник для гостей дома.",
+   "Поставить QR гостевой сети на ресепшене офиса.",
+   "Оставить карточку Wi-Fi в съёмной квартире или номере отеля."
+  ],
+  "faq": []
+ }
+}

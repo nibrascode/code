@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF parolunu aç» aləti parolunu bildiyiniz PDF-dən parolu götürür və parolsuz nüsxə yaradır. Bank çıxarışı, maaş vərəqəsi və ya rəsmi məktub tez-tez parolla gəlir; hər dəfə açanda parol yazmamaq üçün parolsuz nüsxə rahatdır.",
+   "Alət parolu sındırmır və təxmin etmir: faylın parolunu özünüz yazmalısınız. Fayl brauzerdə açılır, nə fayl, nə də parol serverə göndərilir. Faylın açılış parolu yoxdursa, alət məhdudiyyətsiz təmiz nüsxə yazır."
+  ],
+  "steps": [
+   "Parollu PDF faylını seçin.",
+   "Yuxarıdakı xanaya parolu yazıb «Aç» basın.",
+   "«Başla» düyməsini basın.",
+   "Parolsuz PDF-i yükləyin və təhlükəsiz yerdə saxlayın."
+  ],
+  "uses": [
+   "Bank çıxarışını hər dəfə parol yazmadan açmaq.",
+   "Parollu sənədi «Birləşdir» və ya «Sıxışdır» alətindən keçirməzdən əvvəl açmaq.",
+   "Mühasibə göndəriləcək faylı parolsuz etmək.",
+   "Çap və ya kopyalama məhdudiyyəti olan öz faylınızdan təmiz nüsxə almaq."
+  ],
+  "faq": [
+   [
+    "Parolu unutmuşam, açmaq olar?",
+    "Xeyr. Alət yalnız parolu bilinən faylı açır. Parolu sənədi göndərən təşkilatdan soruşun."
+   ],
+   [
+    "Parolum serverə gedir?",
+    "Xeyr. Parol və fayl yalnız brauzerinizdə istifadə olunur."
+   ],
+   [
+    "Parolsuz nüsxə təhlükəsizdir?",
+    "Fayl artıq qorunmur. Şəxsi sənədi paylaşmadan əvvəl düşünün; lazım olsa «Qoru» aləti ilə yeni parol qoyun."
+   ],
+   [
+    "«Bu PDF-in açılış parolu yoxdur» nə deməkdir?",
+    "Fayl parolsuz açılır. Alət yenə də içindəki məhdudiyyətləri götürülmüş nüsxə yazır."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Unlock PDF tool removes the password from a PDF whose password you know and saves a copy without it. Bank statements, payslips and official letters often arrive with a password; a copy without it saves typing the password every time.",
+   "The tool does not crack or guess passwords: you type the file's password yourself. The file is opened in your browser, and neither the file nor the password is sent to a server. If the file has no opening password, the tool writes a clean, unrestricted copy."
+  ],
+  "steps": [
+   "Choose the protected PDF.",
+   "Type the password in the box above and press Unlock.",
+   "Press Start.",
+   "Download the PDF without a password and keep it somewhere safe."
+  ],
+  "uses": [
+   "Opening a bank statement without typing the password each time.",
+   "Unlocking a protected file before you merge or compress it.",
+   "Sending a file to your accountant without a password.",
+   "Getting a clean copy of your own file that has print or copy restrictions."
+  ],
+  "faq": [
+   [
+    "I forgot the password. Can it be opened?",
+    "No. The tool only opens files whose password you know. Ask the organisation that sent the document."
+   ],
+   [
+    "Is my password sent to a server?",
+    "No. The password and the file are used only in your browser."
+   ],
+   [
+    "Is the unlocked copy safe?",
+    "It is no longer protected. Think before sharing a private document, and use Protect to set a new password if needed."
+   ],
+   [
+    "What does \"this PDF has no opening password\" mean?",
+    "The file opens without a password. The tool still writes a copy with its restrictions removed."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF parolasını kaldır» aracı, parolasını bildiğiniz PDF'ten parolayı kaldırır ve parolasız bir kopya oluşturur. Banka ekstresi, maaş bordrosu ve resmi yazılar çoğu zaman parolalı gelir; parolasız kopya her açılışta parola yazma zahmetini ortadan kaldırır.",
+   "Araç parolayı kırmaz veya tahmin etmez; parolayı sizin yazmanız gerekir. Dosya tarayıcıda açılır, ne dosya ne de parola sunucuya gönderilir. Dosyanın açılış parolası yoksa araç kısıtlamasız temiz bir kopya yazar."
+  ],
+  "steps": [
+   "Parolalı PDF'i seçin.",
+   "Yukarıdaki kutuya parolayı yazıp «Aç»a basın.",
+   "«Başla»ya basın.",
+   "Parolasız PDF'i indirin ve güvenli bir yerde saklayın."
+  ],
+  "uses": [
+   "Banka ekstresini her seferinde parola yazmadan açmak.",
+   "Parolalı dosyayı birleştirmeden veya sıkıştırmadan önce açmak.",
+   "Muhasebeciye gönderilecek dosyayı parolasız yapmak.",
+   "Yazdırma veya kopyalama kısıtı olan kendi dosyanızdan temiz kopya almak."
+  ],
+  "faq": [
+   [
+    "Parolayı unuttum, açılabilir mi?",
+    "Hayır. Araç yalnızca parolası bilinen dosyaları açar. Parolayı belgeyi gönderen kurumdan isteyin."
+   ],
+   [
+    "Parolam sunucuya gider mi?",
+    "Hayır. Parola ve dosya yalnızca tarayıcınızda kullanılır."
+   ],
+   [
+    "Parolasız kopya güvenli mi?",
+    "Dosya artık korunmaz. Kişisel belgeyi paylaşmadan önce düşünün; gerekirse «Koru» aracıyla yeni parola koyun."
+   ],
+   [
+    "«Bu PDF'in açılış parolası yok» ne demek?",
+    "Dosya parolasız açılıyor. Araç yine de kısıtlamaları kaldırılmış bir kopya yazar."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تزيل أداة «إزالة كلمة مرور PDF» كلمة المرور من ملف PDF تعرف كلمته، وتحفظ نسخة بدونها. كشوف الحساب البنكية وقسائم الراتب والرسائل الرسمية تصل غالبًا محمية بكلمة مرور، والنسخة غير المحمية توفّر عليك كتابتها في كل مرة.",
+   "الأداة لا تكسر كلمات المرور ولا تخمّنها؛ عليك أن تكتب كلمة مرور الملف بنفسك. يُفتح الملف داخل المتصفح، ولا يُرسل الملف ولا كلمة المرور إلى أي خادم. وإذا لم يكن للملف كلمة مرور للفتح، تكتب الأداة نسخة نظيفة بلا قيود."
+  ],
+  "steps": [
+   "اختر ملف PDF المحمي.",
+   "اكتب كلمة المرور في الحقل أعلاه واضغط «فتح».",
+   "اضغط «ابدأ».",
+   "نزّل ملف PDF بلا كلمة مرور واحفظه في مكان آمن."
+  ],
+  "uses": [
+   "فتح كشف الحساب البنكي دون كتابة كلمة المرور كل مرة.",
+   "فتح ملف محمي قبل دمجه أو ضغطه.",
+   "إرسال ملف إلى المحاسب دون كلمة مرور.",
+   "الحصول على نسخة نظيفة من ملفك الذي يمنع الطباعة أو النسخ."
+  ],
+  "faq": [
+   [
+    "نسيت كلمة المرور، هل يمكن فتح الملف؟",
+    "لا. تفتح الأداة فقط الملفات التي تعرف كلمة مرورها. اطلبها من الجهة التي أرسلت المستند."
+   ],
+   [
+    "هل تُرسل كلمة المرور إلى خادم؟",
+    "لا. تُستخدم كلمة المرور والملف داخل متصفحك فقط."
+   ],
+   [
+    "هل النسخة غير المحمية آمنة؟",
+    "لم تعد محمية. فكّر قبل مشاركة مستند خاص، واستخدم أداة «حماية» لوضع كلمة مرور جديدة عند الحاجة."
+   ],
+   [
+    "ماذا تعني رسالة «لا توجد كلمة مرور لفتح هذا الملف»؟",
+    "الملف يُفتح بلا كلمة مرور، ومع ذلك تكتب الأداة نسخة بعد إزالة قيوده."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Снять пароль с PDF» убирает пароль из PDF, пароль которого вы знаете, и сохраняет копию без него. Банковские выписки, расчётные листки и официальные письма часто приходят с паролем; копия без пароля избавляет от его ввода при каждом открытии.",
+   "Инструмент не взламывает и не подбирает пароли: пароль файла вы вводите сами. Файл открывается в браузере, ни файл, ни пароль не отправляются на сервер. Если у файла нет пароля на открытие, инструмент запишет чистую копию без ограничений."
+  ],
+  "steps": [
+   "Выберите защищённый PDF.",
+   "Введите пароль в поле сверху и нажмите «Открыть».",
+   "Нажмите «Начать».",
+   "Скачайте PDF без пароля и храните его в надёжном месте."
+  ],
+  "uses": [
+   "Открывать банковскую выписку без ввода пароля каждый раз.",
+   "Снять пароль перед объединением или сжатием файла.",
+   "Отправить файл бухгалтеру без пароля.",
+   "Получить чистую копию своего файла с запретом печати или копирования."
+  ],
+  "faq": [
+   [
+    "Я забыл пароль. Можно открыть файл?",
+    "Нет. Инструмент открывает только файлы с известным паролем. Спросите пароль у организации, которая прислала документ."
+   ],
+   [
+    "Пароль уходит на сервер?",
+    "Нет. Пароль и файл используются только в вашем браузере."
+   ],
+   [
+    "Копия без пароля безопасна?",
+    "Она больше не защищена. Подумайте, прежде чем делиться личным документом, и при необходимости поставьте новый пароль инструментом «Защитить»."
+   ],
+   [
+    "Что значит «у этого PDF нет пароля на открытие»?",
+    "Файл открывается без пароля. Инструмент всё равно запишет копию со снятыми ограничениями."
+   ]
+  ]
+ }
+}

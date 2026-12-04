@@ -794,6 +794,14 @@ function TradeIcon({ trade }: { trade: Trade }) {
   return <svg {...pen}><path d="M4 10l8-6 8 6" /><path d="M6 10v9h12v-9" /><path d="M4 14h16" /><path d="M10 19v-4h4v4" /></svg>;
 }
 
+const BUILDER_H1: Record<Lang, string> = {
+  az: "Nibras Builder — kod yazmadan sadə sayt",
+  en: "Nibras Builder — a simple website without code",
+  tr: "Nibras Builder — kod yazmadan basit site",
+  ar: "Nibras Builder — موقع بسيط بلا برمجة",
+  ru: "Nibras Builder — простой сайт без кода",
+};
+
 export function BuilderPage() {
   const { lang } = useI18n();
   const form = FORM[lang];
@@ -861,6 +869,7 @@ export function BuilderPage() {
     <main className="nb">
       <div className="nb-app">
         <aside className="nb-side">
+          <h1 className="sr-only">{BUILDER_H1[lang]}</h1>
           <div className="nb-brand"><strong>Nibras</strong></div>
           <div className="nb-icons" aria-label={form.pick}>
             {TRADES.map((trade) => (

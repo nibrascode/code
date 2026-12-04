@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF-i boz et» aləti rəngli PDF-i ağ-qara (boz) edir. Hər səhifə şəkil kimi yenidən qurulur və rənglər parlaqlığa görə boz tona çevrilir. Rəngli printer olmayanda və ya ağ-qara çapda nəticənin necə görünəcəyini əvvəlcədən yoxlamaq üçün rahatdır.",
+   "Səhifələr şəkilə çevrildiyi üçün mətn artıq seçilmir və kopyalanmır. Keyfiyyət üç səviyyədədir: «Kiçik fayl», «Orta» və «Aydın»; daha aydın nəticə daha böyük fayl deməkdir. Fayl brauzerdə emal olunur, serverə yüklənmir."
+  ],
+  "steps": [
+   "Rəngli PDF faylını seçin.",
+   "Keyfiyyəti seçin: kiçik fayl, orta və ya aydın.",
+   "«Başla» basın; səhifələr bir-bir emal olunur.",
+   "Boz PDF-i yükləyin və çapdan əvvəl baxın."
+  ],
+  "uses": [
+   "Rəngli slaydları ağ-qara printerdə çap etməzdən əvvəl yoxlamaq.",
+   "Məktəb və ya ofis üçün rəngli mürəkkəbə qənaət etmək.",
+   "Sənədin ağ-qara surətdə oxunaqlı qaldığını görmək.",
+   "Rəngli fonlu skanı daha sakit, boz görünüşə salmaq."
+  ],
+  "faq": [
+   [
+    "Mətn niyə seçilmir?",
+    "Səhifələr şəkil kimi yenidən qurulur. Mətn lazımdırsa, orijinal faylı saxlayın və ya nəticəni «PDF-dən mətn çıxar» alətindən keçirin."
+   ],
+   [
+    "Fayl niyə böyüdü?",
+    "«Aydın» keyfiyyət böyük şəkillər yaradır. «Orta» və ya «Kiçik fayl» seçin."
+   ],
+   [
+    "Orijinal fayl dəyişir?",
+    "Xeyr. Yeni boz nüsxə yaradılır, orijinal toxunulmaz qalır."
+   ],
+   [
+    "Bu alət mürəkkəbə qənaət edir?",
+    "Rəngli mürəkkəb işlənmir, çünki səhifədə rəng qalmır. Qara mürəkkəb sərfi səhifənin tündlüyündən asılıdır."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Grayscale PDF tool turns a colour PDF into black and white (grey). Each page is rebuilt as an image and colours become shades of grey by brightness. It is handy when you have no colour printer, or to preview how a black-and-white print will look.",
+   "Because pages become images, text can no longer be selected or copied. There are three quality levels: Small file, Medium and Sharp; a sharper result means a bigger file. The file is processed in your browser and is not uploaded."
+  ],
+  "steps": [
+   "Choose a colour PDF file.",
+   "Pick the quality: small file, medium or sharp.",
+   "Press Start; the pages are processed one by one.",
+   "Download the grey PDF and check it before printing."
+  ],
+  "uses": [
+   "Checking colour slides before printing them on a black-and-white printer.",
+   "Saving colour ink at school or in the office.",
+   "Making sure a document stays readable in a black-and-white copy.",
+   "Giving a scan with a coloured background a calmer grey look."
+  ],
+  "faq": [
+   [
+    "Why can't I select the text?",
+    "Pages are rebuilt as images. If you need the text, keep the original or run the result through OCR PDF."
+   ],
+   [
+    "Why did the file get bigger?",
+    "Sharp quality creates large images. Choose Medium or Small file."
+   ],
+   [
+    "Is the original file changed?",
+    "No. A new grey copy is created and the original stays as it is."
+   ],
+   [
+    "Does it save ink?",
+    "No colour ink is used because no colour is left on the page. Black ink use depends on how dark the page is."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF'i gri yap» aracı renkli PDF'i siyah-beyaz (gri) yapar. Her sayfa görüntü olarak yeniden oluşturulur ve renkler parlaklığa göre gri tonlara çevrilir. Renkli yazıcı olmadığında veya siyah-beyaz baskının nasıl görüneceğini önceden görmek için kullanışlıdır.",
+   "Sayfalar görüntüye dönüştüğü için metin artık seçilemez ve kopyalanamaz. Üç kalite seviyesi vardır: «Küçük dosya», «Orta» ve «Net»; daha net sonuç daha büyük dosya demektir. Dosya tarayıcıda işlenir, sunucuya yüklenmez."
+  ],
+  "steps": [
+   "Renkli PDF dosyasını seçin.",
+   "Kaliteyi seçin: küçük dosya, orta veya net.",
+   "«Başla»ya basın; sayfalar tek tek işlenir.",
+   "Gri PDF'i indirin ve baskıdan önce kontrol edin."
+  ],
+  "uses": [
+   "Renkli slaytları siyah-beyaz yazıcıda basmadan önce kontrol etmek.",
+   "Okulda veya ofiste renkli mürekkepten tasarruf etmek.",
+   "Belgenin siyah-beyaz fotokopide okunur kaldığını görmek.",
+   "Renkli zeminli taramayı daha sade gri bir görünüme getirmek."
+  ],
+  "faq": [
+   [
+    "Metin neden seçilmiyor?",
+    "Sayfalar görüntü olarak yeniden oluşturulur. Metin gerekiyorsa orijinali saklayın veya sonucu «PDF'den metin çıkar» aracından geçirin."
+   ],
+   [
+    "Dosya neden büyüdü?",
+    "«Net» kalite büyük görüntüler üretir. «Orta» veya «Küçük dosya» seçin."
+   ],
+   [
+    "Orijinal dosya değişir mi?",
+    "Hayır. Yeni gri bir kopya oluşturulur, orijinal olduğu gibi kalır."
+   ],
+   [
+    "Mürekkep tasarrufu sağlar mı?",
+    "Sayfada renk kalmadığı için renkli mürekkep kullanılmaz. Siyah mürekkep sayfanın koyuluğuna bağlıdır."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «PDF بالأبيض والأسود» ملف PDF الملوّن إلى تدرجات الرمادي. يُعاد بناء كل صفحة كصورة وتتحول الألوان إلى درجات رمادية حسب سطوعها. تفيد عند عدم وجود طابعة ملوّنة، أو لمعاينة شكل الطباعة بالأبيض والأسود مسبقًا.",
+   "لأن الصفحات تصبح صورًا فلن يمكن تحديد النص أو نسخه. هناك ثلاثة مستويات للجودة: «ملف صغير» و«متوسط» و«واضح»؛ والنتيجة الأوضح تعني ملفًا أكبر. تتم المعالجة داخل المتصفح دون رفع الملف."
+  ],
+  "steps": [
+   "اختر ملف PDF الملوّن.",
+   "اختر الجودة: ملف صغير أو متوسط أو واضح.",
+   "اضغط «ابدأ»؛ تُعالج الصفحات واحدة تلو الأخرى.",
+   "نزّل الملف الرمادي وراجعه قبل الطباعة."
+  ],
+  "uses": [
+   "مراجعة الشرائح الملوّنة قبل طباعتها على طابعة أبيض وأسود.",
+   "توفير الحبر الملوّن في المدرسة أو المكتب.",
+   "التأكد من أن المستند يبقى مقروءًا في نسخة أبيض وأسود.",
+   "إعطاء مسح ضوئي ذي خلفية ملوّنة مظهرًا رماديًا هادئًا."
+  ],
+  "faq": [
+   [
+    "لماذا لا يمكن تحديد النص؟",
+    "أُعيد بناء الصفحات كصور. إن احتجت النص فاحتفظ بالأصل أو مرّر النتيجة على أداة «استخراج النص من PDF»."
+   ],
+   [
+    "لماذا كبر حجم الملف؟",
+    "الجودة «واضح» تنتج صورًا كبيرة. اختر «متوسط» أو «ملف صغير»."
+   ],
+   [
+    "هل يتغير الملف الأصلي؟",
+    "لا. تُنشأ نسخة رمادية جديدة ويبقى الأصل كما هو."
+   ],
+   [
+    "هل توفّر الحبر؟",
+    "لا يُستخدم الحبر الملوّن لأنه لا يبقى لون في الصفحة. أما الحبر الأسود فيتوقف على قتامة الصفحة."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «PDF в оттенки серого» делает цветной PDF чёрно-белым. Каждая страница пересобирается как изображение, а цвета переводятся в оттенки серого по яркости. Это удобно, если нет цветного принтера, или чтобы заранее увидеть, как будет выглядеть чёрно-белая печать.",
+   "Поскольку страницы становятся изображениями, текст больше нельзя выделить и скопировать. Уровней качества три: «Маленький файл», «Среднее» и «Чёткое»; чем чётче результат, тем больше файл. Файл обрабатывается в браузере и не загружается на сервер."
+  ],
+  "steps": [
+   "Выберите цветной PDF.",
+   "Выберите качество: маленький файл, среднее или чёткое.",
+   "Нажмите «Начать»; страницы обрабатываются по очереди.",
+   "Скачайте серый PDF и проверьте его перед печатью."
+  ],
+  "uses": [
+   "Проверить цветные слайды перед печатью на чёрно-белом принтере.",
+   "Сэкономить цветные чернила в школе или офисе.",
+   "Убедиться, что документ читается в чёрно-белой копии.",
+   "Придать скану с цветным фоном спокойный серый вид."
+  ],
+  "faq": [
+   [
+    "Почему текст не выделяется?",
+    "Страницы пересобраны как изображения. Если нужен текст, сохраните оригинал или прогоните результат через «OCR PDF»."
+   ],
+   [
+    "Почему файл стал больше?",
+    "Качество «Чёткое» создаёт крупные изображения. Выберите «Среднее» или «Маленький файл»."
+   ],
+   [
+    "Меняется ли исходный файл?",
+    "Нет. Создаётся новая серая копия, оригинал остаётся без изменений."
+   ],
+   [
+    "Это экономит чернила?",
+    "Цветные чернила не расходуются, потому что цвета на странице не остаётся. Расход чёрных зависит от того, насколько тёмная страница."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF/DOCX müqayisə et» aləti iki faylın mətnini söz-söz tutuşdurur: silinən sözlər qırmızı, əlavə olunanlar yaşıl göstərilir. PDF ilə PDF, DOCX ilə DOCX və ya PDF ilə DOCX müqayisə etmək olar. Nəticədə dəyişikliklərin sayı, silinən və əlavə olunan sözlər görünür.",
+   "Müqavilənin yeni versiyasında nəyin dəyişdiyini, redaktorun mətndə nəyi düzəltdiyini və ya iki hesabat arasındakı fərqi tez tapmaq üçün işə yarayır. Hesabatı HTML və TXT kimi yükləmək olar. Skan PDF-də mətn qatı yoxdursa, əvvəlcə OCR edin. Fayllar brauzerdə müqayisə olunur."
+  ],
+  "steps": [
+   "Birinci (köhnə) faylı seçin.",
+   "İkinci (yeni) faylı seçin.",
+   "«Başla» basın; fərqlər qırmızı və yaşıl rənglə göstərilir.",
+   "Lazım olsa hesabatı HTML və ya TXT kimi yükləyin."
+  ],
+  "uses": [
+   "Müqavilənin yeni variantında hansı bəndin dəyişdiyini tapmaq.",
+   "Redaktorun düzəlişlərini köhnə mətnlə tutuşdurmaq.",
+   "Kurs işinin iki versiyası arasındakı fərqi görmək.",
+   "Word faylı ilə ondan çıxarılan PDF-in eyni olduğunu yoxlamaq."
+  ],
+  "faq": [
+   [
+    "Şəkillər və formatlama müqayisə olunur?",
+    "Xeyr. Yalnız mətn müqayisə olunur: sözlər, rəqəmlər və işarələr."
+   ],
+   [
+    "Skan PDF-i müqayisə etmək olar?",
+    "Əvvəlcə «PDF-dən mətn çıxar» (OCR) ilə mətn alın, sonra müqayisə edin."
+   ],
+   [
+    "Fayllar serverə göndərilir?",
+    "Xeyr. Hər iki fayl brauzerdə oxunur və müqayisə olunur."
+   ],
+   [
+    "Hesabatı başqasına göndərmək olar?",
+    "Bəli. HTML hesabatı istənilən brauzerdə rəngli fərqlərlə açılır."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Compare PDF/DOCX tool checks the text of two files word by word: removed words are shown in red and added words in green. You can compare PDF with PDF, DOCX with DOCX, or PDF with DOCX. The result shows the number of changes and how many words were removed and added.",
+   "Use it to quickly find what changed in a new version of a contract, what an editor corrected, or how two reports differ. The report can be downloaded as HTML and TXT. If a scanned PDF has no text layer, run OCR first. The files are compared in your browser."
+  ],
+  "steps": [
+   "Choose the first (old) file.",
+   "Choose the second (new) file.",
+   "Press Start; differences are shown in red and green.",
+   "Download the report as HTML or TXT if needed."
+  ],
+  "uses": [
+   "Finding which clause changed in a new version of a contract.",
+   "Checking an editor's corrections against the old text.",
+   "Seeing the difference between two drafts of coursework.",
+   "Checking that a PDF exported from Word matches the Word file."
+  ],
+  "faq": [
+   [
+    "Are images and formatting compared?",
+    "No. Only text is compared: words, numbers and punctuation."
+   ],
+   [
+    "Can I compare a scanned PDF?",
+    "Get its text first with OCR PDF, then compare."
+   ],
+   [
+    "Are the files sent to a server?",
+    "No. Both files are read and compared in your browser."
+   ],
+   [
+    "Can I send the report to someone?",
+    "Yes. The HTML report opens with coloured differences in any browser."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF/DOCX karşılaştır» aracı iki dosyanın metnini kelime kelime karşılaştırır: silinen kelimeler kırmızı, eklenenler yeşil gösterilir. PDF ile PDF, DOCX ile DOCX veya PDF ile DOCX karşılaştırılabilir. Sonuçta değişiklik sayısı, silinen ve eklenen kelimeler görünür.",
+   "Sözleşmenin yeni sürümünde neyin değiştiğini, editörün neyi düzelttiğini veya iki rapor arasındaki farkı hızlıca bulmak için işe yarar. Rapor HTML ve TXT olarak indirilebilir. Taranmış PDF'te metin katmanı yoksa önce OCR yapın. Dosyalar tarayıcıda karşılaştırılır."
+  ],
+  "steps": [
+   "Birinci (eski) dosyayı seçin.",
+   "İkinci (yeni) dosyayı seçin.",
+   "«Başla»ya basın; farklar kırmızı ve yeşil gösterilir.",
+   "Gerekirse raporu HTML veya TXT olarak indirin."
+  ],
+  "uses": [
+   "Sözleşmenin yeni sürümünde hangi maddenin değiştiğini bulmak.",
+   "Editörün düzeltmelerini eski metinle karşılaştırmak.",
+   "Ödevin iki taslağı arasındaki farkı görmek.",
+   "Word'den alınan PDF'in Word dosyasıyla aynı olduğunu kontrol etmek."
+  ],
+  "faq": [
+   [
+    "Görseller ve biçimlendirme karşılaştırılır mı?",
+    "Hayır. Yalnızca metin karşılaştırılır: kelimeler, sayılar ve işaretler."
+   ],
+   [
+    "Taranmış PDF karşılaştırılabilir mi?",
+    "Önce «PDF'den metin çıkar» (OCR) ile metni alın, sonra karşılaştırın."
+   ],
+   [
+    "Dosyalar sunucuya gider mi?",
+    "Hayır. İki dosya da tarayıcıda okunur ve karşılaştırılır."
+   ],
+   [
+    "Raporu başkasına gönderebilir miyim?",
+    "Evet. HTML raporu her tarayıcıda renkli farklarla açılır."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تقارن أداة «مقارنة PDF/DOCX» نص ملفين كلمةً كلمة: تظهر الكلمات المحذوفة بالأحمر والمضافة بالأخضر. يمكن مقارنة PDF مع PDF، أو DOCX مع DOCX، أو PDF مع DOCX. وتُظهر النتيجة عدد التغييرات وعدد الكلمات المحذوفة والمضافة.",
+   "تفيد لمعرفة ما تغيّر في نسخة جديدة من عقد، أو ما صحّحه المحرر، أو الفرق بين تقريرين بسرعة. يمكن تنزيل التقرير بصيغتي HTML وTXT. إذا كان PDF ممسوحًا بلا طبقة نص فاستخدم OCR أولًا. تتم المقارنة داخل المتصفح."
+  ],
+  "steps": [
+   "اختر الملف الأول (القديم).",
+   "اختر الملف الثاني (الجديد).",
+   "اضغط «ابدأ»؛ تظهر الفروق بالأحمر والأخضر.",
+   "نزّل التقرير بصيغة HTML أو TXT عند الحاجة."
+  ],
+  "uses": [
+   "معرفة البند الذي تغيّر في نسخة جديدة من العقد.",
+   "مطابقة تصحيحات المحرر مع النص القديم.",
+   "رؤية الفرق بين مسودتين من بحث دراسي.",
+   "التأكد من أن PDF المُصدَّر من Word يطابق ملف Word."
+  ],
+  "faq": [
+   [
+    "هل تُقارن الصور والتنسيق؟",
+    "لا. يُقارن النص فقط: الكلمات والأرقام وعلامات الترقيم."
+   ],
+   [
+    "هل يمكن مقارنة PDF ممسوح؟",
+    "استخرج نصه أولًا بأداة «استخراج النص من PDF» (OCR) ثم قارن."
+   ],
+   [
+    "هل تُرسل الملفات إلى خادم؟",
+    "لا. يُقرأ الملفان ويُقارنان داخل متصفحك."
+   ],
+   [
+    "هل يمكن إرسال التقرير إلى شخص آخر؟",
+    "نعم. يُفتح تقرير HTML في أي متصفح مع الفروق الملوّنة."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Сравнить PDF/DOCX» сверяет текст двух файлов слово за словом: удалённые слова показываются красным, добавленные — зелёным. Можно сравнить PDF с PDF, DOCX с DOCX или PDF с DOCX. В результате видно число изменений и сколько слов удалено и добавлено.",
+   "Это помогает быстро найти, что изменилось в новой версии договора, что поправил редактор или чем отличаются два отчёта. Отчёт можно скачать в HTML и TXT. Если в скане нет текстового слоя, сначала сделайте OCR. Файлы сравниваются в браузере."
+  ],
+  "steps": [
+   "Выберите первый (старый) файл.",
+   "Выберите второй (новый) файл.",
+   "Нажмите «Начать» — различия покажутся красным и зелёным.",
+   "При необходимости скачайте отчёт в HTML или TXT."
+  ],
+  "uses": [
+   "Найти, какой пункт изменился в новой редакции договора.",
+   "Сверить правки редактора со старым текстом.",
+   "Увидеть разницу между двумя черновиками курсовой.",
+   "Проверить, что PDF, сохранённый из Word, совпадает с файлом Word."
+  ],
+  "faq": [
+   [
+    "Сравниваются ли картинки и оформление?",
+    "Нет. Сравнивается только текст: слова, числа и знаки."
+   ],
+   [
+    "Можно сравнить скан?",
+    "Сначала получите текст через «OCR PDF», затем сравнивайте."
+   ],
+   [
+    "Файлы отправляются на сервер?",
+    "Нет. Оба файла читаются и сравниваются в вашем браузере."
+   ],
+   [
+    "Можно отправить отчёт другому человеку?",
+    "Да. HTML-отчёт открывается в любом браузере с цветными различиями."
+   ]
+  ]
+ }
+}

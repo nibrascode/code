@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF-dən PowerPoint» aləti PDF səhifələrini PPTX slaydlarına çevirir. Hər səhifə yüksək keyfiyyətli şəkil kimi ayrıca slayda qoyulur, ona görə görünüş orijinaldakı kimi qalır: şriftlər, cədvəllər və şəkillər sürüşmür.",
+   "Slayddakı mətn şəkil olduğu üçün PowerPoint-də redaktə olunmur. Bu alət PDF-i təqdimat kimi göstərmək, slaydların arasına öz qeydlərinizi və yeni slaydlarınızı əlavə etmək üçündür. Çevirmə brauzerdə gedir, fayl serverə göndərilmir."
+  ],
+  "steps": [
+   "PDF faylını seçin.",
+   "«Başla» basın; səhifələr bir-bir şəkilə çevrilir.",
+   "Slayd sayını yoxlayın.",
+   "PPTX faylını yükləyib PowerPoint, Keynote və ya Google Slides-da açın."
+  ],
+  "uses": [
+   "PDF hesabatı iclasda PowerPoint ilə ekrana çıxarmaq.",
+   "Müəllimin PDF slaydlarına öz qeydlərinizi əlavə etmək.",
+   "PDF səhifələrini mövcud təqdimatın içinə slayd kimi qoymaq.",
+   "Proyektor kompüterində yalnız PowerPoint olanda PDF-i göstərmək."
+  ],
+  "faq": [
+   [
+    "Mətni PowerPoint-də dəyişmək olar?",
+    "Xeyr. Hər slayd şəkildir. Mətni dəyişmək lazımdırsa, əvvəlcə «PDF-dən Word» ilə mətni çıxarın."
+   ],
+   [
+    "Keyfiyyət necə olur?",
+    "Səhifələr yüksək keyfiyyətli JPEG kimi çəkilir; ekranda və proyektorda aydın görünür."
+   ],
+   [
+    "Fayl niyə böyükdür?",
+    "Hər səhifə ayrıca şəkildir. Çox səhifəli PDF böyük PPTX verir; lazım olmayan səhifələri əvvəl «Səhifələri idarə et» ilə silin."
+   ],
+   [
+    "Fayl serverə göndərilir?",
+    "Xeyr. Çevirmə brauzerinizdə aparılır."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The PDF to PowerPoint tool turns PDF pages into PPTX slides. Each page is placed on its own slide as a high-quality image, so the look stays exactly as in the original: fonts, tables and pictures don't shift.",
+   "Because the slide content is an image, the text can't be edited in PowerPoint. The tool is for showing a PDF as a presentation and adding your own notes and new slides between the pages. The conversion runs in your browser and the file is not uploaded."
+  ],
+  "steps": [
+   "Choose a PDF file.",
+   "Press Start; pages are turned into images one by one.",
+   "Check the slide count.",
+   "Download the PPTX and open it in PowerPoint, Keynote or Google Slides."
+  ],
+  "uses": [
+   "Showing a PDF report on screen with PowerPoint in a meeting.",
+   "Adding your own notes to a teacher's PDF slides.",
+   "Placing PDF pages as slides inside an existing presentation.",
+   "Presenting a PDF when the projector computer only has PowerPoint."
+  ],
+  "faq": [
+   [
+    "Can I edit the text in PowerPoint?",
+    "No. Each slide is an image. If you need to change the text, extract it first with PDF to Word."
+   ],
+   [
+    "What is the quality like?",
+    "Pages are rendered as high-quality JPEG images and look sharp on screens and projectors."
+   ],
+   [
+    "Why is the file large?",
+    "Each page is a separate image. A long PDF gives a large PPTX; delete pages you don't need first with Manage pages."
+   ],
+   [
+    "Is the file sent to a server?",
+    "No. The conversion happens in your browser."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF'ten PowerPoint» aracı PDF sayfalarını PPTX slaytlarına çevirir. Her sayfa yüksek kaliteli görüntü olarak ayrı bir slayta konur; böylece görünüm orijinaldeki gibi kalır: yazı tipleri, tablolar ve resimler kaymaz.",
+   "Slayttaki içerik görüntü olduğu için metin PowerPoint'te düzenlenemez. Araç, PDF'i sunum olarak göstermek ve sayfaların arasına kendi notlarınızı ve yeni slaytlarınızı eklemek içindir. Dönüştürme tarayıcıda yapılır, dosya yüklenmez."
+  ],
+  "steps": [
+   "PDF dosyasını seçin.",
+   "«Başla»ya basın; sayfalar tek tek görüntüye çevrilir.",
+   "Slayt sayısını kontrol edin.",
+   "PPTX'i indirip PowerPoint, Keynote veya Google Slaytlar'da açın."
+  ],
+  "uses": [
+   "Toplantıda PDF raporu PowerPoint ile ekrana yansıtmak.",
+   "Öğretmenin PDF slaytlarına kendi notlarınızı eklemek.",
+   "PDF sayfalarını mevcut bir sunumun içine slayt olarak koymak.",
+   "Projektör bilgisayarında yalnızca PowerPoint varken PDF göstermek."
+  ],
+  "faq": [
+   [
+    "Metni PowerPoint'te değiştirebilir miyim?",
+    "Hayır. Her slayt bir görüntüdür. Metni değiştirmeniz gerekiyorsa önce «PDF'yi Word'e çevir» ile metni çıkarın."
+   ],
+   [
+    "Kalite nasıl?",
+    "Sayfalar yüksek kaliteli JPEG olarak çizilir; ekranda ve projektörde net görünür."
+   ],
+   [
+    "Dosya neden büyük?",
+    "Her sayfa ayrı bir görüntüdür. Uzun PDF büyük PPTX verir; gereksiz sayfaları önce «Sayfaları yönet» ile silin."
+   ],
+   [
+    "Dosya sunucuya gider mi?",
+    "Hayır. Dönüştürme tarayıcınızda yapılır."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «من PDF إلى PowerPoint» صفحات PDF إلى شرائح PPTX. توضع كل صفحة في شريحة مستقلة كصورة عالية الجودة، فيبقى الشكل كما في الأصل تمامًا: لا تنزاح الخطوط ولا الجداول ولا الصور.",
+   "لأن محتوى الشريحة صورة فلا يمكن تعديل النص في PowerPoint. الأداة مخصّصة لعرض PDF كعرض تقديمي وإضافة ملاحظاتك وشرائح جديدة بين الصفحات. يتم التحويل داخل المتصفح دون رفع الملف."
+  ],
+  "steps": [
+   "اختر ملف PDF.",
+   "اضغط «ابدأ»؛ تتحول الصفحات إلى صور واحدة تلو الأخرى.",
+   "راجع عدد الشرائح.",
+   "نزّل ملف PPTX وافتحه في PowerPoint أو Keynote أو Google Slides."
+  ],
+  "uses": [
+   "عرض تقرير PDF على الشاشة عبر PowerPoint في اجتماع.",
+   "إضافة ملاحظاتك إلى شرائح PDF من المعلّم.",
+   "وضع صفحات PDF كشرائح داخل عرض موجود.",
+   "عرض PDF عندما لا يتوفر على حاسوب جهاز العرض إلا PowerPoint."
+  ],
+  "faq": [
+   [
+    "هل يمكن تعديل النص في PowerPoint؟",
+    "لا. كل شريحة صورة. إن احتجت تعديل النص فاستخرجه أولًا بأداة «تحويل PDF إلى Word»."
+   ],
+   [
+    "ما مستوى الجودة؟",
+    "تُرسم الصفحات كصور JPEG عالية الجودة وتظهر واضحة على الشاشات وأجهزة العرض."
+   ],
+   [
+    "لماذا الملف كبير؟",
+    "كل صفحة صورة مستقلة، فالملف الطويل يعطي PPTX كبيرًا. احذف الصفحات غير اللازمة أولًا بأداة «إدارة الصفحات»."
+   ],
+   [
+    "هل يُرسل الملف إلى خادم؟",
+    "لا. يتم التحويل داخل متصفحك."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «PDF в PowerPoint» превращает страницы PDF в слайды PPTX. Каждая страница кладётся на отдельный слайд как качественное изображение, поэтому вид остаётся точно таким же, как в оригинале: шрифты, таблицы и картинки не съезжают.",
+   "Так как содержимое слайда — картинка, текст в PowerPoint редактировать нельзя. Инструмент нужен, чтобы показать PDF как презентацию и добавить между страницами свои заметки и новые слайды. Преобразование идёт в браузере, файл не загружается."
+  ],
+  "steps": [
+   "Выберите PDF-файл.",
+   "Нажмите «Начать»; страницы по очереди превращаются в изображения.",
+   "Проверьте число слайдов.",
+   "Скачайте PPTX и откройте его в PowerPoint, Keynote или Google Презентациях."
+  ],
+  "uses": [
+   "Показать PDF-отчёт на экране через PowerPoint на совещании.",
+   "Добавить свои заметки к PDF-слайдам преподавателя.",
+   "Вставить страницы PDF как слайды в готовую презентацию.",
+   "Показать PDF, когда на компьютере у проектора есть только PowerPoint."
+  ],
+  "faq": [
+   [
+    "Можно ли править текст в PowerPoint?",
+    "Нет. Каждый слайд — изображение. Если нужно изменить текст, сначала извлеките его через «Конвертировать PDF в Word»."
+   ],
+   [
+    "Какое качество?",
+    "Страницы рисуются как качественные JPEG и чётко выглядят на экране и проекторе."
+   ],
+   [
+    "Почему файл большой?",
+    "Каждая страница — отдельная картинка. Длинный PDF даёт большой PPTX; лишние страницы удалите заранее через «Управление страницами»."
+   ],
+   [
+    "Файл отправляется на сервер?",
+    "Нет. Преобразование происходит в вашем браузере."
+   ]
+  ]
+ }
+}

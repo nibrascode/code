@@ -1121,6 +1121,76 @@ function appPageCopy(path: string, lang: Lang): PageSeo | null {
   };
 }
 
+const TOOL_TAIL: Record<Lang, string> = {
+  az: "pulsuz onlayn alət",
+  en: "free online tool",
+  tr: "ücretsiz çevrimiçi araç",
+  ar: "أداة مجانية على الإنترنت",
+  ru: "бесплатный онлайн-инструмент",
+};
+/** GSC-də çox göstərilən, amma klik almayan alət səhifələri üçün axtarış sorğusuna uyğun başlıq. */
+const TOOL_COPY_OVERRIDE: Record<string, Partial<Record<Lang, { title: string; description: string }>>> = {
+  chars: {
+    az: { title: "Simvol sayğacı — mətndə simvol sayını onlayn hesabla", description: "Pulsuz simvol sayğacı: mətndəki simvolların sayını və meta təsvir üçün 160 simvol limitini göstərir. Brauzerdə işləyir, qeydiyyat yoxdur." },
+    en: { title: "Character counter — count characters in text online", description: "Free character counter: shows how many characters a text has and the 160-character limit for meta descriptions. Works in your browser, no sign-up." },
+    tr: { title: "Karakter sayacı — metindeki karakter sayısını çevrimiçi hesapla", description: "Ücretsiz karakter sayacı: metindeki karakter sayısını ve meta açıklama için 160 karakter sınırını gösterir. Tarayıcıda çalışır, kayıt gerekmez." },
+    ar: { title: "عداد الحروف — احسب عدد الأحرف في النص أونلاين", description: "عداد أحرف مجاني: يعرض عدد الأحرف في النص وحد 160 حرفًا للوصف التعريفي. يعمل في المتصفح بلا تسجيل." },
+    ru: { title: "Счётчик символов онлайн — посчитать количество символов", description: "Бесплатный счётчик символов: показывает количество символов в тексте и лимит 160 символов для meta-описания. Работает в браузере, без регистрации." },
+  },
+};
+const TOOL_DESC_TAIL: Record<Lang, string> = {
+  az: "Pulsuzdur, qeydiyyat tələb etmir.",
+  en: "Free, no sign-up needed.",
+  tr: "Ücretsizdir, kayıt gerekmez.",
+  ar: "مجانية ولا تحتاج إلى تسجيل.",
+  ru: "Бесплатно, без регистрации.",
+};
+const FIX_TAIL: Record<Lang, string> = {
+  az: "səbəb və həll",
+  en: "cause and fix",
+  tr: "nedeni ve çözümü",
+  ar: "السبب والحل",
+  ru: "причина и решение",
+};
+const PRIVACY_COPY: Record<Lang, (name: string) => { title: string; description: string }> = {
+  az: (name) => ({ title: `${name} məxfilik siyasəti — Nibras Code`, description: `${name} tətbiqi hansı məlumatlardan istifadə edir, onları harada saxlayır və necə silmək olar. Nibras Code məxfilik siyasəti.` }),
+  en: (name) => ({ title: `${name} privacy policy — Nibras Code`, description: `What data the ${name} app uses, where it is kept, and how to delete it. The Nibras Code privacy policy for ${name}.` }),
+  tr: (name) => ({ title: `${name} gizlilik politikası — Nibras Code`, description: `${name} uygulaması hangi verileri kullanır, nerede saklar ve nasıl silinir. Nibras Code gizlilik politikası.` }),
+  ar: (name) => ({ title: `سياسة خصوصية ${name} — Nibras Code`, description: `ما البيانات التي يستخدمها تطبيق ${name}، وأين تُحفظ، وكيف تُحذف. سياسة خصوصية Nibras Code.` }),
+  ru: (name) => ({ title: `Политика конфиденциальности ${name} — Nibras Code`, description: `Какие данные использует приложение ${name}, где они хранятся и как их удалить. Политика конфиденциальности Nibras Code.` }),
+};
+
+/** Brend sonluğunu yalnız başlıq uzun deyilsə saxlayır. */
+function brandTitle(base: string) {
+  const full = `${base} — Nibras Code`;
+  return full.length <= 65 ? full : base;
+}
+
+/** Axtarış nəticəsində kəsilməsin deyə təsviri cümlə və ya söz sərhədində qısaldır. */
+const PROG_DESC_TAIL: Record<Lang, string> = {
+  az: "Sadə izah və kod nümunələri ilə.",
+  en: "Plain explanations with code examples.",
+  tr: "Sade anlatım ve kod örnekleriyle.",
+  ar: "شرح مبسّط مع أمثلة برمجية.",
+  ru: "Простое объяснение с примерами кода.",
+};
+
+export function clampDescription(text: string, max = 160) {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max);
+  const sentence = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("? "), cut.lastIndexOf("! "), cut.lastIndexOf("。"));
+  if (sentence >= 90) return cut.slice(0, sentence + 1);
+  const space = cut.lastIndexOf(" ");
+  return `${cut.slice(0, space > 60 ? space : max - 1).replace(/[\s,;:—-]+$/, "")}…`;
+}
+
+/** Başlıq çox uzundursa brend sonluğunu atır. */
+export function normalizeTitle(title: string) {
+  if (title.length > 65 && title.endsWith(" — Nibras Code")) return title.slice(0, -" — Nibras Code".length);
+  return title;
+}
+
 function pageCopy(pathname: string, lang: Lang) {
   const path = pathname.length > 1 ? pathname.replace(/\/$/, "") : "/";
   const game = gameSeo(path, lang);
@@ -1135,8 +1205,12 @@ function pageCopy(pathname: string, lang: Lang) {
   }
   const searched = searchTopicFromPath(path);
   if (searched) {
+    const fixTail = FIX_TAIL[searched.lang];
     return {
-      title: `${searched.piece.title} — Nibras Code`,
+      title:
+        searched.kind === "xeta" && !searched.piece.title.toLowerCase().includes(fixTail.split(" ")[0].toLowerCase())
+          ? brandTitle(`${searched.piece.title} — ${fixTail}`)
+          : `${searched.piece.title} — Nibras Code`,
       description: searched.piece.lead.split("\n\n")[0],
       keywords: `${searched.piece.title}, Nibras Code`,
     };
@@ -1160,9 +1234,13 @@ function pageCopy(pathname: string, lang: Lang) {
   const tool = toolFromPath(path);
   if (tool) {
     const item = TOOLS.find((entry) => entry.id === tool.id)!;
+    const override = TOOL_COPY_OVERRIDE[tool.id]?.[tool.lang];
+    if (override) return { ...override, keywords: item.label[tool.lang] };
+    const label = item.label[tool.lang];
+    const lead = TOOL_LEAD[tool.id][tool.lang].split("\n\n")[0];
     return {
-      title: `${item.label[tool.lang]} — Nibras Code`,
-      description: TOOL_LEAD[tool.id][tool.lang].split("\n\n")[0],
+      title: label.length <= 30 ? brandTitle(`${label} — ${TOOL_TAIL[tool.lang]}`) : `${label} — Nibras Code`,
+      description: lead.length < 110 ? `${lead} ${TOOL_DESC_TAIL[tool.lang]}` : lead,
       keywords: item.label[tool.lang],
     };
   }
@@ -1244,7 +1322,13 @@ function pageCopy(pathname: string, lang: Lang) {
   if (pdfTool && isToolId(pdfTool[1])) return toolSeo(lang, pdfTool[1]);
   const appCopy = PAGES[path] ? null : appPageCopy(path, lang);
   if (appCopy) return appCopy;
-  const page = PAGES[path] ?? PAGES["/"];
+  const privacy = path.match(/^\/privacy\/(nibras-[a-z-]+)$/);
+  if (privacy && !PAGES[path]) {
+    const name = privacy[1].split("-").map((part) => part[0].toUpperCase() + part.slice(1)).join(" ");
+    return PRIVACY_COPY[lang](name);
+  }
+  // /ru/resources/<slug> kimi dil prefiksi ilə saxlanan səhifələr.
+  const page = PAGES[path] ?? (lang !== "az" ? PAGES[`/${lang}${path}`] : undefined) ?? PAGES["/"];
   return page[lang] ?? page.en;
 }
 
@@ -1326,6 +1410,11 @@ function ogImage(path: string) {
   return `${SITE}/og.jpg`;
 }
 
+/** Səhifənin <head> JSON-LD-sində artıq FAQPage varmı (ikinci FAQPage Google-da xəta sayılır). */
+export function headHasFaq(pathname: string, lang: Lang) {
+  return buildHead(pathname, lang).scripts.some((script) => String((script as { children?: unknown }).children ?? "").includes('"FAQPage"'));
+}
+
 export function buildHead(pathname: string, lang: Lang, notFound = false) {
   const raw = pathname.length > 1 ? pathname.replace(/\/$/, "") : "/";
   const split = stripLocalePrefix(raw);
@@ -1350,7 +1439,10 @@ export function buildHead(pathname: string, lang: Lang, notFound = false) {
       scripts: [],
     };
   }
-  const copy = pageCopy(path, pageLang);
+  const baseCopy = pageCopy(path, pageLang);
+  // Proqramlaşdırma səhifələrində kod nümunələri var; qısa təsvirə bunu deyən bir cümlə əlavə olunur.
+  const progTail = programmingFromPath(path) && baseCopy.description.length < 100 ? ` ${PROG_DESC_TAIL[pageLang]}` : "";
+  const copy = { ...baseCopy, title: normalizeTitle(baseCopy.title), description: clampDescription(baseCopy.description + progTail) };
   const url = canonicalUrl(path, pageLang);
   const image = ogImage(path);
 
@@ -1379,7 +1471,8 @@ export function buildHead(pathname: string, lang: Lang, notFound = false) {
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify(jsonLd(path, pageLang, copy, url)),
+        // "<" kaçırılır: kod nümunəsindəki </head> və ya </script> səhifəni pozmasın.
+        children: JSON.stringify(jsonLd(path, pageLang, copy, url)).replace(/</g, "\\u003c"),
       },
     ],
   };

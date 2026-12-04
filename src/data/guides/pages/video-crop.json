@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Video çərçivəsini kəs» aləti görüntünün kənarlarını kəsib videonu istədiyiniz nisbətə salır: Reels, TikTok və Shorts üçün şaquli 9:16, Instagram lenti üçün kvadrat 1:1 və s. Videonun uzunluğu dəyişmir; vaxtı qısaltmaq üçün «Video kəs» alətindən istifadə edin.",
+   "Video ffmpeg ilə bu brauzerdə işlənir: ilk açılışda təxminən 30 MB mühərrik bir dəfə yüklənir, sonra video cihazdan çıxmadan emal olunur. Hesab, ödəniş və su nişanı yoxdur."
+  ],
+  "steps": [
+   "Videonu seçin.",
+   "Nisbəti seçin.",
+   "Kəsiləcək sahəni yoxlayın.",
+   "Kəsilmiş videonu yükləyin."
+  ],
+  "uses": [
+   "Üfüqi çəkilişi Instagram Reels və TikTok üçün şaquli etmək.",
+   "Kadrın kənarındakı lazımsız obyektləri çıxarmaq.",
+   "Ekran yazısında yalnız proqram pəncərəsini saxlamaq.",
+   "Profil videosu üçün kvadrat format almaq."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Crop video tool trims the edges of the picture to give the video the aspect ratio you want: vertical 9:16 for Reels, TikTok and Shorts, square 1:1 for the Instagram feed, and so on. The length doesn't change; to shorten the time, use Trim video.",
+   "The video is processed with ffmpeg in this browser: the first time, an engine of about 30 MB is loaded once, then the video is processed without leaving your device. There is no account, payment or watermark."
+  ],
+  "steps": [
+   "Choose the video.",
+   "Pick the aspect ratio.",
+   "Check the area that will be kept.",
+   "Download the cropped video."
+  ],
+  "uses": [
+   "Making a landscape recording vertical for Instagram Reels and TikTok.",
+   "Removing unwanted objects at the edge of the frame.",
+   "Keeping only the app window in a screen recording.",
+   "Getting a square format for a profile video."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Video kadrajını kırp» aracı görüntünün kenarlarını keserek videoyu istediğiniz orana getirir: Reels, TikTok ve Shorts için dikey 9:16, Instagram akışı için kare 1:1 vb. Videonun süresi değişmez; süreyi kısaltmak için «Video kes» aracını kullanın.",
+   "Video bu tarayıcıda ffmpeg ile işlenir: ilk açılışta yaklaşık 30 MB'lık motor bir kez yüklenir, sonra video cihazdan çıkmadan işlenir. Hesap, ödeme ve filigran yoktur."
+  ],
+  "steps": [
+   "Videoyu seçin.",
+   "Oranı seçin.",
+   "Kalacak alanı kontrol edin.",
+   "Kırpılmış videoyu indirin."
+  ],
+  "uses": [
+   "Yatay çekimi Instagram Reels ve TikTok için dikey yapmak.",
+   "Kadrajın kenarındaki gereksiz nesneleri çıkarmak.",
+   "Ekran kaydında yalnızca uygulama penceresini bırakmak.",
+   "Profil videosu için kare biçim almak."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تقص أداة «قص إطار الفيديو» حواف الصورة لتعطي الفيديو النسبة التي تريدها: عمودي 9:16 لـ Reels وTikTok وShorts، ومربع 1:1 لخلاصة Instagram، وغير ذلك. لا تتغير مدة الفيديو؛ ولتقصير الوقت استخدم أداة «قص الفيديو».",
+   "يُعالَج الفيديو بأداة ffmpeg داخل هذا المتصفح: في المرة الأولى يُحمَّل محرك بحجم 30 ميغابايت تقريبًا مرة واحدة، ثم يُعالَج الفيديو دون أن يغادر جهازك. لا حساب ولا دفع ولا علامة مائية."
+  ],
+  "steps": [
+   "اختر الفيديو.",
+   "اختر النسبة.",
+   "راجع المنطقة التي ستبقى.",
+   "نزّل الفيديو المقصوص."
+  ],
+  "uses": [
+   "جعل تسجيل أفقي عموديًا لـ Instagram Reels وTikTok.",
+   "إزالة أشياء غير مرغوبة على حافة الإطار.",
+   "الإبقاء على نافذة التطبيق فقط في تسجيل الشاشة.",
+   "الحصول على صيغة مربعة لفيديو الملف الشخصي."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Обрезать кадр видео» срезает края картинки и приводит видео к нужным пропорциям: вертикальные 9:16 для Reels, TikTok и Shorts, квадрат 1:1 для ленты Instagram и так далее. Длительность не меняется; чтобы сократить время, используйте «Обрезать видео».",
+   "Видео обрабатывается через ffmpeg прямо в браузере: при первом запуске один раз загружается движок примерно на 30 МБ, затем видео обрабатывается, не покидая устройство. Без аккаунта, оплаты и водяных знаков."
+  ],
+  "steps": [
+   "Выберите видео.",
+   "Выберите пропорции.",
+   "Проверьте область, которая останется.",
+   "Скачайте обрезанное видео."
+  ],
+  "uses": [
+   "Сделать горизонтальную запись вертикальной для Instagram Reels и TikTok.",
+   "Убрать лишние объекты по краю кадра.",
+   "Оставить в записи экрана только окно программы.",
+   "Получить квадратный формат для видео профиля."
+  ],
+  "faq": []
+ }
+}

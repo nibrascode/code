@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Video kəs» aləti videonun başlanğıc və son nöqtəsini seçib yalnız lazım olan hissəni saxlayır. «Sürətli» rejimdə video yenidən kodlaşdırılmır, iş saniyələr çəkir və keyfiyyət dəyişmir; amma kəsik ən yaxın açar kadra düşə bilər. Dəqiq kəsik üçün bu rejimi söndürün.",
+   "Video ffmpeg ilə bu brauzerdə işlənir: ilk açılışda təxminən 30 MB mühərrik bir dəfə yüklənir, sonra video cihazdan çıxmadan emal olunur. Hesab, ödəniş və su nişanı yoxdur."
+  ],
+  "steps": [
+   "Videonu seçin.",
+   "Başlanğıc və son vaxtı seçin.",
+   "Sürət və ya dəqiqlik üçün «Sürətli» rejimi açın və ya söndürün.",
+   "Kəsilmiş videonu yükləyin."
+  ],
+  "uses": [
+   "Toy və ya tədbir videosundan ən gözəl anı ayırmaq.",
+   "Ekran yazısının əvvəlindəki və sonundakı artıq hissəni silmək.",
+   "Uzun dərs videosundan bir mövzunu ayrıca paylaşmaq.",
+   "WhatsApp statusu üçün qısa klip hazırlamaq."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Trim video tool keeps only the part you need by choosing a start and an end point. In Fast mode the video is not re-encoded, so it takes seconds and quality doesn't change, but the cut may land on the nearest keyframe. Turn Fast mode off for a precise cut.",
+   "The video is processed with ffmpeg in this browser: the first time, an engine of about 30 MB is loaded once, then the video is processed without leaving your device. There is no account, payment or watermark."
+  ],
+  "steps": [
+   "Choose the video.",
+   "Pick the start and end time.",
+   "Turn Fast mode on for speed or off for precision.",
+   "Download the trimmed video."
+  ],
+  "uses": [
+   "Cutting the best moment out of a wedding or event video.",
+   "Removing the extra bits at the start and end of a screen recording.",
+   "Sharing one topic from a long lesson video on its own.",
+   "Making a short clip for a WhatsApp status."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Video kes» aracı başlangıç ve bitiş noktasını seçerek yalnızca gereken bölümü saklar. «Hızlı» modda video yeniden kodlanmaz; işlem saniyeler sürer ve kalite değişmez, ancak kesim en yakın anahtar kareye denk gelebilir. Tam kesim için bu modu kapatın.",
+   "Video bu tarayıcıda ffmpeg ile işlenir: ilk açılışta yaklaşık 30 MB'lık motor bir kez yüklenir, sonra video cihazdan çıkmadan işlenir. Hesap, ödeme ve filigran yoktur."
+  ],
+  "steps": [
+   "Videoyu seçin.",
+   "Başlangıç ve bitiş zamanını seçin.",
+   "Hız için «Hızlı» modu açın, hassasiyet için kapatın.",
+   "Kesilmiş videoyu indirin."
+  ],
+  "uses": [
+   "Düğün veya etkinlik videosundan en güzel anı ayırmak.",
+   "Ekran kaydının başındaki ve sonundaki fazlalığı silmek.",
+   "Uzun ders videosundan bir konuyu ayrıca paylaşmak.",
+   "WhatsApp durumu için kısa klip hazırlamak."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تحتفظ أداة «قص الفيديو» بالجزء الذي تحتاجه فقط باختيار نقطة بداية ونهاية. في الوضع «السريع» لا يُعاد ترميز الفيديو، فيستغرق ثوانيَ ولا تتغير الجودة، لكن القص قد يقع عند أقرب إطار مفتاحي. أوقف الوضع السريع للحصول على قص دقيق.",
+   "يُعالَج الفيديو بأداة ffmpeg داخل هذا المتصفح: في المرة الأولى يُحمَّل محرك بحجم 30 ميغابايت تقريبًا مرة واحدة، ثم يُعالَج الفيديو دون أن يغادر جهازك. لا حساب ولا دفع ولا علامة مائية."
+  ],
+  "steps": [
+   "اختر الفيديو.",
+   "حدّد وقت البداية والنهاية.",
+   "فعّل الوضع «السريع» للسرعة أو أوقفه للدقة.",
+   "نزّل الفيديو المقصوص."
+  ],
+  "uses": [
+   "اقتطاع أجمل لحظة من فيديو حفل أو مناسبة.",
+   "حذف الأجزاء الزائدة في بداية تسجيل الشاشة ونهايته.",
+   "مشاركة موضوع واحد من فيديو درس طويل.",
+   "إعداد مقطع قصير لحالة واتساب."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Обрезать видео» оставляет только нужный фрагмент: вы выбираете начало и конец. В режиме «Быстро» видео не перекодируется, поэтому всё занимает секунды и качество не меняется, но срез может попасть на ближайший ключевой кадр. Для точного среза отключите этот режим.",
+   "Видео обрабатывается через ffmpeg прямо в браузере: при первом запуске один раз загружается движок примерно на 30 МБ, затем видео обрабатывается, не покидая устройство. Без аккаунта, оплаты и водяных знаков."
+  ],
+  "steps": [
+   "Выберите видео.",
+   "Укажите время начала и конца.",
+   "Включите «Быстро» ради скорости или выключите ради точности.",
+   "Скачайте обрезанное видео."
+  ],
+  "uses": [
+   "Вырезать лучший момент из видео со свадьбы или мероприятия.",
+   "Убрать лишнее в начале и конце записи экрана.",
+   "Поделиться одной темой из длинного видеоурока.",
+   "Сделать короткий клип для статуса WhatsApp."
+  ],
+  "faq": []
+ }
+}

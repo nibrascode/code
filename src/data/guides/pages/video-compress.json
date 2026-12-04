@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Video sıx» aləti videonun həcmini azaldır. Üç yol var: hazır səviyyə seçmək, keyfiyyəti özünüz təyin etmək və ya hədəf ölçünü MB ilə yazmaq. Hədəf ölçüdə alət videonun uzunluğuna görə bitreyti hesablayır ki, fayl seçdiyiniz MB-a yaxın olsun; çox kiçik hədəfdə keyfiyyət düşə bilər.",
+   "Video ffmpeg ilə bu brauzerdə işlənir: ilk açılışda təxminən 30 MB mühərrik bir dəfə yüklənir, sonra video cihazdan çıxmadan emal olunur. Hesab, ödəniş və su nişanı yoxdur."
+  ],
+  "steps": [
+   "Videonu seçin.",
+   "Səviyyə, keyfiyyət və ya hədəf MB seçin.",
+   "Sıxmanı başladın və gedişatı izləyin.",
+   "Kiçilmiş videonu yükləyin və baxıb yoxlayın."
+  ],
+  "uses": [
+   "Telefonla çəkilmiş böyük videonu WhatsApp və ya Telegram-da göndərmək.",
+   "E-poçt əlavəsinin ölçü limitinə sığmaq.",
+   "Portala yüklənəcək video üçün MB limitinə uyğunlaşmaq.",
+   "Telefonda yer boşaltmaq üçün köhnə videoları kiçiltmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Compress video tool reduces a video's size. There are three ways: pick a preset level, set the quality yourself, or type a target size in MB. With a target size, the tool works out the bitrate from the video's length so the file lands close to the MB you chose; a very small target can lower the quality.",
+   "The video is processed with ffmpeg in this browser: the first time, an engine of about 30 MB is loaded once, then the video is processed without leaving your device. There is no account, payment or watermark."
+  ],
+  "steps": [
+   "Choose the video.",
+   "Pick a level, a quality or a target size in MB.",
+   "Start compressing and watch the progress.",
+   "Download the smaller video and check it."
+  ],
+  "uses": [
+   "Sending a large phone video on WhatsApp or Telegram.",
+   "Fitting under an email attachment size limit.",
+   "Meeting the MB limit of a portal upload.",
+   "Shrinking old videos to free up space on your phone."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Video sıkıştır» aracı videonun boyutunu küçültür. Üç yol vardır: hazır bir seviye seçmek, kaliteyi kendiniz belirlemek veya hedef boyutu MB olarak yazmak. Hedef boyutta araç, videonun süresine göre bit hızını hesaplar ki dosya seçtiğiniz MB'a yakın olsun; çok küçük hedefte kalite düşebilir.",
+   "Video bu tarayıcıda ffmpeg ile işlenir: ilk açılışta yaklaşık 30 MB'lık motor bir kez yüklenir, sonra video cihazdan çıkmadan işlenir. Hesap, ödeme ve filigran yoktur."
+  ],
+  "steps": [
+   "Videoyu seçin.",
+   "Seviye, kalite veya hedef MB seçin.",
+   "Sıkıştırmayı başlatın ve ilerlemeyi izleyin.",
+   "Küçülen videoyu indirip kontrol edin."
+  ],
+  "uses": [
+   "Telefonla çekilmiş büyük videoyu WhatsApp veya Telegram'da göndermek.",
+   "E-posta eki boyut sınırına sığdırmak.",
+   "Bir portala yüklenecek videonun MB sınırına uymak.",
+   "Telefonda yer açmak için eski videoları küçültmek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تقلّل أداة «ضغط الفيديو» حجم الفيديو. هناك ثلاث طرق: اختيار مستوى جاهز، أو تحديد الجودة بنفسك، أو كتابة الحجم المستهدف بالميغابايت. مع الحجم المستهدف تحسب الأداة معدل البت حسب مدة الفيديو ليقترب الملف من الحجم الذي اخترته، وقد تنخفض الجودة إذا كان الهدف صغيرًا جدًا.",
+   "يُعالَج الفيديو بأداة ffmpeg داخل هذا المتصفح: في المرة الأولى يُحمَّل محرك بحجم 30 ميغابايت تقريبًا مرة واحدة، ثم يُعالَج الفيديو دون أن يغادر جهازك. لا حساب ولا دفع ولا علامة مائية."
+  ],
+  "steps": [
+   "اختر الفيديو.",
+   "اختر المستوى أو الجودة أو الحجم المستهدف بالميغابايت.",
+   "ابدأ الضغط وتابع التقدم.",
+   "نزّل الفيديو المصغّر وراجعه."
+  ],
+  "uses": [
+   "إرسال فيديو كبير من الهاتف عبر واتساب أو تيليغرام.",
+   "الالتزام بحد حجم مرفقات البريد.",
+   "مطابقة حد الميغابايت عند الرفع إلى بوابة إلكترونية.",
+   "تصغير الفيديوهات القديمة لتوفير مساحة في الهاتف."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Сжать видео» уменьшает размер ролика. Есть три способа: выбрать готовый уровень, задать качество самому или указать целевой размер в МБ. При целевом размере инструмент считает битрейт по длительности видео, чтобы файл получился близким к выбранному размеру; при слишком маленькой цели качество может упасть.",
+   "Видео обрабатывается через ffmpeg прямо в браузере: при первом запуске один раз загружается движок примерно на 30 МБ, затем видео обрабатывается, не покидая устройство. Без аккаунта, оплаты и водяных знаков."
+  ],
+  "steps": [
+   "Выберите видео.",
+   "Укажите уровень, качество или целевой размер в МБ.",
+   "Запустите сжатие и следите за прогрессом.",
+   "Скачайте уменьшенное видео и проверьте его."
+  ],
+  "uses": [
+   "Отправить большое видео с телефона в WhatsApp или Telegram.",
+   "Уложиться в лимит размера вложения почты.",
+   "Подогнать видео под лимит МБ при загрузке на портал.",
+   "Уменьшить старые видео, чтобы освободить место на телефоне."
+  ],
+  "faq": []
+ }
+}

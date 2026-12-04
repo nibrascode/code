@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«Excel-dən CSV» aləti XLSX faylının vərəqlərini CSV faylına çevirir. Hər dolu vərəq ayrıca CSV olur və fayl adına vərəqin adı əlavə edilir. Xanalardakı dəyərlər vergüllə ayrılır; düstur yox, onun nəticəsi yazılır.",
+   "CSV faylı UTF-8 BOM ilə saxlanır, ona görə «ə», «ş», «ğ» kimi Azərbaycan hərfləri, kiril və ərəb yazısı Excel-də düzgün açılır. CSV onlayn mağazaya, CRM-ə, e-poçt xidmətinə və ya proqramlaşdırmaya məlumat yükləmək üçün ən sadə formatdır. Çevirmə brauzerdə gedir."
+  ],
+  "steps": [
+   "XLSX faylını seçin.",
+   "«Başla» basın; dolu vərəqlər tapılır.",
+   "Hər vərəq üçün yaranan CSV faylına baxın.",
+   "CSV faylını yükləyin."
+  ],
+  "uses": [
+   "Məhsul siyahısını onlayn mağazaya və ya marketpleysə yükləmək.",
+   "Əlaqə siyahısını e-poçt xidmətinə və ya CRM-ə köçürmək.",
+   "Python və ya SQL ilə işləmək üçün cədvəli sadə formata salmaq.",
+   "Böyük Excel kitabından yalnız lazım olan vərəqi ayrıca fayl kimi almaq."
+  ],
+  "faq": [
+   [
+    "Düsturlar CSV-də qalır?",
+    "Xeyr. CSV yalnız dəyər saxlayır, ona görə düsturun nəticəsi yazılır."
+   ],
+   [
+    "Azərbaycan hərfləri niyə düzgün görünür?",
+    "Fayl UTF-8 BOM ilə saxlanır. Excel bunu görüb hərfləri düzgün oxuyur."
+   ],
+   [
+    "Ayırıcı nədir?",
+    "Vergül. Xanada vergül və ya dırnaq varsa, xana dırnağa alınır."
+   ],
+   [
+    "Rənglər və birləşmiş xanalar qalır?",
+    "Xeyr. CSV sadə mətn faylıdır və formatlama saxlamır."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Excel to CSV tool converts the sheets of an XLSX file into CSV files. Each sheet with data becomes its own CSV, and the sheet name is added to the file name. Cell values are separated by commas; the result of a formula is written, not the formula itself.",
+   "The CSV is saved as UTF-8 with a BOM, so Azerbaijani letters such as ə, ş and ğ, Cyrillic and Arabic text open correctly in Excel. CSV is the simplest format for uploading data to an online shop, a CRM, an email service or a program. The conversion runs in your browser."
+  ],
+  "steps": [
+   "Choose an XLSX file.",
+   "Press Start; sheets with data are found.",
+   "Look at the CSV created for each sheet.",
+   "Download the CSV file."
+  ],
+  "uses": [
+   "Uploading a product list to an online shop or marketplace.",
+   "Moving a contact list into an email service or CRM.",
+   "Putting a table into a simple format to work with in Python or SQL.",
+   "Getting just one sheet of a big Excel workbook as a separate file."
+  ],
+  "faq": [
+   [
+    "Are formulas kept in the CSV?",
+    "No. CSV stores values only, so the formula's result is written."
+   ],
+   [
+    "Why do Azerbaijani letters look right?",
+    "The file is saved as UTF-8 with a BOM, which tells Excel how to read the letters."
+   ],
+   [
+    "What is the separator?",
+    "A comma. If a cell contains a comma or quotes, it is wrapped in quotes."
+   ],
+   [
+    "Are colours and merged cells kept?",
+    "No. CSV is plain text and keeps no formatting."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«Excel'den CSV» aracı XLSX dosyasının sayfalarını CSV dosyalarına çevirir. Veri olan her sayfa ayrı bir CSV olur ve dosya adına sayfa adı eklenir. Hücre değerleri virgülle ayrılır; formülün kendisi değil, sonucu yazılır.",
+   "CSV, UTF-8 BOM ile kaydedilir; böylece «ç», «ş», «ğ», «ə» gibi harfler, Kiril ve Arap yazısı Excel'de doğru açılır. CSV, e-ticaret sitesine, CRM'e, e-posta servisine veya bir programa veri yüklemek için en basit biçimdir. Dönüştürme tarayıcıda yapılır."
+  ],
+  "steps": [
+   "XLSX dosyasını seçin.",
+   "«Başla»ya basın; veri olan sayfalar bulunur.",
+   "Her sayfa için oluşan CSV'ye bakın.",
+   "CSV dosyasını indirin."
+  ],
+  "uses": [
+   "Ürün listesini e-ticaret sitesine veya pazaryerine yüklemek.",
+   "Kişi listesini e-posta servisine veya CRM'e aktarmak.",
+   "Tabloyu Python veya SQL ile çalışmak için sade biçime getirmek.",
+   "Büyük bir Excel kitabından yalnızca gereken sayfayı ayrı dosya olarak almak."
+  ],
+  "faq": [
+   [
+    "Formüller CSV'de kalır mı?",
+    "Hayır. CSV yalnızca değer saklar; formülün sonucu yazılır."
+   ],
+   [
+    "Türkçe harfler neden doğru görünüyor?",
+    "Dosya UTF-8 BOM ile kaydedilir; Excel harfleri buna göre okur."
+   ],
+   [
+    "Ayırıcı nedir?",
+    "Virgül. Hücrede virgül veya tırnak varsa hücre tırnak içine alınır."
+   ],
+   [
+    "Renkler ve birleştirilmiş hücreler kalır mı?",
+    "Hayır. CSV düz metindir ve biçimlendirme saklamaz."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «من Excel إلى CSV» أوراق ملف XLSX إلى ملفات CSV. تصبح كل ورقة فيها بيانات ملف CSV مستقلًا، ويُضاف اسم الورقة إلى اسم الملف. تُفصل قيم الخلايا بفواصل، ويُكتب ناتج الصيغة لا الصيغة نفسها.",
+   "يُحفظ ملف CSV بترميز UTF-8 مع BOM، فيُفتح النص العربي والكيريلي والحروف الأذربيجانية بشكل صحيح في Excel. CSV أبسط صيغة لرفع البيانات إلى متجر إلكتروني أو نظام CRM أو خدمة بريد أو برنامج. يتم التحويل داخل المتصفح."
+  ],
+  "steps": [
+   "اختر ملف XLSX.",
+   "اضغط «ابدأ»؛ تُكتشف الأوراق التي فيها بيانات.",
+   "راجع ملف CSV الناتج لكل ورقة.",
+   "نزّل ملف CSV."
+  ],
+  "uses": [
+   "رفع قائمة منتجات إلى متجر إلكتروني أو سوق إلكتروني.",
+   "نقل قائمة جهات الاتصال إلى خدمة بريد أو CRM.",
+   "تحويل جدول إلى صيغة بسيطة للعمل عليه بـ Python أو SQL.",
+   "استخراج ورقة واحدة فقط من مصنّف Excel كبير كملف مستقل."
+  ],
+  "faq": [
+   [
+    "هل تبقى الصيغ في CSV؟",
+    "لا. يحفظ CSV القيم فقط، فيُكتب ناتج الصيغة."
+   ],
+   [
+    "لماذا يظهر النص العربي صحيحًا؟",
+    "لأن الملف محفوظ بترميز UTF-8 مع BOM، فيعرف Excel كيف يقرأ الحروف."
+   ],
+   [
+    "ما الفاصل المستخدم؟",
+    "الفاصلة. إذا احتوت الخلية على فاصلة أو علامات اقتباس توضع بين علامتي اقتباس."
+   ],
+   [
+    "هل تبقى الألوان والخلايا المدموجة؟",
+    "لا. CSV نص عادي لا يحفظ التنسيق."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Excel в CSV» превращает листы файла XLSX в файлы CSV. Каждый лист с данными становится отдельным CSV, а к имени файла добавляется имя листа. Значения ячеек разделяются запятыми; записывается результат формулы, а не сама формула.",
+   "CSV сохраняется в UTF-8 с BOM, поэтому кириллица, арабский текст и азербайджанские буквы правильно открываются в Excel. CSV — самый простой формат, чтобы загрузить данные в интернет-магазин, CRM, сервис рассылок или программу. Преобразование идёт в браузере."
+  ],
+  "steps": [
+   "Выберите файл XLSX.",
+   "Нажмите «Начать» — будут найдены листы с данными.",
+   "Посмотрите CSV, созданный для каждого листа.",
+   "Скачайте CSV-файл."
+  ],
+  "uses": [
+   "Загрузить список товаров в интернет-магазин или на маркетплейс.",
+   "Перенести список контактов в сервис рассылок или CRM.",
+   "Привести таблицу к простому формату для работы в Python или SQL.",
+   "Получить один нужный лист большой книги Excel отдельным файлом."
+  ],
+  "faq": [
+   [
+    "Сохраняются ли формулы в CSV?",
+    "Нет. CSV хранит только значения, поэтому записывается результат формулы."
+   ],
+   [
+    "Почему кириллица отображается правильно?",
+    "Файл сохраняется в UTF-8 с BOM — по нему Excel понимает, как читать буквы."
+   ],
+   [
+    "Какой разделитель?",
+    "Запятая. Если в ячейке есть запятая или кавычки, ячейка берётся в кавычки."
+   ],
+   [
+    "Сохраняются цвета и объединённые ячейки?",
+    "Нет. CSV — простой текст без оформления."
+   ]
+  ]
+ }
+}

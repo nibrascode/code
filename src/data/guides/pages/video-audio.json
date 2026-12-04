@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Videodan səs çıxar» aləti videonun səs yolunu ayrıca fayl kimi saxlayır: MP3, M4A və ya WAV. MP3 hər yerdə açılır; M4A çox vaxt itkisiz kopyalanır və ən sürətli yoldur; WAV montaj proqramları üçündür və böyük olur.",
+   "Video ffmpeg ilə bu brauzerdə işlənir: ilk açılışda təxminən 30 MB mühərrik bir dəfə yüklənir, sonra video cihazdan çıxmadan emal olunur. Hesab, ödəniş və su nişanı yoxdur."
+  ],
+  "steps": [
+   "Videonu seçin.",
+   "Səs formatını seçin: MP3, M4A və ya WAV.",
+   "Çıxarmanı başladın.",
+   "Səs faylını yükləyin."
+  ],
+  "uses": [
+   "Mühazirə və ya vebinar videosunu yolda qulaqcıqla dinləmək.",
+   "Toy videosundakı musiqini və ya təbriki ayrıca saxlamaq.",
+   "Müsahibə səsini mətnə köçürmək üçün hazırlamaq.",
+   "Video podkastdan audio versiya düzəltmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Extract audio tool saves a video's soundtrack as a separate file: MP3, M4A or WAV. MP3 opens everywhere; M4A is often copied without loss and is the fastest; WAV is for editing software and is large.",
+   "The video is processed with ffmpeg in this browser: the first time, an engine of about 30 MB is loaded once, then the video is processed without leaving your device. There is no account, payment or watermark."
+  ],
+  "steps": [
+   "Choose the video.",
+   "Pick the audio format: MP3, M4A or WAV.",
+   "Start the extraction.",
+   "Download the audio file."
+  ],
+  "uses": [
+   "Listening to a lecture or webinar video with headphones on the go.",
+   "Keeping the music or a speech from a wedding video on its own.",
+   "Preparing interview audio for transcription.",
+   "Making an audio version of a video podcast."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Videodan ses çıkar» aracı videonun ses kanalını ayrı bir dosya olarak kaydeder: MP3, M4A veya WAV. MP3 her yerde açılır; M4A çoğu zaman kayıpsız kopyalanır ve en hızlı yoldur; WAV kurgu programları içindir ve büyük olur.",
+   "Video bu tarayıcıda ffmpeg ile işlenir: ilk açılışta yaklaşık 30 MB'lık motor bir kez yüklenir, sonra video cihazdan çıkmadan işlenir. Hesap, ödeme ve filigran yoktur."
+  ],
+  "steps": [
+   "Videoyu seçin.",
+   "Ses biçimini seçin: MP3, M4A veya WAV.",
+   "Çıkarmayı başlatın.",
+   "Ses dosyasını indirin."
+  ],
+  "uses": [
+   "Ders veya web semineri videosunu yolda kulaklıkla dinlemek.",
+   "Düğün videosundaki müziği veya konuşmayı ayrıca saklamak.",
+   "Röportaj sesini yazıya dökmek için hazırlamak.",
+   "Video podcast'ten ses sürümü yapmak."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تحفظ أداة «استخراج الصوت من الفيديو» مسار الصوت كملف مستقل: MP3 أو M4A أو WAV. يُفتح MP3 في كل مكان؛ وغالبًا يُنسخ M4A دون فقد وهو الأسرع؛ أما WAV فلبرامج المونتاج ويكون كبيرًا.",
+   "يُعالَج الفيديو بأداة ffmpeg داخل هذا المتصفح: في المرة الأولى يُحمَّل محرك بحجم 30 ميغابايت تقريبًا مرة واحدة، ثم يُعالَج الفيديو دون أن يغادر جهازك. لا حساب ولا دفع ولا علامة مائية."
+  ],
+  "steps": [
+   "اختر الفيديو.",
+   "اختر صيغة الصوت: MP3 أو M4A أو WAV.",
+   "ابدأ الاستخراج.",
+   "نزّل ملف الصوت."
+  ],
+  "uses": [
+   "الاستماع إلى محاضرة أو ندوة مصوّرة بالسماعات أثناء التنقل.",
+   "حفظ الموسيقى أو كلمة التهنئة من فيديو حفل زفاف.",
+   "تجهيز صوت مقابلة لتفريغه نصيًا.",
+   "إعداد نسخة صوتية من بودكاست مصوّر."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Извлечь звук из видео» сохраняет звуковую дорожку отдельным файлом: MP3, M4A или WAV. MP3 открывается везде; M4A часто копируется без потерь и получается быстрее всего; WAV нужен для программ монтажа и весит много.",
+   "Видео обрабатывается через ffmpeg прямо в браузере: при первом запуске один раз загружается движок примерно на 30 МБ, затем видео обрабатывается, не покидая устройство. Без аккаунта, оплаты и водяных знаков."
+  ],
+  "steps": [
+   "Выберите видео.",
+   "Выберите формат звука: MP3, M4A или WAV.",
+   "Запустите извлечение.",
+   "Скачайте аудиофайл."
+  ],
+  "uses": [
+   "Слушать лекцию или вебинар в наушниках в дороге.",
+   "Сохранить музыку или поздравление из свадебного видео отдельно.",
+   "Подготовить звук интервью для расшифровки.",
+   "Сделать аудиоверсию видеоподкаста."
+  ],
+  "faq": []
+ }
+}

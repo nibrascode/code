@@ -57,3 +57,10 @@ test("the committed sitemap passes the committed baseline", () => {
   assert.deepEqual(checkSitemap(locs, baseline).errors, []);
   assert.ok(Object.keys(countPatterns(locs)).length > 10);
 });
+
+test("mainText counts the page guide shown outside <main>", () => {
+  const html = '<body><main><h1>Alət</h1></main><div class="page-guide-wrap"><section class="page-guide"><p>Bələdçi mətni</p></section></div><footer>Alt</footer></body>';
+  const text = mainText(html);
+  assert.ok(text.includes("Bələdçi mətni"));
+  assert.ok(!text.includes("Alt"));
+});

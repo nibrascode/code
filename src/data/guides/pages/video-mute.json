@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Videonu səssiz et» aləti videodan səsi silir, görüntü isə olduğu kimi kopyalanır. Video yenidən kodlaşdırılmadığı üçün keyfiyyət düşmür və iş adətən saniyələr çəkir.",
+   "Video ffmpeg ilə bu brauzerdə işlənir: ilk açılışda təxminən 30 MB mühərrik bir dəfə yüklənir, sonra video cihazdan çıxmadan emal olunur. Hesab, ödəniş və su nişanı yoxdur."
+  ],
+  "steps": [
+   "Videonu seçin.",
+   "Emalı başladın.",
+   "Səssiz videoya baxıb yoxlayın.",
+   "Faylı yükləyin."
+  ],
+  "uses": [
+   "Arxa fondakı söhbət və ya küy olan videonu paylaşmaq.",
+   "Videoya sonradan başqa musiqi qoymaq üçün hazırlamaq.",
+   "Təqdimatda səssiz oynayacaq video düzəltmək.",
+   "Uşağın və ya ailənin səsi eşidilməsin deyə səsi silmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Mute video tool removes the sound from a video while the picture is copied as it is. Because the video is not re-encoded, quality doesn't drop and the job usually takes seconds.",
+   "The video is processed with ffmpeg in this browser: the first time, an engine of about 30 MB is loaded once, then the video is processed without leaving your device. There is no account, payment or watermark."
+  ],
+  "steps": [
+   "Choose the video.",
+   "Start processing.",
+   "Play the silent video to check it.",
+   "Download the file."
+  ],
+  "uses": [
+   "Sharing a video with background chatter or noise.",
+   "Preparing a video to add different music later.",
+   "Making a video that plays silently in a presentation.",
+   "Removing the sound so a child's or family's voices aren't heard."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Videoyu sessize al» aracı videodan sesi siler, görüntü ise olduğu gibi kopyalanır. Video yeniden kodlanmadığı için kalite düşmez ve işlem genellikle saniyeler sürer.",
+   "Video bu tarayıcıda ffmpeg ile işlenir: ilk açılışta yaklaşık 30 MB'lık motor bir kez yüklenir, sonra video cihazdan çıkmadan işlenir. Hesap, ödeme ve filigran yoktur."
+  ],
+  "steps": [
+   "Videoyu seçin.",
+   "İşlemi başlatın.",
+   "Sessiz videoyu oynatıp kontrol edin.",
+   "Dosyayı indirin."
+  ],
+  "uses": [
+   "Arka planda konuşma veya gürültü olan videoyu paylaşmak.",
+   "Videoya sonradan başka müzik koymak için hazırlamak.",
+   "Sunumda sessiz oynayacak video yapmak.",
+   "Çocuğun veya ailenin sesi duyulmasın diye sesi silmek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تحذف أداة «كتم صوت الفيديو» الصوت من الفيديو بينما تُنسخ الصورة كما هي. ولأن الفيديو لا يُعاد ترميزه فلا تنخفض الجودة، وتستغرق العملية عادة ثوانيَ.",
+   "يُعالَج الفيديو بأداة ffmpeg داخل هذا المتصفح: في المرة الأولى يُحمَّل محرك بحجم 30 ميغابايت تقريبًا مرة واحدة، ثم يُعالَج الفيديو دون أن يغادر جهازك. لا حساب ولا دفع ولا علامة مائية."
+  ],
+  "steps": [
+   "اختر الفيديو.",
+   "ابدأ المعالجة.",
+   "شغّل الفيديو الصامت للتحقق.",
+   "نزّل الملف."
+  ],
+  "uses": [
+   "مشاركة فيديو فيه أحاديث أو ضجيج في الخلفية.",
+   "تجهيز فيديو لإضافة موسيقى أخرى لاحقًا.",
+   "إعداد فيديو يُعرض صامتًا في عرض تقديمي.",
+   "حذف الصوت حتى لا تُسمع أصوات الطفل أو العائلة."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Убрать звук из видео» удаляет звук, а изображение копируется как есть. Поскольку видео не перекодируется, качество не падает, и обработка обычно занимает секунды.",
+   "Видео обрабатывается через ffmpeg прямо в браузере: при первом запуске один раз загружается движок примерно на 30 МБ, затем видео обрабатывается, не покидая устройство. Без аккаунта, оплаты и водяных знаков."
+  ],
+  "steps": [
+   "Выберите видео.",
+   "Запустите обработку.",
+   "Проверьте беззвучное видео.",
+   "Скачайте файл."
+  ],
+  "uses": [
+   "Поделиться видео с разговорами или шумом на фоне.",
+   "Подготовить видео, чтобы потом наложить другую музыку.",
+   "Сделать видео, которое будет беззвучно идти в презентации.",
+   "Убрать звук, чтобы не были слышны голоса ребёнка или семьи."
+  ],
+  "faq": []
+ }
+}

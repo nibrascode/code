@@ -184,6 +184,8 @@ function splitHeadline(text: string): [string, string] {
 
 const XETA_LINKS = ["apk-qurulmur", "paket-etibarsizdir", "play-protect-bloklayir", "xapk-qurulmur", "yaddas-catmir", "telefon-uygun-deyil"] as const;
 
+const HERO_ORDER = ["nibras-arabic", "nibras-pdf", "nibras-office", "nibras-qr", "nibras-docs", "nibras-plans", "nibras-scan", "nibras-note", "nibras-nova", "majmu-al-fatawa", "nibras-terminal", "nibras-tercume", "nibras-media-converter", "nibras-formulas", "mushafuk", "nibras-mind"];
+
 export function HomeView({ apps }: { apps: StudioAppRow[] }) {
   const { t, lang } = useI18n();
   const [gamesOpen, setGamesOpen] = useState(false);
@@ -198,7 +200,8 @@ export function HomeView({ apps }: { apps: StudioAppRow[] }) {
     (row) => row.visible !== false && !CARDS.some((card) => card.slug === row.slug),
   );
   const [headA, headB] = splitHeadline(t("nx_kicker"));
-  const stack = cards.slice(0, 3);
+  // Hero-dakı üst-üstə kartlar #30-dan əvvəlki sıra ilə qalır; siyahının başı (Mushafuk, Quran Tərcümə) ayrıdır.
+  const stack = HERO_ORDER.flatMap((slug) => cards.filter((item) => item.card.slug === slug)).slice(0, 3);
 
   return (
     <main className="nx gx">

@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "Nibras PDF brauzerdə işləyən 35 PDF alətidir: birləşdirmək, bölmək, sıxışdırmaq, səhifələri idarə etmək, Word, Excel və PowerPoint ilə çevirmək, OCR ilə skandan mətn çıxarmaq, imza, su nişanı və parol qoymaq. Alətlər Nibras PDF Android tətbiqindəki funksiyaların veb versiyasıdır.",
+   "«URL-dən PDF» istisna olmaqla bütün alətlər faylı cihazınızda, brauzerin içində emal edir: fayl serverə yüklənmir. Hesab açmaq, ödəniş və ya su nişanı yoxdur. Səhifə 5 dildə işləyir və telefonda da rahat açılır."
+  ],
+  "steps": [
+   "Siyahıdan lazım olan aləti seçin.",
+   "Faylı seçin və ya sürüşdürüb buraxın.",
+   "Parametrləri yoxlayıb «Başla» basın.",
+   "Hazır faylı yükləyin; lazım olsa nəticəni başqa alətdən keçirin."
+  ],
+  "uses": [
+   "Ərizə üçün sənədləri bir PDF-də birləşdirib e-poçtla göndərmək.",
+   "Çox böyük skan faylını sıxışdırıb portala yükləmək.",
+   "PDF müqaviləni imzalayıb geri göndərmək.",
+   "Skan edilmiş səhifədən mətni çıxarıb Word-da redaktə etmək."
+  ],
+  "faq": [
+   [
+    "Alətlər pulsuzdur?",
+    "Bəli. Limit, hesab, reklam və su nişanı yoxdur."
+   ],
+   [
+    "Fayllarım serverə yüklənir?",
+    "Xeyr. «URL-dən PDF» istisna olmaqla emal brauzerdə gedir və fayl cihazdan çıxmır."
+   ],
+   [
+    "Telefonda işləyir?",
+    "Bəli. Android və iPhone brauzerində açılır. Android üçün Nibras PDF tətbiqi də var."
+   ],
+   [
+    "Böyük fayllar olar?",
+    "Bəli, amma emal cihazın yaddaşında getdiyi üçün çox böyük faylda zəif telefon yavaşlaya bilər."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "Nibras PDF is 35 PDF tools that run in your browser: merge, split, compress, manage pages, convert to and from Word, Excel and PowerPoint, extract text from scans with OCR, sign, watermark and add a password. The tools are the web version of the features in the Nibras PDF Android app.",
+   "Except for URL to PDF, every tool processes the file on your device, inside the browser: the file is not uploaded to a server. There is no account, payment or watermark. The page works in 5 languages and is easy to use on a phone too."
+  ],
+  "steps": [
+   "Pick the tool you need from the list.",
+   "Choose the file or drag and drop it.",
+   "Check the options and press Start.",
+   "Download the result; run it through another tool if needed."
+  ],
+  "uses": [
+   "Merging documents for an application into one PDF and emailing it.",
+   "Compressing a very large scan to upload it to a portal.",
+   "Signing a PDF contract and sending it back.",
+   "Extracting the text from a scanned page to edit it in Word."
+  ],
+  "faq": [
+   [
+    "Are the tools free?",
+    "Yes. There are no limits, accounts, ads or watermarks."
+   ],
+   [
+    "Are my files uploaded to a server?",
+    "No. Except for URL to PDF, processing happens in your browser and the file stays on your device."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It opens in Android and iPhone browsers, and there is also the Nibras PDF app for Android."
+   ],
+   [
+    "Can I use large files?",
+    "Yes, but since processing uses your device's memory, a weak phone may slow down with very large files."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "Nibras PDF tarayıcıda çalışan 35 PDF aracıdır: birleştirme, bölme, sıkıştırma, sayfa yönetimi, Word, Excel ve PowerPoint dönüştürme, OCR ile taramadan metin çıkarma, imza, filigran ve parola ekleme. Araçlar Nibras PDF Android uygulamasındaki özelliklerin web sürümüdür.",
+   "«URL'den PDF» dışındaki tüm araçlar dosyayı cihazınızda, tarayıcının içinde işler: dosya sunucuya yüklenmez. Hesap, ödeme veya filigran yoktur. Sayfa 5 dilde çalışır ve telefonda da rahat açılır."
+  ],
+  "steps": [
+   "Listeden gereken aracı seçin.",
+   "Dosyayı seçin veya sürükleyip bırakın.",
+   "Seçenekleri kontrol edip «Başla»ya basın.",
+   "Sonucu indirin; gerekirse başka bir araçtan geçirin."
+  ],
+  "uses": [
+   "Başvuru belgelerini tek PDF'te birleştirip e-postayla göndermek.",
+   "Çok büyük bir taramayı sıkıştırıp portala yüklemek.",
+   "PDF sözleşmeyi imzalayıp geri göndermek.",
+   "Taranmış sayfadaki metni çıkarıp Word'de düzenlemek."
+  ],
+  "faq": [
+   [
+    "Araçlar ücretsiz mi?",
+    "Evet. Sınır, hesap, reklam ve filigran yoktur."
+   ],
+   [
+    "Dosyalarım sunucuya yüklenir mi?",
+    "Hayır. «URL'den PDF» dışında işlem tarayıcıda yapılır ve dosya cihazınızda kalır."
+   ],
+   [
+    "Telefonda çalışır mı?",
+    "Evet. Android ve iPhone tarayıcısında açılır; Android için Nibras PDF uygulaması da var."
+   ],
+   [
+    "Büyük dosyalar olur mu?",
+    "Evet, ama işlem cihaz belleğinde yapıldığı için çok büyük dosyalarda zayıf telefon yavaşlayabilir."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "Nibras PDF مجموعة من 35 أداة PDF تعمل داخل المتصفح: الدمج والتقسيم والضغط وإدارة الصفحات والتحويل من وإلى Word وExcel وPowerPoint واستخراج النص من المسح بتقنية OCR والتوقيع والعلامة المائية وكلمة المرور. الأدوات هي النسخة الويب من ميزات تطبيق Nibras PDF على Android.",
+   "باستثناء أداة «من رابط إلى PDF» تعالج كل الأدوات الملف على جهازك داخل المتصفح، فلا يُرفع إلى خادم. لا حساب ولا دفع ولا علامة مائية. تعمل الصفحة بخمس لغات وتُستخدم بسهولة على الهاتف أيضًا."
+  ],
+  "steps": [
+   "اختر الأداة المطلوبة من القائمة.",
+   "اختر الملف أو اسحبه وأفلته.",
+   "راجع الخيارات واضغط «ابدأ».",
+   "نزّل النتيجة، ومرّرها على أداة أخرى عند الحاجة."
+  ],
+  "uses": [
+   "دمج مستندات طلب في ملف PDF واحد وإرساله بالبريد.",
+   "ضغط مسح ضوئي كبير جدًا لرفعه إلى بوابة إلكترونية.",
+   "توقيع عقد PDF وإعادته.",
+   "استخراج النص من صفحة ممسوحة لتحريره في Word."
+  ],
+  "faq": [
+   [
+    "هل الأدوات مجانية؟",
+    "نعم. لا حدود ولا حساب ولا إعلانات ولا علامة مائية."
+   ],
+   [
+    "هل تُرفع ملفاتي إلى خادم؟",
+    "لا. باستثناء «من رابط إلى PDF» تتم المعالجة داخل المتصفح ويبقى الملف على جهازك."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم. تُفتح في متصفح Android وiPhone، ويوجد أيضًا تطبيق Nibras PDF لنظام Android."
+   ],
+   [
+    "هل يمكن استخدام ملفات كبيرة؟",
+    "نعم، لكن المعالجة تتم في ذاكرة الجهاز، لذا قد يبطؤ الهاتف الضعيف مع الملفات الكبيرة جدًا."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Nibras PDF — это 35 PDF-инструментов в браузере: объединение, разделение, сжатие, управление страницами, конвертация в Word, Excel и PowerPoint и обратно, извлечение текста из сканов через OCR, подпись, водяной знак и пароль. Инструменты — веб-версия функций Android-приложения Nibras PDF.",
+   "Кроме «URL в PDF», все инструменты обрабатывают файл на вашем устройстве, внутри браузера: файл не загружается на сервер. Нет аккаунта, оплаты и водяных знаков. Страница работает на 5 языках и удобна на телефоне."
+  ],
+  "steps": [
+   "Выберите нужный инструмент из списка.",
+   "Выберите файл или перетащите его.",
+   "Проверьте параметры и нажмите «Начать».",
+   "Скачайте результат; при необходимости обработайте его другим инструментом."
+  ],
+  "uses": [
+   "Объединить документы для заявления в один PDF и отправить по почте.",
+   "Сжать очень большой скан, чтобы загрузить его на портал.",
+   "Подписать PDF-договор и отправить обратно.",
+   "Извлечь текст из отсканированной страницы и отредактировать его в Word."
+  ],
+  "faq": [
+   [
+    "Инструменты бесплатные?",
+    "Да. Нет лимитов, аккаунтов, рекламы и водяных знаков."
+   ],
+   [
+    "Файлы загружаются на сервер?",
+    "Нет. Кроме «URL в PDF», обработка идёт в браузере, и файл остаётся на устройстве."
+   ],
+   [
+    "Работает на телефоне?",
+    "Да. Открывается в браузере Android и iPhone; для Android есть и приложение Nibras PDF."
+   ],
+   [
+    "Можно большие файлы?",
+    "Да, но обработка идёт в памяти устройства, поэтому слабый телефон может замедлиться на очень больших файлах."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "az": {
+  "about": [
+   "Resurslar bölməsi gündəlik texniki suallara qısa və dəqiq cavablar verən yazılardan ibarətdir. PDF bölməsində faylı birləşdirmək, sıxışdırmaq, Word-a çevirmək və skan etmək izah olunur. Android bölməsi APK, tətbiq quraşdırmaq və icazələr haqqındadır. Ərəb dili bölməsi əlifba, hərəkələr və söz ehtiyatına aiddir.",
+   "Fayl alətləri bölməsi fayl formatlarını və faylı kiçiltməyi, Sənədlər bölməsi sənədin surətini, imzalanmasını və skandan mətn almağı, Təhsil bölməsi isə kartlarla təkrar və qısa məşq üsullarını izah edir. Hər yazının sonunda əlaqəli yazılar və lazım olan pulsuz alətə keçid var."
+  ],
+  "steps": [
+   "Mövzu bölməsini seçin.",
+   "Sualınıza uyğun yazını açın.",
+   "Qısa izahı və addımları oxuyun.",
+   "Lazım olsa yazıdakı alətlə işi dərhal görün."
+  ],
+  "uses": [
+   "İş və ya dərs üçün PDF sənədini hazırlamaq.",
+   "Telefonda tətbiq quraşdırarkən təhlükəsiz addımları bilmək.",
+   "Ərəb dilini öyrənməyə hər gün bir az vaxt ayırmaq.",
+   "Fayl formatları arasındakı fərqi başa düşmək."
+  ],
+  "faq": [
+   [
+    "Yazılar hansı dillərdədir?",
+    "Əsas dil Azərbaycan dilidir; yazıların çoxu ingilis, türk, ərəb və rus dillərində də var."
+   ],
+   [
+    "Yazılar kimin üçündür?",
+    "Texniki biliyi olmayan adi istifadəçilər, tələbələr və müəllimlər üçün."
+   ],
+   [
+    "Yazılarda reklam var?",
+    "Xeyr. Nibras Code reklamsızdır."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Resources section is made of short, precise articles that answer everyday technical questions. The PDF section explains merging, compressing, converting to Word and scanning. The Android section covers APK files, installing apps and permissions. The Arabic section is about the alphabet, vowel marks and vocabulary.",
+   "The File tools section explains file formats and making files smaller, Documents covers copies, signing and getting text from a scan, and Education explains flashcard review and short practice. Each article ends with related articles and a link to the free tool you need."
+  ],
+  "steps": [
+   "Choose a topic section.",
+   "Open the article that matches your question.",
+   "Read the short explanation and the steps.",
+   "If needed, do the job right away with the tool in the article."
+  ],
+  "uses": [
+   "Preparing a PDF document for work or school.",
+   "Knowing the safe steps when installing an app on a phone.",
+   "Setting aside a little time each day to learn Arabic.",
+   "Understanding the difference between file formats."
+  ],
+  "faq": [
+   [
+    "Which languages are the articles in?",
+    "The main language is Azerbaijani; most articles are also available in English, Turkish, Arabic and Russian."
+   ],
+   [
+    "Who are the articles for?",
+    "Everyday users without technical knowledge, students and teachers."
+   ],
+   [
+    "Are there ads in the articles?",
+    "No. Nibras Code has no advertising."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "Kaynaklar bölümü günlük teknik sorulara kısa ve net cevaplar veren yazılardan oluşur. PDF bölümünde birleştirme, sıkıştırma, Word'e çevirme ve tarama anlatılır. Android bölümü APK, uygulama kurma ve izinler hakkındadır. Arapça bölümü alfabe, harekeler ve kelime dağarcığıyla ilgilidir.",
+   "Dosya araçları bölümü dosya biçimlerini ve dosyayı küçültmeyi, Belgeler bölümü belge kopyasını, imzalamayı ve taramadan metin almayı, Eğitim bölümü ise kartlarla tekrar ve kısa alıştırma yöntemlerini anlatır. Her yazının sonunda ilgili yazılar ve gereken ücretsiz araca bağlantı vardır."
+  ],
+  "steps": [
+   "Konu bölümünü seçin.",
+   "Sorunuza uygun yazıyı açın.",
+   "Kısa açıklamayı ve adımları okuyun.",
+   "Gerekirse yazıdaki araçla işi hemen yapın."
+  ],
+  "uses": [
+   "İş veya ders için PDF belgesi hazırlamak.",
+   "Telefona uygulama kurarken güvenli adımları bilmek.",
+   "Her gün biraz zaman ayırarak Arapça öğrenmek.",
+   "Dosya biçimleri arasındaki farkı anlamak."
+  ],
+  "faq": [
+   [
+    "Yazılar hangi dillerde?",
+    "Ana dil Azerbaycan Türkçesidir; yazıların çoğu İngilizce, Türkçe, Arapça ve Rusça da vardır."
+   ],
+   [
+    "Yazılar kimin için?",
+    "Teknik bilgisi olmayan kullanıcılar, öğrenciler ve öğretmenler için."
+   ],
+   [
+    "Yazılarda reklam var mı?",
+    "Hayır. Nibras Code reklamsızdır."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "يتكوّن قسم الموارد من مقالات قصيرة ودقيقة تجيب عن الأسئلة التقنية اليومية. يشرح قسم PDF الدمج والضغط والتحويل إلى Word والمسح الضوئي. ويتناول قسم Android ملفات APK وتثبيت التطبيقات والأذونات. أما قسم اللغة العربية فيتعلق بالحروف والحركات والمفردات.",
+   "يشرح قسم أدوات الملفات صيغ الملفات وتصغيرها، وقسم المستندات النسخ والتوقيع واستخراج النص من المسح، وقسم التعليم المراجعة بالبطاقات والتمارين القصيرة. وفي نهاية كل مقال مقالات ذات صلة ورابط إلى الأداة المجانية المطلوبة."
+  ],
+  "steps": [
+   "اختر قسم الموضوع.",
+   "افتح المقال المناسب لسؤالك.",
+   "اقرأ الشرح القصير والخطوات.",
+   "أنجز العمل مباشرة بالأداة المذكورة في المقال عند الحاجة."
+  ],
+  "uses": [
+   "تجهيز مستند PDF للعمل أو الدراسة.",
+   "معرفة الخطوات الآمنة عند تثبيت تطبيق على الهاتف.",
+   "تخصيص وقت قصير يوميًا لتعلّم العربية.",
+   "فهم الفرق بين صيغ الملفات."
+  ],
+  "faq": [
+   [
+    "بأي لغات المقالات؟",
+    "اللغة الأساسية هي الأذربيجانية، ومعظم المقالات متاحة أيضًا بالإنجليزية والتركية والعربية والروسية."
+   ],
+   [
+    "لمن هذه المقالات؟",
+    "للمستخدمين العاديين بلا خلفية تقنية وللطلاب والمعلمين."
+   ],
+   [
+    "هل في المقالات إعلانات؟",
+    "لا. Nibras Code بلا إعلانات."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Раздел «Ресурсы» состоит из коротких точных статей с ответами на повседневные технические вопросы. В разделе PDF объясняется, как объединить, сжать, перевести в Word и отсканировать. Раздел Android — об APK, установке приложений и разрешениях. Раздел арабского языка — об алфавите, огласовках и словарном запасе.",
+   "Раздел «Файловые инструменты» объясняет форматы файлов и как их уменьшить, «Документы» — копии, подпись и получение текста из скана, «Обучение» — повторение по карточкам и короткие упражнения. В конце каждой статьи есть похожие статьи и ссылка на нужный бесплатный инструмент."
+  ],
+  "steps": [
+   "Выберите раздел темы.",
+   "Откройте статью под ваш вопрос.",
+   "Прочитайте краткое объяснение и шаги.",
+   "При необходимости сразу сделайте работу инструментом из статьи."
+  ],
+  "uses": [
+   "Подготовить PDF-документ для работы или учёбы.",
+   "Знать безопасные шаги при установке приложения на телефон.",
+   "Каждый день понемногу учить арабский.",
+   "Понять разницу между форматами файлов."
+  ],
+  "faq": [
+   [
+    "На каких языках статьи?",
+    "Основной язык — азербайджанский; большинство статей есть также на английском, турецком, арабском и русском."
+   ],
+   [
+    "Для кого эти статьи?",
+    "Для обычных пользователей без технических знаний, студентов и учителей."
+   ],
+   [
+    "Есть ли в статьях реклама?",
+    "Нет. На Nibras Code нет рекламы."
+   ]
+  ]
+ }
+}

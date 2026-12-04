@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF-dən Excel» aləti PDF-dəki cədvəli XLSX faylına köçürür. Alət səhifədəki mətnin yerinə baxır və sözləri sətir və sütunlara düzür. Bank çıxarışı, qiymət siyahısı və ya hesabatdakı rəqəmləri əl ilə yenidən yazmamaq üçün işə yarayır.",
+   "Nəticəni iki cür almaq olar: hər səhifə ayrı vərəqdə və ya bütün səhifələr bir vərəqdə. Sadə cədvəllər yaxşı çıxır; birləşmiş xanaları və mürəkkəb başlıqları yoxlayın. Skan edilmiş PDF-də mətn qatı yoxdursa, əvvəlcə «PDF-dən mətn çıxar» (OCR) alətini işlədin. Fayl brauzerdə emal olunur."
+  ],
+  "steps": [
+   "Cədvəlli PDF faylını seçin.",
+   "«Hər səhifə ayrı vərəq» və ya «Bir vərəq» seçin.",
+   "«Başla» basın.",
+   "XLSX faylını yükləyib Excel və ya Google Sheets-də yoxlayın."
+  ],
+  "uses": [
+   "Bank çıxarışındakı əməliyyatları Excel-də cəmləmək və süzgəcdən keçirmək.",
+   "Tədarükçünün PDF qiymət siyahısını öz cədvəlinizə köçürmək.",
+   "Hesabatdakı rəqəmlərdən qrafik qurmaq.",
+   "PDF-də gələn imtahan nəticələrini sıralamaq."
+  ],
+  "faq": [
+   [
+    "Skan PDF-dən cədvəl çıxır?",
+    "Birbaşa yox. Skan şəkil olduğu üçün əvvəlcə OCR ilə mətn qatı əlavə edin, sonra bu aləti işlədin."
+   ],
+   [
+    "Sütunlar sürüşüb, niyə?",
+    "Sütunlar mətnin səhifədəki yerinə görə qurulur. Birləşmiş xanalar və çox sətirli başlıqlar sürüşə bilər; Excel-də düzəldin."
+   ],
+   [
+    "Rəqəmlər mətn kimi gəlir?",
+    "Bəzən gəlir. Excel-də sütunu seçib «Mətndən sütunlara» və ya rəqəm formatı ilə düzəltmək olar."
+   ],
+   [
+    "Fayl serverə göndərilir?",
+    "Xeyr. Çevirmə brauzerdə gedir."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The PDF to Excel tool copies a table from a PDF into an XLSX file. It looks at where the text sits on the page and arranges words into rows and columns. Use it to avoid retyping figures from a bank statement, price list or report.",
+   "You can get the result in two ways: each page on its own sheet, or all pages on one sheet. Simple tables come out well; check merged cells and complex headers. If a scanned PDF has no text layer, run OCR PDF first. The file is processed in your browser."
+  ],
+  "steps": [
+   "Choose a PDF with a table.",
+   "Pick one sheet per page or one sheet for everything.",
+   "Press Start.",
+   "Download the XLSX file and check it in Excel or Google Sheets."
+  ],
+  "uses": [
+   "Summing and filtering bank statement transactions in Excel.",
+   "Copying a supplier's PDF price list into your own spreadsheet.",
+   "Building a chart from the figures in a report.",
+   "Sorting exam results that arrived as a PDF."
+  ],
+  "faq": [
+   [
+    "Can it read a table from a scanned PDF?",
+    "Not directly. A scan is an image, so add a text layer with OCR first, then use this tool."
+   ],
+   [
+    "Why are the columns shifted?",
+    "Columns are built from where the text sits on the page. Merged cells and multi-line headers can shift; fix them in Excel."
+   ],
+   [
+    "Why are numbers stored as text?",
+    "Sometimes they are. In Excel, select the column and use Text to Columns or a number format."
+   ],
+   [
+    "Is the file sent to a server?",
+    "No. The conversion runs in your browser."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF'ten Excel» aracı PDF'teki tabloyu XLSX dosyasına aktarır. Araç metnin sayfadaki konumuna bakar ve kelimeleri satır ve sütunlara dizer. Banka ekstresi, fiyat listesi veya rapordaki rakamları elle yeniden yazmamak için işe yarar.",
+   "Sonuç iki şekilde alınabilir: her sayfa ayrı sayfada (sheet) veya tüm sayfalar tek sayfada. Basit tablolar iyi çıkar; birleştirilmiş hücreleri ve karmaşık başlıkları kontrol edin. Taranmış PDF'te metin katmanı yoksa önce «PDF'den metin çıkar» (OCR) aracını kullanın. Dosya tarayıcıda işlenir."
+  ],
+  "steps": [
+   "Tablolu PDF dosyasını seçin.",
+   "«Her sayfa ayrı» veya «Tek sayfa» seçin.",
+   "«Başla»ya basın.",
+   "XLSX dosyasını indirip Excel veya Google Sheets'te kontrol edin."
+  ],
+  "uses": [
+   "Banka ekstresindeki işlemleri Excel'de toplamak ve filtrelemek.",
+   "Tedarikçinin PDF fiyat listesini kendi tablonuza aktarmak.",
+   "Rapordaki rakamlardan grafik oluşturmak.",
+   "PDF olarak gelen sınav sonuçlarını sıralamak."
+  ],
+  "faq": [
+   [
+    "Taranmış PDF'ten tablo çıkar mı?",
+    "Doğrudan çıkmaz. Tarama bir görüntüdür; önce OCR ile metin katmanı ekleyin, sonra bu aracı kullanın."
+   ],
+   [
+    "Sütunlar neden kaydı?",
+    "Sütunlar metnin sayfadaki konumuna göre kurulur. Birleştirilmiş hücreler ve çok satırlı başlıklar kayabilir; Excel'de düzeltin."
+   ],
+   [
+    "Sayılar neden metin olarak geldi?",
+    "Bazen öyle gelir. Excel'de sütunu seçip «Metni Sütunlara Dönüştür» veya sayı biçimiyle düzeltebilirsiniz."
+   ],
+   [
+    "Dosya sunucuya gider mi?",
+    "Hayır. Dönüştürme tarayıcıda yapılır."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تنقل أداة «من PDF إلى Excel» الجدول الموجود في ملف PDF إلى ملف XLSX. تنظر الأداة إلى موضع النص في الصفحة وترتّب الكلمات في صفوف وأعمدة. تفيد لتجنّب إعادة كتابة أرقام كشف حساب بنكي أو قائمة أسعار أو تقرير يدويًا.",
+   "يمكن الحصول على النتيجة بطريقتين: كل صفحة في ورقة مستقلة، أو كل الصفحات في ورقة واحدة. الجداول البسيطة تخرج جيدًا؛ راجع الخلايا المدموجة والعناوين المعقدة. إذا كان PDF ممسوحًا بلا طبقة نص فاستخدم أولًا أداة «استخراج النص من PDF» (OCR). تتم المعالجة داخل المتصفح."
+  ],
+  "steps": [
+   "اختر ملف PDF يحتوي على جدول.",
+   "اختر «ورقة لكل صفحة» أو «ورقة واحدة».",
+   "اضغط «ابدأ».",
+   "نزّل ملف XLSX وراجعه في Excel أو Google Sheets."
+  ],
+  "uses": [
+   "جمع عمليات كشف الحساب البنكي وتصفيتها في Excel.",
+   "نقل قائمة أسعار المورّد من PDF إلى جدولك.",
+   "إنشاء رسم بياني من أرقام تقرير.",
+   "ترتيب نتائج امتحان وصلت بصيغة PDF."
+  ],
+  "faq": [
+   [
+    "هل يمكن استخراج جدول من PDF ممسوح؟",
+    "ليس مباشرة. المسح صورة، فأضف طبقة نص بأداة OCR أولًا ثم استخدم هذه الأداة."
+   ],
+   [
+    "لماذا انزاحت الأعمدة؟",
+    "تُبنى الأعمدة حسب موضع النص في الصفحة، وقد تنزاح الخلايا المدموجة والعناوين متعددة الأسطر. صحّحها في Excel."
+   ],
+   [
+    "لماذا ظهرت الأرقام كنص؟",
+    "يحدث ذلك أحيانًا. حدّد العمود في Excel واستخدم «تحويل النص إلى أعمدة» أو تنسيق الأرقام."
+   ],
+   [
+    "هل يُرسل الملف إلى خادم؟",
+    "لا. يتم التحويل داخل متصفحك."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «PDF в Excel» переносит таблицу из PDF в файл XLSX. Он смотрит, где на странице стоит текст, и раскладывает слова по строкам и столбцам. Так не нужно вручную перепечатывать цифры из банковской выписки, прайс-листа или отчёта.",
+   "Результат можно получить двумя способами: каждая страница на отдельном листе или все страницы на одном листе. Простые таблицы получаются хорошо; объединённые ячейки и сложные заголовки проверьте. Если в скане нет текстового слоя, сначала запустите «OCR PDF». Файл обрабатывается в браузере."
+  ],
+  "steps": [
+   "Выберите PDF с таблицей.",
+   "Выберите «Лист на страницу» или «Один лист».",
+   "Нажмите «Начать».",
+   "Скачайте XLSX и проверьте его в Excel или Google Таблицах."
+  ],
+  "uses": [
+   "Суммировать и фильтровать операции из банковской выписки в Excel.",
+   "Перенести PDF-прайс поставщика в свою таблицу.",
+   "Построить диаграмму по цифрам из отчёта.",
+   "Отсортировать результаты экзамена, пришедшие в PDF."
+  ],
+  "faq": [
+   [
+    "Можно ли извлечь таблицу из скана?",
+    "Не напрямую. Скан — это картинка, поэтому сначала добавьте текстовый слой через OCR, а затем используйте этот инструмент."
+   ],
+   [
+    "Почему столбцы съехали?",
+    "Столбцы строятся по положению текста на странице. Объединённые ячейки и многострочные заголовки могут съехать — поправьте их в Excel."
+   ],
+   [
+    "Почему числа стали текстом?",
+    "Иногда так бывает. В Excel выделите столбец и примените «Текст по столбцам» или числовой формат."
+   ],
+   [
+    "Файл отправляется на сервер?",
+    "Нет. Преобразование идёт в браузере."
+   ]
+  ]
+ }
+}

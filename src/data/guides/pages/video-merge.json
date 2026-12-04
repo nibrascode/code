@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Videoları birləşdir» aləti bir neçə klipi seçdiyiniz sıra ilə bir videoya yığır. Fərqli ölçülü videolar da birləşir: hamısı eyni ölçüyə (məsələn, 720p) gətirilir və nisbət uyğun gəlməyəndə kənarlarda qara zolaq qala bilər.",
+   "Video ffmpeg ilə bu brauzerdə işlənir: ilk açılışda təxminən 30 MB mühərrik bir dəfə yüklənir, sonra video cihazdan çıxmadan emal olunur. Hesab, ödəniş və su nişanı yoxdur."
+  ],
+  "steps": [
+   "Klipləri seçin.",
+   "Sıranı yoxlayın və lazım olsa dəyişin.",
+   "Birləşdirməni başladın.",
+   "Hazır videonu yükləyin."
+  ],
+  "uses": [
+   "Səyahətdən bir neçə qısa çəkilişi bir xatirə videosuna yığmaq.",
+   "Hissə-hissə yazılmış dərs videolarını birləşdirmək.",
+   "Telefonun böldüyü uzun çəkilişi yenidən bir fayl etmək.",
+   "Müxtəlif telefonlardan gələn klipləri bir videoda göstərmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Merge videos tool joins several clips into one video in the order you choose. Clips of different sizes can be merged too: they are all brought to the same size (for example 720p), and black bars may appear at the edges when the aspect ratio doesn't match.",
+   "The video is processed with ffmpeg in this browser: the first time, an engine of about 30 MB is loaded once, then the video is processed without leaving your device. There is no account, payment or watermark."
+  ],
+  "steps": [
+   "Choose the clips.",
+   "Check the order and change it if needed.",
+   "Start merging.",
+   "Download the finished video."
+  ],
+  "uses": [
+   "Joining short travel clips into one memory video.",
+   "Merging lesson videos recorded in parts.",
+   "Turning a long recording that the phone split back into one file.",
+   "Showing clips from different phones in one video."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Videoları birleştir» aracı birkaç klibi seçtiğiniz sırayla tek bir videoda toplar. Farklı boyutlu videolar da birleşir: hepsi aynı boyuta (örneğin 720p) getirilir ve oran uymadığında kenarlarda siyah şerit kalabilir.",
+   "Video bu tarayıcıda ffmpeg ile işlenir: ilk açılışta yaklaşık 30 MB'lık motor bir kez yüklenir, sonra video cihazdan çıkmadan işlenir. Hesap, ödeme ve filigran yoktur."
+  ],
+  "steps": [
+   "Klipleri seçin.",
+   "Sırayı kontrol edip gerekirse değiştirin.",
+   "Birleştirmeyi başlatın.",
+   "Hazır videoyu indirin."
+  ],
+  "uses": [
+   "Seyahatten birkaç kısa çekimi tek bir anı videosunda toplamak.",
+   "Parça parça kaydedilmiş ders videolarını birleştirmek.",
+   "Telefonun böldüğü uzun çekimi yeniden tek dosya yapmak.",
+   "Farklı telefonlardan gelen klipleri tek videoda göstermek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تجمع أداة «دمج الفيديوهات» عدة مقاطع في فيديو واحد بالترتيب الذي تختاره. ويمكن دمج مقاطع بمقاسات مختلفة أيضًا: تُوحَّد كلها على مقاس واحد (مثل 720p)، وقد تظهر أشرطة سوداء على الأطراف عند اختلاف النسبة.",
+   "يُعالَج الفيديو بأداة ffmpeg داخل هذا المتصفح: في المرة الأولى يُحمَّل محرك بحجم 30 ميغابايت تقريبًا مرة واحدة، ثم يُعالَج الفيديو دون أن يغادر جهازك. لا حساب ولا دفع ولا علامة مائية."
+  ],
+  "steps": [
+   "اختر المقاطع.",
+   "راجع الترتيب وغيّره عند الحاجة.",
+   "ابدأ الدمج.",
+   "نزّل الفيديو الجاهز."
+  ],
+  "uses": [
+   "جمع مقاطع قصيرة من رحلة في فيديو ذكريات واحد.",
+   "دمج فيديوهات درس سُجّلت على أجزاء.",
+   "إعادة تسجيل طويل قسّمه الهاتف إلى ملف واحد.",
+   "عرض مقاطع من هواتف مختلفة في فيديو واحد."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Склеить видео» соединяет несколько клипов в одно видео в выбранном порядке. Можно склеивать и клипы разного размера: все они приводятся к одному размеру (например, 720p), а при несовпадении пропорций по краям могут остаться чёрные полосы.",
+   "Видео обрабатывается через ffmpeg прямо в браузере: при первом запуске один раз загружается движок примерно на 30 МБ, затем видео обрабатывается, не покидая устройство. Без аккаунта, оплаты и водяных знаков."
+  ],
+  "steps": [
+   "Выберите клипы.",
+   "Проверьте порядок и при необходимости измените его.",
+   "Запустите склейку.",
+   "Скачайте готовое видео."
+  ],
+  "uses": [
+   "Собрать короткие ролики из поездки в одно видео на память.",
+   "Склеить видеоуроки, записанные частями.",
+   "Снова сделать одним файлом длинную запись, которую разбил телефон.",
+   "Показать клипы с разных телефонов в одном видео."
+  ],
+  "faq": []
+ }
+}
