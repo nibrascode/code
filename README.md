@@ -80,3 +80,20 @@ Choose your language and start learning:
 ## 📝 License
 
 This project is open source and available under the MIT License.
+
+## SEO guard (template pages)
+
+In Dec 2026 about 3 500 near-identical Arabic verb pages (generated from the Nibras Arabic app data) made Google
+stop showing the whole site; they were removed and now answer `410 Gone` (`server/middleware/gone.ts`).
+To keep that from happening again, `npm run build` runs `scripts/seo-guard.mjs`:
+
+- **Forbidden patterns** (`scripts/seo-guard.baseline.json` → `forbidden`) must never be in `public/sitemap.xml`.
+- **Growth limit:** a route pattern (first path segment, locale removed) may not grow by more than 200 sitemap URLs
+  against the baseline, and a new pattern may not start with more than 200. Smaller jumps (>50) print a warning.
+  If the growth is real, hand-written content, check it and run `node scripts/seo-guard.mjs --update-baseline`.
+- **Thin / near-duplicate check:** `node scripts/seo-guard.mjs --url http://localhost:4173` (after `vite preview`) samples
+  pages of every pattern with more than 50 URLs and fails if the median main text is under 600 characters or the
+  pages share more than 60% of their text. Run it before adding any generated page family.
+
+Rule of thumb: never put pages generated from a dataset into the sitemap unless each page has its own
+substantial text, and add them in small batches.
