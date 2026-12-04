@@ -117,19 +117,6 @@ function SeoLinks() {
   const searchStr = useRouterState({ select: (state) => state.location.searchStr });
   const path = pathname.length > 1 ? pathname.replace(/\/$/, "") : "/";
   if (missing) return null;
-  const verbM = path.match(/^(?:\/(en|tr|ar|ru))?(\/ereb-dili\/feil(?:\/[^/]+)?)$/);
-  if (verbM) {
-    const rest = verbM[2];
-    return (
-      <>
-        <link rel="canonical" href={`${SITE}${path}`} />
-        {(["az", "en", "tr", "ar", "ru"] as const).map((code) => (
-          <link key={code} rel="alternate" {...{ hreflang: code }} href={`${SITE}${code === "az" ? "" : `/${code}`}${rest}`} />
-        ))}
-        <link rel="alternate" {...{ hreflang: "x-default" }} href={`${SITE}${rest}`} />
-      </>
-    );
-  }
   const grp = groupFromPath(path);
   if (grp) {
     return (

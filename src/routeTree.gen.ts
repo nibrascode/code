@@ -157,7 +157,6 @@ import { Route as EnWifiRouteImport } from './routes/en.wifi'
 import { Route as EnWorkspaceRouteImport } from './routes/en.workspace'
 import { Route as EnXetaRouteImport } from './routes/en.xeta'
 import { Route as EnZipRouteImport } from './routes/en.zip'
-import { Route as ErebDiliFeilRouteImport } from './routes/ereb-dili.feil'
 import { Route as FaqSlugRouteImport } from './routes/faq.$slug'
 import { Route as GuidesIndexRouteImport } from './routes/guides/index'
 import { Route as GuidesTopicRouteImport } from './routes/guides/$topic'
@@ -279,7 +278,6 @@ import { Route as TrZipRouteImport } from './routes/tr.zip'
 import { Route as VideoToolRouteImport } from './routes/video_.$tool'
 import { Route as XetaSlugRouteImport } from './routes/xeta.$slug'
 import { Route as ArAppsSlugRouteImport } from './routes/ar.apps.$slug'
-import { Route as ArErebDiliFeilRouteImport } from './routes/ar.ereb-dili.feil'
 import { Route as ArFaqSlugRouteImport } from './routes/ar.faq.$slug'
 import { Route as ArImageToolRouteImport } from './routes/ar.image_.$tool'
 import { Route as ArJamiGroupRouteImport } from './routes/ar.jami.$group'
@@ -296,7 +294,6 @@ import { Route as ArVideoToolRouteImport } from './routes/ar.video_.$tool'
 import { Route as ArXetaSlugRouteImport } from './routes/ar.xeta.$slug'
 import { Route as EnAllGroupRouteImport } from './routes/en.all.$group'
 import { Route as EnAppsSlugRouteImport } from './routes/en.apps.$slug'
-import { Route as EnErebDiliFeilRouteImport } from './routes/en.ereb-dili.feil'
 import { Route as EnFaqSlugRouteImport } from './routes/en.faq.$slug'
 import { Route as EnImageToolRouteImport } from './routes/en.image_.$tool'
 import { Route as EnLearnLogicRouteImport } from './routes/en.learn_.logic'
@@ -310,12 +307,10 @@ import { Route as EnSozSlugRouteImport } from './routes/en.soz.$slug'
 import { Route as EnToolsSlugRouteImport } from './routes/en.tools.$slug'
 import { Route as EnVideoToolRouteImport } from './routes/en.video_.$tool'
 import { Route as EnXetaSlugRouteImport } from './routes/en.xeta.$slug'
-import { Route as ErebDiliFeilSlugRouteImport } from './routes/ereb-dili.feil.$slug'
 import { Route as PrivacyNibrasQrDeleteAccountRouteImport } from './routes/privacy/nibras-qr.delete-account'
 import { Route as ResourcesTopicIndexRouteImport } from './routes/resources/$topic/index'
 import { Route as ResourcesTopicArticleRouteImport } from './routes/resources/$topic/$article'
 import { Route as RuAppsSlugRouteImport } from './routes/ru.apps.$slug'
-import { Route as RuErebDiliFeilRouteImport } from './routes/ru.ereb-dili.feil'
 import { Route as RuFaqSlugRouteImport } from './routes/ru.faq.$slug'
 import { Route as RuImageToolRouteImport } from './routes/ru.image_.$tool'
 import { Route as RuLearnLogicRouteImport } from './routes/ru.learn_.logic'
@@ -332,7 +327,6 @@ import { Route as RuVideoToolRouteImport } from './routes/ru.video_.$tool'
 import { Route as RuVseGroupRouteImport } from './routes/ru.vse.$group'
 import { Route as RuXetaSlugRouteImport } from './routes/ru.xeta.$slug'
 import { Route as TrAppsSlugRouteImport } from './routes/tr.apps.$slug'
-import { Route as TrErebDiliFeilRouteImport } from './routes/tr.ereb-dili.feil'
 import { Route as TrFaqSlugRouteImport } from './routes/tr.faq.$slug'
 import { Route as TrImageToolRouteImport } from './routes/tr.image_.$tool'
 import { Route as TrLearnLogicRouteImport } from './routes/tr.learn_.logic'
@@ -347,10 +341,6 @@ import { Route as TrToolsSlugRouteImport } from './routes/tr.tools.$slug'
 import { Route as TrTumuGroupRouteImport } from './routes/tr.tumu.$group'
 import { Route as TrVideoToolRouteImport } from './routes/tr.video_.$tool'
 import { Route as TrXetaSlugRouteImport } from './routes/tr.xeta.$slug'
-import { Route as ArErebDiliFeilSlugRouteImport } from './routes/ar.ereb-dili.feil.$slug'
-import { Route as EnErebDiliFeilSlugRouteImport } from './routes/en.ereb-dili.feil.$slug'
-import { Route as RuErebDiliFeilSlugRouteImport } from './routes/ru.ereb-dili.feil.$slug'
-import { Route as TrErebDiliFeilSlugRouteImport } from './routes/tr.ereb-dili.feil.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -1092,11 +1082,6 @@ const EnZipRoute = EnZipRouteImport.update({
   path: '/zip',
   getParentRoute: () => EnRoute,
 } as any)
-const ErebDiliFeilRoute = ErebDiliFeilRouteImport.update({
-  id: '/ereb-dili/feil',
-  path: '/ereb-dili/feil',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const FaqSlugRoute = FaqSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
@@ -1702,11 +1687,6 @@ const ArAppsSlugRoute = ArAppsSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => ArAppsRoute,
 } as any)
-const ArErebDiliFeilRoute = ArErebDiliFeilRouteImport.update({
-  id: '/ereb-dili/feil',
-  path: '/ereb-dili/feil',
-  getParentRoute: () => ArRoute,
-} as any)
 const ArFaqSlugRoute = ArFaqSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
@@ -1787,11 +1767,6 @@ const EnAppsSlugRoute = EnAppsSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => EnAppsRoute,
 } as any)
-const EnErebDiliFeilRoute = EnErebDiliFeilRouteImport.update({
-  id: '/ereb-dili/feil',
-  path: '/ereb-dili/feil',
-  getParentRoute: () => EnRoute,
-} as any)
 const EnFaqSlugRoute = EnFaqSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
@@ -1857,11 +1832,6 @@ const EnXetaSlugRoute = EnXetaSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => EnXetaRoute,
 } as any)
-const ErebDiliFeilSlugRoute = ErebDiliFeilSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => ErebDiliFeilRoute,
-} as any)
 const PrivacyNibrasQrDeleteAccountRoute =
   PrivacyNibrasQrDeleteAccountRouteImport.update({
     id: '/nibras-qr/delete-account',
@@ -1882,11 +1852,6 @@ const RuAppsSlugRoute = RuAppsSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
   getParentRoute: () => RuAppsRoute,
-} as any)
-const RuErebDiliFeilRoute = RuErebDiliFeilRouteImport.update({
-  id: '/ereb-dili/feil',
-  path: '/ereb-dili/feil',
-  getParentRoute: () => RuRoute,
 } as any)
 const RuFaqSlugRoute = RuFaqSlugRouteImport.update({
   id: '/$slug',
@@ -1968,11 +1933,6 @@ const TrAppsSlugRoute = TrAppsSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => TrAppsRoute,
 } as any)
-const TrErebDiliFeilRoute = TrErebDiliFeilRouteImport.update({
-  id: '/ereb-dili/feil',
-  path: '/ereb-dili/feil',
-  getParentRoute: () => TrRoute,
-} as any)
 const TrFaqSlugRoute = TrFaqSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
@@ -2042,26 +2002,6 @@ const TrXetaSlugRoute = TrXetaSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
   getParentRoute: () => TrXetaRoute,
-} as any)
-const ArErebDiliFeilSlugRoute = ArErebDiliFeilSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => ArErebDiliFeilRoute,
-} as any)
-const EnErebDiliFeilSlugRoute = EnErebDiliFeilSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => EnErebDiliFeilRoute,
-} as any)
-const RuErebDiliFeilSlugRoute = RuErebDiliFeilSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => RuErebDiliFeilRoute,
-} as any)
-const TrErebDiliFeilSlugRoute = TrErebDiliFeilSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => TrErebDiliFeilRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
@@ -2213,7 +2153,6 @@ export interface FileRoutesByFullPath {
   '/en/workspace': typeof EnWorkspaceRoute
   '/en/xeta': typeof EnXetaRouteWithChildren
   '/en/zip': typeof EnZipRoute
-  '/ereb-dili/feil': typeof ErebDiliFeilRouteWithChildren
   '/faq/$slug': typeof FaqSlugRoute
   '/guides/$topic': typeof GuidesTopicRoute
   '/hamisi/$group': typeof HamisiGroupRoute
@@ -2335,7 +2274,6 @@ export interface FileRoutesByFullPath {
   '/programming/': typeof ProgrammingIndexRoute
   '/resources/': typeof ResourcesIndexRoute
   '/ar/apps/$slug': typeof ArAppsSlugRoute
-  '/ar/ereb-dili/feil': typeof ArErebDiliFeilRouteWithChildren
   '/ar/faq/$slug': typeof ArFaqSlugRoute
   '/ar/image/$tool': typeof ArImageToolRoute
   '/ar/jami/$group': typeof ArJamiGroupRoute
@@ -2352,7 +2290,6 @@ export interface FileRoutesByFullPath {
   '/ar/xeta/$slug': typeof ArXetaSlugRoute
   '/en/all/$group': typeof EnAllGroupRoute
   '/en/apps/$slug': typeof EnAppsSlugRoute
-  '/en/ereb-dili/feil': typeof EnErebDiliFeilRouteWithChildren
   '/en/faq/$slug': typeof EnFaqSlugRoute
   '/en/image/$tool': typeof EnImageToolRoute
   '/en/learn/logic': typeof EnLearnLogicRoute
@@ -2366,11 +2303,9 @@ export interface FileRoutesByFullPath {
   '/en/tools/$slug': typeof EnToolsSlugRoute
   '/en/video/$tool': typeof EnVideoToolRoute
   '/en/xeta/$slug': typeof EnXetaSlugRoute
-  '/ereb-dili/feil/$slug': typeof ErebDiliFeilSlugRoute
   '/privacy/nibras-qr/delete-account': typeof PrivacyNibrasQrDeleteAccountRoute
   '/resources/$topic/$article': typeof ResourcesTopicArticleRoute
   '/ru/apps/$slug': typeof RuAppsSlugRoute
-  '/ru/ereb-dili/feil': typeof RuErebDiliFeilRouteWithChildren
   '/ru/faq/$slug': typeof RuFaqSlugRoute
   '/ru/image/$tool': typeof RuImageToolRoute
   '/ru/learn/logic': typeof RuLearnLogicRoute
@@ -2387,7 +2322,6 @@ export interface FileRoutesByFullPath {
   '/ru/vse/$group': typeof RuVseGroupRoute
   '/ru/xeta/$slug': typeof RuXetaSlugRoute
   '/tr/apps/$slug': typeof TrAppsSlugRoute
-  '/tr/ereb-dili/feil': typeof TrErebDiliFeilRouteWithChildren
   '/tr/faq/$slug': typeof TrFaqSlugRoute
   '/tr/image/$tool': typeof TrImageToolRoute
   '/tr/learn/logic': typeof TrLearnLogicRoute
@@ -2403,10 +2337,6 @@ export interface FileRoutesByFullPath {
   '/tr/video/$tool': typeof TrVideoToolRoute
   '/tr/xeta/$slug': typeof TrXetaSlugRoute
   '/resources/$topic/': typeof ResourcesTopicIndexRoute
-  '/ar/ereb-dili/feil/$slug': typeof ArErebDiliFeilSlugRoute
-  '/en/ereb-dili/feil/$slug': typeof EnErebDiliFeilSlugRoute
-  '/ru/ereb-dili/feil/$slug': typeof RuErebDiliFeilSlugRoute
-  '/tr/ereb-dili/feil/$slug': typeof TrErebDiliFeilSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -2556,7 +2486,6 @@ export interface FileRoutesByTo {
   '/en/workspace': typeof EnWorkspaceRoute
   '/en/xeta': typeof EnXetaRouteWithChildren
   '/en/zip': typeof EnZipRoute
-  '/ereb-dili/feil': typeof ErebDiliFeilRouteWithChildren
   '/faq/$slug': typeof FaqSlugRoute
   '/guides/$topic': typeof GuidesTopicRoute
   '/hamisi/$group': typeof HamisiGroupRoute
@@ -2678,7 +2607,6 @@ export interface FileRoutesByTo {
   '/programming': typeof ProgrammingIndexRoute
   '/resources': typeof ResourcesIndexRoute
   '/ar/apps/$slug': typeof ArAppsSlugRoute
-  '/ar/ereb-dili/feil': typeof ArErebDiliFeilRouteWithChildren
   '/ar/faq/$slug': typeof ArFaqSlugRoute
   '/ar/image/$tool': typeof ArImageToolRoute
   '/ar/jami/$group': typeof ArJamiGroupRoute
@@ -2695,7 +2623,6 @@ export interface FileRoutesByTo {
   '/ar/xeta/$slug': typeof ArXetaSlugRoute
   '/en/all/$group': typeof EnAllGroupRoute
   '/en/apps/$slug': typeof EnAppsSlugRoute
-  '/en/ereb-dili/feil': typeof EnErebDiliFeilRouteWithChildren
   '/en/faq/$slug': typeof EnFaqSlugRoute
   '/en/image/$tool': typeof EnImageToolRoute
   '/en/learn/logic': typeof EnLearnLogicRoute
@@ -2709,11 +2636,9 @@ export interface FileRoutesByTo {
   '/en/tools/$slug': typeof EnToolsSlugRoute
   '/en/video/$tool': typeof EnVideoToolRoute
   '/en/xeta/$slug': typeof EnXetaSlugRoute
-  '/ereb-dili/feil/$slug': typeof ErebDiliFeilSlugRoute
   '/privacy/nibras-qr/delete-account': typeof PrivacyNibrasQrDeleteAccountRoute
   '/resources/$topic/$article': typeof ResourcesTopicArticleRoute
   '/ru/apps/$slug': typeof RuAppsSlugRoute
-  '/ru/ereb-dili/feil': typeof RuErebDiliFeilRouteWithChildren
   '/ru/faq/$slug': typeof RuFaqSlugRoute
   '/ru/image/$tool': typeof RuImageToolRoute
   '/ru/learn/logic': typeof RuLearnLogicRoute
@@ -2730,7 +2655,6 @@ export interface FileRoutesByTo {
   '/ru/vse/$group': typeof RuVseGroupRoute
   '/ru/xeta/$slug': typeof RuXetaSlugRoute
   '/tr/apps/$slug': typeof TrAppsSlugRoute
-  '/tr/ereb-dili/feil': typeof TrErebDiliFeilRouteWithChildren
   '/tr/faq/$slug': typeof TrFaqSlugRoute
   '/tr/image/$tool': typeof TrImageToolRoute
   '/tr/learn/logic': typeof TrLearnLogicRoute
@@ -2746,10 +2670,6 @@ export interface FileRoutesByTo {
   '/tr/video/$tool': typeof TrVideoToolRoute
   '/tr/xeta/$slug': typeof TrXetaSlugRoute
   '/resources/$topic': typeof ResourcesTopicIndexRoute
-  '/ar/ereb-dili/feil/$slug': typeof ArErebDiliFeilSlugRoute
-  '/en/ereb-dili/feil/$slug': typeof EnErebDiliFeilSlugRoute
-  '/ru/ereb-dili/feil/$slug': typeof RuErebDiliFeilSlugRoute
-  '/tr/ereb-dili/feil/$slug': typeof TrErebDiliFeilSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -2901,7 +2821,6 @@ export interface FileRoutesById {
   '/en/workspace': typeof EnWorkspaceRoute
   '/en/xeta': typeof EnXetaRouteWithChildren
   '/en/zip': typeof EnZipRoute
-  '/ereb-dili/feil': typeof ErebDiliFeilRouteWithChildren
   '/faq/$slug': typeof FaqSlugRoute
   '/guides/$topic': typeof GuidesTopicRoute
   '/hamisi/$group': typeof HamisiGroupRoute
@@ -3023,7 +2942,6 @@ export interface FileRoutesById {
   '/programming/': typeof ProgrammingIndexRoute
   '/resources/': typeof ResourcesIndexRoute
   '/ar/apps/$slug': typeof ArAppsSlugRoute
-  '/ar/ereb-dili/feil': typeof ArErebDiliFeilRouteWithChildren
   '/ar/faq/$slug': typeof ArFaqSlugRoute
   '/ar/image_/$tool': typeof ArImageToolRoute
   '/ar/jami/$group': typeof ArJamiGroupRoute
@@ -3040,7 +2958,6 @@ export interface FileRoutesById {
   '/ar/xeta/$slug': typeof ArXetaSlugRoute
   '/en/all/$group': typeof EnAllGroupRoute
   '/en/apps/$slug': typeof EnAppsSlugRoute
-  '/en/ereb-dili/feil': typeof EnErebDiliFeilRouteWithChildren
   '/en/faq/$slug': typeof EnFaqSlugRoute
   '/en/image_/$tool': typeof EnImageToolRoute
   '/en/learn_/logic': typeof EnLearnLogicRoute
@@ -3054,11 +2971,9 @@ export interface FileRoutesById {
   '/en/tools/$slug': typeof EnToolsSlugRoute
   '/en/video_/$tool': typeof EnVideoToolRoute
   '/en/xeta/$slug': typeof EnXetaSlugRoute
-  '/ereb-dili/feil/$slug': typeof ErebDiliFeilSlugRoute
   '/privacy/nibras-qr/delete-account': typeof PrivacyNibrasQrDeleteAccountRoute
   '/resources/$topic/$article': typeof ResourcesTopicArticleRoute
   '/ru/apps/$slug': typeof RuAppsSlugRoute
-  '/ru/ereb-dili/feil': typeof RuErebDiliFeilRouteWithChildren
   '/ru/faq/$slug': typeof RuFaqSlugRoute
   '/ru/image_/$tool': typeof RuImageToolRoute
   '/ru/learn_/logic': typeof RuLearnLogicRoute
@@ -3075,7 +2990,6 @@ export interface FileRoutesById {
   '/ru/vse/$group': typeof RuVseGroupRoute
   '/ru/xeta/$slug': typeof RuXetaSlugRoute
   '/tr/apps/$slug': typeof TrAppsSlugRoute
-  '/tr/ereb-dili/feil': typeof TrErebDiliFeilRouteWithChildren
   '/tr/faq/$slug': typeof TrFaqSlugRoute
   '/tr/image_/$tool': typeof TrImageToolRoute
   '/tr/learn_/logic': typeof TrLearnLogicRoute
@@ -3091,10 +3005,6 @@ export interface FileRoutesById {
   '/tr/video_/$tool': typeof TrVideoToolRoute
   '/tr/xeta/$slug': typeof TrXetaSlugRoute
   '/resources/$topic/': typeof ResourcesTopicIndexRoute
-  '/ar/ereb-dili/feil/$slug': typeof ArErebDiliFeilSlugRoute
-  '/en/ereb-dili/feil/$slug': typeof EnErebDiliFeilSlugRoute
-  '/ru/ereb-dili/feil/$slug': typeof RuErebDiliFeilSlugRoute
-  '/tr/ereb-dili/feil/$slug': typeof TrErebDiliFeilSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -3247,7 +3157,6 @@ export interface FileRouteTypes {
     | '/en/workspace'
     | '/en/xeta'
     | '/en/zip'
-    | '/ereb-dili/feil'
     | '/faq/$slug'
     | '/guides/$topic'
     | '/hamisi/$group'
@@ -3369,7 +3278,6 @@ export interface FileRouteTypes {
     | '/programming/'
     | '/resources/'
     | '/ar/apps/$slug'
-    | '/ar/ereb-dili/feil'
     | '/ar/faq/$slug'
     | '/ar/image/$tool'
     | '/ar/jami/$group'
@@ -3386,7 +3294,6 @@ export interface FileRouteTypes {
     | '/ar/xeta/$slug'
     | '/en/all/$group'
     | '/en/apps/$slug'
-    | '/en/ereb-dili/feil'
     | '/en/faq/$slug'
     | '/en/image/$tool'
     | '/en/learn/logic'
@@ -3400,11 +3307,9 @@ export interface FileRouteTypes {
     | '/en/tools/$slug'
     | '/en/video/$tool'
     | '/en/xeta/$slug'
-    | '/ereb-dili/feil/$slug'
     | '/privacy/nibras-qr/delete-account'
     | '/resources/$topic/$article'
     | '/ru/apps/$slug'
-    | '/ru/ereb-dili/feil'
     | '/ru/faq/$slug'
     | '/ru/image/$tool'
     | '/ru/learn/logic'
@@ -3421,7 +3326,6 @@ export interface FileRouteTypes {
     | '/ru/vse/$group'
     | '/ru/xeta/$slug'
     | '/tr/apps/$slug'
-    | '/tr/ereb-dili/feil'
     | '/tr/faq/$slug'
     | '/tr/image/$tool'
     | '/tr/learn/logic'
@@ -3437,10 +3341,6 @@ export interface FileRouteTypes {
     | '/tr/video/$tool'
     | '/tr/xeta/$slug'
     | '/resources/$topic/'
-    | '/ar/ereb-dili/feil/$slug'
-    | '/en/ereb-dili/feil/$slug'
-    | '/ru/ereb-dili/feil/$slug'
-    | '/tr/ereb-dili/feil/$slug'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -3590,7 +3490,6 @@ export interface FileRouteTypes {
     | '/en/workspace'
     | '/en/xeta'
     | '/en/zip'
-    | '/ereb-dili/feil'
     | '/faq/$slug'
     | '/guides/$topic'
     | '/hamisi/$group'
@@ -3712,7 +3611,6 @@ export interface FileRouteTypes {
     | '/programming'
     | '/resources'
     | '/ar/apps/$slug'
-    | '/ar/ereb-dili/feil'
     | '/ar/faq/$slug'
     | '/ar/image/$tool'
     | '/ar/jami/$group'
@@ -3729,7 +3627,6 @@ export interface FileRouteTypes {
     | '/ar/xeta/$slug'
     | '/en/all/$group'
     | '/en/apps/$slug'
-    | '/en/ereb-dili/feil'
     | '/en/faq/$slug'
     | '/en/image/$tool'
     | '/en/learn/logic'
@@ -3743,11 +3640,9 @@ export interface FileRouteTypes {
     | '/en/tools/$slug'
     | '/en/video/$tool'
     | '/en/xeta/$slug'
-    | '/ereb-dili/feil/$slug'
     | '/privacy/nibras-qr/delete-account'
     | '/resources/$topic/$article'
     | '/ru/apps/$slug'
-    | '/ru/ereb-dili/feil'
     | '/ru/faq/$slug'
     | '/ru/image/$tool'
     | '/ru/learn/logic'
@@ -3764,7 +3659,6 @@ export interface FileRouteTypes {
     | '/ru/vse/$group'
     | '/ru/xeta/$slug'
     | '/tr/apps/$slug'
-    | '/tr/ereb-dili/feil'
     | '/tr/faq/$slug'
     | '/tr/image/$tool'
     | '/tr/learn/logic'
@@ -3780,10 +3674,6 @@ export interface FileRouteTypes {
     | '/tr/video/$tool'
     | '/tr/xeta/$slug'
     | '/resources/$topic'
-    | '/ar/ereb-dili/feil/$slug'
-    | '/en/ereb-dili/feil/$slug'
-    | '/ru/ereb-dili/feil/$slug'
-    | '/tr/ereb-dili/feil/$slug'
   id:
     | '__root__'
     | '/'
@@ -3934,7 +3824,6 @@ export interface FileRouteTypes {
     | '/en/workspace'
     | '/en/xeta'
     | '/en/zip'
-    | '/ereb-dili/feil'
     | '/faq/$slug'
     | '/guides/$topic'
     | '/hamisi/$group'
@@ -4056,7 +3945,6 @@ export interface FileRouteTypes {
     | '/programming/'
     | '/resources/'
     | '/ar/apps/$slug'
-    | '/ar/ereb-dili/feil'
     | '/ar/faq/$slug'
     | '/ar/image_/$tool'
     | '/ar/jami/$group'
@@ -4073,7 +3961,6 @@ export interface FileRouteTypes {
     | '/ar/xeta/$slug'
     | '/en/all/$group'
     | '/en/apps/$slug'
-    | '/en/ereb-dili/feil'
     | '/en/faq/$slug'
     | '/en/image_/$tool'
     | '/en/learn_/logic'
@@ -4087,11 +3974,9 @@ export interface FileRouteTypes {
     | '/en/tools/$slug'
     | '/en/video_/$tool'
     | '/en/xeta/$slug'
-    | '/ereb-dili/feil/$slug'
     | '/privacy/nibras-qr/delete-account'
     | '/resources/$topic/$article'
     | '/ru/apps/$slug'
-    | '/ru/ereb-dili/feil'
     | '/ru/faq/$slug'
     | '/ru/image_/$tool'
     | '/ru/learn_/logic'
@@ -4108,7 +3993,6 @@ export interface FileRouteTypes {
     | '/ru/vse/$group'
     | '/ru/xeta/$slug'
     | '/tr/apps/$slug'
-    | '/tr/ereb-dili/feil'
     | '/tr/faq/$slug'
     | '/tr/image_/$tool'
     | '/tr/learn_/logic'
@@ -4124,10 +4008,6 @@ export interface FileRouteTypes {
     | '/tr/video_/$tool'
     | '/tr/xeta/$slug'
     | '/resources/$topic/'
-    | '/ar/ereb-dili/feil/$slug'
-    | '/en/ereb-dili/feil/$slug'
-    | '/ru/ereb-dili/feil/$slug'
-    | '/tr/ereb-dili/feil/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -4187,7 +4067,6 @@ export interface RootRouteChildren {
   ZipRoute: typeof ZipRoute
   ResourcesTopicRouteRoute: typeof ResourcesTopicRouteRouteWithChildren
   AppsSlugRoute: typeof AppsSlugRoute
-  ErebDiliFeilRoute: typeof ErebDiliFeilRouteWithChildren
   GuidesTopicRoute: typeof GuidesTopicRoute
   HamisiGroupRoute: typeof HamisiGroupRoute
   ImageToolRoute: typeof ImageToolRoute
@@ -5240,13 +5119,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnZipRouteImport
       parentRoute: typeof EnRoute
     }
-    '/ereb-dili/feil': {
-      id: '/ereb-dili/feil'
-      path: '/ereb-dili/feil'
-      fullPath: '/ereb-dili/feil'
-      preLoaderRoute: typeof ErebDiliFeilRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/faq/$slug': {
       id: '/faq/$slug'
       path: '/$slug'
@@ -6094,13 +5966,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArAppsSlugRouteImport
       parentRoute: typeof ArAppsRoute
     }
-    '/ar/ereb-dili/feil': {
-      id: '/ar/ereb-dili/feil'
-      path: '/ereb-dili/feil'
-      fullPath: '/ar/ereb-dili/feil'
-      preLoaderRoute: typeof ArErebDiliFeilRouteImport
-      parentRoute: typeof ArRoute
-    }
     '/ar/faq/$slug': {
       id: '/ar/faq/$slug'
       path: '/$slug'
@@ -6213,13 +6078,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnAppsSlugRouteImport
       parentRoute: typeof EnAppsRoute
     }
-    '/en/ereb-dili/feil': {
-      id: '/en/ereb-dili/feil'
-      path: '/ereb-dili/feil'
-      fullPath: '/en/ereb-dili/feil'
-      preLoaderRoute: typeof EnErebDiliFeilRouteImport
-      parentRoute: typeof EnRoute
-    }
     '/en/faq/$slug': {
       id: '/en/faq/$slug'
       path: '/$slug'
@@ -6311,13 +6169,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnXetaSlugRouteImport
       parentRoute: typeof EnXetaRoute
     }
-    '/ereb-dili/feil/$slug': {
-      id: '/ereb-dili/feil/$slug'
-      path: '/$slug'
-      fullPath: '/ereb-dili/feil/$slug'
-      preLoaderRoute: typeof ErebDiliFeilSlugRouteImport
-      parentRoute: typeof ErebDiliFeilRoute
-    }
     '/privacy/nibras-qr/delete-account': {
       id: '/privacy/nibras-qr/delete-account'
       path: '/nibras-qr/delete-account'
@@ -6345,13 +6196,6 @@ declare module '@tanstack/react-router' {
       fullPath: '/ru/apps/$slug'
       preLoaderRoute: typeof RuAppsSlugRouteImport
       parentRoute: typeof RuAppsRoute
-    }
-    '/ru/ereb-dili/feil': {
-      id: '/ru/ereb-dili/feil'
-      path: '/ereb-dili/feil'
-      fullPath: '/ru/ereb-dili/feil'
-      preLoaderRoute: typeof RuErebDiliFeilRouteImport
-      parentRoute: typeof RuRoute
     }
     '/ru/faq/$slug': {
       id: '/ru/faq/$slug'
@@ -6465,13 +6309,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TrAppsSlugRouteImport
       parentRoute: typeof TrAppsRoute
     }
-    '/tr/ereb-dili/feil': {
-      id: '/tr/ereb-dili/feil'
-      path: '/ereb-dili/feil'
-      fullPath: '/tr/ereb-dili/feil'
-      preLoaderRoute: typeof TrErebDiliFeilRouteImport
-      parentRoute: typeof TrRoute
-    }
     '/tr/faq/$slug': {
       id: '/tr/faq/$slug'
       path: '/$slug'
@@ -6569,34 +6406,6 @@ declare module '@tanstack/react-router' {
       fullPath: '/tr/xeta/$slug'
       preLoaderRoute: typeof TrXetaSlugRouteImport
       parentRoute: typeof TrXetaRoute
-    }
-    '/ar/ereb-dili/feil/$slug': {
-      id: '/ar/ereb-dili/feil/$slug'
-      path: '/$slug'
-      fullPath: '/ar/ereb-dili/feil/$slug'
-      preLoaderRoute: typeof ArErebDiliFeilSlugRouteImport
-      parentRoute: typeof ArErebDiliFeilRoute
-    }
-    '/en/ereb-dili/feil/$slug': {
-      id: '/en/ereb-dili/feil/$slug'
-      path: '/$slug'
-      fullPath: '/en/ereb-dili/feil/$slug'
-      preLoaderRoute: typeof EnErebDiliFeilSlugRouteImport
-      parentRoute: typeof EnErebDiliFeilRoute
-    }
-    '/ru/ereb-dili/feil/$slug': {
-      id: '/ru/ereb-dili/feil/$slug'
-      path: '/$slug'
-      fullPath: '/ru/ereb-dili/feil/$slug'
-      preLoaderRoute: typeof RuErebDiliFeilSlugRouteImport
-      parentRoute: typeof RuErebDiliFeilRoute
-    }
-    '/tr/ereb-dili/feil/$slug': {
-      id: '/tr/ereb-dili/feil/$slug'
-      path: '/$slug'
-      fullPath: '/tr/ereb-dili/feil/$slug'
-      preLoaderRoute: typeof TrErebDiliFeilSlugRouteImport
-      parentRoute: typeof TrErebDiliFeilRoute
     }
   }
 }
@@ -6699,18 +6508,6 @@ const ArXetaRouteChildren: ArXetaRouteChildren = {
 const ArXetaRouteWithChildren =
   ArXetaRoute._addFileChildren(ArXetaRouteChildren)
 
-interface ArErebDiliFeilRouteChildren {
-  ArErebDiliFeilSlugRoute: typeof ArErebDiliFeilSlugRoute
-}
-
-const ArErebDiliFeilRouteChildren: ArErebDiliFeilRouteChildren = {
-  ArErebDiliFeilSlugRoute: ArErebDiliFeilSlugRoute,
-}
-
-const ArErebDiliFeilRouteWithChildren = ArErebDiliFeilRoute._addFileChildren(
-  ArErebDiliFeilRouteChildren,
-)
-
 interface ArRouteChildren {
   ArAboutRoute: typeof ArAboutRoute
   ArAppsRoute: typeof ArAppsRouteWithChildren
@@ -6758,7 +6555,6 @@ interface ArRouteChildren {
   ArWorkspaceRoute: typeof ArWorkspaceRoute
   ArXetaRoute: typeof ArXetaRouteWithChildren
   ArZipRoute: typeof ArZipRoute
-  ArErebDiliFeilRoute: typeof ArErebDiliFeilRouteWithChildren
   ArImageToolRoute: typeof ArImageToolRoute
   ArJamiGroupRoute: typeof ArJamiGroupRoute
   ArLearnLogicRoute: typeof ArLearnLogicRoute
@@ -6814,7 +6610,6 @@ const ArRouteChildren: ArRouteChildren = {
   ArWorkspaceRoute: ArWorkspaceRoute,
   ArXetaRoute: ArXetaRouteWithChildren,
   ArZipRoute: ArZipRoute,
-  ArErebDiliFeilRoute: ArErebDiliFeilRouteWithChildren,
   ArImageToolRoute: ArImageToolRoute,
   ArJamiGroupRoute: ArJamiGroupRoute,
   ArLearnLogicRoute: ArLearnLogicRoute,
@@ -6923,18 +6718,6 @@ const EnXetaRouteChildren: EnXetaRouteChildren = {
 const EnXetaRouteWithChildren =
   EnXetaRoute._addFileChildren(EnXetaRouteChildren)
 
-interface EnErebDiliFeilRouteChildren {
-  EnErebDiliFeilSlugRoute: typeof EnErebDiliFeilSlugRoute
-}
-
-const EnErebDiliFeilRouteChildren: EnErebDiliFeilRouteChildren = {
-  EnErebDiliFeilSlugRoute: EnErebDiliFeilSlugRoute,
-}
-
-const EnErebDiliFeilRouteWithChildren = EnErebDiliFeilRoute._addFileChildren(
-  EnErebDiliFeilRouteChildren,
-)
-
 interface EnRouteChildren {
   EnAboutRoute: typeof EnAboutRoute
   EnAppsRoute: typeof EnAppsRouteWithChildren
@@ -6983,7 +6766,6 @@ interface EnRouteChildren {
   EnXetaRoute: typeof EnXetaRouteWithChildren
   EnZipRoute: typeof EnZipRoute
   EnAllGroupRoute: typeof EnAllGroupRoute
-  EnErebDiliFeilRoute: typeof EnErebDiliFeilRouteWithChildren
   EnImageToolRoute: typeof EnImageToolRoute
   EnLearnLogicRoute: typeof EnLearnLogicRoute
   EnPdfToolRoute: typeof EnPdfToolRoute
@@ -7039,7 +6821,6 @@ const EnRouteChildren: EnRouteChildren = {
   EnXetaRoute: EnXetaRouteWithChildren,
   EnZipRoute: EnZipRoute,
   EnAllGroupRoute: EnAllGroupRoute,
-  EnErebDiliFeilRoute: EnErebDiliFeilRouteWithChildren,
   EnImageToolRoute: EnImageToolRoute,
   EnLearnLogicRoute: EnLearnLogicRoute,
   EnPdfToolRoute: EnPdfToolRoute,
@@ -7226,18 +7007,6 @@ const RuXetaRouteChildren: RuXetaRouteChildren = {
 const RuXetaRouteWithChildren =
   RuXetaRoute._addFileChildren(RuXetaRouteChildren)
 
-interface RuErebDiliFeilRouteChildren {
-  RuErebDiliFeilSlugRoute: typeof RuErebDiliFeilSlugRoute
-}
-
-const RuErebDiliFeilRouteChildren: RuErebDiliFeilRouteChildren = {
-  RuErebDiliFeilSlugRoute: RuErebDiliFeilSlugRoute,
-}
-
-const RuErebDiliFeilRouteWithChildren = RuErebDiliFeilRoute._addFileChildren(
-  RuErebDiliFeilRouteChildren,
-)
-
 interface RuRouteChildren {
   RuAboutRoute: typeof RuAboutRoute
   RuAppsRoute: typeof RuAppsRouteWithChildren
@@ -7285,7 +7054,6 @@ interface RuRouteChildren {
   RuWorkspaceRoute: typeof RuWorkspaceRoute
   RuXetaRoute: typeof RuXetaRouteWithChildren
   RuZipRoute: typeof RuZipRoute
-  RuErebDiliFeilRoute: typeof RuErebDiliFeilRouteWithChildren
   RuImageToolRoute: typeof RuImageToolRoute
   RuLearnLogicRoute: typeof RuLearnLogicRoute
   RuPdfToolRoute: typeof RuPdfToolRoute
@@ -7342,7 +7110,6 @@ const RuRouteChildren: RuRouteChildren = {
   RuWorkspaceRoute: RuWorkspaceRoute,
   RuXetaRoute: RuXetaRouteWithChildren,
   RuZipRoute: RuZipRoute,
-  RuErebDiliFeilRoute: RuErebDiliFeilRouteWithChildren,
   RuImageToolRoute: RuImageToolRoute,
   RuLearnLogicRoute: RuLearnLogicRoute,
   RuPdfToolRoute: RuPdfToolRoute,
@@ -7472,18 +7239,6 @@ const TrXetaRouteChildren: TrXetaRouteChildren = {
 const TrXetaRouteWithChildren =
   TrXetaRoute._addFileChildren(TrXetaRouteChildren)
 
-interface TrErebDiliFeilRouteChildren {
-  TrErebDiliFeilSlugRoute: typeof TrErebDiliFeilSlugRoute
-}
-
-const TrErebDiliFeilRouteChildren: TrErebDiliFeilRouteChildren = {
-  TrErebDiliFeilSlugRoute: TrErebDiliFeilSlugRoute,
-}
-
-const TrErebDiliFeilRouteWithChildren = TrErebDiliFeilRoute._addFileChildren(
-  TrErebDiliFeilRouteChildren,
-)
-
 interface TrRouteChildren {
   TrAboutRoute: typeof TrAboutRoute
   TrAppsRoute: typeof TrAppsRouteWithChildren
@@ -7531,7 +7286,6 @@ interface TrRouteChildren {
   TrWorkspaceRoute: typeof TrWorkspaceRoute
   TrXetaRoute: typeof TrXetaRouteWithChildren
   TrZipRoute: typeof TrZipRoute
-  TrErebDiliFeilRoute: typeof TrErebDiliFeilRouteWithChildren
   TrImageToolRoute: typeof TrImageToolRoute
   TrLearnLogicRoute: typeof TrLearnLogicRoute
   TrPdfToolRoute: typeof TrPdfToolRoute
@@ -7587,7 +7341,6 @@ const TrRouteChildren: TrRouteChildren = {
   TrWorkspaceRoute: TrWorkspaceRoute,
   TrXetaRoute: TrXetaRouteWithChildren,
   TrZipRoute: TrZipRoute,
-  TrErebDiliFeilRoute: TrErebDiliFeilRouteWithChildren,
   TrImageToolRoute: TrImageToolRoute,
   TrLearnLogicRoute: TrLearnLogicRoute,
   TrPdfToolRoute: TrPdfToolRoute,
@@ -7620,18 +7373,6 @@ const ResourcesTopicRouteRouteChildren: ResourcesTopicRouteRouteChildren = {
 
 const ResourcesTopicRouteRouteWithChildren =
   ResourcesTopicRouteRoute._addFileChildren(ResourcesTopicRouteRouteChildren)
-
-interface ErebDiliFeilRouteChildren {
-  ErebDiliFeilSlugRoute: typeof ErebDiliFeilSlugRoute
-}
-
-const ErebDiliFeilRouteChildren: ErebDiliFeilRouteChildren = {
-  ErebDiliFeilSlugRoute: ErebDiliFeilSlugRoute,
-}
-
-const ErebDiliFeilRouteWithChildren = ErebDiliFeilRoute._addFileChildren(
-  ErebDiliFeilRouteChildren,
-)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
@@ -7690,7 +7431,6 @@ const rootRouteChildren: RootRouteChildren = {
   ZipRoute: ZipRoute,
   ResourcesTopicRouteRoute: ResourcesTopicRouteRouteWithChildren,
   AppsSlugRoute: AppsSlugRoute,
-  ErebDiliFeilRoute: ErebDiliFeilRouteWithChildren,
   GuidesTopicRoute: GuidesTopicRoute,
   HamisiGroupRoute: HamisiGroupRoute,
   ImageToolRoute: ImageToolRoute,
