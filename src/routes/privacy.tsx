@@ -138,14 +138,13 @@ const APPS = [
   ["nibras-nova", "Nibras Nova"],
   ["nibras-docs", "Nibras Docs"],
   ["nibras-plans", "Nibras Plans"],
-  ["mushafuk", "Mushafuk"],
-  ["nibras-terminal", "Nibras Terminal"],
+  ["mushafuk", "Mushafuk – Quran"],
+  ["nibras-terminal", "Nibras Terminal Linux"],
   ["nibras-system-x", "Nibras System X"],
   ["nibras-media-converter", "Nibras Media Converter"],
-  ["nibras-formulas", "Nibras Formulas"],
+  ["nibras-formulas", "Nibras Formulas & Calculator"],
   ["nibras-mind", "Nibras Mind"],
-  ["nibras-tercume", "Nibras Tərcümə"],
-  ["wakeproof", "WakeProof"],
+  ["nibras-tercume", "Quran Tərcümə"],
 ] as const;
 
 export const Route = createFileRoute("/privacy")({

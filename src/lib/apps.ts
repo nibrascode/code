@@ -30,8 +30,7 @@ export type AppSlug =
   | "nibras-formulas"
   | "mushafuk"
   | "nibras-mind"
-  | "nibras-system-x"
-  | "wakeproof";
+;
 
 export type StudioApp = {
   slug: AppSlug;
@@ -99,7 +98,7 @@ export const STUDIO_APPS: StudioApp[] = [
   },
   {
     slug: "nibras-nova",
-    name: "Nibras Nova",
+    name: "Nibras Nova Browser",
     icon: "/apps/nibras-nova.webp",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.nibras.nova",
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C119593743",
@@ -133,7 +132,6 @@ export const STUDIO_APPS: StudioApp[] = [
     name: "Nibras QR",
     icon: "/apps/nibras-qr-v2.jpg",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.nibras.qr",
-    huaweiStoreUrl: "https://appgallery.huawei.com/app/C120002599",
     leadKey: "qr_lead",
     bodyKey: "qr_body",
     features: ["qr_f1", "qr_f2", "qr_f3"],
@@ -141,7 +139,7 @@ export const STUDIO_APPS: StudioApp[] = [
   },
   {
     slug: "nibras-office",
-    name: "Nibras Office",
+    name: "PDF Reader & Editor – Nibras",
     icon: "/apps/nibras-office.jpg",
     playStoreUrl: null,
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C119512365",
@@ -152,7 +150,7 @@ export const STUDIO_APPS: StudioApp[] = [
   },
   {
     slug: "majmu-al-fatawa",
-    name: "مجموع الفتاوى",
+    name: "مجموع الفتاوى - ابن تيمية",
     icon: "/apps/majmu-al-fatawa.jpg",
     playStoreUrl: null,
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C119401661",
@@ -163,7 +161,7 @@ export const STUDIO_APPS: StudioApp[] = [
   },
   {
     slug: "nibras-terminal",
-    name: "Nibras Terminal",
+    name: "Nibras Terminal Linux",
     icon: "/apps/nibras-terminal.webp",
     playStoreUrl: null,
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C119954469",
@@ -174,8 +172,8 @@ export const STUDIO_APPS: StudioApp[] = [
   },
   {
     slug: "nibras-tercume",
-    name: "Nibras Tərcümə",
-    icon: "/nibras-icon.webp",
+    name: "Quran Tərcümə",
+    icon: "/apps/nibras-tercume.webp",
     playStoreUrl: null,
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C119980813",
     leadKey: "tercume_lead",
@@ -186,7 +184,7 @@ export const STUDIO_APPS: StudioApp[] = [
   {
     slug: "nibras-media-converter",
     name: "Nibras Media Converter",
-    icon: "/nibras-icon.webp",
+    icon: "/apps/nibras-media-converter.webp",
     playStoreUrl: null,
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C120061101",
     leadKey: "media_lead",
@@ -196,8 +194,8 @@ export const STUDIO_APPS: StudioApp[] = [
   },
   {
     slug: "nibras-formulas",
-    name: "Nibras Formulas",
-    icon: "/nibras-icon.webp",
+    name: "Nibras Formulas & Calculator",
+    icon: "/apps/nibras-formulas.webp",
     playStoreUrl: null,
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C120067787",
     leadKey: "formulas_lead",
@@ -207,8 +205,8 @@ export const STUDIO_APPS: StudioApp[] = [
   },
   {
     slug: "mushafuk",
-    name: "Mushafuk",
-    icon: "/nibras-icon.webp",
+    name: "Mushafuk – Quran",
+    icon: "/apps/mushafuk.webp",
     playStoreUrl: null,
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C119644671",
     leadKey: "mushafuk_lead",
@@ -219,34 +217,12 @@ export const STUDIO_APPS: StudioApp[] = [
   {
     slug: "nibras-mind",
     name: "Nibras Mind",
-    icon: "/nibras-icon.webp",
+    icon: "/apps/nibras-mind.webp",
     playStoreUrl: null,
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C119921887",
     leadKey: "mind_lead",
     bodyKey: "mind_body",
     features: ["mind_f1", "mind_f2", "mind_f3"],
-    shots: [],
-  },
-  {
-    slug: "nibras-system-x",
-    name: "Nibras System X",
-    icon: "/nibras-icon.webp",
-    playStoreUrl: null,
-    huaweiStoreUrl: "https://appgallery.huawei.com/app/C120111527",
-    leadKey: "systemx_lead",
-    bodyKey: "systemx_body",
-    features: ["systemx_f1", "systemx_f2", "systemx_f3"],
-    shots: [],
-  },
-  {
-    slug: "wakeproof",
-    name: "WakeProof",
-    icon: "/apps/wakeproof.webp",
-    playStoreUrl: null,
-    huaweiStoreUrl: "https://appgallery.huawei.com/app/C120091189",
-    leadKey: "wakeproof_lead",
-    bodyKey: "wakeproof_body",
-    features: ["wakeproof_f1", "wakeproof_f2", "wakeproof_f3"],
     shots: [],
   },
 ];
@@ -279,7 +255,7 @@ export const APP_STATUS: Record<AppSlug, AppStatus> = {
   "nibras-pdf": "ready",
   "nibras-office": "ready",
   "nibras-docs": "building",
-  "nibras-qr": "ready",
+  "nibras-qr": "building",
   "nibras-scan": "building",
   "majmu-al-fatawa": "ready",
   "nibras-note": "ready",
@@ -291,8 +267,6 @@ export const APP_STATUS: Record<AppSlug, AppStatus> = {
   "nibras-formulas": "ready",
   "mushafuk": "ready",
   "nibras-mind": "ready",
-  "nibras-system-x": "ready",
-  "wakeproof": "ready",
 };
 
 export const APP_STATUS_LABEL: Record<AppStatus, Record<"az" | "en" | "tr" | "ar" | "ru", string>> = {

@@ -32,7 +32,7 @@ const APK_HELP: Record<Lang, string> = { az: "APK qurulmur? Həll yolları", en:
 
 
 const CARDS: {
-  slug: "nibras-arabic" | "nibras-pdf" | "nibras-qr" | "nibras-docs" | "nibras-plans" | "nibras-office" | "nibras-note" | "nibras-scan" | "nibras-nova" | "majmu-al-fatawa" | "nibras-terminal" | "nibras-tercume" | "nibras-media-converter" | "nibras-formulas" | "mushafuk" | "nibras-mind" | "nibras-system-x" | "wakeproof";
+  slug: "nibras-arabic" | "nibras-pdf" | "nibras-qr" | "nibras-docs" | "nibras-plans" | "nibras-office" | "nibras-note" | "nibras-scan" | "nibras-nova" | "majmu-al-fatawa" | "nibras-terminal" | "nibras-tercume" | "nibras-media-converter" | "nibras-formulas" | "mushafuk" | "nibras-mind";
   name: string;
   icon: string;
   desc: TKey;
@@ -54,7 +54,7 @@ const CARDS: {
   },
   {
     slug: "nibras-office",
-    name: "Nibras Office",
+    name: "PDF Reader & Editor – Nibras",
     icon: "/apps/nibras-office.webp",
     desc: "office_lead",
     chips: ["office_f1", "office_f2", "office_f3"],
@@ -96,7 +96,7 @@ const CARDS: {
   },
   {
     slug: "nibras-nova",
-    name: "Nibras Nova",
+    name: "Nibras Nova Browser",
     icon: "/apps/nibras-nova.webp",
     desc: "nx_nova_d",
     chips: ["nx_nova_1", "nx_nova_2", "nx_nova_3"],
@@ -104,66 +104,52 @@ const CARDS: {
 
   {
     slug: "majmu-al-fatawa",
-    name: "مجموع الفتاوى",
+    name: "مجموع الفتاوى - ابن تيمية",
     icon: "/apps/majmu-al-fatawa.webp",
     desc: "fatawa_lead",
     chips: ["fatawa_f1", "fatawa_f2", "fatawa_f3"],
   },
   {
     slug: "nibras-terminal",
-    name: "Nibras Terminal",
+    name: "Nibras Terminal Linux",
     icon: "/apps/nibras-terminal.webp",
     desc: "terminal_lead",
     chips: ["terminal_f1", "terminal_f2", "terminal_f3"],
   },
   {
     slug: "nibras-tercume",
-    name: "Nibras Tərcümə",
-    icon: "/nibras-icon.webp",
+    name: "Quran Tərcümə",
+    icon: "/apps/nibras-tercume.webp",
     desc: "tercume_lead",
     chips: ["tercume_f1", "tercume_f2", "tercume_f3"],
   },
   {
     slug: "nibras-media-converter",
     name: "Nibras Media Converter",
-    icon: "/nibras-icon.webp",
+    icon: "/apps/nibras-media-converter.webp",
     desc: "media_lead",
     chips: ["media_f1", "media_f2", "media_f3"],
   },
   {
     slug: "nibras-formulas",
-    name: "Nibras Formulas",
-    icon: "/nibras-icon.webp",
+    name: "Nibras Formulas & Calculator",
+    icon: "/apps/nibras-formulas.webp",
     desc: "formulas_lead",
     chips: ["formulas_f1", "formulas_f2", "formulas_f3"],
   },
   {
     slug: "mushafuk",
-    name: "Mushafuk",
-    icon: "/nibras-icon.webp",
+    name: "Mushafuk – Quran",
+    icon: "/apps/mushafuk.webp",
     desc: "mushafuk_lead",
     chips: ["mushafuk_f1", "mushafuk_f2", "mushafuk_f3"],
   },
   {
     slug: "nibras-mind",
     name: "Nibras Mind",
-    icon: "/nibras-icon.webp",
+    icon: "/apps/nibras-mind.webp",
     desc: "mind_lead",
     chips: ["mind_f1", "mind_f2", "mind_f3"],
-  },
-  {
-    slug: "nibras-system-x",
-    name: "Nibras System X",
-    icon: "/nibras-icon.webp",
-    desc: "systemx_lead",
-    chips: ["systemx_f1", "systemx_f2", "systemx_f3"],
-  },
-  {
-    slug: "wakeproof",
-    name: "WakeProof",
-    icon: "/apps/wakeproof.webp",
-    desc: "wakeproof_lead",
-    chips: ["wakeproof_f1", "wakeproof_f2", "wakeproof_f3"],
   },
 ];
 
