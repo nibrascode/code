@@ -8,12 +8,10 @@ const CARDS = [
   { slug: "nibras-docs", name: "Nibras Docs", icon: "/apps/nibras-docs.webp" },
   { slug: "nibras-plans", name: "Nibras Plans", icon: "/apps/nibras-plans.webp" },
   { slug: "nibras-note", name: "Nibras Note", icon: "/apps/nibras-note.webp" },
-  { slug: "nibras-nova", name: "Nibras Nova", icon: "/apps/nibras-nova.webp" },
+  { slug: "nibras-nova", name: "Nibras Nova Browser", icon: "/apps/nibras-nova.webp" },
   { slug: "nibras-scan", name: "Nibras Scan", icon: "/apps/nibras-scan.webp" },
-  { slug: "nibras-terminal", name: "Nibras Terminal", icon: "/apps/nibras-terminal.webp" },
-  { slug: "wakeproof", name: "WakeProof", icon: "/apps/wakeproof.webp" },
-  { slug: "mushafuk", name: "Mushafuk", icon: "/nibras-icon.webp" },
-  { slug: "nibras-system-x", name: "Nibras System X", icon: "/nibras-icon.webp" },
+  { slug: "nibras-terminal", name: "Nibras Terminal Linux", icon: "/apps/nibras-terminal.webp" },
+  { slug: "mushafuk", name: "Mushafuk – Quran", icon: "/apps/mushafuk.webp" },
 ] as const;
 
 const LABEL = {

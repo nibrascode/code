@@ -62,17 +62,16 @@ const NAMES: Record<string, string> = {
   "nibras-qr": "Nibras QR",
   "nibras-scan": "Nibras Scan",
   "nibras-media-converter": "Nibras Media Converter",
-  "nibras-formulas": "Nibras Formulas",
+  "nibras-formulas": "Nibras Formulas & Calculator",
   "nibras-mind": "Nibras Mind",
-  "nibras-tercume": "Nibras Tərcümə",
-  "wakeproof": "WakeProof",
+  "nibras-tercume": "Quran Tərcümə",
   "nibras-system-x": "Nibras System X",
   "nibras-note": "Nibras Note",
-  "nibras-nova": "Nibras Nova",
+  "nibras-nova": "Nibras Nova Browser",
   "nibras-docs": "Nibras Docs",
   "nibras-plans": "Nibras Plans",
-  mushafuk: "Mushafuk",
-  "nibras-terminal": "Nibras Terminal",
+  mushafuk: "Mushafuk – Quran",
+  "nibras-terminal": "Nibras Terminal Linux",
 };
 
 type Policy = { title: string; updated: string; paragraphs: string[] };

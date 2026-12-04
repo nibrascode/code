@@ -37,8 +37,6 @@ const LANDING: Record<string, string> = {
   "nibras-formulas": "nibrasformulas",
   "mushafuk": "mushafuk",
   "nibras-mind": "nibrasmind",
-  "nibras-system-x": "nibrassystemx",
-  "wakeproof": "wakeproof",
   "nibras-pdf": "nibraspdf",
   "nibras-qr": "nibrasqr",
   "nibras-office": "nibrasoffice",

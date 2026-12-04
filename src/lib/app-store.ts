@@ -139,14 +139,12 @@ export const STORE: Partial<Record<AppSlug, StoreFacts>> = {
       tr: "Hiç izin yok — uygulama internete bağlanmaz. Hesap, reklam ve analiz yok.",
     },
   },
-  "nibras-terminal": { soon: false, privacyUrl: "/privacy/nibras-terminal" },
-  "nibras-tercume": { soon: false, privacyUrl: "/privacy/nibras-tercume" },
+  "nibras-terminal": { soon: false, pkg: "com.nibras.terminal", privacyUrl: "/privacy/nibras-terminal" },
+  "nibras-tercume": { soon: false, pkg: "com.nibras.tercume", privacyUrl: "/privacy/nibras-tercume" },
   "nibras-media-converter": { soon: false, pkg: "com.nibrascode.mediaconverter", privacyUrl: "/privacy/nibras-media-converter" },
   "nibras-formulas": { soon: false, pkg: "com.nibrascode.mathphysics", privacyUrl: "/privacy/nibras-formulas" },
-  "mushafuk": { soon: false, privacyUrl: "/privacy/mushafuk" },
-  "nibras-mind": { soon: false, privacyUrl: "/privacy/nibras-mind" },
-  "nibras-system-x": { soon: false, pkg: "com.nibrascode.systemx", privacyUrl: "/privacy/nibras-system-x" },
-  "wakeproof": { soon: false, pkg: "com.nibras.wakeproof", privacyUrl: "/privacy/wakeproof" },
+  "mushafuk": { soon: false, pkg: "com.nibras.mushafuk", privacyUrl: "/privacy/mushafuk" },
+  "nibras-mind": { soon: false, pkg: "com.nibras.mind", privacyUrl: "/privacy/nibras-mind" },
 
 };
 
