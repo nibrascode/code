@@ -42,6 +42,11 @@ import { loadPathGuide } from "@/lib/guides";
 import { GuideSection } from "@/components/guide-section";
 import { groupFromPath, groupLocalePath } from "@/lib/group-path";
 
+/** 404 olan (mövcud olmayan ünvan) uyğunluq: indekslənməməli, canonical/hreflang almamalıdır. */
+function isMissingMatch(match: { status: string; _notFound?: boolean }) {
+  return match.status === "notFound" || match._notFound === true;
+}
+
 export const Route = createRootRoute({
   beforeLoad: ({ location }) => ({
     seoLang: langFromLocation(location.pathname, location.searchStr),
@@ -53,7 +58,7 @@ export const Route = createRootRoute({
   head: ({ matches }) => {
     const leaf = matches[matches.length - 1];
     const lang = matches[0]?.context.seoLang ?? "az";
-    const seo = buildHead(leaf?.pathname ?? "/", lang);
+    const seo = buildHead(leaf?.pathname ?? "/", lang, matches.some(isMissingMatch));
     return {
       meta: [
         { charSet: "utf-8" },
@@ -107,9 +112,11 @@ function sceneFor(pathname: string) {
 }
 
 function SeoLinks() {
+  const missing = useRouterState({ select: (state) => state.matches.some(isMissingMatch) });
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   const searchStr = useRouterState({ select: (state) => state.location.searchStr });
   const path = pathname.length > 1 ? pathname.replace(/\/$/, "") : "/";
+  if (missing) return null;
   const verbM = path.match(/^(?:\/(en|tr|ar|ru))?(\/ereb-dili\/feil(?:\/[^/]+)?)$/);
   if (verbM) {
     const rest = verbM[2];

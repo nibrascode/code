@@ -1,6 +1,7 @@
 import { delocalizeSection } from "@/lib/section-slugs";
 import { groupFromPath, groupLocalePath } from "@/lib/group-path";
-import { LANGS, type Lang } from "@/lib/i18n";
+import { LANGS, translations, type Lang } from "@/lib/i18n";
+import { STUDIO_APPS, appStatus } from "@/lib/apps";
 import { isSplitPage, localeHref, stripLocalePrefix, homePath } from "@/lib/locale-path";
 import { faqAnswerText, faqFromPath, faqPath, faqTopicFromPath, faqTopicPath } from "@/lib/faq";
 import { pdfPairFromPath } from "@/lib/pdf-pairs";
@@ -1103,6 +1104,23 @@ export function readLang(searchStr: string | undefined): Lang {
   return "az";
 }
 
+/** Hər tətbiq səhifəsi üçün öz başlıq/təsvir: əl ilə yazılmış PAGES girişi yoxdursa, tətbiqin tərcümə olunmuş mətnindən qurulur. */
+function appPageCopy(path: string, lang: Lang): PageSeo | null {
+  const match = path.match(/^\/apps\/([^/]+)$/);
+  const app = match ? STUDIO_APPS.find((item) => item.slug === match[1]) : undefined;
+  if (!app) return null;
+  const dict = translations[lang] ?? translations.en;
+  const lead = dict[app.leadKey];
+  const body = dict[app.bodyKey];
+  const description = body && body.length <= 330 ? body : lead;
+  return {
+    title: `${app.name} — Nibras Code`,
+    description,
+    keywords: `${app.name}, Nibras Code`,
+    features: app.features.map((key) => dict[key]).filter(Boolean),
+  };
+}
+
 function pageCopy(pathname: string, lang: Lang) {
   const path = pathname.length > 1 ? pathname.replace(/\/$/, "") : "/";
   const game = gameSeo(path, lang);
@@ -1224,6 +1242,8 @@ function pageCopy(pathname: string, lang: Lang) {
   if (isKitPath(path)) { const k = KIT[path][lang] ?? KIT[path].en; return { title: k.title, description: k.description }; }
   const pdfTool = path.match(/^\/pdf\/([a-z-]+)$/);
   if (pdfTool && isToolId(pdfTool[1])) return toolSeo(lang, pdfTool[1]);
+  const appCopy = PAGES[path] ? null : appPageCopy(path, lang);
+  if (appCopy) return appCopy;
   const page = PAGES[path] ?? PAGES["/"];
   return page[lang] ?? page.en;
 }
@@ -1301,11 +1321,12 @@ function ogImage(path: string) {
   if (bare === "/tools" || bare.startsWith("/tools/")) return `${SITE}/og-tools.jpg`;
   if (bare === "/faq" || bare.startsWith("/faq/")) return `${SITE}/og-faq.jpg`;
   if (bare === "/programming" || bare.startsWith("/programming/")) return `${SITE}/og-programming.jpg`;
+  if (bare === "/apps/nibras-qr") return `${SITE}/apps/nibras-qr-v2.jpg`;
   if (bare.startsWith("/apps/") && bare !== "/apps") return `${SITE}/apps/${bare.split("/").pop()}.jpg`;
   return `${SITE}/og.jpg`;
 }
 
-export function buildHead(pathname: string, lang: Lang) {
+export function buildHead(pathname: string, lang: Lang, notFound = false) {
   const raw = pathname.length > 1 ? pathname.replace(/\/$/, "") : "/";
   const split = stripLocalePrefix(raw);
   const path = split.path === "/" || isSplitPage(split.path) ? split.path : raw;
@@ -1314,6 +1335,16 @@ export function buildHead(pathname: string, lang: Lang) {
     return {
       meta: [
         { title: "Nibras Code" },
+        { name: "robots", content: "noindex, nofollow" },
+      ],
+      scripts: [],
+    };
+  }
+  if (notFound) {
+    // Mövcud olmayan ünvan: 404 qaytarılır, axtarış sistemləri onu indekslməsin.
+    return {
+      meta: [
+        { title: "404 — Nibras Code" },
         { name: "robots", content: "noindex, nofollow" },
       ],
       scripts: [],
@@ -1464,6 +1495,7 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
       "/apps/nibras-note": "Nibras Note",
       "/apps/nibras-nova": "Nibras Nova",
       "/apps/nibras-scan": "Nibras Scan",
+      ...Object.fromEntries(STUDIO_APPS.map((app) => [`/apps/${app.slug}`, app.name])),
     };
     const categories: Record<string, string> = {
       "/apps/nibras-arabic": "EducationalApplication",
@@ -1474,7 +1506,17 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
       "/apps/nibras-note": "ProductivityApplication",
       "/apps/nibras-nova": "BrowserApplication",
       "/apps/nibras-scan": "UtilitiesApplication",
+      "/apps/nibras-office": "BusinessApplication",
+      "/apps/majmu-al-fatawa": "ReferenceApplication",
+      "/apps/mushafuk": "ReferenceApplication",
+      "/apps/nibras-tercume": "ReferenceApplication",
+      "/apps/nibras-terminal": "DeveloperApplication",
+      "/apps/nibras-media-converter": "MultimediaApplication",
+      "/apps/nibras-formulas": "EducationalApplication",
+      "/apps/nibras-mind": "BusinessApplication",
     };
+    const storeApp = STUDIO_APPS.find((app) => `/apps/${app.slug}` === path);
+    const huaweiUrl = storeApp && appStatus(storeApp.slug) === "ready" ? storeApp.huaweiStoreUrl : null;
     return {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
@@ -1485,11 +1527,12 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
       ...(({
         "/apps/nibras-pdf": "https://play.google.com/store/apps/details?id=com.nibras.pdf",
-        "/apps/nibras-qr": "https://play.google.com/store/apps/details?id=com.nibras.qr",
         "/apps/nibras-arabic": "https://play.google.com/store/apps/details?id=com.nibrasarabic.app",
       } as Record<string, string>)[path]
-        ? { downloadUrl: ({ "/apps/nibras-pdf": "https://play.google.com/store/apps/details?id=com.nibras.pdf", "/apps/nibras-qr": "https://play.google.com/store/apps/details?id=com.nibras.qr", "/apps/nibras-arabic": "https://play.google.com/store/apps/details?id=com.nibrasarabic.app" } as Record<string, string>)[path] }
-        : {}),
+        ? { downloadUrl: ({ "/apps/nibras-pdf": "https://play.google.com/store/apps/details?id=com.nibras.pdf", "/apps/nibras-arabic": "https://play.google.com/store/apps/details?id=com.nibrasarabic.app" } as Record<string, string>)[path] }
+        : huaweiUrl
+          ? { downloadUrl: huaweiUrl }
+          : {}),
       description: copy.description,
       featureList: copy.features,
       inLanguage: lang,

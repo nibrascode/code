@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nibrascode.com</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/en</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/tr</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr"/>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ar</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ru</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr"/>
@@ -162,7 +162,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/apps/nibras-arabic</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-arabic"/>
@@ -172,7 +172,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/apps/nibras-pdf</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-pdf"/>
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/apps/nibras-docs</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-docs"/>
@@ -192,7 +192,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/apps/nibras-plans</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-plans"/>
@@ -1692,7 +1692,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/apps</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps"/>
@@ -4092,7 +4092,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/en/apps</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps"/>
@@ -4102,7 +4102,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/tr/apps</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps"/>
@@ -4112,7 +4112,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ar/apps</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps"/>
@@ -4122,7 +4122,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ru/apps</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps"/>
@@ -4132,7 +4132,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/en/apps/nibras-arabic</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-arabic"/>
@@ -4142,7 +4142,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/tr/apps/nibras-arabic</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-arabic"/>
@@ -4152,7 +4152,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ar/apps/nibras-arabic</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-arabic"/>
@@ -4162,7 +4162,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ru/apps/nibras-arabic</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-arabic"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-arabic"/>
@@ -4172,7 +4172,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/apps/nibras-office</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-office"/>
@@ -4182,7 +4182,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/en/apps/nibras-office</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-office"/>
@@ -4192,7 +4192,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/tr/apps/nibras-office</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-office"/>
@@ -4202,7 +4202,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ar/apps/nibras-office</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-office"/>
@@ -4212,7 +4212,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ru/apps/nibras-office</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-office"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-office"/>
@@ -4222,7 +4222,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/apps/majmu-al-fatawa</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/majmu-al-fatawa"/>
@@ -4232,7 +4232,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/en/apps/majmu-al-fatawa</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/majmu-al-fatawa"/>
@@ -4242,7 +4242,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/tr/apps/majmu-al-fatawa</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/majmu-al-fatawa"/>
@@ -4252,7 +4252,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ar/apps/majmu-al-fatawa</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/majmu-al-fatawa"/>
@@ -4262,7 +4262,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ru/apps/majmu-al-fatawa</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/majmu-al-fatawa"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/majmu-al-fatawa"/>
@@ -4272,7 +4272,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/en/apps/nibras-pdf</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-pdf"/>
@@ -4282,7 +4282,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/tr/apps/nibras-pdf</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-pdf"/>
@@ -4292,7 +4292,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ar/apps/nibras-pdf</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-pdf"/>
@@ -4302,7 +4302,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ru/apps/nibras-pdf</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-pdf"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-pdf"/>
@@ -4312,7 +4312,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/en/apps/nibras-docs</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-docs"/>
@@ -4322,7 +4322,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/tr/apps/nibras-docs</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-docs"/>
@@ -4332,7 +4332,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ar/apps/nibras-docs</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-docs"/>
@@ -4342,7 +4342,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ru/apps/nibras-docs</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-docs"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-docs"/>
@@ -4352,7 +4352,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/en/apps/nibras-plans</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-plans"/>
@@ -4362,7 +4362,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/tr/apps/nibras-plans</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-plans"/>
@@ -4372,7 +4372,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ar/apps/nibras-plans</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-plans"/>
@@ -4382,7 +4382,7 @@
   </url>
   <url>
     <loc>https://nibrascode.com/ru/apps/nibras-plans</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-plans"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-plans"/>
@@ -26044,207 +26044,6 @@
     <loc>https://nibrascode.com/privacy/nibras-nova-zh.html</loc>
     <lastmod>2026-10-31</lastmod>
   </url>
-  <!-- landings:start -->
-  <url>
-    <loc>https://nibrascode.com/nibrasarabic/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasarabic/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasarabic/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasarabic/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasarabic/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasarabic/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasarabic/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasarabic/en/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasarabic/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasarabic/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasarabic/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasarabic/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasarabic/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasarabic/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasarabic/tr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasarabic/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasarabic/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasarabic/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasarabic/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasarabic/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasarabic/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasarabic/ru/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasarabic/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasarabic/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasarabic/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasarabic/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasarabic/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasarabic/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasarabic/ar/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasarabic/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasarabic/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasarabic/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasarabic/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasarabic/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasarabic/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibraspdf/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibraspdf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibraspdf/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibraspdf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibraspdf/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibraspdf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibraspdf/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibraspdf/en/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibraspdf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibraspdf/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibraspdf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibraspdf/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibraspdf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibraspdf/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibraspdf/tr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibraspdf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibraspdf/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibraspdf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibraspdf/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibraspdf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibraspdf/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibraspdf/ru/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibraspdf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibraspdf/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibraspdf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibraspdf/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibraspdf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibraspdf/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibraspdf/ar/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibraspdf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibraspdf/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibraspdf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibraspdf/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibraspdf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibraspdf/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasqr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasqr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasqr/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasqr/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasqr/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasqr/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasqr/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasqr/en/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasqr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasqr/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasqr/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasqr/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasqr/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasqr/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasqr/tr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasqr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasqr/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasqr/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasqr/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasqr/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasqr/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasqr/ru/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasqr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasqr/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasqr/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasqr/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasqr/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasqr/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasqr/ar/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasqr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasqr/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasqr/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasqr/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasqr/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasqr/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasoffice/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasoffice/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasoffice/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasoffice/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasoffice/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasoffice/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasoffice/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasoffice/en/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasoffice/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasoffice/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasoffice/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasoffice/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasoffice/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasoffice/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasoffice/tr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasoffice/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasoffice/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasoffice/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasoffice/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasoffice/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasoffice/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasoffice/ru/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasoffice/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasoffice/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasoffice/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasoffice/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasoffice/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasoffice/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasoffice/ar/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasoffice/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasoffice/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasoffice/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasoffice/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasoffice/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasoffice/"/>
-  </url>
   <url>
     <loc>https://nibrascode.com/majmualfatawa/</loc>
     <lastmod>2026-10-31</lastmod>
@@ -26296,106 +26095,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/majmualfatawa/"/>
   </url>
   <url>
-    <loc>https://nibrascode.com/nibrasscan/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasscan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasscan/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasscan/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasscan/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasscan/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasscan/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasscan/en/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasscan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasscan/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasscan/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasscan/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasscan/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasscan/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasscan/tr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasscan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasscan/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasscan/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasscan/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasscan/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasscan/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasscan/ru/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasscan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasscan/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasscan/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasscan/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasscan/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasscan/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasscan/ar/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasscan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasscan/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasscan/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasscan/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasscan/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasscan/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasnote/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasnote/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasnote/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasnote/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasnote/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasnote/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasnote/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasnote/en/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasnote/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasnote/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasnote/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasnote/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasnote/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasnote/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasnote/tr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasnote/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasnote/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasnote/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasnote/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasnote/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasnote/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasnote/ru/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasnote/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasnote/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasnote/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasnote/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasnote/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasnote/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasnote/ar/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasnote/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasnote/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasnote/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasnote/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasnote/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasnote/"/>
-  </url>
-  <url>
     <loc>https://nibrascode.com/nibrasnova/</loc>
     <lastmod>2026-10-31</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasnova/"/>
@@ -26445,107 +26144,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasnova/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasnova/"/>
   </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasplans/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasplans/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasplans/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasplans/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasplans/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasplans/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasplans/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasplans/en/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasplans/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasplans/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasplans/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasplans/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasplans/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasplans/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasplans/tr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasplans/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasplans/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasplans/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasplans/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasplans/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasplans/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasplans/ru/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasplans/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasplans/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasplans/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasplans/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasplans/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasplans/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasplans/ar/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasplans/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasplans/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasplans/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasplans/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasplans/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasplans/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasdocs/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasdocs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasdocs/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasdocs/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasdocs/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasdocs/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasdocs/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasdocs/en/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasdocs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasdocs/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasdocs/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasdocs/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasdocs/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasdocs/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasdocs/tr/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasdocs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasdocs/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasdocs/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasdocs/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasdocs/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasdocs/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasdocs/ru/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasdocs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasdocs/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasdocs/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasdocs/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasdocs/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasdocs/"/>
-  </url>
-  <url>
-    <loc>https://nibrascode.com/nibrasdocs/ar/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/nibrasdocs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/nibrasdocs/en/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/nibrasdocs/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/nibrasdocs/ru/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/nibrasdocs/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/nibrasdocs/"/>
-  </url>
-  <!-- landings:end -->
   <url>
     <loc>https://nibrascode.com/telefon</loc>
     <lastmod>2026-10-31</lastmod>
@@ -26996,7 +26594,6 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/pdf/csv-excel"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/pdf/csv-excel"/>
   </url>
-<!-- arabic-verbs -->
   <url>
     <loc>https://nibrascode.com/ereb-dili/feil</loc>
     <lastmod>2026-11-01</lastmod>
@@ -62247,7 +61844,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/ereb-dili/feil/uzaqlasmaq-naa"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/ereb-dili/feil/uzaqlasmaq-naa"/>
   </url>
-<!-- /arabic-verbs -->
   <url>
     <loc>https://nibrascode.com/pdf/url-pdf</loc>
     <lastmod>2026-11-01</lastmod>
@@ -62399,5 +61995,505 @@
   <url>
     <loc>https://nibrascode.com/llms-full-ru.txt</loc>
     <lastmod>2026-11-02</lastmod>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/mushafuk</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/mushafuk"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/mushafuk</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/mushafuk"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/mushafuk</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/mushafuk"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/mushafuk</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/mushafuk"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/mushafuk</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/mushafuk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/mushafuk"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-tercume</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-tercume"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-tercume</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-tercume"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-tercume</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-tercume"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-tercume</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-tercume"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-tercume</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-tercume"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-tercume"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-nova</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-nova"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-nova</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-nova"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-nova</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-nova"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-nova</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-nova"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-nova</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-nova"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-nova"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-note</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-note"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-note</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-note"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-note</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-note"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-note</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-note"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-note</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-note"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-note"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-scan</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-scan"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-scan</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-scan"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-scan</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-scan"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-scan</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-scan"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-scan</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-scan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-scan"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-qr</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-qr"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-qr</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-qr"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-qr</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-qr"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-qr</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-qr"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-qr</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-qr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-qr"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-terminal</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-terminal"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-terminal</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-terminal"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-terminal</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-terminal"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-terminal</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-terminal"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-terminal</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-terminal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-terminal"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-media-converter</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-media-converter"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-media-converter</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-media-converter"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-media-converter</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-media-converter"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-media-converter</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-media-converter"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-media-converter</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-media-converter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-media-converter"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-formulas</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-formulas"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-formulas</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-formulas"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-formulas</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-formulas"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-formulas</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-formulas"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-formulas</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-formulas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-formulas"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/apps/nibras-mind</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-mind"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/apps/nibras-mind</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-mind"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/apps/nibras-mind</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-mind"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/apps/nibras-mind</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-mind"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/apps/nibras-mind</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/apps/nibras-mind"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/apps/nibras-mind"/>
   </url>
 </urlset>
