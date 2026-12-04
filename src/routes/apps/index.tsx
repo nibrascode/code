@@ -18,7 +18,7 @@ export const Route = createFileRoute("/apps/")({
   component: AppsPage,
 });
 
-const ORDER: AppSlug[] = ["nibras-arabic", "nibras-docs", "nibras-office", "nibras-pdf", "nibras-qr", "majmu-al-fatawa", "nibras-scan", "nibras-note", "nibras-nova", "nibras-plans"];
+const ORDER: AppSlug[] = ["nibras-arabic", "nibras-docs", "nibras-office", "nibras-pdf", "nibras-qr", "majmu-al-fatawa", "nibras-scan", "nibras-note", "nibras-nova", "nibras-plans", "nibras-terminal", "nibras-tercume", "nibras-media-converter", "nibras-formulas", "mushafuk", "nibras-mind", "nibras-system-x", "wakeproof"];
 
 
 export function AppsIndex({ apps }: { apps: readonly StudioAppRow[] | null | undefined }) {

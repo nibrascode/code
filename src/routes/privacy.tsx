@@ -140,6 +140,12 @@ const APPS = [
   ["nibras-plans", "Nibras Plans"],
   ["mushafuk", "Mushafuk"],
   ["nibras-terminal", "Nibras Terminal"],
+  ["nibras-system-x", "Nibras System X"],
+  ["nibras-media-converter", "Nibras Media Converter"],
+  ["nibras-formulas", "Nibras Formulas"],
+  ["nibras-mind", "Nibras Mind"],
+  ["nibras-tercume", "Nibras Tərcümə"],
+  ["wakeproof", "WakeProof"],
 ] as const;
 
 export const Route = createFileRoute("/privacy")({
