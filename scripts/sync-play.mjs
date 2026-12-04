@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 const OUT = new URL("../src/data/play-facts.json", import.meta.url);
 export const APPS = {
   "nibras-arabic": "com.nibrasarabic.app",
+  "nibras-nova": "com.nibras.nova",
   "nibras-docs": "com.nibras.docs",
   "nibras-qr": "com.nibras.qr",
   "nibras-pdf": "com.nibras.pdf",
