@@ -41,6 +41,7 @@ import { toolFromPath, toolPath, toolsFromPath, toolsPath } from "@/lib/tools";
 import { loadPathGuide } from "@/lib/guides";
 import { GuideSection } from "@/components/guide-section";
 import { groupFromPath, groupLocalePath } from "@/lib/group-path";
+import { THEME_INIT_SCRIPT } from "@/lib/theme";
 
 /** 404 olan (mövcud olmayan ünvan) uyğunluq: indekslənməməli, canonical/hreflang almamalıdır. */
 function isMissingMatch(match: { status: string; _notFound?: boolean }) {
@@ -76,6 +77,7 @@ export const Route = createRootRoute({
         { rel: "stylesheet", href: appCss },
       ],
       scripts: [
+        { children: THEME_INIT_SCRIPT },
         {
           children:
             "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-F1DMB5BCCD');addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-F1DMB5BCCD';document.head.appendChild(s);});",

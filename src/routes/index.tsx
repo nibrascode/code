@@ -5,6 +5,7 @@ import { ArrowUpRight, BadgeCheck, RefreshCw, Shield, Zap } from "lucide-react";
 import { AppSuggest } from "@/components/app-suggest";
 import { LanguageSwitch } from "@/components/language-switch";
 import { NavMenu } from "@/components/nav-menu";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { SiteLegal } from "@/components/site-header";
 import { SERVICES_LABEL } from "@/components/services-page";
 import { BAR, BAR_GROUPS, BarGroupView } from "@/components/home-bars";
@@ -224,6 +225,7 @@ export function HomeView({ apps }: { apps: StudioAppRow[] }) {
           <a href={localeHref(lang, "/contact")}>{t("nx_nav_contact")}</a>
         </nav>{" "}
         <div className="gx-nav-end">
+          <ThemeToggle />{" "}
           <LanguageSwitch />
         </div>
       </header>
