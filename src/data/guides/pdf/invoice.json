@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«Hesab-faktura PDF» aləti formadan sadə, səliqəli hesab-faktura yaradır. Başlıq, nömrə, tarix, son ödəniş tarixi, valyuta (standart AZN), satıcı (ad, ünvan, VÖEN), alıcı, mal və xidmət sətirləri, vergi faizi və qeyd yazılır. Məbləğ, cəm, vergi və yekun avtomatik hesablanır.",
+   "Bu, rəsmi elektron qaimə-faktura (e-qaimə) deyil: vergi orqanına təqdim olunan sənədi əvəz etmir. Frilanser, kiçik emalatxana və ya fərdi xidmət üçün müştəriyə ödəniş tələbi göndərməyə uyğundur. Forma yalnız bu brauzerdə saxlanır, heç yerə göndərilmir."
+  ],
+  "steps": [
+   "Başlığı, nömrəni və tarixləri yazın.",
+   "Satıcı və alıcı məlumatlarını doldurun.",
+   "Mal və ya xidmət sətirlərini say və qiymətlə əlavə edin, lazım olsa vergi faizini yazın.",
+   "«Başla» basın və hesab-faktura PDF-ini yükləyin."
+  ],
+  "uses": [
+   "Frilanser kimi müştəriyə görülən iş üçün ödəniş tələbi göndərmək.",
+   "Kiçik emalatxana və ya usta üçün təmir xərclərini yazılı göstərmək.",
+   "Repetitor dərslərinin aylıq hesabını vermək.",
+   "Xarici müştəriyə USD və ya EUR ilə hesab yazmaq."
+  ],
+  "faq": [
+   [
+    "Bu sənəd e-qaimə əvəzinə keçir?",
+    "Xeyr. Bu sadə PDF fakturadır. Rəsmi e-qaimə vergi orqanının sistemində yaradılır."
+   ],
+   [
+    "Valyutanı dəyişmək olar?",
+    "Bəli. «Valyuta» xanasına AZN, USD, EUR, TRY və ya başqa kodu yazın."
+   ],
+   [
+    "Məlumatlarım harada saxlanır?",
+    "Yalnız bu brauzerdə. Başqa cihazda forma boş açılır."
+   ],
+   [
+    "Vergi necə hesablanır?",
+    "Cəmin üzərinə yazdığınız faiz qədər vergi gəlir. Vergi lazım deyilsə, 0 saxlayın."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Invoice PDF tool creates a simple, tidy invoice from a form. You fill in the title, number, date, due date, currency (AZN by default), seller (name, address, tax ID), buyer, item and service lines, a tax rate and notes. Line amounts, subtotal, tax and total are calculated automatically.",
+   "It is not an official electronic invoice and does not replace a document filed with the tax authority. It suits freelancers, small workshops and personal services sending a payment request to a client. The form is kept only in this browser and is not sent anywhere."
+  ],
+  "steps": [
+   "Type the title, number and dates.",
+   "Fill in the seller and buyer details.",
+   "Add item or service lines with quantity and price, and a tax rate if needed.",
+   "Press Start and download the invoice PDF."
+  ],
+  "uses": [
+   "Sending a payment request to a client as a freelancer.",
+   "Writing down repair costs for a small workshop or tradesperson.",
+   "Billing a month of private lessons.",
+   "Invoicing a foreign client in USD or EUR."
+  ],
+  "faq": [
+   [
+    "Does this replace an official e-invoice?",
+    "No. It is a simple PDF invoice. Official e-invoices are created in the tax authority's system."
+   ],
+   [
+    "Can I change the currency?",
+    "Yes. Type AZN, USD, EUR, TRY or another code in the Currency field."
+   ],
+   [
+    "Where is my data stored?",
+    "Only in this browser. On another device the form opens empty."
+   ],
+   [
+    "How is tax calculated?",
+    "The rate you enter is added on top of the subtotal. Leave it at 0 if no tax applies."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«Fatura PDF» aracı bir formdan sade ve düzenli bir fatura oluşturur. Başlık, numara, tarih, son ödeme tarihi, para birimi (varsayılan AZN), satıcı (ad, adres, vergi no), alıcı, mal ve hizmet satırları, vergi oranı ve not yazılır. Tutarlar, ara toplam, vergi ve genel toplam otomatik hesaplanır.",
+   "Bu resmi e-fatura değildir; vergi dairesine sunulan belgenin yerini tutmaz. Serbest çalışanların, küçük atölyelerin veya bireysel hizmetlerin müşteriye ödeme talebi göndermesi için uygundur. Form yalnızca bu tarayıcıda saklanır, hiçbir yere gönderilmez."
+  ],
+  "steps": [
+   "Başlığı, numarayı ve tarihleri yazın.",
+   "Satıcı ve alıcı bilgilerini doldurun.",
+   "Mal veya hizmet satırlarını adet ve fiyatla ekleyin, gerekirse vergi oranını yazın.",
+   "«Başla»ya basın ve fatura PDF'ini indirin."
+  ],
+  "uses": [
+   "Serbest çalışan olarak müşteriye ödeme talebi göndermek.",
+   "Küçük atölye veya usta için onarım masraflarını yazılı göstermek.",
+   "Özel derslerin aylık hesabını vermek.",
+   "Yabancı müşteriye USD veya EUR ile fatura kesmek."
+  ],
+  "faq": [
+   [
+    "Bu belge e-faturanın yerine geçer mi?",
+    "Hayır. Bu sade bir PDF faturadır. Resmi e-fatura vergi idaresinin sisteminde oluşturulur."
+   ],
+   [
+    "Para birimini değiştirebilir miyim?",
+    "Evet. «Para birimi» alanına AZN, USD, EUR, TRY veya başka bir kod yazın."
+   ],
+   [
+    "Bilgilerim nerede saklanır?",
+    "Yalnızca bu tarayıcıda. Başka cihazda form boş açılır."
+   ],
+   [
+    "Vergi nasıl hesaplanır?",
+    "Ara toplamın üzerine yazdığınız oran kadar vergi eklenir. Vergi yoksa 0 bırakın."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تنشئ أداة «فاتورة PDF» فاتورة بسيطة ومرتبة من نموذج. تكتب العنوان والرقم والتاريخ وتاريخ الاستحقاق والعملة (الافتراضية AZN) والبائع (الاسم والعنوان والرقم الضريبي) والمشتري وبنود السلع والخدمات ونسبة الضريبة والملاحظات. تُحسب المبالغ والمجموع الفرعي والضريبة والإجمالي تلقائيًا.",
+   "هذه ليست فاتورة إلكترونية رسمية ولا تُغني عن المستند المقدَّم إلى الجهة الضريبية. تناسب العاملين المستقلين والورش الصغيرة والخدمات الفردية لإرسال طلب دفع إلى العميل. يُحفظ النموذج في هذا المتصفح فقط ولا يُرسل إلى أي مكان."
+  ],
+  "steps": [
+   "اكتب العنوان والرقم والتواريخ.",
+   "املأ بيانات البائع والمشتري.",
+   "أضف بنود السلع أو الخدمات مع الكمية والسعر، ونسبة الضريبة عند الحاجة.",
+   "اضغط «ابدأ» ونزّل فاتورة PDF."
+  ],
+  "uses": [
+   "إرسال طلب دفع إلى عميل كعامل مستقل.",
+   "توثيق تكاليف الإصلاح لورشة صغيرة أو حِرفي.",
+   "تقديم حساب شهري للدروس الخصوصية.",
+   "إصدار فاتورة لعميل أجنبي بالدولار أو اليورو."
+  ],
+  "faq": [
+   [
+    "هل تُغني عن الفاتورة الإلكترونية الرسمية؟",
+    "لا. هذه فاتورة PDF بسيطة، أما الفاتورة الرسمية فتُنشأ في نظام الجهة الضريبية."
+   ],
+   [
+    "هل يمكن تغيير العملة؟",
+    "نعم. اكتب AZN أو USD أو EUR أو TRY أو أي رمز آخر في حقل «العملة»."
+   ],
+   [
+    "أين تُحفظ بياناتي؟",
+    "في هذا المتصفح فقط، وعلى جهاز آخر يُفتح النموذج فارغًا."
+   ],
+   [
+    "كيف تُحسب الضريبة؟",
+    "تُضاف النسبة التي تكتبها فوق المجموع الفرعي. اتركها 0 إن لم تكن هناك ضريبة."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Счёт в PDF» создаёт простой аккуратный счёт по форме. Заполняются заголовок, номер, дата, срок оплаты, валюта (по умолчанию AZN), продавец (имя, адрес, ИНН/VÖEN), покупатель, строки товаров и услуг, ставка налога и примечание. Суммы по строкам, итог, налог и общая сумма считаются автоматически.",
+   "Это не официальный электронный счёт-фактура и он не заменяет документ для налоговой. Он подходит фрилансерам, небольшим мастерским и частным услугам, чтобы выставить клиенту счёт на оплату. Форма хранится только в этом браузере и никуда не отправляется."
+  ],
+  "steps": [
+   "Введите заголовок, номер и даты.",
+   "Заполните данные продавца и покупателя.",
+   "Добавьте строки товаров или услуг с количеством и ценой, при необходимости — ставку налога.",
+   "Нажмите «Начать» и скачайте счёт в PDF."
+  ],
+  "uses": [
+   "Выставить клиенту счёт за работу фрилансера.",
+   "Письменно показать стоимость ремонта для мастерской или мастера.",
+   "Оформить ежемесячный счёт за частные уроки.",
+   "Выставить счёт иностранному клиенту в USD или EUR."
+  ],
+  "faq": [
+   [
+    "Заменяет ли он официальный электронный счёт-фактуру?",
+    "Нет. Это простой PDF-счёт. Официальные электронные счета создаются в системе налоговой службы."
+   ],
+   [
+    "Можно сменить валюту?",
+    "Да. Введите AZN, USD, EUR, TRY или другой код в поле «Валюта»."
+   ],
+   [
+    "Где хранятся мои данные?",
+    "Только в этом браузере. На другом устройстве форма откроется пустой."
+   ],
+   [
+    "Как считается налог?",
+    "Указанная ставка добавляется сверху к итоговой сумме. Если налога нет, оставьте 0."
+   ]
+  ]
+ }
+}

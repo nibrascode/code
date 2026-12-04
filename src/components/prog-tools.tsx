@@ -174,7 +174,7 @@ export function mdToHtml(md: string): string {
 }
 
 function Markdown({ lang }: { lang: Lang }) {
-  const [md, setMd] = useState("# Başlıq\n\n**Qalın**, *maili* və `kod`.\n\n- birinci\n- ikinci\n\n> Sitat\n\n```\nprint('salam')\n```");
+  const [md, setMd] = useState("## Başlıq\n\n**Qalın**, *maili* və `kod`.\n\n- birinci\n- ikinci\n\n> Sitat\n\n```\nprint('salam')\n```");
   const html = useMemo(() => mdToHtml(md), [md]);
   const pdf = () => {
     const w = window.open("", "_blank");

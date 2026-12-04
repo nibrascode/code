@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Faiz hesabla» aləti iki sualı cavablandırır: bir ədədin müəyyən faizi neçədir (məsələn, 200-ün 15%-i 30-dur) və bir ədəd digərinin neçə faizidir (30, 200-ün 15%-idir). Birincidə faiz ədədə vurulur və 100-ə bölünür, ikincidə kiçik ədəd böyüyə bölünür və 100-ə vurulur.",
+   "Hesab bu səhifədə aparılır, rəqəmlər saxlanmır və heç yerə göndərilmir. Hesab açmaq lazım deyil."
+  ],
+  "steps": [
+   "Hesablama növünü seçin.",
+   "Faizi və ədədi yazın.",
+   "Nəticəni dərhal görün.",
+   "Lazım olsa rəqəmləri dəyişib yenidən baxın."
+  ],
+  "uses": [
+   "Mağazada endirimdən sonrakı qiyməti hesablamaq.",
+   "Maaşdan tutulan vergi və ya pensiya ayırmasını tapmaq.",
+   "İmtahanda düzgün cavabların faizini hesablamaq.",
+   "Qiymət artımının neçə faiz olduğunu görmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Percentage calculator answers two questions: what is a given percentage of a number (for example, 15% of 200 is 30), and what percentage one number is of another (30 is 15% of 200). In the first, the percentage is multiplied by the number and divided by 100; in the second, the smaller number is divided by the larger and multiplied by 100.",
+   "The calculation happens on this page, the numbers aren't saved and aren't sent anywhere. No account is needed."
+  ],
+  "steps": [
+   "Choose the type of calculation.",
+   "Type the percentage and the number.",
+   "See the result instantly.",
+   "Change the numbers and check again if needed."
+  ],
+  "uses": [
+   "Working out the price after a shop discount.",
+   "Finding the tax or pension deduction from a salary.",
+   "Calculating the percentage of correct answers in a test.",
+   "Seeing how many percent a price went up."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Yüzde hesapla» aracı iki soruyu cevaplar: bir sayının belirli yüzdesi kaçtır (örneğin 200'ün %15'i 30'dur) ve bir sayı diğerinin yüzde kaçıdır (30, 200'ün %15'idir). Birincisinde yüzde sayıyla çarpılıp 100'e bölünür, ikincisinde küçük sayı büyüğe bölünüp 100 ile çarpılır.",
+   "Hesap bu sayfada yapılır; sayılar saklanmaz ve hiçbir yere gönderilmez. Hesap açmak gerekmez."
+  ],
+  "steps": [
+   "Hesaplama türünü seçin.",
+   "Yüzdeyi ve sayıyı yazın.",
+   "Sonucu hemen görün.",
+   "Gerekirse sayıları değiştirip yeniden bakın."
+  ],
+  "uses": [
+   "Mağazada indirimden sonraki fiyatı hesaplamak.",
+   "Maaştan kesilen vergi veya emeklilik payını bulmak.",
+   "Sınavda doğru cevapların yüzdesini hesaplamak.",
+   "Fiyat artışının yüzde kaç olduğunu görmek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تجيب أداة «حساب النسبة المئوية» عن سؤالين: كم تساوي نسبة معيّنة من عدد (مثلًا 15% من 200 تساوي 30)، وكم نسبة عدد من عدد آخر (30 هي 15% من 200). في الأول تُضرب النسبة في العدد وتُقسم على 100، وفي الثاني يُقسم العدد الأصغر على الأكبر ويُضرب في 100.",
+   "يتم الحساب في هذه الصفحة، ولا تُحفظ الأرقام ولا تُرسل إلى أي مكان. لا حاجة إلى حساب."
+  ],
+  "steps": [
+   "اختر نوع الحساب.",
+   "اكتب النسبة والعدد.",
+   "شاهد النتيجة فورًا.",
+   "غيّر الأرقام وتحقق مجددًا عند الحاجة."
+  ],
+  "uses": [
+   "حساب السعر بعد خصم في متجر.",
+   "معرفة الضريبة أو اقتطاع التقاعد من الراتب.",
+   "حساب نسبة الإجابات الصحيحة في اختبار.",
+   "معرفة نسبة ارتفاع سعر ما."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Посчитать процент» отвечает на два вопроса: сколько составляет заданный процент от числа (например, 15% от 200 — это 30) и сколько процентов одно число составляет от другого (30 — это 15% от 200). В первом случае процент умножается на число и делится на 100, во втором меньшее число делится на большее и умножается на 100.",
+   "Расчёт идёт на этой странице, числа не сохраняются и никуда не отправляются. Аккаунт не нужен."
+  ],
+  "steps": [
+   "Выберите тип расчёта.",
+   "Введите процент и число.",
+   "Сразу увидите результат.",
+   "При необходимости поменяйте числа и проверьте снова."
+  ],
+  "uses": [
+   "Посчитать цену после скидки в магазине.",
+   "Узнать налог или пенсионный взнос из зарплаты.",
+   "Посчитать процент правильных ответов в тесте.",
+   "Увидеть, на сколько процентов выросла цена."
+  ],
+  "faq": []
+ }
+}

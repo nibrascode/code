@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Video çevir və GIF» aləti videonu MP4, WebM və ya GIF formatına çevirir. MP4 demək olar ki, hər telefonda və pleyerdə açılır, WebM veb saytlar üçün yüngüldür, GIF isə səssiz qısa animasiya kimi söhbətlərdə və təqdimatlarda işlənir. GIF böyük olur: eni 480 px və 10–12 kadr/san seçin, uzun videonu əvvəl kəsin.",
+   "Video ffmpeg ilə bu brauzerdə işlənir: ilk açılışda təxminən 30 MB mühərrik bir dəfə yüklənir, sonra video cihazdan çıxmadan emal olunur. Hesab, ödəniş və su nişanı yoxdur."
+  ],
+  "steps": [
+   "Videonu seçin.",
+   "Hədəf formatı seçin: MP4, WebM və ya GIF.",
+   "GIF üçün eni və kadr sayını təyin edin.",
+   "Çevrilmiş faylı yükləyin."
+  ],
+  "uses": [
+   "Köhnə telefonda açılmayan MOV və ya MKV videonu MP4 etmək.",
+   "Qısa klipdən söhbət üçün GIF düzəltmək.",
+   "Sayta qoyulacaq video üçün yüngül WebM almaq.",
+   "Təqdimata səssiz animasiya əlavə etmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Convert video and GIF tool turns a video into MP4, WebM or GIF. MP4 opens on almost every phone and player, WebM is light for websites, and GIF works as a short silent animation in chats and presentations. GIFs get large: choose a 480 px width and 10–12 frames per second, and trim long videos first.",
+   "The video is processed with ffmpeg in this browser: the first time, an engine of about 30 MB is loaded once, then the video is processed without leaving your device. There is no account, payment or watermark."
+  ],
+  "steps": [
+   "Choose the video.",
+   "Pick the target format: MP4, WebM or GIF.",
+   "For a GIF, set the width and frame rate.",
+   "Download the converted file."
+  ],
+  "uses": [
+   "Turning a MOV or MKV that won't open on an older phone into MP4.",
+   "Making a GIF from a short clip for a chat.",
+   "Getting a light WebM for a video on a website.",
+   "Adding a silent animation to a presentation."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Video dönüştür ve GIF» aracı videoyu MP4, WebM veya GIF'e çevirir. MP4 neredeyse her telefonda ve oynatıcıda açılır, WebM web siteleri için hafiftir, GIF ise sohbetlerde ve sunumlarda kısa sessiz animasyon olarak kullanılır. GIF büyük olur: genişliği 480 px ve 10–12 kare/sn seçin, uzun videoyu önce kesin.",
+   "Video bu tarayıcıda ffmpeg ile işlenir: ilk açılışta yaklaşık 30 MB'lık motor bir kez yüklenir, sonra video cihazdan çıkmadan işlenir. Hesap, ödeme ve filigran yoktur."
+  ],
+  "steps": [
+   "Videoyu seçin.",
+   "Hedef biçimi seçin: MP4, WebM veya GIF.",
+   "GIF için genişliği ve kare hızını ayarlayın.",
+   "Dönüştürülen dosyayı indirin."
+  ],
+  "uses": [
+   "Eski telefonda açılmayan MOV veya MKV videoyu MP4 yapmak.",
+   "Kısa bir klipten sohbet için GIF hazırlamak.",
+   "Siteye konacak video için hafif WebM almak.",
+   "Sunuma sessiz animasyon eklemek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «تحويل الفيديو وGIF» الفيديو إلى MP4 أو WebM أو GIF. يُفتح MP4 على كل الهواتف والمشغلات تقريبًا، وWebM خفيف للمواقع، أما GIF فيُستخدم كرسوم متحركة قصيرة صامتة في المحادثات والعروض. ملفات GIF كبيرة: اختر عرض 480 بكسل و10–12 إطارًا في الثانية، واقصص الفيديو الطويل أولًا.",
+   "يُعالَج الفيديو بأداة ffmpeg داخل هذا المتصفح: في المرة الأولى يُحمَّل محرك بحجم 30 ميغابايت تقريبًا مرة واحدة، ثم يُعالَج الفيديو دون أن يغادر جهازك. لا حساب ولا دفع ولا علامة مائية."
+  ],
+  "steps": [
+   "اختر الفيديو.",
+   "اختر الصيغة المطلوبة: MP4 أو WebM أو GIF.",
+   "حدّد العرض وعدد الإطارات لملف GIF.",
+   "نزّل الملف المحوَّل."
+  ],
+  "uses": [
+   "تحويل فيديو MOV أو MKV لا يُفتح على هاتف قديم إلى MP4.",
+   "صنع GIF من مقطع قصير للمحادثة.",
+   "الحصول على WebM خفيف لفيديو في موقع.",
+   "إضافة رسوم متحركة صامتة إلى عرض تقديمي."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Конвертировать видео и GIF» переводит видео в MP4, WebM или GIF. MP4 открывается почти на любом телефоне и плеере, WebM лёгкий для сайтов, а GIF работает как короткая беззвучная анимация в чатах и презентациях. GIF получаются тяжёлыми: выберите ширину 480 px и 10–12 кадров в секунду, а длинное видео сначала обрежьте.",
+   "Видео обрабатывается через ffmpeg прямо в браузере: при первом запуске один раз загружается движок примерно на 30 МБ, затем видео обрабатывается, не покидая устройство. Без аккаунта, оплаты и водяных знаков."
+  ],
+  "steps": [
+   "Выберите видео.",
+   "Выберите формат: MP4, WebM или GIF.",
+   "Для GIF задайте ширину и частоту кадров.",
+   "Скачайте преобразованный файл."
+  ],
+  "uses": [
+   "Перевести MOV или MKV, который не открывается на старом телефоне, в MP4.",
+   "Сделать GIF из короткого клипа для чата.",
+   "Получить лёгкий WebM для видео на сайте.",
+   "Добавить беззвучную анимацию в презентацию."
+  ],
+  "faq": []
+ }
+}

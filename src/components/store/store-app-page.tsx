@@ -42,6 +42,8 @@ const LANDING: Record<string, string> = {
   "nibras-office": "nibrasoffice",
   "majmu-al-fatawa": "majmualfatawa",
 };
+/** Yalnız ayrıca tanıtım saytı olan tətbiqlər; qalanları ya 404 verir, ya da elə bu səhifəyə qayıdır. */
+const LIVE_LANDING = new Set(["nibras-nova", "majmu-al-fatawa"]);
 const LANDING_LABEL: Record<Lang, string> = {
   az: "Tanıtım səhifəsi",
   en: "Feature page",
@@ -195,7 +197,7 @@ export function StoreAppPage({ app: rawApp, live }: { app: StudioApp; live?: Stu
             ) : null}
           </>
         )}
-        {LANDING[app.slug] ? (
+        {LANDING[app.slug] && LIVE_LANDING.has(app.slug) ? (
           <a className="ns-get is-alt ns-landing" href={`/${LANDING[app.slug]}/${lang === "az" ? "" : `${lang}/`}`}>
             <Sparkles className="size-4" />
             {LANDING_LABEL[lang]}

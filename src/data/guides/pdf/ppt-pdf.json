@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PowerPoint-dən PDF» aləti PPTX təqdimatını PDF faylına çevirir. Hər slayd bir səhifə olur və slaydın ölçüsü saxlanır. PDF-i hər telefonda və kompüterdə PowerPoint olmadan açmaq olar, ona görə təqdimatı müəllimə, müştəriyə və ya komissiyaya göndərmək üçün rahatdır.",
+   "Mətn qutuları və şəkillər öz yerində çəkilir. Tema fonu, qrafiklər (chart), SmartArt və animasiya effektləri köçmür, ona görə nəticəni göndərmədən əvvəl yoxlayın. Köhnə .ppt faylını əvvəlcə PowerPoint-də PPTX kimi saxlayın. Çevirmə brauzerdə gedir."
+  ],
+  "steps": [
+   "PPTX faylını seçin.",
+   "«Başla» basın; slaydlar bir-bir səhifəyə çevrilir.",
+   "Nəticədə slayd sayını və görünüşü yoxlayın.",
+   "PDF-i yükləyin."
+  ],
+  "uses": [
+   "Təqdimatı PowerPoint olmayan müəllimə və ya komissiyaya göndərmək.",
+   "Slaydları telefonda rahat oxunan bir fayl kimi paylaşmaq.",
+   "Təqdimatı çap üçün PDF-ə salmaq.",
+   "Slaydları başqa PDF-lərlə birləşdirmək üçün hazırlamaq."
+  ],
+  "faq": [
+   [
+    "Köhnə .ppt faylı işləyir?",
+    "Xeyr, yalnız PPTX. .ppt faylını PowerPoint-də açıb «PPTX kimi saxla» edin."
+   ],
+   [
+    "Qrafiklər niyə yoxdur?",
+    "Qrafik, SmartArt və tema fonu bu çeviricidə çəkilmir. Lazımdırsa, onları PowerPoint-də şəkil kimi saxlayıb slayda qoyun."
+   ],
+   [
+    "Animasiyalar qalır?",
+    "Xeyr. PDF-də hər slayd sabit səhifədir."
+   ],
+   [
+    "Fayl serverə göndərilir?",
+    "Xeyr. Çevirmə brauzerinizdə aparılır."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The PowerPoint to PDF tool converts a PPTX presentation into a PDF file. Each slide becomes a page and the slide size is kept. A PDF opens on any phone or computer without PowerPoint, which makes it easy to send a presentation to a teacher, client or committee.",
+   "Text boxes and pictures are drawn in place. Theme backgrounds, charts, SmartArt and animation effects are not copied, so check the result before sending it. Save an old .ppt file as PPTX in PowerPoint first. The conversion runs in your browser."
+  ],
+  "steps": [
+   "Choose a PPTX file.",
+   "Press Start; slides are turned into pages one by one.",
+   "Check the slide count and the look of the result.",
+   "Download the PDF."
+  ],
+  "uses": [
+   "Sending a presentation to a teacher or committee who has no PowerPoint.",
+   "Sharing slides as one file that reads well on a phone.",
+   "Turning a presentation into a PDF for printing.",
+   "Preparing slides to merge with other PDFs."
+  ],
+  "faq": [
+   [
+    "Does an old .ppt file work?",
+    "No, only PPTX. Open the .ppt in PowerPoint and save it as PPTX."
+   ],
+   [
+    "Why are the charts missing?",
+    "Charts, SmartArt and theme backgrounds are not drawn by this converter. If you need them, save them as pictures in PowerPoint and place them on the slide."
+   ],
+   [
+    "Are animations kept?",
+    "No. In a PDF every slide is a fixed page."
+   ],
+   [
+    "Is the file sent to a server?",
+    "No. The conversion happens in your browser."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PowerPoint'ten PDF» aracı PPTX sunumunu PDF dosyasına çevirir. Her slayt bir sayfa olur ve slayt boyutu korunur. PDF her telefonda ve bilgisayarda PowerPoint olmadan açılır; sunumu öğretmene, müşteriye veya jüriye göndermek kolaylaşır.",
+   "Metin kutuları ve resimler yerinde çizilir. Tema arka planı, grafikler, SmartArt ve animasyon efektleri aktarılmaz; göndermeden önce sonucu kontrol edin. Eski .ppt dosyasını önce PowerPoint'te PPTX olarak kaydedin. Dönüştürme tarayıcıda yapılır."
+  ],
+  "steps": [
+   "PPTX dosyasını seçin.",
+   "«Başla»ya basın; slaytlar tek tek sayfaya çevrilir.",
+   "Slayt sayısını ve görünümü kontrol edin.",
+   "PDF'i indirin."
+  ],
+  "uses": [
+   "Sunumu PowerPoint'i olmayan öğretmene veya jüriye göndermek.",
+   "Slaytları telefonda rahat okunan tek dosya olarak paylaşmak.",
+   "Sunumu baskı için PDF'e çevirmek.",
+   "Slaytları başka PDF'lerle birleştirmeye hazırlamak."
+  ],
+  "faq": [
+   [
+    "Eski .ppt dosyası çalışır mı?",
+    "Hayır, yalnızca PPTX. .ppt dosyasını PowerPoint'te açıp PPTX olarak kaydedin."
+   ],
+   [
+    "Grafikler neden yok?",
+    "Grafik, SmartArt ve tema arka planı bu dönüştürücüde çizilmez. Gerekirse PowerPoint'te resim olarak kaydedip slayta koyun."
+   ],
+   [
+    "Animasyonlar kalır mı?",
+    "Hayır. PDF'te her slayt sabit bir sayfadır."
+   ],
+   [
+    "Dosya sunucuya gider mi?",
+    "Hayır. Dönüştürme tarayıcınızda yapılır."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «من PowerPoint إلى PDF» عرض PPTX إلى ملف PDF. تصبح كل شريحة صفحة ويُحفظ مقاس الشريحة. يُفتح PDF على أي هاتف أو حاسوب دون PowerPoint، مما يسهّل إرسال العرض إلى معلّم أو عميل أو لجنة.",
+   "تُرسم مربعات النص والصور في أماكنها. لا تُنقل خلفيات السمة والمخططات البيانية وSmartArt وتأثيرات الحركة، لذا راجع النتيجة قبل إرسالها. احفظ ملف .ppt القديم أولًا بصيغة PPTX في PowerPoint. يتم التحويل داخل المتصفح."
+  ],
+  "steps": [
+   "اختر ملف PPTX.",
+   "اضغط «ابدأ»؛ تتحول الشرائح إلى صفحات واحدة تلو الأخرى.",
+   "راجع عدد الشرائح وشكل النتيجة.",
+   "نزّل ملف PDF."
+  ],
+  "uses": [
+   "إرسال عرض إلى معلّم أو لجنة لا يملك PowerPoint.",
+   "مشاركة الشرائح كملف واحد سهل القراءة على الهاتف.",
+   "تحويل العرض إلى PDF للطباعة.",
+   "تجهيز الشرائح لدمجها مع ملفات PDF أخرى."
+  ],
+  "faq": [
+   [
+    "هل يعمل ملف .ppt القديم؟",
+    "لا، PPTX فقط. افتح ملف .ppt في PowerPoint واحفظه بصيغة PPTX."
+   ],
+   [
+    "لماذا اختفت المخططات؟",
+    "لا يرسم هذا المحوّل المخططات وSmartArt وخلفيات السمة. احفظها كصور في PowerPoint وضعها على الشريحة إن احتجت إليها."
+   ],
+   [
+    "هل تبقى الحركات؟",
+    "لا. كل شريحة في PDF صفحة ثابتة."
+   ],
+   [
+    "هل يُرسل الملف إلى خادم؟",
+    "لا. يتم التحويل داخل متصفحك."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «PowerPoint в PDF» превращает презентацию PPTX в PDF. Каждый слайд становится страницей, размер слайда сохраняется. PDF открывается на любом телефоне и компьютере без PowerPoint, поэтому презентацию легко отправить преподавателю, клиенту или комиссии.",
+   "Текстовые блоки и картинки рисуются на своих местах. Фон темы, диаграммы, SmartArt и эффекты анимации не переносятся, так что проверьте результат перед отправкой. Старый файл .ppt сначала сохраните в PowerPoint как PPTX. Преобразование идёт в браузере."
+  ],
+  "steps": [
+   "Выберите файл PPTX.",
+   "Нажмите «Начать»; слайды по очереди превращаются в страницы.",
+   "Проверьте число слайдов и внешний вид.",
+   "Скачайте PDF."
+  ],
+  "uses": [
+   "Отправить презентацию преподавателю или комиссии без PowerPoint.",
+   "Поделиться слайдами одним файлом, удобным для чтения на телефоне.",
+   "Сделать PDF из презентации для печати.",
+   "Подготовить слайды к объединению с другими PDF."
+  ],
+  "faq": [
+   [
+    "Подойдёт старый файл .ppt?",
+    "Нет, только PPTX. Откройте .ppt в PowerPoint и сохраните как PPTX."
+   ],
+   [
+    "Почему пропали диаграммы?",
+    "Диаграммы, SmartArt и фон темы этот конвертер не рисует. Если они нужны, сохраните их в PowerPoint как картинки и вставьте на слайд."
+   ],
+   [
+    "Сохраняются ли анимации?",
+    "Нет. В PDF каждый слайд — неподвижная страница."
+   ],
+   [
+    "Файл отправляется на сервер?",
+    "Нет. Преобразование происходит в вашем браузере."
+   ]
+  ]
+ }
+}

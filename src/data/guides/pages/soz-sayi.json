@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Söz sayı» aləti mətndə neçə söz, hərf, boşluqsuz hərf və sətir olduğunu yazdıqca göstərir. Boşluqla ayrılan hər hissə bir söz sayılır. Esse, məqalə, meta təsvir və ya sosial şəbəkə yazısının limitə sığdığını yoxlamaq üçün rahatdır.",
+   "Mətn bu brauzerdə sayılır və serverə göndərilmir, ona görə şəxsi və ya iş mətnini də rahat yoxlamaq olar. Hesab və ödəniş yoxdur."
+  ],
+  "steps": [
+   "Mətni xanaya yazın və ya yapışdırın.",
+   "Söz, hərf və sətir sayına baxın.",
+   "Lazım olsa mətni qısaldın və ya uzadın.",
+   "Hazır mətni kopyalayın."
+  ],
+  "uses": [
+   "Esse və ya kurs işinin söz limitinə uyğun olduğunu yoxlamaq.",
+   "Sayt üçün meta təsviri 160 hərfə sığdırmaq.",
+   "X (Twitter) və ya SMS mətninin uzunluğunu yoxlamaq.",
+   "Tərcümə və ya yazı işinin həcmini hesablamaq."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Word count tool shows how many words, characters, characters without spaces and lines a text has as you type. Every part separated by a space counts as a word. It is handy for checking that an essay, article, meta description or social post fits a limit.",
+   "The text is counted in this browser and not sent to a server, so you can check private or work texts too. There is no account or payment."
+  ],
+  "steps": [
+   "Type or paste the text into the box.",
+   "Look at the word, character and line counts.",
+   "Shorten or extend the text if needed.",
+   "Copy the finished text."
+  ],
+  "uses": [
+   "Checking that an essay or coursework meets the word limit.",
+   "Fitting a website meta description into 160 characters.",
+   "Checking the length of an X (Twitter) post or SMS.",
+   "Working out the size of a translation or writing job."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Kelime sayısı» aracı metinde kaç kelime, karakter, boşluksuz karakter ve satır olduğunu yazdıkça gösterir. Boşlukla ayrılan her parça bir kelime sayılır. Deneme, makale, meta açıklama veya sosyal medya yazısının sınıra sığdığını kontrol etmek için kullanışlıdır.",
+   "Metin bu tarayıcıda sayılır ve sunucuya gönderilmez; kişisel veya iş metinlerini de rahatça kontrol edebilirsiniz. Hesap ve ödeme yoktur."
+  ],
+  "steps": [
+   "Metni kutuya yazın veya yapıştırın.",
+   "Kelime, karakter ve satır sayısına bakın.",
+   "Gerekirse metni kısaltın veya uzatın.",
+   "Hazır metni kopyalayın."
+  ],
+  "uses": [
+   "Deneme veya ödevin kelime sınırına uyduğunu kontrol etmek.",
+   "Site meta açıklamasını 160 karaktere sığdırmak.",
+   "X (Twitter) gönderisinin veya SMS'in uzunluğunu kontrol etmek.",
+   "Çeviri veya yazı işinin hacmini hesaplamak."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تعرض أداة «عدد الكلمات» عدد الكلمات والحروف والحروف دون مسافات والأسطر في النص أثناء الكتابة. كل جزء تفصله مسافة يُحسب كلمة. تفيد للتحقق من أن مقالًا أو بحثًا أو وصفًا تعريفيًا أو منشورًا يلتزم بحد معيّن.",
+   "يُعدّ النص داخل هذا المتصفح ولا يُرسل إلى خادم، لذا يمكنك فحص النصوص الخاصة أو نصوص العمل براحة. لا حساب ولا دفع."
+  ],
+  "steps": [
+   "اكتب النص أو الصقه في المربع.",
+   "انظر إلى عدد الكلمات والحروف والأسطر.",
+   "اختصر النص أو أطله عند الحاجة.",
+   "انسخ النص الجاهز."
+  ],
+  "uses": [
+   "التحقق من التزام مقال أو بحث بحد الكلمات.",
+   "جعل الوصف التعريفي للموقع ضمن 160 حرفًا.",
+   "التحقق من طول منشور على X (تويتر) أو رسالة SMS.",
+   "حساب حجم عمل ترجمة أو كتابة."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Количество слов» по ходу набора показывает, сколько в тексте слов, символов, символов без пробелов и строк. Каждая часть, отделённая пробелом, считается словом. Удобно, чтобы проверить, укладывается ли эссе, статья, meta-описание или пост в лимит.",
+   "Текст считается в этом браузере и не отправляется на сервер, поэтому можно спокойно проверять личные и рабочие тексты. Без аккаунта и оплаты."
+  ],
+  "steps": [
+   "Введите или вставьте текст в поле.",
+   "Посмотрите количество слов, символов и строк.",
+   "При необходимости сократите или дополните текст.",
+   "Скопируйте готовый текст."
+  ],
+  "uses": [
+   "Проверить, что эссе или курсовая укладывается в лимит слов.",
+   "Уместить meta-описание сайта в 160 символов.",
+   "Проверить длину поста в X (Twitter) или SMS.",
+   "Посчитать объём перевода или текста на заказ."
+  ],
+  "faq": []
+ }
+}

@@ -509,3 +509,20 @@ test("vite plugin bakes og identity as a virtual module", () => {
   assert.match(plugin, /snapshotOgIdentity/);
 });
 
+
+test("keeps the page's own og:url, og:type, og:site_name and twitter tags", () => {
+  const page =
+    '<html><head><meta property="og:title" content="Sayt"><meta property="og:description" content="Təsvir">' +
+    '<meta property="og:type" content="article"><meta property="og:url" content="https://nibrascode.com/pdf">' +
+    '<meta property="og:site_name" content="Nibras Code"><meta property="og:image" content="https://nibrascode.com/og.png">' +
+    '<meta name="twitter:title" content="Sayt X"></head></html>';
+  const once = injectGrokPwaHead(page, { host: "nibrascode.com" });
+  assert.match(once, /property="og:url" content="https:\/\/nibrascode.com\/pdf"/);
+  assert.match(once, /property="og:type" content="article"/);
+  assert.match(once, /property="og:site_name" content="Nibras Code"/);
+  assert.match(once, /name="twitter:title" content="Sayt X"/);
+  assert.match(once, /name="twitter:description" content="Təsvir"/);
+  assert.match(once, /name="twitter:image" content="https:\/\/nibrascode.com\/og.png"/);
+  assert.equal((once.match(/og:url/g) ?? []).length, 1);
+  assert.equal(injectGrokPwaHead(once, { host: "nibrascode.com" }), once);
+});

@@ -129,6 +129,7 @@ export function ServicesPage({ lang }: { lang: Lang }) {
   return (
     <main className="why-page svc-page" lang={lang} dir={lang === "ar" ? "rtl" : "ltr"}>
       <div className="why-glow" aria-hidden="true" />
+      <h1 className="sr-only">{TITLE[lang]}</h1>
       <div className="svc-list">
         {CATS.map((c) => (
           <details key={c.id} className={`svc-cat svc-${c.id}`} name="svc">

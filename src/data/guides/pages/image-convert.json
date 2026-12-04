@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Şəkil formatını çevir» aləti şəkli PNG, JPG və WebP arasında çevirir. PNG şəffaf fonu və kəskin xətləri saxlayır, JPG foto üçün kiçik fayl verir, WebP hər ikisinin üstünlüyünü birləşdirir. JPG şəffaflığı saxlamır, ona görə şəffaf fon ağ olur. iPhone-un HEIC şəkli brauzer onu açırsa (məsələn Safari-də) çevrilir.",
+   "Şəkil bu brauzerdə emal olunur və serverə yüklənmir. Hesab və ödəniş yoxdur."
+  ],
+  "steps": [
+   "Şəkli seçin.",
+   "Hədəf formatı seçin: PNG, JPG və ya WebP.",
+   "JPG və WebP üçün keyfiyyəti yoxlayın.",
+   "Çevrilmiş şəkli yükləyin."
+  ],
+  "uses": [
+   "Saytın qəbul etmədiyi WebP şəkli JPG etmək.",
+   "Loqonu şəffaf fonla PNG kimi saxlamaq.",
+   "Sayt şəkillərini yüngül WebP formatına salmaq.",
+   "Ekran görüntüsünü göndərmək üçün kiçik JPG etmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Convert image tool converts images between PNG, JPG and WebP. PNG keeps transparent backgrounds and sharp lines, JPG gives small files for photos, and WebP combines the strengths of both. JPG doesn't keep transparency, so a transparent background becomes white. An iPhone HEIC photo converts if your browser can open it (for example Safari).",
+   "The image is processed in this browser and is not uploaded to a server. There is no account or payment."
+  ],
+  "steps": [
+   "Choose the image.",
+   "Pick the target format: PNG, JPG or WebP.",
+   "Check the quality for JPG and WebP.",
+   "Download the converted image."
+  ],
+  "uses": [
+   "Turning a WebP that a website won't accept into JPG.",
+   "Saving a logo as PNG with a transparent background.",
+   "Moving website images to the lighter WebP format.",
+   "Making a small JPG of a screenshot to send it."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Görsel biçimini dönüştür» aracı görseli PNG, JPG ve WebP arasında çevirir. PNG şeffaf arka planı ve keskin çizgileri korur, JPG fotoğraflar için küçük dosya verir, WebP ikisinin avantajlarını birleştirir. JPG şeffaflığı saklamaz; şeffaf arka plan beyaz olur. iPhone'un HEIC fotoğrafı, tarayıcı onu açabiliyorsa (örneğin Safari) dönüştürülür.",
+   "Görsel bu tarayıcıda işlenir ve sunucuya yüklenmez. Hesap ve ödeme yoktur."
+  ],
+  "steps": [
+   "Görseli seçin.",
+   "Hedef biçimi seçin: PNG, JPG veya WebP.",
+   "JPG ve WebP için kaliteyi kontrol edin.",
+   "Dönüştürülen görseli indirin."
+  ],
+  "uses": [
+   "Sitenin kabul etmediği WebP görseli JPG yapmak.",
+   "Logoyu şeffaf arka planla PNG olarak kaydetmek.",
+   "Site görsellerini hafif WebP biçimine geçirmek.",
+   "Ekran görüntüsünü göndermek için küçük JPG yapmak."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «تحويل صيغة الصورة» الصورة بين PNG وJPG وWebP. يحافظ PNG على الخلفية الشفافة والخطوط الحادة، ويعطي JPG ملفات صغيرة للصور الفوتوغرافية، ويجمع WebP مزايا الاثنين. لا يحفظ JPG الشفافية فتصبح الخلفية الشفافة بيضاء. وتُحوَّل صورة HEIC من iPhone إذا كان المتصفح يفتحها (مثل Safari).",
+   "تُعالَج الصورة داخل هذا المتصفح ولا تُرفع إلى خادم. لا حساب ولا دفع."
+  ],
+  "steps": [
+   "اختر الصورة.",
+   "اختر الصيغة المطلوبة: PNG أو JPG أو WebP.",
+   "راجع الجودة لصيغتي JPG وWebP.",
+   "نزّل الصورة المحوَّلة."
+  ],
+  "uses": [
+   "تحويل صورة WebP لا يقبلها موقع إلى JPG.",
+   "حفظ شعار بصيغة PNG بخلفية شفافة.",
+   "نقل صور الموقع إلى صيغة WebP الأخف.",
+   "تحويل لقطة شاشة إلى JPG صغير لإرسالها."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Конвертировать изображение» переводит картинки между PNG, JPG и WebP. PNG сохраняет прозрачный фон и чёткие линии, JPG даёт маленькие файлы для фото, а WebP сочетает достоинства обоих. JPG не хранит прозрачность, поэтому прозрачный фон станет белым. Фото HEIC с iPhone конвертируется, если браузер умеет его открывать (например, Safari).",
+   "Изображение обрабатывается в этом браузере и не загружается на сервер. Без аккаунта и оплаты."
+  ],
+  "steps": [
+   "Выберите изображение.",
+   "Выберите формат: PNG, JPG или WebP.",
+   "Проверьте качество для JPG и WebP.",
+   "Скачайте преобразованное изображение."
+  ],
+  "uses": [
+   "Перевести в JPG картинку WebP, которую не принимает сайт.",
+   "Сохранить логотип в PNG с прозрачным фоном.",
+   "Перевести картинки сайта в лёгкий WebP.",
+   "Сделать маленький JPG из скриншота, чтобы отправить его."
+  ],
+  "faq": []
+ }
+}

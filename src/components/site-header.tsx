@@ -8,6 +8,7 @@ import { useI18n } from "@/lib/i18n-context";
 import { homePath, localeHref } from "@/lib/locale-path";
 import { groupLocalePath as groupPath } from "@/lib/group-path";
 import { SERVICES_LABEL } from "@/components/services-page";
+import { BAR_GROUPS } from "@/components/home-bars";
 import type { Lang } from "@/lib/i18n";
 
 const NAV: Record<Lang, { tools: string; workspace: string; learn: string; doctor: string }> = {
@@ -99,6 +100,14 @@ export function SiteFooter() {
         </a>{" "}
         <a className="footer-faq" href={gamePath(lang)}>
           {lang === "ar" ? "ألعاب" : lang === "ru" ? "Игры" : lang === "en" ? "Games" : "Oyunlar"}
+        </a>{" "}
+        {(["g1", "g2", "g3"] as const).map((group) => (
+          <a key={group} className="footer-faq" href={groupPath(lang, group)}>
+            {BAR_GROUPS[group][lang]}
+          </a>
+        ))}{" "}
+        <a className="footer-faq" href={localeHref(lang, "/why")}>
+          {t("why_btn")}
         </a>
       </nav>{" "}
       <div className="footer-end">

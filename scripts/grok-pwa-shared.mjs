@@ -359,6 +359,17 @@ export function grokOgHeadTags({
   }
   if (String(site.type ?? "").toLowerCase() === "x:game") {
     tags.push(`<meta property="og:type" content="x:game">`);
+  } else if (page["og:type"]) {
+    tags.push(`<meta property="og:type" content="${escapeHtml(page["og:type"])}">`);
+  }
+  // Səhifənin öz paylaşım etiketləri silinib yenidən yazılır ki, itməsinlər.
+  if (page["og:url"]) tags.push(`<meta property="og:url" content="${escapeHtml(page["og:url"])}">`);
+  if (page["og:site_name"]) tags.push(`<meta property="og:site_name" content="${escapeHtml(page["og:site_name"])}">`);
+  const hasPage = Boolean(page["og:url"] || page["og:site_name"] || page["twitter:title"]);
+  if (hasPage) {
+    tags.push(`<meta name="twitter:title" content="${escapeHtml(page["twitter:title"] || title)}">`);
+    const twitterDescription = page["twitter:description"] || description;
+    if (twitterDescription) tags.push(`<meta name="twitter:description" content="${escapeHtml(twitterDescription)}">`);
   }
   if (publicHost) {
     const asset = resolveOgCardAsset(site, cwd);
@@ -371,6 +382,7 @@ export function grokOgHeadTags({
     tags.push(`<meta property="og:image" content="${escapeHtml(image)}">`);
     tags.push(`<meta property="og:image:width" content="1200">`);
     tags.push(`<meta property="og:image:height" content="630">`);
+    if (hasPage) tags.push(`<meta name="twitter:image" content="${escapeHtml(page["twitter:image"] || image)}">`);
     const banner = String(site.banner ?? "").trim();
     if (banner) {
       const bannerUrl = `https://${publicHost}${banner.startsWith("/") ? banner : `/${banner}`}`;

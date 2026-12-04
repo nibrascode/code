@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Şəkil ölçüsünü dəyiş» aləti şəklin enini və hündürlüyünü pikselə görə dəyişir. «Nisbəti qoru» açıq olanda bir ölçünü yazırsınız, digəri avtomatik hesablanır və şəkil uzanmır. Şəkli böyütmək də olar, amma böyüdülmüş şəkil daha aydın olmur.",
+   "Şəkil bu brauzerdə emal olunur və serverə yüklənmir. Hesab və ödəniş yoxdur."
+  ],
+  "steps": [
+   "Şəkli seçin.",
+   "Eni və ya hündürlüyü yazın.",
+   "«Nisbəti qoru» seçimini yoxlayın.",
+   "Yeni ölçülü şəkli yükləyin."
+  ],
+  "uses": [
+   "Sənəd üçün foto ölçüsünü portalın tələbinə uyğunlaşdırmaq.",
+   "Sosial şəbəkə üçün profil və örtük şəkli hazırlamaq.",
+   "Sayta qoyulacaq böyük fotonu 1200 px-ə endirmək.",
+   "Təqdimata qoyulacaq şəkilləri eyni ölçüyə gətirmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Resize image tool changes an image's width and height in pixels. With Keep aspect ratio on, you type one side and the other is calculated automatically, so the picture doesn't stretch. You can enlarge an image too, but an enlarged image doesn't get any sharper.",
+   "The image is processed in this browser and is not uploaded to a server. There is no account or payment."
+  ],
+  "steps": [
+   "Choose the image.",
+   "Type the width or height.",
+   "Check the Keep aspect ratio option.",
+   "Download the resized image."
+  ],
+  "uses": [
+   "Matching a document photo to a portal's size rule.",
+   "Preparing a profile and cover image for social media.",
+   "Bringing a big photo down to 1200 px for a website.",
+   "Making images for a presentation the same size."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Görsel boyutunu değiştir» aracı görselin genişliğini ve yüksekliğini piksel olarak değiştirir. «Oranı koru» açıkken bir kenarı yazarsınız, diğeri otomatik hesaplanır ve görsel uzamaz. Görseli büyütmek de mümkündür ama büyütülen görsel daha net olmaz.",
+   "Görsel bu tarayıcıda işlenir ve sunucuya yüklenmez. Hesap ve ödeme yoktur."
+  ],
+  "steps": [
+   "Görseli seçin.",
+   "Genişliği veya yüksekliği yazın.",
+   "«Oranı koru» seçeneğini kontrol edin.",
+   "Yeni boyutlu görseli indirin."
+  ],
+  "uses": [
+   "Belge fotoğrafını portalın boyut kuralına uydurmak.",
+   "Sosyal medya için profil ve kapak görseli hazırlamak.",
+   "Siteye konacak büyük fotoğrafı 1200 px'e indirmek.",
+   "Sunum görsellerini aynı boyuta getirmek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تغيّر أداة «تغيير مقاس الصورة» عرض الصورة وارتفاعها بالبكسل. عند تفعيل «الحفاظ على النسبة» تكتب ضلعًا واحدًا ويُحسب الآخر تلقائيًا فلا تتمدد الصورة. يمكن تكبير الصورة أيضًا، لكن الصورة المكبَّرة لا تصبح أوضح.",
+   "تُعالَج الصورة داخل هذا المتصفح ولا تُرفع إلى خادم. لا حساب ولا دفع."
+  ],
+  "steps": [
+   "اختر الصورة.",
+   "اكتب العرض أو الارتفاع.",
+   "تحقق من خيار «الحفاظ على النسبة».",
+   "نزّل الصورة بالمقاس الجديد."
+  ],
+  "uses": [
+   "مطابقة صورة مستند لشرط المقاس في بوابة إلكترونية.",
+   "تجهيز صورة الملف الشخصي والغلاف لوسائل التواصل.",
+   "تصغير صورة كبيرة إلى 1200 بكسل لموقع.",
+   "توحيد مقاس صور عرض تقديمي."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Изменить размер изображения» меняет ширину и высоту в пикселях. Когда включено «Сохранять пропорции», вы вводите одну сторону, а вторая считается автоматически, и картинка не растягивается. Изображение можно и увеличить, но чётче оно от этого не станет.",
+   "Изображение обрабатывается в этом браузере и не загружается на сервер. Без аккаунта и оплаты."
+  ],
+  "steps": [
+   "Выберите изображение.",
+   "Введите ширину или высоту.",
+   "Проверьте параметр «Сохранять пропорции».",
+   "Скачайте изображение нового размера."
+  ],
+  "uses": [
+   "Подогнать фото для документа под требования портала.",
+   "Подготовить аватар и обложку для соцсетей.",
+   "Уменьшить большое фото до 1200 px для сайта.",
+   "Привести картинки для презентации к одному размеру."
+  ],
+  "faq": []
+ }
+}

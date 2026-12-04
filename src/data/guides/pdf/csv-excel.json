@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«CSV-dən Excel» aləti CSV cədvəlini XLSX faylına köçürür. Ayırıcı avtomatik tanınır: vergül, nöqtəli vergül və ya tab. Rəqəm kimi görünən xanalar Excel-də rəqəm olaraq yazılır, ona görə cəmləmək və sıralamaq dərhal mümkündür.",
+   "Bank, onlayn mağaza və ya proqramdan ixrac edilən CSV Excel-də açılanda hərflər pozulur və ya bütün sətir bir xanaya düşür. XLSX faylında bu problem olmur və cədvəl hər yerdə eyni açılır. Çevirmə brauzerdə gedir, fayl serverə göndərilmir."
+  ],
+  "steps": [
+   "CSV faylını seçin.",
+   "«Başla» basın; ayırıcı avtomatik tanınır.",
+   "Nəticədə sütunların düzgün ayrıldığını yoxlayın.",
+   "XLSX faylını yükləyin və Excel-də açın."
+  ],
+  "uses": [
+   "Bankdan ixrac edilən əməliyyat siyahısını Excel-də açmaq.",
+   "Onlayn mağazanın sifariş ixracını cəmləmək və süzgəcdən keçirmək.",
+   "Proqramın yaratdığı CSV hesabatını müdirə Excel faylı kimi göndərmək.",
+   "Nöqtəli vergüllə ayrılmış CSV-nin bir xanaya düşməsinin qarşısını almaq."
+  ],
+  "faq": [
+   [
+    "Nöqtəli vergüllü CSV işləyir?",
+    "Bəli. Vergül, nöqtəli vergül və tab avtomatik tanınır."
+   ],
+   [
+    "Rəqəmlər rəqəm kimi gəlir?",
+    "Bəli, rəqəm kimi görünən xanalar rəqəm olaraq yazılır. Telefon nömrəsi kimi sıfırla başlayan dəyərləri yoxlayın."
+   ],
+   [
+    "Hərflər niyə pozulmur?",
+    "XLSX hərfləri Unicode ilə saxlayır, CSV kimi kodlaşdırma problemi yaratmır."
+   ],
+   [
+    "Neçə vərəq yaranır?",
+    "Bir CSV faylı bir vərəq olur."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The CSV to Excel tool copies a CSV table into an XLSX file. The separator is detected automatically: comma, semicolon or tab. Cells that look like numbers are stored as numbers in Excel, so you can sum and sort straight away.",
+   "A CSV exported from a bank, online shop or program often opens in Excel with broken letters or with the whole row in one cell. An XLSX file avoids this and opens the same everywhere. The conversion runs in your browser and the file is not sent to a server."
+  ],
+  "steps": [
+   "Choose a CSV file.",
+   "Press Start; the separator is detected automatically.",
+   "Check that the columns are split correctly.",
+   "Download the XLSX file and open it in Excel."
+  ],
+  "uses": [
+   "Opening a list of transactions exported from your bank in Excel.",
+   "Summing and filtering an online shop's order export.",
+   "Sending a CSV report made by a program to your manager as an Excel file.",
+   "Stopping a semicolon-separated CSV from landing in a single column."
+  ],
+  "faq": [
+   [
+    "Does a semicolon CSV work?",
+    "Yes. Commas, semicolons and tabs are detected automatically."
+   ],
+   [
+    "Are numbers stored as numbers?",
+    "Yes, cells that look like numbers are stored as numbers. Check values that start with zero, such as phone numbers."
+   ],
+   [
+    "Why don't the letters break?",
+    "XLSX stores text as Unicode, so there is no encoding problem as with CSV."
+   ],
+   [
+    "How many sheets are created?",
+    "One CSV file becomes one sheet."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«CSV'den Excel» aracı CSV tablosunu XLSX dosyasına aktarır. Ayırıcı otomatik tanınır: virgül, noktalı virgül veya sekme. Sayıya benzeyen hücreler Excel'de sayı olarak yazılır; böylece hemen toplama ve sıralama yapılabilir.",
+   "Bankadan, e-ticaret sitesinden veya bir programdan alınan CSV, Excel'de açıldığında harfler bozulabilir ya da tüm satır tek hücreye düşebilir. XLSX dosyasında bu sorun olmaz ve tablo her yerde aynı açılır. Dönüştürme tarayıcıda yapılır, dosya sunucuya gönderilmez."
+  ],
+  "steps": [
+   "CSV dosyasını seçin.",
+   "«Başla»ya basın; ayırıcı otomatik tanınır.",
+   "Sonuçta sütunların doğru ayrıldığını kontrol edin.",
+   "XLSX dosyasını indirip Excel'de açın."
+  ],
+  "uses": [
+   "Bankadan alınan işlem listesini Excel'de açmak.",
+   "E-ticaret sipariş dökümünü toplamak ve filtrelemek.",
+   "Programın ürettiği CSV raporunu yöneticiye Excel dosyası olarak göndermek.",
+   "Noktalı virgülle ayrılmış CSV'nin tek sütuna düşmesini önlemek."
+  ],
+  "faq": [
+   [
+    "Noktalı virgüllü CSV çalışır mı?",
+    "Evet. Virgül, noktalı virgül ve sekme otomatik tanınır."
+   ],
+   [
+    "Sayılar sayı olarak mı gelir?",
+    "Evet, sayıya benzeyen hücreler sayı olarak yazılır. Telefon numarası gibi sıfırla başlayan değerleri kontrol edin."
+   ],
+   [
+    "Harfler neden bozulmuyor?",
+    "XLSX metni Unicode olarak saklar, CSV gibi kodlama sorunu çıkarmaz."
+   ],
+   [
+    "Kaç sayfa oluşur?",
+    "Bir CSV dosyası bir sayfa olur."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تنقل أداة «من CSV إلى Excel» جدول CSV إلى ملف XLSX. يُكتشف الفاصل تلقائيًا: فاصلة أو فاصلة منقوطة أو جدولة. وتُحفظ الخلايا التي تبدو أرقامًا كأرقام في Excel، فيمكن الجمع والترتيب مباشرة.",
+   "كثيرًا ما يُفتح ملف CSV المُصدَّر من بنك أو متجر إلكتروني أو برنامج في Excel بحروف مشوّهة أو بالصف كله في خلية واحدة. ملف XLSX يتجنب ذلك ويُفتح بالشكل نفسه في كل مكان. يتم التحويل داخل المتصفح ولا يُرسل الملف إلى خادم."
+  ],
+  "steps": [
+   "اختر ملف CSV.",
+   "اضغط «ابدأ»؛ يُكتشف الفاصل تلقائيًا.",
+   "تأكد من فصل الأعمدة بشكل صحيح في النتيجة.",
+   "نزّل ملف XLSX وافتحه في Excel."
+  ],
+  "uses": [
+   "فتح قائمة عمليات مُصدَّرة من البنك في Excel.",
+   "جمع طلبات متجر إلكتروني مُصدَّرة وتصفيتها.",
+   "إرسال تقرير CSV أنشأه برنامج إلى المدير كملف Excel.",
+   "منع ملف CSV مفصول بفاصلة منقوطة من الظهور في عمود واحد."
+  ],
+  "faq": [
+   [
+    "هل يعمل CSV المفصول بفاصلة منقوطة؟",
+    "نعم. تُكتشف الفاصلة والفاصلة المنقوطة والجدولة تلقائيًا."
+   ],
+   [
+    "هل تُحفظ الأرقام كأرقام؟",
+    "نعم، الخلايا التي تبدو أرقامًا تُحفظ كأرقام. راجع القيم التي تبدأ بصفر مثل أرقام الهاتف."
+   ],
+   [
+    "لماذا لا تتشوّه الحروف؟",
+    "يحفظ XLSX النص بترميز Unicode، فلا تظهر مشكلة الترميز كما في CSV."
+   ],
+   [
+    "كم ورقة تُنشأ؟",
+    "يصبح كل ملف CSV ورقة واحدة."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «CSV в Excel» переносит таблицу CSV в файл XLSX. Разделитель определяется автоматически: запятая, точка с запятой или табуляция. Ячейки, похожие на числа, записываются в Excel как числа, поэтому сразу можно суммировать и сортировать.",
+   "CSV, выгруженный из банка, интернет-магазина или программы, часто открывается в Excel с испорченными буквами или со всей строкой в одной ячейке. В XLSX этой проблемы нет, и таблица везде открывается одинаково. Преобразование идёт в браузере, файл не отправляется на сервер."
+  ],
+  "steps": [
+   "Выберите CSV-файл.",
+   "Нажмите «Начать» — разделитель определится автоматически.",
+   "Проверьте, правильно ли разделены столбцы.",
+   "Скачайте XLSX и откройте его в Excel."
+  ],
+  "uses": [
+   "Открыть в Excel выписку операций из банка.",
+   "Суммировать и фильтровать выгрузку заказов интернет-магазина.",
+   "Отправить руководителю CSV-отчёт программы в виде файла Excel.",
+   "Не дать CSV с точкой с запятой свалиться в один столбец."
+  ],
+  "faq": [
+   [
+    "Подойдёт CSV с точкой с запятой?",
+    "Да. Запятая, точка с запятой и табуляция определяются автоматически."
+   ],
+   [
+    "Числа сохраняются как числа?",
+    "Да, ячейки, похожие на числа, записываются как числа. Проверьте значения, начинающиеся с нуля, например телефоны."
+   ],
+   [
+    "Почему буквы не портятся?",
+    "XLSX хранит текст в Unicode, поэтому проблем с кодировкой, как у CSV, нет."
+   ],
+   [
+    "Сколько листов получится?",
+    "Один CSV-файл становится одним листом."
+   ]
+  ]
+ }
+}

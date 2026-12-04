@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF-i kəs» aləti səhifənin kənarlarını millimetrlə kəsib götürür: yuxarı, sağ, aşağı və sol üçün ayrıca dəyər yazılır. Skan zamanı qalan qara zolaqları, geniş ağ kənarları və ya çap üçün lazım olmayan haşiyəni təmizləmək üçün işlənir.",
+   "Kəsmə bütün səhifələrə və ya «1-3, 5» kimi aralığa tətbiq oluna bilər. Fayl brauzerdə emal olunur, serverə göndərilmir. Kəsilən hissə görünməz olur, amma faylın içində qala bilər: gizli məlumatı silmək üçün «PDF-də məlumatı gizlət» alətindən istifadə edin."
+  ],
+  "steps": [
+   "PDF faylını seçin.",
+   "Yuxarı, sağ, aşağı və sol kənar üçün millimetr yazın.",
+   "«Hamısı» və ya «Aralıq» seçin; aralıq üçün səhifə nömrələrini yazın.",
+   "«Başla» basın və kəsilmiş PDF-i yükləyin."
+  ],
+  "uses": [
+   "Telefonla skan edilmiş səhifələrdəki qara kənarları götürmək.",
+   "Kitab skanında hər səhifənin geniş ağ haşiyəsini azaltmaq.",
+   "Slayd PDF-ində boş kənarları kəsib ekranda daha böyük göstərmək.",
+   "Yalnız müəyyən səhifələrin kənarını düzəltmək, qalanlarına toxunmamaq."
+  ],
+  "faq": [
+   [
+    "Kənarlar hansı vahidlə yazılır?",
+    "Millimetrlə. 10 mm təxminən 1 sm deməkdir. A4 səhifənin eni 210 mm-dir."
+   ],
+   [
+    "Kəsilən hissə həmişəlik silinir?",
+    "Xeyr, yalnız görünməz olur və bəzi proqramlarda geri qaytarıla bilər. Şəxsi məlumat üçün «PDF-də məlumatı gizlət» alətini işlədin."
+   ],
+   [
+    "«Kənar çox böyükdür» xətası nə deməkdir?",
+    "Yazdığınız dəyərlər səhifənin ölçüsündən böyükdür və səhifədən heç nə qalmır. Rəqəmləri kiçildin."
+   ],
+   [
+    "Yalnız bir səhifəni kəsmək olar?",
+    "Bəli. «Aralıq» seçib səhifə nömrəsini yazın, məsələn «2» və ya «4-6»."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Crop PDF tool trims page margins in millimetres, with a separate value for the top, right, bottom and left. Use it to remove black strips left by a scan, wide white borders, or margins you don't need when printing.",
+   "Cropping can apply to every page or to a range such as \"1-3, 5\". The file is processed in your browser and is not sent to a server. The trimmed area becomes invisible but can stay inside the file, so to remove private data use the Redact PDF tool instead."
+  ],
+  "steps": [
+   "Choose a PDF file.",
+   "Type the top, right, bottom and left margins in millimetres.",
+   "Choose All or Range; for a range, type the page numbers.",
+   "Press Start and download the cropped PDF."
+  ],
+  "uses": [
+   "Removing black edges from pages scanned with a phone.",
+   "Reducing the wide white margin on every page of a book scan.",
+   "Trimming empty borders from slide PDFs so they look bigger on screen.",
+   "Fixing the margins of a few pages only and leaving the rest as they are."
+  ],
+  "faq": [
+   [
+    "What unit are the margins in?",
+    "Millimetres. 10 mm is about 1 cm. An A4 page is 210 mm wide."
+   ],
+   [
+    "Is the cropped area deleted for good?",
+    "No, it is only hidden and some programs can show it again. For private data use Redact PDF."
+   ],
+   [
+    "What does \"margin is too big\" mean?",
+    "The values are larger than the page, so nothing would be left. Use smaller numbers."
+   ],
+   [
+    "Can I crop just one page?",
+    "Yes. Choose Range and type the page number, for example \"2\" or \"4-6\"."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF kırp» aracı sayfa kenarlarını milimetre ile keser: üst, sağ, alt ve sol için ayrı değer yazılır. Taramadan kalan siyah şeritleri, geniş beyaz kenarları ya da baskıda gereksiz boşlukları temizlemek için kullanılır.",
+   "Kırpma tüm sayfalara veya «1-3, 5» gibi bir aralığa uygulanabilir. Dosya tarayıcıda işlenir, sunucuya gönderilmez. Kesilen alan görünmez olur ama dosyanın içinde kalabilir; gizli bilgiyi silmek için «PDF'te bilgiyi gizle» aracını kullanın."
+  ],
+  "steps": [
+   "PDF dosyasını seçin.",
+   "Üst, sağ, alt ve sol kenar için milimetre yazın.",
+   "«Tümü» veya «Aralık» seçin; aralık için sayfa numaralarını yazın.",
+   "«Başla»ya basın ve kırpılmış PDF'i indirin."
+  ],
+  "uses": [
+   "Telefonla taranan sayfalardaki siyah kenarları kaldırmak.",
+   "Kitap taramasında her sayfanın geniş beyaz kenarını azaltmak.",
+   "Slayt PDF'indeki boş kenarları kesip ekranda daha büyük göstermek.",
+   "Yalnızca bazı sayfaların kenarını düzeltmek."
+  ],
+  "faq": [
+   [
+    "Kenarlar hangi birimle yazılır?",
+    "Milimetre ile. 10 mm yaklaşık 1 cm'dir. A4 sayfanın genişliği 210 mm'dir."
+   ],
+   [
+    "Kesilen alan kalıcı olarak silinir mi?",
+    "Hayır, yalnızca gizlenir ve bazı programlarda geri görünebilir. Kişisel bilgi için «PDF'te bilgiyi gizle» aracını kullanın."
+   ],
+   [
+    "«Kenar çok büyük» hatası ne demek?",
+    "Yazdığınız değerler sayfadan büyük, sayfadan hiçbir şey kalmıyor. Sayıları küçültün."
+   ],
+   [
+    "Tek bir sayfayı kırpabilir miyim?",
+    "Evet. «Aralık» seçip sayfa numarasını yazın, örneğin «2» veya «4-6»."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تقص أداة «قص PDF» هوامش الصفحة بالمليمتر، مع قيمة منفصلة للأعلى واليمين والأسفل واليسار. تُستخدم لإزالة الأشرطة السوداء التي يتركها المسح الضوئي، أو الحواف البيضاء العريضة، أو الهوامش غير اللازمة عند الطباعة.",
+   "يمكن تطبيق القص على كل الصفحات أو على نطاق مثل «1-3، 5». تتم المعالجة داخل المتصفح ولا يُرسل الملف إلى خادم. يصبح الجزء المقصوص غير مرئي لكنه قد يبقى داخل الملف، لذلك استخدم أداة «إخفاء معلومات في PDF» لحذف البيانات الخاصة."
+  ],
+  "steps": [
+   "اختر ملف PDF.",
+   "اكتب الهوامش العليا واليمنى والسفلى واليسرى بالمليمتر.",
+   "اختر «الكل» أو «نطاق» واكتب أرقام الصفحات عند الحاجة.",
+   "اضغط «ابدأ» ونزّل ملف PDF المقصوص."
+  ],
+  "uses": [
+   "إزالة الحواف السوداء من صفحات مُسحت بالهاتف.",
+   "تقليل الهامش الأبيض العريض في كل صفحة من مسح كتاب.",
+   "قص الحواف الفارغة من ملف شرائح ليظهر أكبر على الشاشة.",
+   "إصلاح هوامش بعض الصفحات فقط دون لمس الباقي."
+  ],
+  "faq": [
+   [
+    "بأي وحدة تُكتب الهوامش؟",
+    "بالمليمتر. 10 مم تساوي نحو 1 سم، وعرض صفحة A4 هو 210 مم."
+   ],
+   [
+    "هل يُحذف الجزء المقصوص نهائيًا؟",
+    "لا، يُخفى فقط وقد تُظهره بعض البرامج. للبيانات الخاصة استخدم «إخفاء معلومات في PDF»."
+   ],
+   [
+    "ماذا تعني رسالة «الهامش كبير جدًا»؟",
+    "القيم أكبر من الصفحة فلا يبقى منها شيء. استخدم أرقامًا أصغر."
+   ],
+   [
+    "هل يمكن قص صفحة واحدة فقط؟",
+    "نعم. اختر «نطاق» واكتب رقم الصفحة، مثل «2» أو «4-6»."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Обрезать PDF» срезает поля страницы в миллиметрах: отдельно сверху, справа, снизу и слева. Он нужен, чтобы убрать чёрные полосы после сканирования, широкие белые края или поля, лишние при печати.",
+   "Обрезку можно применить ко всем страницам или к диапазону, например «1-3, 5». Файл обрабатывается в браузере и не отправляется на сервер. Срезанная часть становится невидимой, но может остаться внутри файла, поэтому личные данные лучше удалять инструментом «Скрыть данные в PDF»."
+  ],
+  "steps": [
+   "Выберите PDF-файл.",
+   "Введите верхнее, правое, нижнее и левое поле в миллиметрах.",
+   "Выберите «Все» или «Диапазон»; для диапазона укажите номера страниц.",
+   "Нажмите «Начать» и скачайте обрезанный PDF."
+  ],
+  "uses": [
+   "Убрать чёрные края со страниц, отсканированных телефоном.",
+   "Уменьшить широкие белые поля в скане книги.",
+   "Обрезать пустые края у PDF со слайдами, чтобы они крупнее выглядели на экране.",
+   "Исправить поля только нескольких страниц, не трогая остальные."
+  ],
+  "faq": [
+   [
+    "В каких единицах задаются поля?",
+    "В миллиметрах. 10 мм — это около 1 см, ширина листа A4 — 210 мм."
+   ],
+   [
+    "Срезанная часть удаляется навсегда?",
+    "Нет, она только скрыта, и некоторые программы могут её показать. Для личных данных используйте «Скрыть данные в PDF»."
+   ],
+   [
+    "Что значит ошибка «поле слишком большое»?",
+    "Значения больше самой страницы, от неё ничего не остаётся. Уменьшите числа."
+   ],
+   [
+    "Можно обрезать только одну страницу?",
+    "Да. Выберите «Диапазон» и введите номер, например «2» или «4-6»."
+   ]
+  ]
+ }
+}

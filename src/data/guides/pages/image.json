@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Şəkil sıx» aləti şəklin həcmini kiçildir. Format (JPG, WebP, AVIF), maksimum tərəf (2400, 1920, 1280, 800 px və ya orijinal), hədəf ölçü (100 KB–1 MB) və keyfiyyət faizi seçilir. Bir neçə şəkli birdən seçmək olar. WebP və AVIF eyni keyfiyyətdə JPG-dən adətən daha kiçik olur.",
+   "Şəkil bu brauzerdə emal olunur və serverə yüklənmir. Hesab və ödəniş yoxdur."
+  ],
+  "steps": [
+   "Şəkilləri seçin və ya sürüşdürüb buraxın.",
+   "Formatı və maksimum tərəfi seçin.",
+   "Lazım olsa hədəf ölçünü və ya keyfiyyəti təyin edin.",
+   "Kiçilmiş şəkilləri yükləyin."
+  ],
+  "uses": [
+   "Portal və ya ərizə formasının «maks. 200 KB» tələbinə uyğunlaşmaq.",
+   "Saytda səhifəni sürətləndirmək üçün şəkilləri WebP etmək.",
+   "E-poçtla çoxlu foto göndərmək.",
+   "Telefon fotolarını yer tutmasın deyə kiçiltmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Compress image tool makes an image smaller. You choose the format (JPG, WebP, AVIF), the longest side (2400, 1920, 1280, 800 px or original), a target size (100 KB–1 MB) and a quality percentage. You can choose several images at once. WebP and AVIF are usually smaller than JPG at the same quality.",
+   "The image is processed in this browser and is not uploaded to a server. There is no account or payment."
+  ],
+  "steps": [
+   "Choose images or drag and drop them.",
+   "Pick the format and the longest side.",
+   "Set a target size or quality if needed.",
+   "Download the smaller images."
+  ],
+  "uses": [
+   "Meeting a portal or application form's \"max 200 KB\" rule.",
+   "Converting images to WebP to make a website load faster.",
+   "Emailing lots of photos.",
+   "Shrinking phone photos so they take less space."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Görsel sıkıştır» aracı görselin boyutunu küçültür. Biçim (JPG, WebP, AVIF), en uzun kenar (2400, 1920, 1280, 800 px veya orijinal), hedef boyut (100 KB–1 MB) ve kalite yüzdesi seçilir. Birden çok görsel aynı anda seçilebilir. WebP ve AVIF aynı kalitede genellikle JPG'den küçüktür.",
+   "Görsel bu tarayıcıda işlenir ve sunucuya yüklenmez. Hesap ve ödeme yoktur."
+  ],
+  "steps": [
+   "Görselleri seçin veya sürükleyip bırakın.",
+   "Biçimi ve en uzun kenarı seçin.",
+   "Gerekirse hedef boyutu veya kaliteyi ayarlayın.",
+   "Küçülen görselleri indirin."
+  ],
+  "uses": [
+   "Portal veya başvuru formunun «en fazla 200 KB» kuralına uymak.",
+   "Siteyi hızlandırmak için görselleri WebP yapmak.",
+   "E-postayla çok sayıda fotoğraf göndermek.",
+   "Telefon fotoğraflarını yer kaplamasın diye küçültmek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تصغّر أداة «ضغط الصورة» حجم الصورة. تختار الصيغة (JPG أو WebP أو AVIF) وأطول ضلع (2400 أو 1920 أو 1280 أو 800 بكسل أو الأصلي) والحجم المستهدف (100 كيلوبايت–1 ميغابايت) ونسبة الجودة. ويمكن اختيار عدة صور معًا. غالبًا يكون WebP وAVIF أصغر من JPG بالجودة نفسها.",
+   "تُعالَج الصورة داخل هذا المتصفح ولا تُرفع إلى خادم. لا حساب ولا دفع."
+  ],
+  "steps": [
+   "اختر الصور أو اسحبها وأفلتها.",
+   "اختر الصيغة وأطول ضلع.",
+   "حدّد الحجم المستهدف أو الجودة عند الحاجة.",
+   "نزّل الصور المصغّرة."
+  ],
+  "uses": [
+   "الالتزام بشرط «200 كيلوبايت كحد أقصى» في بوابة أو نموذج طلب.",
+   "تحويل الصور إلى WebP لتسريع تحميل موقع.",
+   "إرسال صور كثيرة بالبريد.",
+   "تصغير صور الهاتف لتشغل مساحة أقل."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Сжать изображение» уменьшает размер картинки. Выбираются формат (JPG, WebP, AVIF), длинная сторона (2400, 1920, 1280, 800 px или исходная), целевой размер (100 КБ–1 МБ) и процент качества. Можно выбрать сразу несколько изображений. WebP и AVIF при том же качестве обычно меньше JPG.",
+   "Изображение обрабатывается в этом браузере и не загружается на сервер. Без аккаунта и оплаты."
+  ],
+  "steps": [
+   "Выберите изображения или перетащите их.",
+   "Выберите формат и длинную сторону.",
+   "При необходимости задайте целевой размер или качество.",
+   "Скачайте уменьшенные изображения."
+  ],
+  "uses": [
+   "Уложиться в требование портала или анкеты «не более 200 КБ».",
+   "Перевести картинки в WebP, чтобы сайт грузился быстрее.",
+   "Отправить много фотографий по почте.",
+   "Уменьшить фото с телефона, чтобы они занимали меньше места."
+  ],
+  "faq": []
+ }
+}

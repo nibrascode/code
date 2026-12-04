@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF-i sabitlə (flatten)» aləti PDF formasındakı doldurulmuş sahələri səhifənin sabit hissəsinə çevirir. Ərizə, anket və ya müqavilə formasını doldurduqdan sonra sabitləsəniz, yazdıqlarınız başqa proqramda açılanda itmir, sürüşmür və təsadüfən dəyişdirilmir.",
+   "Sabitlənmiş sahələr artıq redaktə olunmur, amma mətn seçilə bilən qalır. Faylda doldurulan sahə yoxdursa, alət bunu bildirir və faylı olduğu kimi saxlayır. Emal brauzerdə gedir; doldurduğunuz şəxsi məlumat serverə getmir."
+  ],
+  "steps": [
+   "Formanı istənilən PDF proqramında doldurub saxlayın.",
+   "Doldurulmuş PDF-i burada seçin.",
+   "«Başla» basın; neçə sahənin sabitləndiyi göstərilir.",
+   "Sabit PDF-i yükləyin və göndərin."
+  ],
+  "uses": [
+   "Doldurulmuş ərizəni dəyişdirilməz şəkildə qəbul komissiyasına göndərmək.",
+   "Telefonda doldurulan formanın kompüterdə boş görünməsinin qarşısını almaq.",
+   "İmzalanmış müqavilə formasını arxivləşdirməzdən əvvəl sabitləmək.",
+   "Doldurulmuş anketi başqa PDF-lərlə birləşdirməyə hazırlamaq."
+  ],
+  "faq": [
+   [
+    "Sabitləmədən sonra formanı yenidən doldurmaq olar?",
+    "Xeyr. Sahələr səhifənin bir hissəsi olur. Ehtiyat üçün doldurulmamış orijinalı saxlayın."
+   ],
+   [
+    "Mətn şəkilə çevrilir?",
+    "Xeyr. Mətn seçilə və axtarıla bilən qalır."
+   ],
+   [
+    "«Doldurulan sahə tapılmadı» nə deməkdir?",
+    "Faylda interaktiv forma sahəsi yoxdur. Fayl olduğu kimi saxlanılır."
+   ],
+   [
+    "Nə üçün lazımdır?",
+    "Bəzi proqramlar forma sahələrini göstərmir və ya fərqli göstərir. Sabit fayl hər yerdə eyni görünür."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Flatten PDF tool turns filled-in fields of a PDF form into a fixed part of the page. If you flatten an application, survey or contract form after filling it in, your answers won't disappear, shift or get changed by accident when it is opened in another program.",
+   "Flattened fields can no longer be edited, but the text stays selectable. If the file has no fillable fields, the tool says so and saves the file as it is. Processing happens in your browser, so the personal details you typed are not sent to a server."
+  ],
+  "steps": [
+   "Fill in the form in any PDF app and save it.",
+   "Choose the filled PDF here.",
+   "Press Start; the number of flattened fields is shown.",
+   "Download the flattened PDF and send it."
+  ],
+  "uses": [
+   "Sending a completed application to an admissions office in a form that can't be changed.",
+   "Stopping a form filled on a phone from looking empty on a computer.",
+   "Flattening a signed contract form before archiving it.",
+   "Preparing a completed survey to merge with other PDFs."
+  ],
+  "faq": [
+   [
+    "Can I fill the form again after flattening?",
+    "No. The fields become part of the page. Keep an unfilled original as a backup."
+   ],
+   [
+    "Does the text become an image?",
+    "No. The text stays selectable and searchable."
+   ],
+   [
+    "What does \"no fillable fields found\" mean?",
+    "The file has no interactive form fields, so it is saved as it is."
+   ],
+   [
+    "Why would I need this?",
+    "Some apps don't show form fields or show them differently. A flattened file looks the same everywhere."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF düzleştir» aracı PDF formundaki doldurulmuş alanları sayfanın sabit bir parçasına çevirir. Başvuru, anket veya sözleşme formunu doldurduktan sonra düzleştirirseniz, yazdıklarınız başka bir programda açıldığında kaybolmaz, kaymaz ve yanlışlıkla değişmez.",
+   "Düzleştirilen alanlar artık düzenlenemez ama metin seçilebilir kalır. Dosyada doldurulabilir alan yoksa araç bunu bildirir ve dosyayı olduğu gibi kaydeder. İşlem tarayıcıda yapılır; yazdığınız kişisel bilgiler sunucuya gitmez."
+  ],
+  "steps": [
+   "Formu herhangi bir PDF uygulamasında doldurup kaydedin.",
+   "Doldurulmuş PDF'i burada seçin.",
+   "«Başla»ya basın; kaç alanın düzleştirildiği gösterilir.",
+   "Düz PDF'i indirip gönderin."
+  ],
+  "uses": [
+   "Doldurulmuş başvuruyu değiştirilemez şekilde göndermek.",
+   "Telefonda doldurulan formun bilgisayarda boş görünmesini önlemek.",
+   "İmzalı sözleşme formunu arşivlemeden önce düzleştirmek.",
+   "Doldurulmuş anketi başka PDF'lerle birleştirmeye hazırlamak."
+  ],
+  "faq": [
+   [
+    "Düzleştirdikten sonra formu yeniden doldurabilir miyim?",
+    "Hayır. Alanlar sayfanın parçası olur. Yedek olarak boş orijinali saklayın."
+   ],
+   [
+    "Metin görüntüye dönüşür mü?",
+    "Hayır. Metin seçilebilir ve aranabilir kalır."
+   ],
+   [
+    "«Doldurulabilir alan bulunamadı» ne demek?",
+    "Dosyada etkileşimli form alanı yok; dosya olduğu gibi kaydedilir."
+   ],
+   [
+    "Buna neden ihtiyacım olur?",
+    "Bazı uygulamalar form alanlarını göstermez veya farklı gösterir. Düzleştirilmiş dosya her yerde aynı görünür."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «تسطيح PDF» الحقول المعبأة في نموذج PDF إلى جزء ثابت من الصفحة. إذا سطّحت نموذج طلب أو استبيان أو عقد بعد تعبئته، فلن تختفي إجاباتك أو تنزاح أو تتغير خطأً عند فتحه في برنامج آخر.",
+   "لا يمكن تعديل الحقول بعد تسطيحها، لكن النص يبقى قابلًا للتحديد. إذا لم يحتوِ الملف على حقول قابلة للتعبئة تخبرك الأداة بذلك وتحفظه كما هو. تتم المعالجة داخل المتصفح، فلا تُرسل البيانات الشخصية التي كتبتها إلى أي خادم."
+  ],
+  "steps": [
+   "املأ النموذج في أي تطبيق PDF واحفظه.",
+   "اختر ملف PDF المعبأ هنا.",
+   "اضغط «ابدأ»؛ يظهر عدد الحقول التي سُطّحت.",
+   "نزّل الملف المسطّح وأرسله."
+  ],
+  "uses": [
+   "إرسال طلب مكتمل إلى جهة القبول بصيغة لا تُعدَّل.",
+   "منع ظهور نموذج عُبّئ على الهاتف فارغًا على الحاسوب.",
+   "تسطيح نموذج عقد موقّع قبل أرشفته.",
+   "تجهيز استبيان مكتمل لدمجه مع ملفات PDF أخرى."
+  ],
+  "faq": [
+   [
+    "هل يمكن تعبئة النموذج مجددًا بعد التسطيح؟",
+    "لا. تصبح الحقول جزءًا من الصفحة، فاحتفظ بالأصل الفارغ احتياطًا."
+   ],
+   [
+    "هل يتحول النص إلى صورة؟",
+    "لا. يبقى النص قابلًا للتحديد والبحث."
+   ],
+   [
+    "ماذا تعني «لم يُعثر على حقول قابلة للتعبئة»؟",
+    "لا يحتوي الملف على حقول نموذج تفاعلية، فيُحفظ كما هو."
+   ],
+   [
+    "لماذا أحتاج إلى ذلك؟",
+    "بعض التطبيقات لا تعرض حقول النماذج أو تعرضها بشكل مختلف، أما الملف المسطّح فيظهر بالشكل نفسه في كل مكان."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Сделать PDF плоским» превращает заполненные поля PDF-формы в неизменяемую часть страницы. Если сделать плоской заявку, анкету или форму договора после заполнения, ваши ответы не пропадут, не съедут и не изменятся случайно при открытии в другой программе.",
+   "Плоские поля больше нельзя редактировать, но текст остаётся выделяемым. Если в файле нет заполняемых полей, инструмент сообщит об этом и сохранит файл как есть. Обработка идёт в браузере, поэтому введённые личные данные не уходят на сервер."
+  ],
+  "steps": [
+   "Заполните форму в любом PDF-приложении и сохраните.",
+   "Выберите заполненный PDF здесь.",
+   "Нажмите «Начать»; будет показано, сколько полей стало плоскими.",
+   "Скачайте плоский PDF и отправьте его."
+  ],
+  "uses": [
+   "Отправить заполненное заявление в приёмную комиссию в неизменяемом виде.",
+   "Не дать форме, заполненной на телефоне, выглядеть пустой на компьютере.",
+   "Сделать плоской подписанную форму договора перед архивом.",
+   "Подготовить заполненную анкету к объединению с другими PDF."
+  ],
+  "faq": [
+   [
+    "Можно ли заполнить форму снова после этого?",
+    "Нет. Поля становятся частью страницы. Сохраните незаполненный оригинал на всякий случай."
+   ],
+   [
+    "Текст превращается в картинку?",
+    "Нет. Текст остаётся выделяемым и доступным для поиска."
+   ],
+   [
+    "Что значит «заполняемые поля не найдены»?",
+    "В файле нет интерактивных полей формы, поэтому он сохранён как есть."
+   ],
+   [
+    "Зачем это нужно?",
+    "Некоторые программы не показывают поля форм или показывают их иначе. Плоский файл везде выглядит одинаково."
+   ]
+  ]
+ }
+}

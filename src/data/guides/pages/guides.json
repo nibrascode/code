@@ -1,0 +1,162 @@
+{
+ "az": {
+  "about": [
+   "Bu bölmədə Nibras Code-un addım-addım bələdçiləri toplanıb. PDF bələdçisi faylı birləşdirmək, bölmək, sıxışdırmaq, Word-a çevirmək, imzalamaq və parol qoymaq kimi gündəlik işləri izah edir. Android bələdçisi APK faylının nə olduğunu, tətbiqi necə quraşdırmağı və icazələrə necə baxmağı göstərir. Ərəb dili bələdçisi əlifbadan, hərəkələrdən və ilk sözlərdən başlayır.",
+   "Bələdçilər sadə dildə yazılıb və hər biri müvafiq pulsuz alətə aparır: məsələn PDF bələdçisindən birbaşa «PDF birləşdir» alətinə keçmək olar. Hamısı Azərbaycan, ingilis, türk, ərəb və rus dillərində oxunur."
+  ],
+  "steps": [
+   "Mövzunu seçin: PDF, Android və ya ərəb dili.",
+   "Bələdçidə lazım olan sualı tapın.",
+   "Addımları ardıcıl izləyin.",
+   "Lazım olsa bələdçidəki linklə alətə keçib işi dərhal görün."
+  ],
+  "uses": [
+   "Telefonda PDF ilə ilk dəfə işləyənlər üçün qısa yol göstərici.",
+   "Play Store-dan kənar APK quraşdırmazdan əvvəl riskləri öyrənmək.",
+   "Ərəb əlifbasını sıfırdan öyrənməyə başlamaq.",
+   "Valideynlər və müəllimlər üçün sadə izahlı material."
+  ],
+  "faq": [
+   [
+    "Bələdçilər pulsuzdur?",
+    "Bəli. Hesab, ödəniş və reklam yoxdur."
+   ],
+   [
+    "Hansı dillərdə var?",
+    "Azərbaycan, ingilis, türk, ərəb və rus dillərində."
+   ],
+   [
+    "Bələdçilər yenilənir?",
+    "Bəli. Alətlər dəyişəndə addımlar da yenilənir."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "This section collects Nibras Code's step-by-step guides. The PDF guide explains everyday tasks such as merging, splitting, compressing, converting to Word, signing and adding a password. The Android guide shows what an APK file is, how to install an app and how to check its permissions. The Arabic guide starts with the alphabet, the vowel marks and first words.",
+   "The guides are written in plain language and each one leads to the matching free tool: from the PDF guide you can go straight to Merge PDF, for example. All of them can be read in Azerbaijani, English, Turkish, Arabic and Russian."
+  ],
+  "steps": [
+   "Pick a topic: PDF, Android or Arabic.",
+   "Find the question you need in the guide.",
+   "Follow the steps in order.",
+   "If needed, use the link in the guide to open the tool and do the job right away."
+  ],
+  "uses": [
+   "A short roadmap for people working with PDFs on a phone for the first time.",
+   "Learning the risks before installing an APK from outside the Play Store.",
+   "Starting to learn the Arabic alphabet from scratch.",
+   "Plainly explained material for parents and teachers."
+  ],
+  "faq": [
+   [
+    "Are the guides free?",
+    "Yes. There is no account, payment or advertising."
+   ],
+   [
+    "Which languages are available?",
+    "Azerbaijani, English, Turkish, Arabic and Russian."
+   ],
+   [
+    "Are the guides updated?",
+    "Yes. When the tools change, the steps are updated too."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "Bu bölümde Nibras Code'un adım adım rehberleri toplanır. PDF rehberi birleştirme, bölme, sıkıştırma, Word'e çevirme, imzalama ve parola koyma gibi günlük işleri anlatır. Android rehberi APK dosyasının ne olduğunu, uygulamanın nasıl kurulacağını ve izinlere nasıl bakılacağını gösterir. Arapça rehberi alfabe, harekeler ve ilk kelimelerle başlar.",
+   "Rehberler sade bir dille yazılmıştır ve her biri ilgili ücretsiz araca götürür; örneğin PDF rehberinden doğrudan «PDF birleştir» aracına geçilebilir. Hepsi Azerbaycan Türkçesi, İngilizce, Türkçe, Arapça ve Rusça okunabilir."
+  ],
+  "steps": [
+   "Konuyu seçin: PDF, Android veya Arapça.",
+   "Rehberde gereken soruyu bulun.",
+   "Adımları sırayla izleyin.",
+   "Gerekirse rehberdeki bağlantıyla araca geçip işi hemen yapın."
+  ],
+  "uses": [
+   "Telefonda PDF ile ilk kez çalışanlar için kısa yol haritası.",
+   "Play Store dışından APK kurmadan önce riskleri öğrenmek.",
+   "Arap alfabesini sıfırdan öğrenmeye başlamak.",
+   "Veliler ve öğretmenler için sade anlatımlı materyal."
+  ],
+  "faq": [
+   [
+    "Rehberler ücretsiz mi?",
+    "Evet. Hesap, ödeme ve reklam yoktur."
+   ],
+   [
+    "Hangi dillerde var?",
+    "Azerbaycan Türkçesi, İngilizce, Türkçe, Arapça ve Rusça."
+   ],
+   [
+    "Rehberler güncellenir mi?",
+    "Evet. Araçlar değiştiğinde adımlar da güncellenir."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "يجمع هذا القسم أدلة Nibras Code خطوة بخطوة. يشرح دليل PDF المهام اليومية مثل الدمج والتقسيم والضغط والتحويل إلى Word والتوقيع ووضع كلمة مرور. ويبيّن دليل Android ما هو ملف APK وكيف يُثبَّت التطبيق وكيف تُراجع أذوناته. أما دليل اللغة العربية فيبدأ بالحروف والحركات والكلمات الأولى.",
+   "كُتبت الأدلة بلغة بسيطة، ويقود كل منها إلى الأداة المجانية المناسبة؛ فمن دليل PDF مثلًا يمكن الانتقال مباشرة إلى أداة «دمج PDF». وكلها متاحة بالأذربيجانية والإنجليزية والتركية والعربية والروسية."
+  ],
+  "steps": [
+   "اختر الموضوع: PDF أو Android أو اللغة العربية.",
+   "ابحث في الدليل عن السؤال الذي تحتاجه.",
+   "اتبع الخطوات بالترتيب.",
+   "عند الحاجة افتح الأداة من الرابط في الدليل وأنجز العمل مباشرة."
+  ],
+  "uses": [
+   "خريطة طريق قصيرة لمن يتعامل مع PDF على الهاتف أول مرة.",
+   "معرفة المخاطر قبل تثبيت APK من خارج متجر Play.",
+   "البدء في تعلّم الحروف العربية من الصفر.",
+   "مادة مبسّطة للآباء والمعلمين."
+  ],
+  "faq": [
+   [
+    "هل الأدلة مجانية؟",
+    "نعم. لا حساب ولا دفع ولا إعلانات."
+   ],
+   [
+    "بأي لغات تتوفر؟",
+    "بالأذربيجانية والإنجليزية والتركية والعربية والروسية."
+   ],
+   [
+    "هل تُحدَّث الأدلة؟",
+    "نعم. عندما تتغير الأدوات تُحدَّث الخطوات أيضًا."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "В этом разделе собраны пошаговые руководства Nibras Code. Руководство по PDF объясняет повседневные задачи: объединить, разделить, сжать, перевести в Word, подписать и поставить пароль. Руководство по Android рассказывает, что такое APK, как установить приложение и как проверить его разрешения. Руководство по арабскому языку начинается с алфавита, огласовок и первых слов.",
+   "Руководства написаны простым языком, и каждое ведёт к подходящему бесплатному инструменту: например, из руководства по PDF можно сразу перейти к «Объединить PDF». Все они доступны на азербайджанском, английском, турецком, арабском и русском."
+  ],
+  "steps": [
+   "Выберите тему: PDF, Android или арабский язык.",
+   "Найдите в руководстве нужный вопрос.",
+   "Выполните шаги по порядку.",
+   "При необходимости откройте инструмент по ссылке из руководства и сразу сделайте работу."
+  ],
+  "uses": [
+   "Краткая дорожная карта для тех, кто впервые работает с PDF на телефоне.",
+   "Узнать о рисках перед установкой APK не из Play Маркета.",
+   "Начать учить арабский алфавит с нуля.",
+   "Простые материалы для родителей и учителей."
+  ],
+  "faq": [
+   [
+    "Руководства бесплатные?",
+    "Да. Без аккаунта, оплаты и рекламы."
+   ],
+   [
+    "На каких языках они есть?",
+    "На азербайджанском, английском, турецком, арабском и русском."
+   ],
+   [
+    "Руководства обновляются?",
+    "Да. Когда меняются инструменты, обновляются и шаги."
+   ]
+  ]
+ }
+}

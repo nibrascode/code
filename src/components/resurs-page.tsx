@@ -8,6 +8,7 @@ import { articlesForTopic, type ResourceArticle } from "@/lib/resource-topics";
 import { RU_RESOURCES, type RuResource } from "@/lib/ru-resources";
 import type { Lang } from "@/lib/i18n";
 import { useI18n } from "@/lib/i18n-context";
+import { localeHref } from "@/lib/locale-path";
 
 const BACK = { az: "Resurslar", en: "Resources", tr: "Kaynaklar", ar: "موارد", ru: "Ресурсы" } as const;
 const MORE = { az: "Digər yazılar", en: "Other articles", tr: "Diğer yazılar", ar: "مقالات أخرى", ru: "Другие статьи" } as const;
@@ -37,6 +38,7 @@ function ArticleBody({
   to: "/resurslar/$slug" | "/ru/resources/$slug" | "/resources/$topic/$article";
   topic?: string;
 }) {
+  const { lang } = useI18n();
   return (
     <main className="why-page">
       <div className="why-glow" aria-hidden="true" />
@@ -99,10 +101,10 @@ function ArticleBody({
                   <ArrowUpRight className="rtl-flip size-4" />
                 </Link>
               ) : (
-                <Link to="/resurslar/$slug" params={{ slug: item.slug }}>
+                <a href={localeHref(lang, `/resurslar/${item.slug}`)}>
                   {item.title}
                   <ArrowUpRight className="rtl-flip size-4" />
-                </Link>
+                </a>
               )}
             </li>
           ))}

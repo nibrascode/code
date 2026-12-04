@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Video ölçüsünü dəyiş» aləti videonu seçdiyiniz ölçüyə gətirir: 1080p, 720p, şaquli 9:16 və ya kvadrat 1:1. «Sığdır» rejimi bütün görüntünü saxlayır və boş qalan yerə qara zolaq qoyur; «Doldur» rejimi ekranı tam doldurur və kənarlardan bir az kəsir.",
+   "Video ffmpeg ilə bu brauzerdə işlənir: ilk açılışda təxminən 30 MB mühərrik bir dəfə yüklənir, sonra video cihazdan çıxmadan emal olunur. Hesab, ödəniş və su nişanı yoxdur."
+  ],
+  "steps": [
+   "Videonu seçin.",
+   "Hədəf ölçünü seçin.",
+   "«Sığdır» və ya «Doldur» rejimini seçin.",
+   "Yeni ölçülü videonu yükləyin."
+  ],
+  "uses": [
+   "4K videonu köhnə telefonda rahat oynamaq üçün 1080p və ya 720p etmək.",
+   "Platformanın tələb etdiyi ölçüyə uyğunlaşmaq.",
+   "Üfüqi videonu qara zolaqlarla şaquli formata salmaq.",
+   "Ölçünü kiçildib faylı yüngülləşdirmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Resize video tool brings a video to the size you choose: 1080p, 720p, vertical 9:16 or square 1:1. Fit keeps the whole picture and adds black bars in the empty space; Fill covers the whole screen and trims a little from the edges.",
+   "The video is processed with ffmpeg in this browser: the first time, an engine of about 30 MB is loaded once, then the video is processed without leaving your device. There is no account, payment or watermark."
+  ],
+  "steps": [
+   "Choose the video.",
+   "Pick the target size.",
+   "Choose Fit or Fill.",
+   "Download the resized video."
+  ],
+  "uses": [
+   "Turning a 4K video into 1080p or 720p so it plays smoothly on an older phone.",
+   "Matching the size a platform requires.",
+   "Putting a landscape video into a vertical frame with black bars.",
+   "Making the file lighter by reducing its size."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Video boyutunu değiştir» aracı videoyu seçtiğiniz boyuta getirir: 1080p, 720p, dikey 9:16 veya kare 1:1. «Sığdır» modu tüm görüntüyü korur ve boş kalan yere siyah şerit koyar; «Doldur» modu ekranı tamamen doldurur ve kenarlardan biraz keser.",
+   "Video bu tarayıcıda ffmpeg ile işlenir: ilk açılışta yaklaşık 30 MB'lık motor bir kez yüklenir, sonra video cihazdan çıkmadan işlenir. Hesap, ödeme ve filigran yoktur."
+  ],
+  "steps": [
+   "Videoyu seçin.",
+   "Hedef boyutu seçin.",
+   "«Sığdır» veya «Doldur» modunu seçin.",
+   "Yeni boyutlu videoyu indirin."
+  ],
+  "uses": [
+   "4K videoyu eski telefonda rahat oynatmak için 1080p veya 720p yapmak.",
+   "Platformun istediği boyuta uymak.",
+   "Yatay videoyu siyah şeritlerle dikey kadraja koymak.",
+   "Boyutu küçültüp dosyayı hafifletmek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تغيّر أداة «تغيير مقاس الفيديو» الفيديو إلى المقاس الذي تختاره: 1080p أو 720p أو عمودي 9:16 أو مربع 1:1. يحتفظ وضع «احتواء» بالصورة كاملة ويضع أشرطة سوداء في الفراغ، بينما يملأ وضع «ملء» الشاشة كلها ويقص قليلًا من الأطراف.",
+   "يُعالَج الفيديو بأداة ffmpeg داخل هذا المتصفح: في المرة الأولى يُحمَّل محرك بحجم 30 ميغابايت تقريبًا مرة واحدة، ثم يُعالَج الفيديو دون أن يغادر جهازك. لا حساب ولا دفع ولا علامة مائية."
+  ],
+  "steps": [
+   "اختر الفيديو.",
+   "اختر المقاس المطلوب.",
+   "اختر «احتواء» أو «ملء».",
+   "نزّل الفيديو بالمقاس الجديد."
+  ],
+  "uses": [
+   "تحويل فيديو 4K إلى 1080p أو 720p ليعمل بسلاسة على هاتف قديم.",
+   "مطابقة المقاس الذي تطلبه المنصة.",
+   "وضع فيديو أفقي في إطار عمودي مع أشرطة سوداء.",
+   "تخفيف الملف بتصغير مقاسه."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Изменить размер видео» приводит ролик к выбранному размеру: 1080p, 720p, вертикальный 9:16 или квадрат 1:1. Режим «Вписать» сохраняет всю картинку и добавляет чёрные полосы в пустое место; «Заполнить» заполняет весь экран и немного срезает края.",
+   "Видео обрабатывается через ffmpeg прямо в браузере: при первом запуске один раз загружается движок примерно на 30 МБ, затем видео обрабатывается, не покидая устройство. Без аккаунта, оплаты и водяных знаков."
+  ],
+  "steps": [
+   "Выберите видео.",
+   "Выберите целевой размер.",
+   "Выберите «Вписать» или «Заполнить».",
+   "Скачайте видео нового размера."
+  ],
+  "uses": [
+   "Сделать из 4K-видео 1080p или 720p, чтобы оно плавно шло на старом телефоне.",
+   "Подогнать размер под требования платформы.",
+   "Поместить горизонтальное видео в вертикальный кадр с чёрными полосами.",
+   "Облегчить файл, уменьшив размер."
+  ],
+  "faq": []
+ }
+}

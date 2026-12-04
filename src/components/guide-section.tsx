@@ -1,9 +1,14 @@
+import { useRouterState } from "@tanstack/react-router";
 import type { Lang } from "@/lib/i18n";
 import { GUIDE_HEAD, type Guide } from "@/lib/guides";
+import { headHasFaq } from "@/lib/seo";
 
 export function GuideSection({ guide, lang, game = false }: { guide: Guide | null | undefined; lang: Lang; game?: boolean }) {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
   if (!guide) return null;
   const head = GUIDE_HEAD[lang];
+  // Səhifədə bir FAQPage olmalıdır: başlıqda artıq varsa, burada təkrarlanmır.
+  const faqLd = guide.faq.length > 0 && !headHasFaq(pathname, lang);
   return (
     <section className="page-guide" lang={lang} dir={lang === "ar" ? "rtl" : "ltr"}>
       <h2>{head.about}</h2>
@@ -39,7 +44,7 @@ export function GuideSection({ guide, lang, game = false }: { guide: Guide | nul
           <p>{a}</p>
         </details>
       ))}
-      <script
+      {faqLd ? <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -48,7 +53,7 @@ export function GuideSection({ guide, lang, game = false }: { guide: Guide | nul
             mainEntity: guide.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
           }).replace(/</g, "\\u003c"),
         }}
-      />
+      /> : null}
     </section>
   );
 }

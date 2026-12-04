@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«Vizit kartı QR» aləti adınızı, telefonunuzu və e-poçtunuzu vCard formatında QR koda çevirir. QR kodu iPhone və ya Android kamerası ilə skan edən adama telefon «Kontakt əlavə et» təklif edir, nömrəni əl ilə yazmaq lazım olmur.",
+   "QR kod bu brauzerdə yaranır, məlumatlarınız serverə göndərilmir. Loqo, rəng və daha çox dizayn üçün Nibras QR alətinə keçmək olar."
+  ],
+  "steps": [
+   "Ad, telefon və e-poçtu yazın.",
+   "QR kodun önizləməsini yoxlayın.",
+   "QR kodu şəkil kimi yükləyin.",
+   "Vizit kartına, bannerə və ya e-poçt imzasına qoyun."
+  ],
+  "uses": [
+   "Kağız vizit kartının arxasına QR qoymaq.",
+   "Sərgidə və ya konfransda stendə kontakt QR-i asmaq.",
+   "Usta və ya kuryer kimi müştəriyə nömrəni tez vermək.",
+   "Təqdimatın son slaydına əlaqə QR-i qoymaq."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The Business card QR tool turns your name, phone number and email into a QR code in vCard format. When someone scans it with an iPhone or Android camera, the phone offers to Add contact, so nobody has to type the number by hand.",
+   "The QR code is created in this browser and your details are not sent to a server. For a logo, colours and more design, you can switch to the Nibras QR tool."
+  ],
+  "steps": [
+   "Type your name, phone and email.",
+   "Check the QR code preview.",
+   "Download the QR code as an image.",
+   "Put it on a business card, banner or email signature."
+  ],
+  "uses": [
+   "Adding a QR code to the back of a paper business card.",
+   "Showing a contact QR at an exhibition or conference stand.",
+   "Giving your number to a customer quickly as a tradesperson or courier.",
+   "Putting a contact QR on the last slide of a presentation."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«Kartvizit QR» aracı adınızı, telefonunuzu ve e-postanızı vCard biçiminde QR koda çevirir. QR kodu iPhone veya Android kamerasıyla tarayan kişiye telefon «Kişi ekle» önerir; numarayı elle yazmak gerekmez.",
+   "QR kod bu tarayıcıda oluşur, bilgileriniz sunucuya gönderilmez. Logo, renk ve daha fazla tasarım için Nibras QR aracına geçebilirsiniz."
+  ],
+  "steps": [
+   "Ad, telefon ve e-postayı yazın.",
+   "QR kod önizlemesini kontrol edin.",
+   "QR kodu görsel olarak indirin.",
+   "Kartvizite, afişe veya e-posta imzasına koyun."
+  ],
+  "uses": [
+   "Kâğıt kartvizitin arkasına QR koymak.",
+   "Fuarda veya konferansta standa iletişim QR'ı asmak.",
+   "Usta veya kurye olarak müşteriye numarayı hızlıca vermek.",
+   "Sunumun son slaytına iletişim QR'ı koymak."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تحوّل أداة «QR بطاقة العمل» اسمك وهاتفك وبريدك إلى رمز QR بصيغة vCard. عندما يمسحه شخص بكاميرا iPhone أو Android يقترح الهاتف «إضافة جهة اتصال»، فلا حاجة إلى كتابة الرقم يدويًا.",
+   "يُنشأ رمز QR داخل هذا المتصفح ولا تُرسل بياناتك إلى خادم. ولإضافة شعار وألوان وتصميم أكثر يمكنك الانتقال إلى أداة Nibras QR."
+  ],
+  "steps": [
+   "اكتب الاسم والهاتف والبريد.",
+   "راجع معاينة رمز QR.",
+   "نزّل رمز QR كصورة.",
+   "ضعه على بطاقة عمل أو لافتة أو توقيع بريد."
+  ],
+  "uses": [
+   "إضافة رمز QR إلى ظهر بطاقة عمل ورقية.",
+   "عرض QR للتواصل في جناح معرض أو مؤتمر.",
+   "إعطاء رقمك للعميل بسرعة إن كنت حِرفيًا أو مندوب توصيل.",
+   "وضع QR للتواصل في آخر شريحة من عرض تقديمي."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «QR визитки» превращает имя, телефон и email в QR-код формата vCard. Когда человек сканирует его камерой iPhone или Android, телефон предлагает «Добавить контакт», и номер не нужно набирать вручную.",
+   "QR-код создаётся в этом браузере, ваши данные не отправляются на сервер. Для логотипа, цветов и другого дизайна можно перейти в инструмент Nibras QR."
+  ],
+  "steps": [
+   "Введите имя, телефон и email.",
+   "Проверьте предпросмотр QR-кода.",
+   "Скачайте QR-код как картинку.",
+   "Разместите его на визитке, баннере или в подписи письма."
+  ],
+  "uses": [
+   "Добавить QR на обратную сторону бумажной визитки.",
+   "Повесить QR с контактами на стенде выставки или конференции.",
+   "Быстро дать номер клиенту, если вы мастер или курьер.",
+   "Поставить QR с контактами на последний слайд презентации."
+  ],
+  "faq": []
+ }
+}

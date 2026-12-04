@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«PDF-də məlumatı gizlət» aləti səhifənin üstündə dartıb çəkdiyiniz qutuları qara rənglə örtür. Şəxsiyyət vəsiqəsinin FİN kodu, bank kartının nömrəsi, ünvan, telefon və ya maaş kimi məlumatı sənədi paylaşmazdan əvvəl gizlətmək üçündür. Hər səhifədə istənilən qədər qutu çəkmək olar.",
+   "Standart olaraq «Qutulu səhifəni şəkil et» seçimi açıqdır: qutu olan səhifələr şəkilə çevrilir və qutunun altındakı mətn həqiqətən silinir. Seçim bağlı olanda yalnız üstü örtülür və mətn kopyalana bilər, ona görə həssas məlumat üçün onu açıq saxlayın. Qutusuz səhifələrə toxunulmur. Emal brauzerdə gedir."
+  ],
+  "steps": [
+   "PDF faylını seçin və səhifəni açın.",
+   "Gizlətmək istədiyiniz yerin üstündə qutu çəkin; lazım olsa başqa səhifələrə keçin.",
+   "«Qutulu səhifəni şəkil et» seçiminin açıq olduğunu yoxlayın.",
+   "«Başla» basın, nəticədə qutunun altındakı mətni seçməyə çalışıb yoxlayın və yükləyin."
+  ],
+  "uses": [
+   "Şəxsiyyət vəsiqəsinin surətində FİN kodunu gizlədib göndərmək.",
+   "Bank çıxarışında kart nömrəsini və balansı örtmək.",
+   "Müqavilə nümunəsini paylaşmadan əvvəl tərəflərin adlarını gizlətmək.",
+   "Ekran görüntüsündən düzəldilmiş PDF-də şəxsi telefon nömrəsini örtmək."
+  ],
+  "faq": [
+   [
+    "Qara qutunun altındakı mətn həqiqətən silinir?",
+    "«Qutulu səhifəni şəkil et» açıq olanda bəli: həmin səhifə şəkilə çevrilir. Bağlı olanda mətn qutunun altında qalır və kopyalana bilər."
+   ],
+   [
+    "Qutulu səhifədə mətn niyə seçilmir?",
+    "Səhifə şəkilə çevrildi. Bu, gizlətmənin etibarlı olması üçün lazımdır; digər səhifələr dəyişmir."
+   ],
+   [
+    "Səhvən qutu çəkdim, necə silim?",
+    "«Hamısını sil» ilə qutuları təmizləyin və yenidən çəkin."
+   ],
+   [
+    "Fayl serverə göndərilir?",
+    "Xeyr. Bütün iş brauzerinizdə gedir."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Redact PDF tool covers the boxes you drag on a page with solid black. Use it to hide an ID number, bank card number, address, phone number or salary before you share a document. You can draw as many boxes as you need on each page.",
+   "By default the Flatten pages with boxes option is on: pages with boxes are turned into images and the text under the boxes is really removed. When it is off, the text is only covered and can still be copied, so keep it on for sensitive data. Pages without boxes are not touched. Processing happens in your browser."
+  ],
+  "steps": [
+   "Choose a PDF and open the page.",
+   "Drag a box over what you want to hide; move to other pages if needed.",
+   "Make sure Flatten pages with boxes is on.",
+   "Press Start, check the result by trying to select the text under a box, and download it."
+  ],
+  "uses": [
+   "Hiding the personal ID number on a copy of an ID card before sending it.",
+   "Covering the card number and balance on a bank statement.",
+   "Hiding the parties' names before sharing a sample contract.",
+   "Covering a personal phone number in a PDF made from screenshots."
+  ],
+  "faq": [
+   [
+    "Is the text under the black box really removed?",
+    "Yes, when Flatten pages with boxes is on: that page becomes an image. When it is off, the text stays under the box and can be copied."
+   ],
+   [
+    "Why can't I select text on a page with boxes?",
+    "The page was turned into an image. This is what makes the redaction reliable; other pages are unchanged."
+   ],
+   [
+    "I drew a box by mistake. How do I remove it?",
+    "Use Remove all to clear the boxes and draw them again."
+   ],
+   [
+    "Is the file sent to a server?",
+    "No. All the work happens in your browser."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«PDF'te bilgiyi gizle» aracı, sayfanın üzerinde sürükleyerek çizdiğiniz kutuları siyahla kapatır. Kimlik numarası, banka kartı numarası, adres, telefon veya maaş gibi bilgileri belgeyi paylaşmadan önce gizlemek içindir. Her sayfaya istediğiniz kadar kutu çizebilirsiniz.",
+   "Varsayılan olarak «Kutulu sayfayı görsele çevir» seçeneği açıktır: kutu olan sayfalar görsele çevrilir ve kutunun altındaki metin gerçekten silinir. Seçenek kapalıyken yalnızca üstü örtülür ve metin kopyalanabilir; hassas bilgi için açık tutun. Kutusuz sayfalara dokunulmaz. İşlem tarayıcıda yapılır."
+  ],
+  "steps": [
+   "PDF dosyasını seçin ve sayfayı açın.",
+   "Gizlemek istediğiniz yerin üzerine kutu çizin; gerekirse diğer sayfalara geçin.",
+   "«Kutulu sayfayı görsele çevir» seçeneğinin açık olduğunu kontrol edin.",
+   "«Başla»ya basın, kutunun altındaki metni seçmeyi deneyerek sonucu kontrol edin ve indirin."
+  ],
+  "uses": [
+   "Kimlik fotokopisindeki T.C. kimlik numarasını gizleyip göndermek.",
+   "Banka ekstresinde kart numarasını ve bakiyeyi örtmek.",
+   "Örnek sözleşmeyi paylaşmadan önce tarafların adlarını gizlemek.",
+   "Ekran görüntülerinden yapılmış PDF'te kişisel telefon numarasını örtmek."
+  ],
+  "faq": [
+   [
+    "Siyah kutunun altındaki metin gerçekten silinir mi?",
+    "«Kutulu sayfayı görsele çevir» açıkken evet: o sayfa görsele dönüşür. Kapalıyken metin kutunun altında kalır ve kopyalanabilir."
+   ],
+   [
+    "Kutulu sayfada metin neden seçilmiyor?",
+    "Sayfa görsele çevrildi. Gizlemenin güvenilir olması için bu gereklidir; diğer sayfalar değişmez."
+   ],
+   [
+    "Yanlışlıkla kutu çizdim, nasıl silerim?",
+    "«Hepsini sil» ile kutuları temizleyip yeniden çizin."
+   ],
+   [
+    "Dosya sunucuya gider mi?",
+    "Hayır. Tüm işlem tarayıcınızda yapılır."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تغطي أداة «إخفاء معلومات في PDF» المربعات التي تسحبها على الصفحة باللون الأسود. تُستخدم لإخفاء رقم الهوية أو رقم البطاقة البنكية أو العنوان أو الهاتف أو الراتب قبل مشاركة المستند. يمكنك رسم أي عدد من المربعات في كل صفحة.",
+   "خيار «حوّل الصفحات ذات المربعات إلى صور» مفعّل افتراضيًا: تتحول الصفحات التي فيها مربعات إلى صور ويُحذف النص تحت المربعات فعلًا. عند إيقافه يُغطّى النص فقط ويمكن نسخه، لذا أبقه مفعّلًا للبيانات الحساسة. لا تُمس الصفحات التي بلا مربعات. تتم المعالجة داخل المتصفح."
+  ],
+  "steps": [
+   "اختر ملف PDF وافتح الصفحة.",
+   "اسحب مربعًا فوق ما تريد إخفاءه، وانتقل إلى صفحات أخرى عند الحاجة.",
+   "تأكد من تفعيل «حوّل الصفحات ذات المربعات إلى صور».",
+   "اضغط «ابدأ»، وافحص النتيجة بمحاولة تحديد النص تحت المربع، ثم نزّلها."
+  ],
+  "uses": [
+   "إخفاء الرقم الشخصي في صورة بطاقة الهوية قبل إرسالها.",
+   "تغطية رقم البطاقة والرصيد في كشف الحساب البنكي.",
+   "إخفاء أسماء الأطراف قبل مشاركة نموذج عقد.",
+   "تغطية رقم هاتف شخصي في PDF مصنوع من لقطات شاشة."
+  ],
+  "faq": [
+   [
+    "هل يُحذف النص تحت المربع الأسود فعلًا؟",
+    "نعم عند تفعيل «حوّل الصفحات ذات المربعات إلى صور»، إذ تصبح الصفحة صورة. عند إيقافه يبقى النص تحت المربع ويمكن نسخه."
+   ],
+   [
+    "لماذا لا يمكن تحديد النص في الصفحة ذات المربعات؟",
+    "لأنها تحولت إلى صورة، وهذا ما يجعل الإخفاء موثوقًا. الصفحات الأخرى لا تتغير."
+   ],
+   [
+    "رسمت مربعًا خطأً، كيف أحذفه؟",
+    "استخدم «حذف الكل» لمسح المربعات ثم ارسمها من جديد."
+   ],
+   [
+    "هل يُرسل الملف إلى خادم؟",
+    "لا. يتم العمل كله داخل متصفحك."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Скрыть данные в PDF» закрашивает чёрным блоки, которые вы протягиваете на странице. Он нужен, чтобы скрыть номер паспорта, номер банковской карты, адрес, телефон или зарплату перед тем, как поделиться документом. На каждой странице можно нарисовать сколько угодно блоков.",
+   "По умолчанию включён параметр «Сделать страницы с блоками картинкой»: страницы с блоками превращаются в изображения, и текст под блоками действительно удаляется. Если его выключить, текст только закрыт и его можно скопировать, поэтому для чувствительных данных оставьте его включённым. Страницы без блоков не меняются. Обработка идёт в браузере."
+  ],
+  "steps": [
+   "Выберите PDF и откройте страницу.",
+   "Протяните блок над тем, что нужно скрыть; при необходимости перейдите на другие страницы.",
+   "Убедитесь, что параметр «Сделать страницы с блоками картинкой» включён.",
+   "Нажмите «Начать», проверьте результат, попробовав выделить текст под блоком, и скачайте файл."
+  ],
+  "uses": [
+   "Скрыть номер документа на копии удостоверения личности перед отправкой.",
+   "Закрыть номер карты и баланс в банковской выписке.",
+   "Скрыть имена сторон перед тем, как поделиться образцом договора.",
+   "Закрыть личный номер телефона в PDF из скриншотов."
+  ],
+  "faq": [
+   [
+    "Текст под чёрным блоком действительно удаляется?",
+    "Да, если включён параметр «Сделать страницы с блоками картинкой»: страница становится изображением. Если он выключен, текст остаётся под блоком и копируется."
+   ],
+   [
+    "Почему на странице с блоками не выделяется текст?",
+    "Страница превращена в изображение — именно это делает скрытие надёжным. Остальные страницы не меняются."
+   ],
+   [
+    "Я нарисовал блок по ошибке. Как убрать?",
+    "Нажмите «Убрать все», чтобы очистить блоки, и нарисуйте их заново."
+   ],
+   [
+    "Файл отправляется на сервер?",
+    "Нет. Вся работа идёт в вашем браузере."
+   ]
+  ]
+ }
+}

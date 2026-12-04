@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«Səhifə nömrəsi qoy» aləti PDF-in səhifələrinə nömrə yazır. Yer altı variantdan seçilir: yuxarı və ya aşağı, sol, orta və ya sağ. Format üç cürdür: «1», «1 / 10» və «- 1 -». Yazı ölçüsü 6–36, kənardan məsafə 8–120 nöqtə arasında seçilir.",
+   "Nömrələməni istənilən səhifədən başlamaq olar: məsələn, üz qabığını və mündəricatı keçib 3-cü səhifədən «1» yazmaq. Diplom işi, hesabat və ya müqavilə çap ediləndə səhifələrin qarışmaması üçün faydalıdır. Fayl brauzerdə emal olunur."
+  ],
+  "steps": [
+   "PDF faylını seçin.",
+   "Nömrənin yerini və formatını seçin.",
+   "Hansı səhifədən başlayacağını və ilk nömrəni yazın.",
+   "«Başla» basın və nömrələnmiş PDF-i yükləyin."
+  ],
+  "uses": [
+   "Diplom və ya kurs işində üz qabığından sonra nömrələmə.",
+   "Müqavilə səhifələrinə «1 / 12» kimi nömrə yazıb itən səhifəni dərhal görmək.",
+   "Birləşdirilmiş sənəd paketinə ümumi ardıcıl nömrə vermək.",
+   "Çap ediləcək təqdimat materialını nömrələmək."
+  ],
+  "faq": [
+   [
+    "Üz qabığında nömrə olmasın, necə edim?",
+    "«Başlanğıc səhifə» xanasına 2 yazın. İlk nömrəni 1 saxlasanız, ikinci səhifə «1» olacaq."
+   ],
+   [
+    "«1 / N» formatında N nədir?",
+    "Nömrələnən son səhifənin nömrəsi. Səhifələr itərsə və ya qarışarsa, dərhal görünür."
+   ],
+   [
+    "Nömrə mətnin üstünə düşür, nə edim?",
+    "Kənardan məsafəni artırın və ya yeri dəyişin, məsələn aşağı ortadan yuxarı sağa."
+   ],
+   [
+    "Hansı rəqəmlər yazılır?",
+    "Adi 0–9 rəqəmləri. Ərəb-hind rəqəmləri və Roma rəqəmləri hələ yoxdur."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The Add page numbers tool writes numbers on the pages of a PDF. Choose one of six positions: top or bottom, left, centre or right. There are three formats: \"1\", \"1 / 10\" and \"- 1 -\". Font size can be 6–36 and the distance from the edge 8–120 points.",
+   "Numbering can start on any page, for example skipping the cover and contents and writing \"1\" from page 3. It helps keep a thesis, report or contract in order once printed. The file is processed in your browser."
+  ],
+  "steps": [
+   "Choose a PDF file.",
+   "Pick the position and format of the number.",
+   "Type the page to start from and the first number.",
+   "Press Start and download the numbered PDF."
+  ],
+  "uses": [
+   "Numbering a thesis or coursework after the cover page.",
+   "Writing \"1 / 12\" on contract pages so a missing page is obvious.",
+   "Giving one running number to a merged document pack.",
+   "Numbering handouts before printing."
+  ],
+  "faq": [
+   [
+    "How do I keep the cover without a number?",
+    "Set the start page to 2. If the first number stays 1, the second page will show \"1\"."
+   ],
+   [
+    "What is N in \"1 / N\"?",
+    "The number of the last numbered page, so a missing or mixed-up page stands out."
+   ],
+   [
+    "The number overlaps the text. What can I do?",
+    "Increase the distance from the edge or move it, for example from bottom centre to top right."
+   ],
+   [
+    "Which digits are used?",
+    "Plain 0–9 digits. Arabic-Indic and Roman numerals are not available yet."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«Sayfa numarası ekle» aracı PDF sayfalarına numara yazar. Altı konumdan biri seçilir: üst veya alt; sol, orta veya sağ. Üç biçim vardır: «1», «1 / 10» ve «- 1 -». Yazı boyutu 6–36, kenara uzaklık 8–120 punto arasında seçilir.",
+   "Numaralandırma herhangi bir sayfadan başlayabilir; örneğin kapak ve içindekiler atlanıp 3. sayfadan «1» yazılabilir. Tez, rapor veya sözleşme basıldığında sayfaların karışmaması için işe yarar. Dosya tarayıcıda işlenir."
+  ],
+  "steps": [
+   "PDF dosyasını seçin.",
+   "Numaranın konumunu ve biçimini seçin.",
+   "Başlangıç sayfasını ve ilk numarayı yazın.",
+   "«Başla»ya basın ve numaralı PDF'i indirin."
+  ],
+  "uses": [
+   "Tez veya ödevde kapaktan sonra numaralandırma.",
+   "Sözleşme sayfalarına «1 / 12» yazıp eksik sayfayı hemen görmek.",
+   "Birleştirilmiş belge paketine ortak sıra numarası vermek.",
+   "Basılacak sunum notlarını numaralandırmak."
+  ],
+  "faq": [
+   [
+    "Kapakta numara olmasın, nasıl yaparım?",
+    "Başlangıç sayfasına 2 yazın. İlk numara 1 kalırsa ikinci sayfa «1» olur."
+   ],
+   [
+    "«1 / N» biçiminde N nedir?",
+    "Numaralanan son sayfanın numarası; eksik veya karışık sayfa hemen fark edilir."
+   ],
+   [
+    "Numara metnin üstüne geliyor, ne yapayım?",
+    "Kenara uzaklığı artırın veya konumu değiştirin, örneğin alt ortadan üst sağa."
+   ],
+   [
+    "Hangi rakamlar yazılır?",
+    "Normal 0–9 rakamları. Doğu Arap ve Roma rakamları henüz yok."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تكتب أداة «ترقيم الصفحات» أرقامًا على صفحات ملف PDF. اختر أحد ستة مواضع: أعلى أو أسفل، يسارًا أو وسطًا أو يمينًا. وهناك ثلاث صيغ: «1» و«1 / 10» و«- 1 -». يمكن ضبط حجم الخط بين 6 و36، والمسافة عن الحافة بين 8 و120 نقطة.",
+   "يمكن بدء الترقيم من أي صفحة، مثل تخطي الغلاف والفهرس وكتابة «1» من الصفحة الثالثة. يفيد ذلك في ترتيب الرسالة الجامعية أو التقرير أو العقد بعد الطباعة. تتم المعالجة داخل المتصفح."
+  ],
+  "steps": [
+   "اختر ملف PDF.",
+   "حدّد موضع الرقم وصيغته.",
+   "اكتب صفحة البداية والرقم الأول.",
+   "اضغط «ابدأ» ونزّل الملف المرقّم."
+  ],
+  "uses": [
+   "ترقيم رسالة جامعية أو بحث بعد صفحة الغلاف.",
+   "كتابة «1 / 12» على صفحات العقد ليظهر أي نقص فورًا.",
+   "إعطاء ترقيم متسلسل واحد لمجموعة مستندات مدموجة.",
+   "ترقيم مواد العرض قبل طباعتها."
+  ],
+  "faq": [
+   [
+    "كيف أترك الغلاف بلا رقم؟",
+    "اجعل صفحة البداية 2. إذا بقي الرقم الأول 1 فستحمل الصفحة الثانية الرقم «1»."
+   ],
+   [
+    "ما معنى N في «1 / N»؟",
+    "رقم آخر صفحة مرقّمة، فيظهر أي نقص أو خلط في الصفحات."
+   ],
+   [
+    "الرقم يغطي النص، ماذا أفعل؟",
+    "زد المسافة عن الحافة أو غيّر الموضع، مثلًا من أسفل الوسط إلى أعلى اليمين."
+   ],
+   [
+    "أي أرقام تُكتب؟",
+    "الأرقام العادية 0–9. الأرقام الهندية والرومانية غير متاحة حاليًا."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «Номера страниц» проставляет номера на страницах PDF. Можно выбрать одно из шести мест: сверху или снизу, слева, по центру или справа. Форматов три: «1», «1 / 10» и «- 1 -». Размер шрифта — от 6 до 36, отступ от края — от 8 до 120 пунктов.",
+   "Нумерацию можно начать с любой страницы, например пропустить обложку и оглавление и поставить «1» на третьей. Это помогает не перепутать листы диплома, отчёта или договора после печати. Файл обрабатывается в браузере."
+  ],
+  "steps": [
+   "Выберите PDF-файл.",
+   "Укажите место и формат номера.",
+   "Введите страницу, с которой начать, и первый номер.",
+   "Нажмите «Начать» и скачайте пронумерованный PDF."
+  ],
+  "uses": [
+   "Нумерация диплома или курсовой после титульного листа.",
+   "Номера «1 / 12» на страницах договора, чтобы сразу заметить пропавший лист.",
+   "Сквозная нумерация объединённого пакета документов.",
+   "Нумерация раздаточных материалов перед печатью."
+  ],
+  "faq": [
+   [
+    "Как оставить обложку без номера?",
+    "Укажите начальную страницу 2. Если первый номер останется 1, на второй странице будет «1»."
+   ],
+   [
+    "Что означает N в «1 / N»?",
+    "Номер последней пронумерованной страницы — так сразу видно пропуск или путаницу."
+   ],
+   [
+    "Номер наезжает на текст. Что делать?",
+    "Увеличьте отступ от края или смените место, например с низа по центру на верх справа."
+   ],
+   [
+    "Какие цифры используются?",
+    "Обычные цифры 0–9. Арабско-индийских и римских цифр пока нет."
+   ]
+  ]
+ }
+}

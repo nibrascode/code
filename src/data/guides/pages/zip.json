@@ -1,0 +1,97 @@
+{
+ "az": {
+  "about": [
+   "«ZIP sıx və aç» aləti bir neçə faylı bir ZIP arxivinə yığır və ya ZIP faylını açıb içindəki faylları ayrı-ayrılıqda yükləməyə imkan verir. Telefonda ZIP açan proqram olmayanda xüsusilə rahatdır. Parollu (şifrəli) ZIP, RAR və 7z dəstəklənmir.",
+   "Fayllar cihazın yaddaşında, bu brauzerdə işlənir və serverə göndərilmir. Bir neçə yüz MB adətən problemsiz olur, çox böyük arxivdə zəif telefon yavaşlaya bilər."
+  ],
+  "steps": [
+   "«Sıx» və ya «Aç» rejimini seçin.",
+   "Faylları və ya ZIP arxivini seçin.",
+   "Emalı başladın.",
+   "ZIP-i və ya içindəki faylları yükləyin."
+  ],
+  "uses": [
+   "Çoxlu sənədi e-poçta bir əlavə kimi qoşmaq.",
+   "Telefona gələn ZIP-in içindəki PDF və şəkilləri açmaq.",
+   "Layihə fayllarını bir arxivdə saxlamaq.",
+   "Müəllimə tapşırıq fayllarını bir ZIP kimi göndərmək."
+  ],
+  "faq": []
+ },
+ "en": {
+  "about": [
+   "The ZIP tool packs several files into one ZIP archive, or opens a ZIP file so you can download the files inside one by one. It is especially handy on a phone with no ZIP app. Password-protected (encrypted) ZIP, RAR and 7z are not supported.",
+   "Files are processed in your device's memory, in this browser, and are not sent to a server. A few hundred MB is usually fine; a weak phone may slow down with very large archives."
+  ],
+  "steps": [
+   "Choose Compress or Extract.",
+   "Choose the files or the ZIP archive.",
+   "Start processing.",
+   "Download the ZIP or the files inside it."
+  ],
+  "uses": [
+   "Attaching many documents to an email as one attachment.",
+   "Opening the PDFs and photos inside a ZIP received on a phone.",
+   "Keeping project files together in one archive.",
+   "Sending homework files to a teacher as one ZIP."
+  ],
+  "faq": []
+ },
+ "tr": {
+  "about": [
+   "«ZIP sıkıştır ve aç» aracı birkaç dosyayı tek bir ZIP arşivinde toplar veya ZIP dosyasını açarak içindeki dosyaları tek tek indirmenizi sağlar. Telefonda ZIP açan uygulama yokken özellikle kullanışlıdır. Parolalı (şifreli) ZIP, RAR ve 7z desteklenmez.",
+   "Dosyalar cihaz belleğinde, bu tarayıcıda işlenir ve sunucuya gönderilmez. Birkaç yüz MB genellikle sorun olmaz; çok büyük arşivlerde zayıf telefon yavaşlayabilir."
+  ],
+  "steps": [
+   "«Sıkıştır» veya «Aç» modunu seçin.",
+   "Dosyaları veya ZIP arşivini seçin.",
+   "İşlemi başlatın.",
+   "ZIP'i veya içindeki dosyaları indirin."
+  ],
+  "uses": [
+   "Çok sayıda belgeyi e-postaya tek ek olarak koymak.",
+   "Telefona gelen ZIP'in içindeki PDF ve fotoğrafları açmak.",
+   "Proje dosyalarını tek arşivde saklamak.",
+   "Ödev dosyalarını öğretmene tek ZIP olarak göndermek."
+  ],
+  "faq": []
+ },
+ "ar": {
+  "about": [
+   "تجمع أداة «ضغط وفك ZIP» عدة ملفات في أرشيف ZIP واحد، أو تفتح ملف ZIP لتنزّل الملفات التي بداخله واحدًا تلو الآخر. تفيد خاصة على هاتف لا يوجد فيه تطبيق لفك ZIP. لا تُدعم أرشيفات ZIP المحمية بكلمة مرور ولا RAR ولا 7z.",
+   "تُعالَج الملفات في ذاكرة جهازك داخل هذا المتصفح ولا تُرسل إلى خادم. بضع مئات من الميغابايت تعمل عادة دون مشكلة، وقد يبطؤ الهاتف الضعيف مع الأرشيفات الكبيرة جدًا."
+  ],
+  "steps": [
+   "اختر «ضغط» أو «فك».",
+   "اختر الملفات أو أرشيف ZIP.",
+   "ابدأ المعالجة.",
+   "نزّل ملف ZIP أو الملفات التي بداخله."
+  ],
+  "uses": [
+   "إرفاق مستندات كثيرة برسالة بريد كمرفق واحد.",
+   "فتح ملفات PDF والصور داخل ZIP وصل إلى الهاتف.",
+   "حفظ ملفات مشروع معًا في أرشيف واحد.",
+   "إرسال ملفات الواجب إلى المعلّم في ملف ZIP واحد."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "about": [
+   "Инструмент «ZIP: сжать и распаковать» собирает несколько файлов в один ZIP-архив или открывает ZIP, чтобы скачать файлы из него по отдельности. Особенно удобно на телефоне без приложения для ZIP. Защищённые паролем (зашифрованные) ZIP, а также RAR и 7z не поддерживаются.",
+   "Файлы обрабатываются в памяти устройства, в этом браузере, и не отправляются на сервер. Несколько сотен МБ обычно проходят без проблем; на очень больших архивах слабый телефон может тормозить."
+  ],
+  "steps": [
+   "Выберите «Сжать» или «Распаковать».",
+   "Выберите файлы или ZIP-архив.",
+   "Запустите обработку.",
+   "Скачайте ZIP или файлы из него."
+  ],
+  "uses": [
+   "Приложить много документов к письму одним вложением.",
+   "Открыть PDF и фото из ZIP, пришедшего на телефон.",
+   "Хранить файлы проекта в одном архиве.",
+   "Отправить учителю файлы домашнего задания одним ZIP."
+  ],
+  "faq": []
+ }
+}

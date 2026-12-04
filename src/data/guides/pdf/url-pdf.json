@@ -1,0 +1,182 @@
+{
+ "az": {
+  "about": [
+   "«URL-dən PDF» aləti veb səhifənin ünvanını alır, səhifənin başlığını və əsas mətnini oxunaqlı A4 PDF-ə çevirir. Səhifədəki şəkillərdən 8-ə qədəri də PDF-in sonuna ayrıca səhifələrdə əlavə olunur. Məqaləni oflayn oxumaq, arxivləşdirmək və ya çap etmək üçün rahatdır.",
+   "Bu alət digər PDF alətlərindən fərqli işləyir: yazdığınız ünvan Nibras Code serverinə göndərilir və səhifəni server açır. JavaScript işə salınmır, ona görə yalnız JavaScript ilə yüklənən və ya giriş tələb edən səhifələrdən mətn çıxmaya bilər. Səhifənin dizaynı deyil, mətni köçürülür."
+  ],
+  "steps": [
+   "Səhifənin tam ünvanını yazın, məsələn https://nibrascode.com/pdf.",
+   "Şəkillər lazım deyilsə, «Şəkilləri də əlavə et» seçimini söndürün (standart olaraq 8-ə qədər JPEG/PNG şəkil əlavə olunur).",
+   "«Başla» basın; server səhifəni oxuyur.",
+   "Hazır PDF-i yükləyin."
+  ],
+  "uses": [
+   "Uzun məqaləni yolda internetsiz oxumaq üçün saxlamaq.",
+   "Qaydalar, şərtlər və ya elan səhifəsinin həmin günkü mətnini arxivləşdirmək.",
+   "Resept və ya təlimatı çap etmək üçün reklamsız mətn almaq.",
+   "Tədqiqat üçün mənbə səhifələri bir yerdə toplamaq."
+  ],
+  "faq": [
+   [
+    "Səhifə niyə boş çıxdı?",
+    "Səhifə mətni JavaScript ilə yükləyir, giriş tələb edir və ya botları bloklayır. Belə səhifəni brauzerdə açıb «Çap → PDF kimi saxla» edin."
+   ],
+   [
+    "Ünvan və səhifə harada emal olunur?",
+    "Ünvan Nibras Code serverinə göndərilir və səhifəni server oxuyur. PDF isə brauzerinizdə yaradılır."
+   ],
+   [
+    "Dizayn və rənglər qalır?",
+    "Xeyr. Başlıq və əsas mətn sadə PDF kimi yazılır; seçsəniz bəzi şəkillər sonda əlavə olunur."
+   ],
+   [
+    "Hansı səhifələr açılmır?",
+    "Yerli şəbəkə ünvanları, parollu səhifələr və HTML olmayan fayllar. Çox böyük səhifələr də rədd edilir."
+   ]
+  ]
+ },
+ "en": {
+  "about": [
+   "The URL to PDF tool takes a web page address and turns the page's title and main text into a readable A4 PDF. Up to 8 of the page's images can also be added on separate pages at the end. It is handy for reading an article offline, archiving it or printing it.",
+   "This tool works differently from the other PDF tools: the address you type is sent to the Nibras Code server, and the server opens the page. JavaScript is not run, so pages that load their text with JavaScript or need a login may come out empty. The page's text is copied, not its design."
+  ],
+  "steps": [
+   "Type the full page address, for example https://nibrascode.com/pdf.",
+   "If you don't need images, turn off Also add images (by default up to 8 JPEG/PNG images are added).",
+   "Press Start; the server reads the page.",
+   "Download the finished PDF."
+  ],
+  "uses": [
+   "Saving a long article to read offline on the way.",
+   "Archiving the text of a rules, terms or announcement page as it was that day.",
+   "Getting an ad-free text of a recipe or instructions for printing.",
+   "Collecting source pages in one place for research."
+  ],
+  "faq": [
+   [
+    "Why did the page come out empty?",
+    "The page loads its text with JavaScript, needs a login or blocks bots. Open such a page in your browser and use Print → Save as PDF."
+   ],
+   [
+    "Where are the address and page processed?",
+    "The address is sent to the Nibras Code server, which reads the page. The PDF itself is created in your browser."
+   ],
+   [
+    "Are the design and colours kept?",
+    "No. The title and main text are written as a plain PDF; if you choose, some images are added at the end."
+   ],
+   [
+    "Which pages can't be opened?",
+    "Local network addresses, password-protected pages and files that aren't HTML. Very large pages are refused too."
+   ]
+  ]
+ },
+ "tr": {
+  "about": [
+   "«URL'den PDF» aracı bir web sayfasının adresini alır, sayfanın başlığını ve ana metnini okunaklı bir A4 PDF'e çevirir. Sayfadaki görsellerden en fazla 8'i de PDF'in sonuna ayrı sayfalarda eklenir. Makaleyi çevrimdışı okumak, arşivlemek veya yazdırmak için kullanışlıdır.",
+   "Bu araç diğer PDF araçlarından farklı çalışır: yazdığınız adres Nibras Code sunucusuna gönderilir ve sayfayı sunucu açar. JavaScript çalıştırılmaz; bu yüzden metnini JavaScript ile yükleyen veya giriş isteyen sayfalardan metin çıkmayabilir. Sayfanın tasarımı değil, metni aktarılır."
+  ],
+  "steps": [
+   "Sayfanın tam adresini yazın, örneğin https://nibrascode.com/pdf.",
+   "Görsel gerekmiyorsa «Görselleri de ekle» seçeneğini kapatın (varsayılan olarak en fazla 8 JPEG/PNG görsel eklenir).",
+   "«Başla»ya basın; sunucu sayfayı okur.",
+   "Hazır PDF'i indirin."
+  ],
+  "uses": [
+   "Uzun bir makaleyi yolda internetsiz okumak için saklamak.",
+   "Kurallar, şartlar veya duyuru sayfasının o günkü metnini arşivlemek.",
+   "Tarif veya talimatın reklamsız metnini yazdırmak için almak.",
+   "Araştırma için kaynak sayfaları tek yerde toplamak."
+  ],
+  "faq": [
+   [
+    "Sayfa neden boş çıktı?",
+    "Sayfa metnini JavaScript ile yüklüyor, giriş istiyor veya botları engelliyor. Böyle bir sayfayı tarayıcıda açıp «Yazdır → PDF olarak kaydet» kullanın."
+   ],
+   [
+    "Adres ve sayfa nerede işlenir?",
+    "Adres Nibras Code sunucusuna gönderilir ve sayfayı sunucu okur. PDF ise tarayıcınızda oluşturulur."
+   ],
+   [
+    "Tasarım ve renkler kalır mı?",
+    "Hayır. Başlık ve ana metin sade PDF olarak yazılır; seçerseniz bazı görseller sona eklenir."
+   ],
+   [
+    "Hangi sayfalar açılmaz?",
+    "Yerel ağ adresleri, parolalı sayfalar ve HTML olmayan dosyalar. Çok büyük sayfalar da reddedilir."
+   ]
+  ]
+ },
+ "ar": {
+  "about": [
+   "تأخذ أداة «من رابط إلى PDF» عنوان صفحة ويب وتحوّل عنوانها ونصها الرئيسي إلى ملف PDF مقروء بمقاس A4. ويمكن أيضًا إضافة حتى 8 من صور الصفحة في صفحات مستقلة في النهاية. تفيد لقراءة مقال دون اتصال أو أرشفته أو طباعته.",
+   "تعمل هذه الأداة بخلاف أدوات PDF الأخرى: يُرسل العنوان الذي تكتبه إلى خادم Nibras Code، والخادم هو من يفتح الصفحة. لا يُشغَّل JavaScript، لذا قد تخرج فارغة الصفحاتُ التي تحمّل نصها بـ JavaScript أو تتطلب تسجيل الدخول. يُنقل نص الصفحة لا تصميمها."
+  ],
+  "steps": [
+   "اكتب العنوان الكامل للصفحة، مثل https://nibrascode.com/pdf.",
+   "إن لم تحتج إلى الصور فأوقف خيار «إضافة الصور أيضًا» (افتراضيًا تُضاف حتى 8 صور JPEG/PNG).",
+   "اضغط «ابدأ»؛ يقرأ الخادم الصفحة.",
+   "نزّل ملف PDF الجاهز."
+  ],
+  "uses": [
+   "حفظ مقال طويل لقراءته دون إنترنت في الطريق.",
+   "أرشفة نص صفحة شروط أو قواعد أو إعلان كما كان في ذلك اليوم.",
+   "الحصول على نص وصفة أو تعليمات بلا إعلانات للطباعة.",
+   "جمع صفحات المصادر في مكان واحد للبحث."
+  ],
+  "faq": [
+   [
+    "لماذا خرجت الصفحة فارغة؟",
+    "الصفحة تحمّل نصها بـ JavaScript أو تتطلب تسجيل الدخول أو تحجب الروبوتات. افتحها في المتصفح واستخدم «طباعة ← حفظ كـ PDF»."
+   ],
+   [
+    "أين يُعالج العنوان والصفحة؟",
+    "يُرسل العنوان إلى خادم Nibras Code الذي يقرأ الصفحة، أما ملف PDF فيُنشأ داخل متصفحك."
+   ],
+   [
+    "هل يبقى التصميم والألوان؟",
+    "لا. يُكتب العنوان والنص الرئيسي كملف PDF بسيط، وتُضاف بعض الصور في النهاية إن اخترت ذلك."
+   ],
+   [
+    "ما الصفحات التي لا تُفتح؟",
+    "عناوين الشبكة المحلية والصفحات المحمية بكلمة مرور والملفات غير HTML، وتُرفض الصفحات الكبيرة جدًا أيضًا."
+   ]
+  ]
+ },
+ "ru": {
+  "about": [
+   "Инструмент «URL в PDF» берёт адрес веб-страницы и превращает её заголовок и основной текст в читаемый PDF формата A4. До 8 картинок со страницы могут добавляться в конце на отдельных страницах. Удобно, чтобы прочитать статью офлайн, сохранить в архив или распечатать.",
+   "Этот инструмент работает иначе, чем остальные PDF-инструменты: введённый адрес отправляется на сервер Nibras Code, и страницу открывает сервер. JavaScript не выполняется, поэтому страницы, которые подгружают текст через JavaScript или требуют входа, могут получиться пустыми. Переносится текст страницы, а не её дизайн."
+  ],
+  "steps": [
+   "Введите полный адрес страницы, например https://nibrascode.com/pdf.",
+   "Если картинки не нужны, отключите «Добавить и изображения» (по умолчанию добавляется до 8 картинок JPEG/PNG).",
+   "Нажмите «Начать» — сервер прочитает страницу.",
+   "Скачайте готовый PDF."
+  ],
+  "uses": [
+   "Сохранить длинную статью, чтобы читать в дороге без интернета.",
+   "Сохранить в архив текст правил, условий или объявления на конкретный день.",
+   "Получить текст рецепта или инструкции без рекламы для печати.",
+   "Собрать исходные страницы для исследования в одном месте."
+  ],
+  "faq": [
+   [
+    "Почему страница получилась пустой?",
+    "Страница подгружает текст через JavaScript, требует входа или блокирует ботов. Откройте её в браузере и выберите «Печать → Сохранить как PDF»."
+   ],
+   [
+    "Где обрабатываются адрес и страница?",
+    "Адрес отправляется на сервер Nibras Code, который читает страницу. Сам PDF создаётся в вашем браузере."
+   ],
+   [
+    "Сохраняются дизайн и цвета?",
+    "Нет. Заголовок и основной текст записываются как простой PDF; если выбрать, в конце добавятся некоторые картинки."
+   ],
+   [
+    "Какие страницы не открываются?",
+    "Адреса локальной сети, страницы с паролем и файлы, которые не являются HTML. Слишком большие страницы тоже отклоняются."
+   ]
+  ]
+ }
+}

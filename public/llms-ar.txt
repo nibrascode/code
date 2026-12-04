@@ -45,8 +45,22 @@
 - التواصل: https://nibrascode.com/ar/contact
 
 ## Google Play / AppGallery
-- Nibras PDF: https://play.google.com/store/apps/details?id=com.nibras.pdf
-- Nibras Arabic: https://play.google.com/store/apps/details?id=com.nibrasarabic.app
+- Mushafuk – Quran: page https://nibrascode.com/apps/mushafuk · Huawei AppGallery https://appgallery.huawei.com/app/C119644671
+- Quran Tərcümə: page https://nibrascode.com/apps/nibras-tercume · Huawei AppGallery https://appgallery.huawei.com/app/C119980813
+- Nibras Arabic: page https://nibrascode.com/apps/nibras-arabic · Google Play https://play.google.com/store/apps/details?id=com.nibrasarabic.app · Huawei AppGallery https://appgallery.huawei.com/app/C119178497
+- Nibras Docs: page https://nibrascode.com/apps/nibras-docs
+- Nibras Plans: page https://nibrascode.com/apps/nibras-plans · Huawei AppGallery https://appgallery.huawei.com/app/C119544029
+- Nibras Note: page https://nibrascode.com/apps/nibras-note · Huawei AppGallery https://appgallery.huawei.com/app/C119543395
+- Nibras Nova Browser: page https://nibrascode.com/apps/nibras-nova · Google Play https://play.google.com/store/apps/details?id=com.nibras.nova · Huawei AppGallery https://appgallery.huawei.com/app/C119593743
+- Nibras Scan: page https://nibrascode.com/apps/nibras-scan
+- Nibras PDF: page https://nibrascode.com/apps/nibras-pdf · Google Play https://play.google.com/store/apps/details?id=com.nibras.pdf
+- Nibras QR: page https://nibrascode.com/apps/nibras-qr
+- PDF Reader & Editor – Nibras: page https://nibrascode.com/apps/nibras-office · Huawei AppGallery https://appgallery.huawei.com/app/C119512365
+- مجموع الفتاوى - ابن تيمية: page https://nibrascode.com/apps/majmu-al-fatawa · Huawei AppGallery https://appgallery.huawei.com/app/C119401661
+- Nibras Terminal Linux: page https://nibrascode.com/apps/nibras-terminal · Huawei AppGallery https://appgallery.huawei.com/app/C119954469
+- Nibras Media Converter: page https://nibrascode.com/apps/nibras-media-converter · Huawei AppGallery https://appgallery.huawei.com/app/C120061101
+- Nibras Formulas & Calculator: page https://nibrascode.com/apps/nibras-formulas · Huawei AppGallery https://appgallery.huawei.com/app/C120067787
+- Nibras Mind: page https://nibrascode.com/apps/nibras-mind · Huawei AppGallery https://appgallery.huawei.com/app/C119921887
 - Huawei AppGallery: https://urldra.cloud.huawei.com/CkyddvOyXK
 
 ## مستوى الخدمة (بصراحة)
