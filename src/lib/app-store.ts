@@ -94,8 +94,8 @@ export const STORE: Partial<Record<AppSlug, StoreFacts>> = {
     category: TOOLS,
     privacyUrl: "/privacy/nibras-pdf",
   },
-  "nibras-plans": { soon: true, privacyUrl: "/privacy/nibras-plans" },
-  "nibras-note": { soon: true, pkg: "com.nibras.note", privacyUrl: "/privacy/nibras-note" },
+  "nibras-plans": { soon: false, pkg: "com.nibras.plans", privacyUrl: "/privacy/nibras-plans" },
+  "nibras-note": { soon: false, pkg: "com.nibras.note", privacyUrl: "/privacy/nibras-note" },
   "nibras-nova": { soon: false, pkg: "com.nibras.nova", privacyUrl: "/privacy/nibras-nova" },
   "nibras-scan": { soon: true, pkg: "com.nibras.scan", privacyUrl: "/privacy/nibras-scan" },
   "nibras-office": {
@@ -128,7 +128,7 @@ export const STORE: Partial<Record<AppSlug, StoreFacts>> = {
     pkg: "com.nibrascode.fatawa",
     minAndroid: "7.0",
     category: BOOKS,
-    soon: true,
+    soon: false,
     privacyUrl: "https://library.nibrascode.com/fatawa/privacy",
     shots: { en: range("majmu-al-fatawa", 7) },
     permissions: {
@@ -139,6 +139,15 @@ export const STORE: Partial<Record<AppSlug, StoreFacts>> = {
       tr: "Hiç izin yok — uygulama internete bağlanmaz. Hesap, reklam ve analiz yok.",
     },
   },
+  "nibras-terminal": { soon: false, privacyUrl: "/privacy/nibras-terminal" },
+  "nibras-tercume": { soon: false, privacyUrl: "/privacy/nibras-tercume" },
+  "nibras-media-converter": { soon: false, pkg: "com.nibrascode.mediaconverter", privacyUrl: "/privacy/nibras-media-converter" },
+  "nibras-formulas": { soon: false, pkg: "com.nibrascode.mathphysics", privacyUrl: "/privacy/nibras-formulas" },
+  "mushafuk": { soon: false, privacyUrl: "/privacy/mushafuk" },
+  "nibras-mind": { soon: false, privacyUrl: "/privacy/nibras-mind" },
+  "nibras-system-x": { soon: false, pkg: "com.nibrascode.systemx", privacyUrl: "/privacy/nibras-system-x" },
+  "wakeproof": { soon: false, pkg: "com.nibras.wakeproof", privacyUrl: "/privacy/wakeproof" },
+
 };
 
 export function shotsFor(facts: StoreFacts | undefined, lang: Lang): readonly string[] {

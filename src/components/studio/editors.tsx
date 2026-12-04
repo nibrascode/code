@@ -53,6 +53,14 @@ export const CATALOG = [
   { slug: "nibras-plans", name: "Nibras Plans" },
   { slug: "nibras-note", name: "Nibras Note" },
   { slug: "nibras-nova", name: "Nibras Nova" },
+  { slug: "nibras-terminal", name: "Nibras Terminal" },
+  { slug: "nibras-tercume", name: "Nibras Tərcümə" },
+  { slug: "nibras-media-converter", name: "Nibras Media Converter" },
+  { slug: "nibras-formulas", name: "Nibras Formulas" },
+  { slug: "mushafuk", name: "Mushafuk" },
+  { slug: "nibras-mind", name: "Nibras Mind" },
+  { slug: "nibras-system-x", name: "Nibras System X" },
+  { slug: "wakeproof", name: "WakeProof" },
   { slug: "nibras-scan", name: "Nibras Scan" },
 ] as const;
 
@@ -64,6 +72,14 @@ export const ICONS: Record<string, string> = {
   "nibras-note": "/apps/nibras-note.jpg",
   "nibras-nova": "/apps/nibras-nova.jpg",
   "nibras-scan": "/apps/nibras-scan.jpg",
+  "nibras-terminal": "/apps/nibras-terminal.webp",
+  "nibras-tercume": "/nibras-icon.webp",
+  "nibras-media-converter": "/nibras-icon.webp",
+  "nibras-formulas": "/nibras-icon.webp",
+  "mushafuk": "/nibras-icon.webp",
+  "nibras-mind": "/nibras-icon.webp",
+  "nibras-system-x": "/nibras-icon.webp",
+  "wakeproof": "/apps/wakeproof.webp",
 };
 
 export const STORE_FIELDS = [
