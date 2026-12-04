@@ -1,87 +1,74 @@
-# Java Proqramlaşdırma Dərsliyi | Java Учебник | Java Tutorial
+# Nibras Code
 
-Website: https://nibrascode.com
+Website: [https://nibrascode.com](https://nibrascode.com)
 
-Üç dildə Java öyrənmək üçün tam təlimat.
-Полное руководство для изучения Java на трех языках.
-Complete guide to learning Java in three languages.
+Nibras Code is a free website from Azerbaijan with in-browser tools, guides, and an Android app catalog. The site is in Azerbaijani (default), English, Turkish, Arabic, and Russian (`/`, `/en`, `/tr`, `/ar`, `/ru`).
 
----
+Many tools (PDF, image, QR, ZIP, audio, and others) run in your browser, so the files are not uploaded to a server. Tools and Nibras AI are free; the tools do not require an account.
 
-## 📚 Dillər | Языки | Languages
+## What the site offers
 
-### 🇦🇿 [Azərbaycan Dili](./docs/az/README.md)
-- [Java nədir?](./docs/az/README.md#java-nədir)
-- [Java nə üçün istifadə olunur?](./docs/az/README.md#java-nə-üçün-istifadə-olunur)
-- [Java ilə nələr etmək olar?](./docs/az/README.md#java-ilə-nələr-etmək-olar)
-- [Java öyrənmək çətindirmi?](./docs/az/README.md#java-öyrənmək-çətindirmi)
-- [Java-nın üstünlükləri və çatışmazlıqları](./docs/az/README.md#java-nın-üstünlükləri-və-çatışmazlıqları)
-- [Java sintaksisi və əsas anlayışlar](./docs/az/README.md#java-sintaksisi-və-əsas-anlayışlar)
-- [Java kod nümunələri](./docs/az/README.md#java-kod-nümunələri)
-- [Java haqqında tez-tez verilən suallar](./docs/az/README.md#java-haqqında-tez-tez-verilən-suallar)
+- **[PDF tools](https://nibrascode.com/pdf)** — 35 tools, including merge, split, compress, rotate, protect, unlock, watermark, page numbers, crop, OCR, convert to and from Word, Excel, PowerPoint and images, sign, redact, and compare.
+- **[QR](https://nibrascode.com/qr)** — generate and scan QR codes (link, text, Wi-Fi, vCard, email, phone, SMS, WhatsApp, event), customize colors and add a logo, and make EAN, UPC, and Code128 barcodes. Download as PNG, SVG, JPEG, or PDF.
+- **Image** — [resize](https://nibrascode.com/image/resize), [convert](https://nibrascode.com/image/convert), and [edit](https://nibrascode.com/image/edit) (crop, rotate, flip, quality). Work stays in the browser.
+- **[Video](https://nibrascode.com/video)** — trim, convert, merge, extract audio, compress, crop, resize, and mute, using ffmpeg in the browser.
+- **[Audio](https://nibrascode.com/audio)** — record or load files, cut/copy/paste, normalize, and export WAV. Audio does not leave the device.
+- **Other tools** — [character count](https://nibrascode.com/tools/character-count) (includes a 160-character meta-description limit), word count, [ZIP](https://nibrascode.com/zip), [vCard](https://nibrascode.com/vcard), and [Wi-Fi QR](https://nibrascode.com/wifi).
+- **Guides and learning** — [guides](https://nibrascode.com/guides) (PDF, Android, Arabic), [Arabic resources](https://nibrascode.com/resources/ereb-dili), and [programming](https://nibrascode.com/programming) pages with explanations and code examples.
+- **[Android apps](https://nibrascode.com/apps)** — catalog of Nibras apps, with Huawei AppGallery and (where available) Google Play links.
+- **[Nibras AI](https://nibrascode.com/ai)** — a separate assistant for questions, code, and images. Text is sent to a server. A model question is limited to 40 a day; a chat stays in the browser for 24 hours.
 
-### 🇷🇺 [Русский](./docs/ru/README.md)
-- [Что такое Java?](./docs/ru/README.md#что-такое-java)
-- [Для чего используется Java?](./docs/ru/README.md#для-чего-используется-java)
-- [Что можно делать с Java?](./docs/ru/README.md#что-можно-делать-с-java)
-- [Сложно ли изучать Java?](./docs/ru/README.md#сложно-ли-изучать-java)
-- [Преимущества и недостатки Java](./docs/ru/README.md#преимущества-и-недостатки-java)
-- [Синтаксис Java и основные понятия](./docs/ru/README.md#синтаксис-java-и-основные-понятия)
-- [Примеры кода Java](./docs/ru/README.md#примеры-кода-java)
-- [Часто задаваемые вопросы о Java](./docs/ru/README.md#часто-задаваемые-вопросы-о-java)
+## Main app pages
 
-### 🇬🇧 [English](./docs/en/README.md)
-- [What Is Java?](./docs/en/README.md#what-is-java)
-- [What Is Java Used For?](./docs/en/README.md#what-is-java-used-for)
-- [What Can You Do with Java?](./docs/en/README.md#what-can-you-do-with-java)
-- [Is Java Difficult to Learn?](./docs/en/README.md#is-java-difficult-to-learn)
-- [Advantages and Disadvantages of Java](./docs/en/README.md#advantages-and-disadvantages-of-java)
-- [Java Syntax and Basic Concepts](./docs/en/README.md#java-syntax-and-basic-concepts)
-- [Java Code Examples](./docs/en/README.md#java-code-examples)
-- [Frequently Asked Questions About Java](./docs/en/README.md#frequently-asked-questions-about-java)
+- [Mushafuk – Quran](https://nibrascode.com/apps/mushafuk)
+- [Quran Tərcümə](https://nibrascode.com/apps/nibras-tercume)
+- [Nibras Arabic](https://nibrascode.com/apps/nibras-arabic)
+- [Nibras Docs](https://nibrascode.com/apps/nibras-docs)
+- [Nibras Plans](https://nibrascode.com/apps/nibras-plans)
+- [Nibras Note](https://nibrascode.com/apps/nibras-note)
+- [Nibras Nova Browser](https://nibrascode.com/apps/nibras-nova) — intro site: [nibrasnova](https://nibrascode.com/nibrasnova/)
+- [Nibras Scan](https://nibrascode.com/apps/nibras-scan)
+- [Nibras PDF](https://nibrascode.com/apps/nibras-pdf)
+- [Nibras QR](https://nibrascode.com/apps/nibras-qr)
+- [PDF Reader & Editor – Nibras](https://nibrascode.com/apps/nibras-office)
+- [Majmu al-Fatawa](https://nibrascode.com/apps/majmu-al-fatawa) — intro site: [majmualfatawa](https://nibrascode.com/majmualfatawa/)
+- [Nibras Terminal Linux](https://nibrascode.com/apps/nibras-terminal)
+- [Nibras Media Converter](https://nibrascode.com/apps/nibras-media-converter)
+- [Nibras Formulas & Calculator](https://nibrascode.com/apps/nibras-formulas)
+- [Nibras Mind](https://nibrascode.com/apps/nibras-mind)
 
----
+## Tech stack
 
-## 📁 Repository Structure
+- TypeScript, React, TanStack Start and TanStack Router
+- Vite, Nitro (Vercel)
+- Tailwind CSS
+- Locales: `az` (default, no URL prefix), `en`, `tr`, `ar`, `ru`
 
+## Development
+
+Do **not** use `npm run build` for a local or preview compile. That script also runs `db:migrate`. Use the Vite build below, and run the SEO guard separately.
+
+```bash
+npm install
+
+# dev server
+npm run dev
+# same as: node scripts/with-app-env.mjs vite dev
+
+# production build (no database migrate)
+node scripts/with-app-env.mjs vite build
+
+# SEO guard (sitemap / growth check)
+node scripts/seo-guard.mjs
+# or: npm run check:seo
+
+# preview the production build, then sample live pages
+npx vite preview
+node scripts/seo-guard.mjs --url http://localhost:4173
+
+# i18n keys in all 5 languages
+npm run check:i18n
 ```
-.
-├── README.md (this file)
-├── docs/
-│   ├── az/
-│   │   ├── README.md (Azərbaycan dili)
-│   │   ├── syntax.md
-│   │   ├── examples.md
-│   │   └── faq.md
-│   ├── ru/
-│   │   ├── README.md (Русский)
-│   │   ├── syntax.md
-│   │   ├── examples.md
-│   │   └── faq.md
-│   └── en/
-│       ├── README.md (English)
-│       ├── syntax.md
-│       ├── examples.md
-│       └── faq.md
-└── src/
-    └── examples/ (Java code examples)
-```
-
----
-
-## 🚀 Quick Start
-
-Choose your language and start learning:
-
-1. **Azərbaycan**: `docs/az/README.md` dən başlayın
-2. **Русский**: Начните с `docs/ru/README.md`
-3. **English**: Start with `docs/en/README.md`
-
----
-
-## 📝 License
-
-This project is open source and available under the MIT License.
 
 ## SEO guard (template pages)
 
@@ -99,3 +86,7 @@ To keep that from happening again, `npm run build` runs `scripts/seo-guard.mjs`:
 
 Rule of thumb: never put pages generated from a dataset into the sitemap unless each page has its own
 substantial text, and add them in small batches.
+
+## Contact
+
+nibrascode@gmail.com
