@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/nibrasnova/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nibrascode.com"
+        }
+      ],
+      "destination": "https://nibrascode.com/nibrasnova/",
+      "permanent": true
+    },
+    {
       "source": "/nibrasnova",
       "has": [
         {
@@ -23,14 +34,14 @@
       "permanent": true
     },
     {
-      "source": "/:path+/",
+      "source": "/(.*)/",
       "has": [
         {
           "type": "host",
           "value": "www.nibrascode.com"
         }
       ],
-      "destination": "https://nibrascode.com/:path+",
+      "destination": "https://nibrascode.com/$1",
       "permanent": true
     },
     {
