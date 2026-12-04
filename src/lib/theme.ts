@@ -1,7 +1,7 @@
 /** Site theme: dark is the default; "light" is an opt-in choice kept in localStorage. */
 export const THEME_KEY = "nibras_theme";
 export type Theme = "dark" | "light";
-export const THEME_COLOR: Record<Theme, string> = { dark: "#10203a", light: "#ffffff" };
+export const THEME_COLOR: Record<Theme, string> = { dark: "#10203a", light: "#faf6ee" };
 
 /**
  * Tiny blocking script for <head>: sets html[data-theme] (and meta theme-color) before first paint so a

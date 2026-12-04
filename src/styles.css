@@ -12515,7 +12515,8 @@ html[data-theme="light"] body.is-home .theme-toggle { background: #ffffff; borde
 html[data-theme="light"] body.is-home .theme-toggle:hover { background: #f1f5f9; }
 
 /* LIGHT-HOME-BEGIN */
-html[data-theme="light"]:has(body.is-home) { background: var(--lt-bg, #fff); }
+
+html[data-theme="light"]:has(html[data-theme="light"] body.is-home) { background: var(--lt-bg, #fff); }
 html[data-theme="light"] body.is-home {
   --gx-bg: var(--lt-bg);
   --gx-text: var(--lt-text);
@@ -12628,47 +12629,86 @@ html[data-theme="light"] body.is-home .nav-pop a:hover { background: #f1f5f9; co
 html[data-theme="light"] body.is-home .app-suggest a { background: var(--lt-card-solid); color: var(--lt-text); box-shadow: inset 0 0 0 1px var(--lt-line); }
 html[data-theme="light"] body.is-home .app-suggest small { color: var(--lt-faint); }
 
-/* ---- Variant A: clean white + single blue accent, minimal ---- */
+/* ---- P1 "Maison": warm ivory, deep navy ink, champagne-gold accent, Playfair headings ---- */
 html[data-theme="light"] body.is-home {
-  --lt-bg: #ffffff;
-  --lt-text: #0f172a;
-  --lt-muted: #475569;
-  --lt-faint: #64748b;
-  --lt-accent: #2563eb;
-  --lt-accent2: #2563eb;
-  --lt-card: #ffffff;
-  --lt-card-solid: #ffffff;
-  --lt-line: #e2e8f0;
-  --lt-shadow: 0 1px 2px rgb(15 23 42 / 0.04), 0 10px 30px -14px rgb(15 23 42 / 0.12);
-  --lt-nav-bg: #ffffff;
-  --lt-hover: #f1f5f9;
-  --lt-pill-text: #1d4ed8;
-  --lt-pill-bg: #eff6ff;
-  --lt-pill-line: #bfdbfe;
-  --lt-title-grad: linear-gradient(90deg, #2563eb, #4f46e5);
-  --lt-btn-bg: #2563eb;
-  --lt-btn-shadow: 0 1px 2px rgb(37 99 235 / 0.3), 0 8px 20px -8px rgb(37 99 235 / 0.5);
-  --lt-btn2-bg: #ffffff;
-  --lt-btn2-line: #cbd5e1;
-  --lt-btn2-hover: #f8fafc;
-  --lt-bar: #e2e8f0;
-  --lt-bar-fill: #2563eb;
-  --lt-eyebrow: #2563eb;
-  --lt-tag-bg: #f1f5f9;
-  --lt-wide: linear-gradient(135deg, #eff6ff, #ffffff);
+  --lt-bg: #faf6ee;
+  --lt-text: #161a2b;
+  --lt-muted: #545a6b;
+  --lt-faint: #6b7080;
+  --lt-accent: #14213d;
+  --lt-accent2: #b08d4a;
+  --lt-card: #fffdf9;
+  --lt-card-solid: #fffdf9;
+  --lt-line: rgb(22 26 43 / 0.1);
+  --lt-shadow: 0 1px 1px rgb(20 33 61 / 0.04), 0 10px 24px -14px rgb(20 33 61 / 0.16), 0 32px 64px -36px rgb(20 33 61 / 0.18);
+  --lt-nav-bg: rgb(255 253 249 / 0.72);
+  --lt-nav-shadow: 0 10px 30px -18px rgb(20 33 61 / 0.25);
+  --lt-hover: rgb(176 141 74 / 0.14);
+  --lt-pill-text: #6b5220;
+  --lt-pill-bg: #fffaf0;
+  --lt-pill-line: rgb(176 141 74 / 0.45);
+  --lt-title-grad: linear-gradient(95deg, #8a6a2b, #c9a45c 50%, #8a6a2b);
+  --lt-btn-bg: #14213d;
+  --lt-btn-shadow: 0 1px 0 rgb(255 255 255 / 0.15) inset, 0 14px 28px -12px rgb(20 33 61 / 0.6);
+  --lt-btn2-bg: transparent;
+  --lt-btn2-line: rgb(20 33 61 / 0.28);
+  --lt-btn2-hover: #fffdf9;
+  --lt-bar: rgb(22 26 43 / 0.08);
+  --lt-bar-fill: linear-gradient(90deg, #c9a45c, #8a6a2b);
+  --lt-eyebrow: #8a6a2b;
+  --lt-tag-bg: rgb(22 26 43 / 0.05);
+  --lt-wide: linear-gradient(135deg, #fffaf0, #f4e8cf);
   --lt-store-bg: #ffffff;
-  --lt-chip-bg: #f8fafc;
-  --lt-chip-line: #e2e8f0;
-  --lt-chip-hover: #eff6ff;
-  --lt-icon-bg: #2563eb;
+  --lt-chip-bg: rgb(255 255 255 / 0.72);
+  --lt-chip-line: rgb(22 26 43 / 0.09);
+  --lt-chip-hover: #ffffff;
+  --lt-icon-bg: #14213d;
+  --lt-serif: "Playfair Display", "IBM Plex Sans Arabic", Georgia, "Times New Roman", serif;
+  --gx-radius: 20px;
 }
-html[data-theme="light"] body.is-home .gx-app:hover { box-shadow: 0 1px 2px rgb(15 23 42 / 0.05), 0 18px 36px -16px rgb(37 99 235 / 0.28); }
-html[data-theme="light"] body.is-home .gx-float { backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: 0 2px 4px rgb(15 23 42 / 0.05), 0 24px 48px -20px rgb(15 23 42 / 0.28); }
-html[data-theme="light"] body.is-home .gx-links { padding: 4px; }
-html[data-theme="light"] body.is-home .gx-links a:hover { background: #f1f5f9; }
-html[data-theme="light"] body.is-home .gx-section { padding: 56px 0; }
-html[data-theme="light"] body.is-home .gx-section + .gx-section { border-top: 1px solid #f1f5f9; }
-html[data-theme="light"] body.is-home .gx-glass, body.is-home .gx-app { backdrop-filter: none; -webkit-backdrop-filter: none; }
+html[data-theme="light"] body.is-home .gx { background: radial-gradient(900px 520px at 88% -6%, rgb(201 164 92 / 0.2), transparent 62%), radial-gradient(700px 480px at -6% 22%, rgb(20 33 61 / 0.05), transparent 60%); }
+html[data-theme="light"] body.is-home .gx-glass, html[data-theme="light"] body.is-home .gx-app { backdrop-filter: none; -webkit-backdrop-filter: none; border-radius: 20px; }
+html[data-theme="light"] body.is-home .gx-float { border-color: rgb(176 141 74 / 0.4); box-shadow: 0 2px 4px rgb(20 33 61 / 0.05), 0 28px 56px -24px rgb(20 33 61 / 0.35); }
+html[data-theme="light"] body.is-home .gx-pill b { background: #b08d4a; box-shadow: 0 0 0 4px rgb(176 141 74 / 0.18); }
+html[data-theme="light"] body.is-home .gx .gx-title { font-family: var(--lt-serif); font-weight: 600; font-size: clamp(2.3rem, 4.3vw, 3.7rem); line-height: 1.1; margin-bottom: 26px; letter-spacing: -0.015em; }
+html[data-theme="light"] body.is-home .gx .gx-title span { font-style: italic; font-weight: 500; }
+html[data-theme="light"] body.is-home .gx .gx-h2 { font-family: var(--lt-serif); font-weight: 600; letter-spacing: -0.01em; font-size: clamp(1.9rem, 3.6vw, 2.9rem); }
+html[data-theme="light"] body.is-home .gx .gx-h2 span { color: #8a6a2b; font-style: italic; font-weight: 500; }
+html[data-theme="light"] body.is-home .gx .gx-lead { font-size: 18px; line-height: 1.7; }
+html[data-theme="light"] body.is-home .gx-brand { font-family: var(--lt-serif); font-weight: 600; letter-spacing: 0; }
+html[data-theme="light"] body.is-home .gx-play-card b,
+html[data-theme="light"] body.is-home .gx-who .nx-eyebrow { font-family: var(--lt-serif); }
+html[data-theme="light"] body.is-home .gx-eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.24em; font-weight: 600; }
+html[data-theme="light"] body.is-home .gx-eyebrow::before { content: ""; width: 28px; height: 1px; background: #b08d4a; }
+html[data-theme="light"] body.is-home .gx-section { padding: 72px 0; }
+html[data-theme="light"] body.is-home .gx-section::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgb(176 141 74 / 0.55), transparent); }
+html[data-theme="light"] body.is-home .gx-links a { transition: color 200ms, box-shadow 200ms, background 200ms; }
+html[data-theme="light"] body.is-home .gx-links a:hover { background: transparent; color: #14213d; box-shadow: inset 0 -2px 0 #b08d4a; border-radius: 0; }
+html[data-theme="light"] body.is-home .gx-btn { border-radius: 999px; letter-spacing: 0.01em; transition: transform 250ms cubic-bezier(.2,.7,.2,1), box-shadow 250ms, background 200ms, border-color 200ms; }
+html[data-theme="light"] body.is-home .gx-btn:hover { transform: translateY(-2px); border-color: #b08d4a; }
+html[data-theme="light"] body.is-home .gx-btn.is-primary:hover { border-color: transparent; box-shadow: 0 1px 0 rgb(255 255 255 / 0.15) inset, 0 18px 32px -12px rgb(20 33 61 / 0.7); }
+html[data-theme="light"] body.is-home .gx-app { transition: transform 320ms cubic-bezier(.2,.7,.2,1), box-shadow 320ms, border-color 320ms; }
+html[data-theme="light"] body.is-home .gx-app:hover { transform: translateY(-4px); border-color: rgb(176 141 74 / 0.55); box-shadow: 0 2px 2px rgb(20 33 61 / 0.04), 0 22px 40px -18px rgb(20 33 61 / 0.28), 0 0 0 1px rgb(176 141 74 / 0.25); }
+html[data-theme="light"] body.is-home .gx-go { transition: transform 250ms, color 250ms; }
+html[data-theme="light"] body.is-home .gx-app:hover .gx-go { transform: translate(3px, -3px); color: #8a6a2b; }
+html[data-theme="light"] body.is-home .gx-app.is-ready .gx-tag { color: #2f5d4b; background: #e8f1ec; }
+html[data-theme="light"] body.is-home .gx-app.is-soon .gx-tag { color: #7a5a1a; background: #f6ead0; }
+html[data-theme="light"] body.is-home .gx-tag { letter-spacing: 0.12em; }
+html[data-theme="light"] body.is-home .gx-store { background: #fff; border-color: rgb(22 26 43 / 0.14); border-radius: 999px; }
+html[data-theme="light"] body.is-home .gx-store-play { color: #1f5c4a; background: #fff; border-color: rgb(31 92 74 / 0.4); }
+html[data-theme="light"] body.is-home .gx-store-huawei { color: #8a2a3b; background: #fff; border-color: rgb(138 42 59 / 0.4); }
+html[data-theme="light"] body.is-home .gx-store:hover { background: #fffaf0; filter: none; }
+html[data-theme="light"] body.is-home .gx-why i { color: #d9b96c; border-radius: 14px; }
+html[data-theme="light"] body.is-home .gx-why li { transition: transform 300ms cubic-bezier(.2,.7,.2,1), box-shadow 300ms; }
+html[data-theme="light"] body.is-home .gx-why li:hover { transform: translateY(-3px); }
+html[data-theme="light"] body.is-home .gx-tools .nx-c { border-radius: 22px !important; }
+html[data-theme="light"] body.is-home .gx-tools .nx-c--list .nx-bar-group-grid > a { border-radius: 12px !important; transition: border-color 200ms, background 200ms, transform 200ms; }
+html[data-theme="light"] body.is-home .gx-tools .nx-c--list .nx-bar-group-grid > a:hover { transform: translateX(2px); border-color: #b08d4a !important; }
+html[data-theme="light"] body.is-home .gx-apk .faq-links a { border-radius: 999px; background: #fff; }
+html[data-theme="light"] body.is-home .gx-apk .faq-links a:hover { border-color: #b08d4a; background: #fffaf0; }
+html[data-theme="light"] body.is-home .gx-foot { padding-top: 56px; }
+html[data-theme="light"] body.is-home .theme-toggle { background: #fffdf9; border-color: rgb(22 26 43 / 0.16); color: #14213d; }
+html[data-theme="light"] body.is-home .theme-toggle:hover { border-color: #b08d4a; background: #fff; }
 
 /* LIGHT-HOME-END */
 
@@ -12689,3 +12729,96 @@ html[data-theme="light"]:not(:has(body.is-home)) .noise,
 html[data-theme="light"]:not(:has(body.is-home)) .page-spotlight { display: none; }
 html[data-theme="light"] .lang-pick option { background-color: #ffffff; color: #0f172a; }
 html[data-theme="light"]:not(:has(body.is-home)) .nx-keep-colors { filter: invert(1) hue-rotate(180deg); }
+
+/* premium P1 (ivory / navy / champagne) — non-home pages */
+html[data-theme="light"]:not(:has(body.is-home)) { background: #0c0800; --color-brand: #d3e0fc; --color-primary: #d3e0fc; --color-ring: #d3e0fc; }
+html[data-theme="light"]:not(:has(body.is-home)) .site-backdrop,
+html[data-theme="light"]:not(:has(body.is-home)) .site-bg-base { background: #0c0800 !important; }
+html[data-theme="light"]:not(:has(body.is-home)) h1,
+html[data-theme="light"]:not(:has(body.is-home)) h2 { font-family: "Playfair Display", "IBM Plex Sans Arabic", Georgia, "Times New Roman", serif; font-weight: 600; letter-spacing: -0.01em; }
+html[data-theme="light"]:not(:has(body.is-home)) .site-header::before,
+html[data-theme="light"]:not(:has(body.is-home)) .site-header.is-scrolled::before { background: rgb(12 8 0 / 0.66); }
+html[data-theme="light"]:not(:has(body.is-home)) .brand-mark { font-family: "Playfair Display", "IBM Plex Sans Arabic", Georgia, serif; font-weight: 600; letter-spacing: 0; }
+
+/* premium fonts (self-hosted, latin / latin-ext / cyrillic) */
+/* cyrillic */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/playfair-cyrillic-0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/playfair-latin-ext-1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/playfair-latin-2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/playfair-cyrillic-0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/playfair-latin-ext-1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/playfair-latin-2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/playfair-cyrillic-0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/playfair-latin-ext-1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/playfair-latin-2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
