@@ -48,6 +48,28 @@ export type StudioApp = {
 
 export const STUDIO_APPS: StudioApp[] = [
   {
+    slug: "mushafuk",
+    name: "Mushafuk – Quran",
+    icon: "/apps/mushafuk.webp",
+    playStoreUrl: null,
+    huaweiStoreUrl: "https://appgallery.huawei.com/app/C119644671",
+    leadKey: "mushafuk_lead",
+    bodyKey: "mushafuk_body",
+    features: ["mushafuk_f1", "mushafuk_f2", "mushafuk_f3"],
+    shots: [],
+  },
+  {
+    slug: "nibras-tercume",
+    name: "Quran Tərcümə",
+    icon: "/apps/nibras-tercume-v2.webp",
+    playStoreUrl: null,
+    huaweiStoreUrl: "https://appgallery.huawei.com/app/C119980813",
+    leadKey: "tercume_lead",
+    bodyKey: "tercume_body",
+    features: ["tercume_f1", "tercume_f2", "tercume_f3"],
+    shots: [],
+  },
+  {
     slug: "nibras-arabic",
     name: "Nibras Arabic",
     icon: "/apps/nibras-arabic-v2.webp",
@@ -170,18 +192,7 @@ export const STUDIO_APPS: StudioApp[] = [
     features: ["terminal_f1", "terminal_f2", "terminal_f3"],
     shots: [],
   },
-  {
-    slug: "nibras-tercume",
-    name: "Quran Tərcümə",
-    icon: "/apps/nibras-tercume.webp",
-    playStoreUrl: null,
-    huaweiStoreUrl: "https://appgallery.huawei.com/app/C119980813",
-    leadKey: "tercume_lead",
-    bodyKey: "tercume_body",
-    features: ["tercume_f1", "tercume_f2", "tercume_f3"],
-    shots: [],
-  },
-  {
+    {
     slug: "nibras-media-converter",
     name: "Nibras Media Converter",
     icon: "/apps/nibras-media-converter.webp",
@@ -201,17 +212,6 @@ export const STUDIO_APPS: StudioApp[] = [
     leadKey: "formulas_lead",
     bodyKey: "formulas_body",
     features: ["formulas_f1", "formulas_f2", "formulas_f3"],
-    shots: [],
-  },
-  {
-    slug: "mushafuk",
-    name: "Mushafuk – Quran",
-    icon: "/apps/mushafuk.webp",
-    playStoreUrl: null,
-    huaweiStoreUrl: "https://appgallery.huawei.com/app/C119644671",
-    leadKey: "mushafuk_lead",
-    bodyKey: "mushafuk_body",
-    features: ["mushafuk_f1", "mushafuk_f2", "mushafuk_f3"],
     shots: [],
   },
   {

@@ -39,6 +39,20 @@ const CARDS: {
   chips: readonly [TKey, TKey, TKey];
 }[] = [
   {
+    slug: "mushafuk",
+    name: "Mushafuk – Quran",
+    icon: "/apps/mushafuk.webp",
+    desc: "mushafuk_lead",
+    chips: ["mushafuk_f1", "mushafuk_f2", "mushafuk_f3"],
+  },
+  {
+    slug: "nibras-tercume",
+    name: "Quran Tərcümə",
+    icon: "/apps/nibras-tercume-v2.webp",
+    desc: "tercume_lead",
+    chips: ["tercume_f1", "tercume_f2", "tercume_f3"],
+  },
+  {
     slug: "nibras-arabic",
     name: "Nibras Arabic",
     icon: "/apps/nibras-arabic-v2.webp",
@@ -116,14 +130,7 @@ const CARDS: {
     desc: "terminal_lead",
     chips: ["terminal_f1", "terminal_f2", "terminal_f3"],
   },
-  {
-    slug: "nibras-tercume",
-    name: "Quran Tərcümə",
-    icon: "/apps/nibras-tercume.webp",
-    desc: "tercume_lead",
-    chips: ["tercume_f1", "tercume_f2", "tercume_f3"],
-  },
-  {
+    {
     slug: "nibras-media-converter",
     name: "Nibras Media Converter",
     icon: "/apps/nibras-media-converter.webp",
@@ -137,14 +144,7 @@ const CARDS: {
     desc: "formulas_lead",
     chips: ["formulas_f1", "formulas_f2", "formulas_f3"],
   },
-  {
-    slug: "mushafuk",
-    name: "Mushafuk – Quran",
-    icon: "/apps/mushafuk.webp",
-    desc: "mushafuk_lead",
-    chips: ["mushafuk_f1", "mushafuk_f2", "mushafuk_f3"],
-  },
-  {
+    {
     slug: "nibras-mind",
     name: "Nibras Mind",
     icon: "/apps/nibras-mind.webp",

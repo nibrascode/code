@@ -47,6 +47,8 @@ import {
 } from "./icons";
 
 export const CATALOG = [
+  { slug: "mushafuk", name: "Mushafuk – Quran" },
+  { slug: "nibras-tercume", name: "Quran Tərcümə" },
   { slug: "nibras-arabic", name: "Nibras Arabic" },
   { slug: "nibras-pdf", name: "Nibras PDF" },
   { slug: "nibras-docs", name: "Nibras Docs" },
@@ -54,10 +56,8 @@ export const CATALOG = [
   { slug: "nibras-note", name: "Nibras Note" },
   { slug: "nibras-nova", name: "Nibras Nova Browser" },
   { slug: "nibras-terminal", name: "Nibras Terminal Linux" },
-  { slug: "nibras-tercume", name: "Quran Tərcümə" },
   { slug: "nibras-media-converter", name: "Nibras Media Converter" },
   { slug: "nibras-formulas", name: "Nibras Formulas & Calculator" },
-  { slug: "mushafuk", name: "Mushafuk – Quran" },
   { slug: "nibras-mind", name: "Nibras Mind" },
   { slug: "nibras-scan", name: "Nibras Scan" },
 ] as const;
@@ -71,7 +71,7 @@ export const ICONS: Record<string, string> = {
   "nibras-nova": "/apps/nibras-nova.jpg",
   "nibras-scan": "/apps/nibras-scan.jpg",
   "nibras-terminal": "/apps/nibras-terminal.webp",
-  "nibras-tercume": "/apps/nibras-tercume.webp",
+  "nibras-tercume": "/apps/nibras-tercume-v2.webp",
   "nibras-media-converter": "/apps/nibras-media-converter.webp",
   "nibras-formulas": "/apps/nibras-formulas.webp",
   "mushafuk": "/apps/mushafuk.webp",
