@@ -1,14 +1,12 @@
 import { DeviceCheck } from "@/components/device-check";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Fragment, useEffect, useRef, useState } from "react";
+import { Fragment, useState } from "react";
 import { ArrowUpRight, BadgeCheck, RefreshCw, Shield, Zap } from "lucide-react";
 import { AppSuggest } from "@/components/app-suggest";
-import { TechMark } from "@/components/tech-marquee";
 import { LanguageSwitch } from "@/components/language-switch";
 import { NavMenu } from "@/components/nav-menu";
 import { SiteLegal } from "@/components/site-header";
 import { SERVICES_LABEL } from "@/components/services-page";
-import { HeroMark } from "@/components/hero-mark";
 import { BAR, BAR_GROUPS, BarGroupView } from "@/components/home-bars";
 import { groupLocalePath } from "@/lib/group-path";
 import { faqPath } from "@/lib/faq";
@@ -16,10 +14,9 @@ import { homePath, localeHref } from "@/lib/locale-path";
 import { SEARCH, searchPath, searchTopicPath } from "@/lib/search-pages";
 import { gamePath, GAME_COPY, GAME_VERSION, GAMES } from "@/lib/games";
 import { GameIcon } from "@/components/game-icons";
-import { toolsPath, TOOLS_PAGE } from "@/lib/tools";
 import { useI18n } from "@/lib/i18n-context";
 import { statusText, type StudioAppRow } from "@/lib/studio";
-import { appStatus, appStatusLabel, appStoreLinks, statusStoreLinks, STUDIO_APPS, syncedPlayUrl } from "@/lib/apps";
+import { appStatus, appStatusLabel, statusStoreLinks, STUDIO_APPS } from "@/lib/apps";
 import { effectiveApp, playListed } from "@/lib/app-store";
 import { loadHomeApps } from "@/lib/studio.functions";
 import type { Lang, TKey } from "@/lib/i18n";
@@ -32,7 +29,6 @@ export const Route = createFileRoute("/")({
 
 const APK_HELP: Record<Lang, string> = { az: "APK qurulmur? Həll yolları", en: "APK won't install? Fixes", tr: "APK kurulmuyor mu? Çözümler", ar: "لا يُثبَّت APK؟ الحلول", ru: "APK не ставится? Решения" };
 
-const SOON_SLUGS = new Set(["nibras-qr", "nibras-docs", "nibras-plans", "nibras-note", "nibras-scan", "nibras-nova"]);
 
 
 const CARDS: {
@@ -107,177 +103,34 @@ const CARDS: {
   },
 ];
 
+
+/** Short trust line shown as a pill above the hero headline. */
+const HERO_PILL: Record<Lang, string> = {
+  az: "Reklamsız · hesabsız · fayl cihazda qalır",
+  en: "No ads · no account · files stay on your device",
+  tr: "Reklamsız · hesapsız · dosya cihazda kalır",
+  ar: "بلا إعلانات · بلا حساب · الملف يبقى على جهازك",
+  ru: "Без рекламы · без аккаунта · файл остаётся на устройстве",
+};
+
+const TOOLS_HEAD: Record<Lang, string> = {
+  az: "Brauzerdə işləyir, fayl serverə getmir",
+  en: "Runs in your browser, files are not uploaded",
+  tr: "Tarayıcıda çalışır, dosya sunucuya gitmez",
+  ar: "تعمل في المتصفح، ولا تُرفع الملفات إلى الخادم",
+  ru: "Работает в браузере, файл не уходит на сервер",
+};
+
 function Logo({ className }: { className?: string }) {
   return <img src="/nibras-icon.webp" alt="" width={54} height={28} decoding="async" className={className} />;
 }
 
-const DRIFT_KINDS = ["python", "js", "ts", "java", "kotlin", "swift", "cpp", "dart", "apk", "ios"] as const;
-
-const DRIFT = DRIFT_KINDS.map((id, kind) => ({
-  id,
-  size: kind % 3 === 0 ? 22 : 28,
-}));
-
-const DRIFT_PIN = DRIFT[DRIFT.length - 1];
-const DRIFT_HERO = DRIFT.slice(0, -1);
-
-function HomeDrift() {
-  const root = useRef<HTMLDivElement>(null);
-  const nodes = useRef<(HTMLSpanElement | null)[]>([]);
-
-  useEffect(() => {
-    const box = root.current;
-    if (!box) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const width = () => box.clientWidth || window.innerWidth;
-    const height = () => box.clientHeight || window.innerHeight;
-    const parts = DRIFT_HERO.map((item, index) => {
-      const w = width();
-      const h = height();
-      const r = item.size / 2;
-      const speed = 46 + ((index * 19) % 70);
-      const angle = (index * 2.399) % (Math.PI * 2);
-      return {
-        x: r + ((index * 97) % Math.max(1, w - r * 2)),
-        y: r + ((index * 53) % Math.max(1, h - r * 2)),
-        vx: Math.cos(angle) * speed,
-        vy: Math.sin(angle) * speed,
-        r,
-      };
-    });
-    const keepOffCopy = () => {
-      const copy = box.parentElement?.querySelector(".nx-hero-copy");
-      if (!copy) return;
-      const host = box.getBoundingClientRect();
-      const area = copy.getBoundingClientRect();
-      const pad = 18;
-      const left = area.left - host.left - pad;
-      const top = area.top - host.top - pad;
-      const right = area.right - host.left + pad;
-      const bottom = area.bottom - host.top + pad;
-      if (right - left < 40 || bottom - top < 40) return;
-      for (const part of parts) {
-        if (part.x <= left || part.x >= right || part.y <= top || part.y >= bottom) continue;
-        const toLeft = part.x - left;
-        const toRight = right - part.x;
-        const toTop = part.y - top;
-        const toBottom = bottom - part.y;
-        const near = Math.min(toLeft, toRight, toTop, toBottom);
-        if (near === toLeft) {
-          part.x = left;
-          part.vx = -Math.abs(part.vx);
-        } else if (near === toRight) {
-          part.x = right;
-          part.vx = Math.abs(part.vx);
-        } else if (near === toTop) {
-          part.y = top;
-          part.vy = -Math.abs(part.vy);
-        } else {
-          part.y = bottom;
-          part.vy = Math.abs(part.vy);
-        }
-      }
-    };
-    const paint = () => {
-      parts.forEach((part, index) => {
-        const node = nodes.current[index];
-        if (node) node.style.transform = `translate3d(${part.x - part.r}px, ${part.y - part.r}px, 0)`;
-      });
-    };
-    if (reduce) {
-      keepOffCopy();
-      paint();
-      return;
-    }
-    let frame = 0;
-    let last = performance.now();
-    const tick = (now: number) => {
-      const dt = Math.min(0.032, (now - last) / 1000);
-      last = now;
-      const w = width();
-      const h = height();
-      for (const part of parts) {
-        part.x += part.vx * dt;
-        part.y += part.vy * dt;
-        if (part.x < part.r) {
-          part.x = part.r;
-          part.vx = Math.abs(part.vx);
-        } else if (part.x > w - part.r) {
-          part.x = w - part.r;
-          part.vx = -Math.abs(part.vx);
-        }
-        if (part.y < part.r) {
-          part.y = part.r;
-          part.vy = Math.abs(part.vy);
-        } else if (part.y > h - part.r) {
-          part.y = h - part.r;
-          part.vy = -Math.abs(part.vy);
-        }
-      }
-      for (let i = 0; i < parts.length; i++) {
-        const a = parts[i];
-        for (let j = i + 1; j < parts.length; j++) {
-          const b = parts[j];
-          const dx = b.x - a.x;
-          const dy = b.y - a.y;
-          const min = a.r + b.r;
-          const dist2 = dx * dx + dy * dy;
-          if (dist2 === 0 || dist2 >= min * min) continue;
-          const dist = Math.sqrt(dist2);
-          const nx = dx / dist;
-          const ny = dy / dist;
-          const overlap = (min - dist) / 2;
-          a.x -= nx * overlap;
-          a.y -= ny * overlap;
-          b.x += nx * overlap;
-          b.y += ny * overlap;
-          const rel = (a.vx - b.vx) * nx + (a.vy - b.vy) * ny;
-          if (rel > 0) continue;
-          a.vx -= rel * nx;
-          a.vy -= rel * ny;
-          b.vx += rel * nx;
-          b.vy += rel * ny;
-        }
-      }
-      keepOffCopy();
-      paint();
-      frame = requestAnimationFrame(tick);
-    };
-    keepOffCopy();
-    paint();
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, []);
-
-  return (
-    <div className="nx-drift" aria-hidden="true" ref={root}>
-      {DRIFT_HERO.map((item, index) => (
-        <span
-          key={`${item.id}-${index}`}
-          ref={(node) => {
-            nodes.current[index] = node;
-          }}
-          className={`is-${item.id}${item.size < 28 ? " is-small" : ""}`}
-          style={{ width: item.size, height: item.size }}
-        >
-          {item.id === "ios" ? <IosMark /> : <TechMark id={item.id} />}
-        </span>
-      ))}
-    </div>
-  );
+/** Splits "Headline — tail" so the tail can carry the accent gradient. */
+function splitHeadline(text: string): [string, string] {
+  const at = text.indexOf(" — ");
+  if (at < 0) return [text, ""];
+  return [text.slice(0, at), text.slice(at + 3)];
 }
-
-function IosMark() {
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path
-        fill="currentColor"
-        d="M16.2 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.6-1.3-.1-2.5.8-3.1.8-.7 0-1.7-.7-2.8-.7-1.4 0-2.7.8-3.4 2.1-1.5 2.6-.4 6.4 1 8.4.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.7 1.8-1 2.5-2c.8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.6ZM14.6 6.7c.6-.7.9-1.6.8-2.6-.9.1-2 .6-2.6 1.4-.6.7-1.1 1.6-.9 2.6 1 .1 1.9-.5 2.7-1.4Z"
-      />
-    </svg>
-  );
-}
-
 
 const XETA_LINKS = ["apk-qurulmur", "paket-etibarsizdir", "play-protect-bloklayir", "xapk-qurulmur", "yaddas-catmir", "telefon-uygun-deyil"] as const;
 
@@ -294,122 +147,112 @@ export function HomeView({ apps }: { apps: StudioAppRow[] }) {
   const extras = (rows ?? []).filter(
     (row) => row.visible !== false && !CARDS.some((card) => card.slug === row.slug),
   );
+  const [headA, headB] = splitHeadline(t("nx_kicker"));
+  const stack = cards.slice(0, 3);
 
   return (
-    <main className="nx">
-      <header className="nx-nav">
-        <Link to={homePath(lang)} className="nx-brand" aria-label="Nibras Code">
+    <main className="nx gx">
+      <div className="gx-orbs" aria-hidden="true">
+        <i className="gx-orb is-blue" />
+        <i className="gx-orb is-violet" />
+        <i className="gx-orb is-cyan" />
+      </div>
+
+      <header className="gx-nav">
+        <Link to={homePath(lang)} className="gx-brand" aria-label="Nibras Code">
           <Logo />{" "}
-          <span>
-            Nibras <em>Code</em>
-          </span>
+          <span>Nibras Code</span>
         </Link>{" "}
-        <nav className="nx-links">
+        <nav className="gx-links">
           <a href={groupLocalePath(lang, "g1")} data-testid="home-nav-tools">{BAR_GROUPS.g1[lang]}</a>{" "}
+          <a href={localeHref(lang, "/apps")}>{t("b_nav_apps")}</a>{" "}
           <a href={localeHref(lang, "/about")}>{t("nav_about")}</a>{" "}
           <a href={localeHref(lang, "/unutma")}>{t("remind_btn")}</a>{" "}
-          <a href={localeHref(lang, "/contact")}>{t("nx_nav_contact")}</a>{" "}
+          <a href={localeHref(lang, "/contact")}>{t("nx_nav_contact")}</a>
+        </nav>{" "}
+        <div className="gx-nav-end">
           <LanguageSwitch />
-        </nav>
+        </div>
       </header>
 
-      <section className="nx-hero">
-        <HomeDrift />{" "}
-        <div className="nx-hero-copy">
-          <h1 className="nx-kicker">{t("nx_kicker")}</h1>{" "}
-          <p>{t("nx_lead")}</p>{" "}
-          <p>{t("nx_no_ads")}</p>{" "}
-          <div className="nx-actions">
-            <a className="nx-cta" href={localeHref(lang, "/apps")}>
+      <section className="gx-hero">
+        <div className="gx-hero-copy nx-hero-copy">
+          <p className="gx-pill">
+            <b aria-hidden="true" />
+            {HERO_PILL[lang]}
+          </p>{" "}
+          <h1 className="gx-title">
+            {headB ? `${headA} —` : headA}
+            {headB ? (
+              <>
+                {" "}
+                <span>{headB}</span>
+              </>
+            ) : null}
+          </h1>{" "}
+          <p className="gx-lead">{t("nx_lead")}</p>{" "}
+          <p className="gx-note">{t("nx_no_ads")}</p>{" "}
+          <div className="gx-actions">
+            <a className="gx-btn is-primary" href={localeHref(lang, "/apps")}>
               {t("b_hero_cta")}
               <ArrowUpRight className="size-4" />
             </a>{" "}
-            <a href={localeHref(lang, "/services")} className="nx-ghost">
+            <a href={localeHref(lang, "/services")} className="gx-btn">
               {SERVICES_LABEL[lang]}
               <ArrowUpRight className="size-4" />
             </a>{" "}
-            <a href={localeHref(lang, "/about")} className="nx-ghost">
+            <a href={localeHref(lang, "/about")} className="gx-btn">
               {t("nav_about")}
               <ArrowUpRight className="size-4" />
             </a>
-          </div>{" "}
-          <div className="nx-bars">
-            <BarGroupView lang={lang} group="g1" />{" "}
-            <BarGroupView lang={lang} group="g2" />{" "}
-            <BarGroupView lang={lang} group="g3" />
           </div>
         </div>{" "}
-        <div className="nx-stage">
-          <HeroMark />
+        <div className="gx-stack" aria-hidden="true">
+          {stack.map(({ card, live }, index) => {
+            const badge = appStatusLabel(card.slug, lang);
+            return (
+              <div key={card.slug} className={`gx-glass gx-float is-${index + 1}`}>
+                <span className="gx-row">
+                  <img src={live?.icon_url || card.icon} alt="" width={46} height={46} loading="lazy" decoding="async" />
+                  <span>
+                    <b>{card.name}</b>
+                    <small>{card.chips.map((chip) => t(chip)).join(" · ")}</small>
+                  </span>
+                </span>
+                <span className="gx-bar"><i style={{ width: `${86 - index * 18}%` }} /></span>
+                {badge ? <em className="gx-tag">{badge}</em> : null}
+              </div>
+            );
+          })}
         </div>
       </section>
 
-      <section className="nx-apps nx-play" aria-label={GAME_COPY.heading[lang]}>
-        <button
-          type="button"
-          className={`nx-card nx-play-card${gamesOpen ? " is-open" : ""}`}
-          aria-expanded={gamesOpen}
-          onClick={() => setGamesOpen((open) => !open)}
-        >
-          <span className="nx-card-top">
-            <span className="nx-play-mark" aria-hidden="true">
-              <i />
-              <i className="is-gold" />
-              <i />
-              <i className="is-green" />
-            </span>{" "}
-            <span>
-              <em className="nx-status">{GAME_VERSION}</em>{" "}
-              <b>{GAME_COPY.heading[lang]}</b>
-            </span>
-          </span>
-        </button>
-        {gamesOpen ? (
-          <div className="game-icon-grid">
-            {GAMES.map((game) => (
-              <a key={game.slug} href={gamePath(lang, game.slug)} aria-label={game.name[lang]}>
-                <GameIcon slug={game.slug} />
-              </a>
-            ))}
-          </div>
-        ) : null}
-      </section>
-
-      <section className="nx-apps" id="apps">
-        <p className="nx-kicker">{t("nx_apps_k")}</p>{" "}
-        <span className={`nx-drift-pin is-${DRIFT_PIN.id}`} aria-hidden="true">
-          {DRIFT_PIN.id === "ios" ? <IosMark /> : <TechMark id={DRIFT_PIN.id} />}
-        </span>
-        <div className="nx-grid">
-          {cards.map(({ card, live }) => {
+      <section className="gx-section" id="apps">
+        <p className="gx-eyebrow">{t("nx_apps_k")}</p>{" "}
+        <div className="gx-bento">
+          {cards.map(({ card, live }, index) => {
             const badge = appStatusLabel(card.slug, lang);
             const soon = appStatus(card.slug) !== "ready" && appStatus(card.slug) !== "beta";
             const built = STUDIO_APPS.find((item) => item.slug === card.slug);
             const stores = built && !soon ? statusStoreLinks(effectiveApp(built).app, live && playListed(card.slug) === false ? { ...live, play_url: "" } : live) : [];
             return (
-              <div key={card.slug} className={`nx-card${soon ? " is-soon" : ""}`}>
-                <a href={localeHref(lang, `/apps/${card.slug}`)} className="nx-card-main">
-                  <span className="nx-card-top">
-                    <span className="nx-ico">
-                      <img src={live?.icon_url || card.icon} alt="" width={52} height={52} loading="lazy" decoding="async" />
-                    </span>{" "}
-                    <span>
-                      {badge ? <><em className="nx-status">{badge}</em>{" "}</> : null}
-                      <b>{card.name}</b>
-                    </span>
-                  </span>{" "}
-                  <span className="nx-chips">
+              <div key={card.slug} className={`gx-glass gx-app${soon ? " is-soon" : " is-ready"}${index === 0 ? " is-wide" : ""}`}>
+                <a href={localeHref(lang, `/apps/${card.slug}`)} className="gx-app-main">
+                  <img src={live?.icon_url || card.icon} alt="" width={56} height={56} loading="lazy" decoding="async" />{" "}
+                  <b className="gx-app-name">{card.name}</b>{" "}
+                  <span className="gx-chips">
                     {card.chips.map((chip) => (
                       <Fragment key={chip}><em>{t(chip)}</em>{" "}</Fragment>
                     ))}
                   </span>{" "}
-                  <ArrowUpRight className="nx-go" />
+                  {badge ? <><em className="gx-tag">{badge}</em>{" "}</> : null}
+                  <ArrowUpRight className="gx-go" />
                 </a>{" "}
                 {stores.length ? (
-                  <span className="nx-card-stores">
+                  <span className="gx-stores">
                     {stores.map((store) => (
                       <Fragment key={store.id}><a
-                        className={`nx-store-btn nx-store-${store.id}`}
+                        className={`gx-store gx-store-${store.id}`}
                         href={store.href}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -423,26 +266,61 @@ export function HomeView({ apps }: { apps: StudioAppRow[] }) {
             );
           })}
           {extras.map((row) => (
-            <Fragment key={row.slug}><a href={localeHref(lang, `/apps/${row.slug}`)} className="nx-card">
-              <span className="nx-card-top">
-                <span className="nx-ico">
-                  <img src={row.icon_url || "/nibras-icon.webp"} alt="" width={52} height={52} loading="lazy" decoding="async" />
-                </span>{" "}
-                <span>
-                  {statusText(row.status, null, labels) ? (
-                    <><em className="nx-status">{statusText(row.status, null, labels)}</em>{" "}</>
-                  ) : null}
-                  <b>{row.name}</b>
-                </span>
-              </span>{" "}
-              <ArrowUpRight className="nx-go" />
+            <Fragment key={row.slug}><a href={localeHref(lang, `/apps/${row.slug}`)} className="gx-glass gx-app">
+              <span className="gx-app-main">
+                <img src={row.icon_url || "/nibras-icon.webp"} alt="" width={56} height={56} loading="lazy" decoding="async" />{" "}
+                <b className="gx-app-name">{row.name}</b>{" "}
+                {statusText(row.status, null, labels) ? (
+                  <><em className="gx-tag">{statusText(row.status, null, labels)}</em>{" "}</>
+                ) : null}
+                <ArrowUpRight className="gx-go" />
+              </span>
             </a>{" "}</Fragment>
           ))}
         </div>
       </section>
 
-      <section className="nx-apps">
-        <p className="nx-kicker">{APK_HELP[lang]}</p>{" "}
+      <section className="gx-section">
+        <p className="gx-eyebrow">{BAR_GROUPS.g1[lang]}</p>{" "}
+        <h2 className="gx-h2">{TOOLS_HEAD[lang]}</h2>{" "}
+        <div className="gx-tools nx-bars">
+          <BarGroupView lang={lang} group="g1" />{" "}
+          <BarGroupView lang={lang} group="g2" />{" "}
+          <BarGroupView lang={lang} group="g3" />
+        </div>
+      </section>
+
+      <section className="gx-section gx-play" aria-label={GAME_COPY.heading[lang]}>
+        <button
+          type="button"
+          className={`gx-glass gx-play-card${gamesOpen ? " is-open" : ""}`}
+          aria-expanded={gamesOpen}
+          onClick={() => setGamesOpen((open) => !open)}
+        >
+          <span className="nx-play-mark" aria-hidden="true">
+            <i />
+            <i className="is-gold" />
+            <i />
+            <i className="is-green" />
+          </span>{" "}
+          <span>
+            <em className="gx-tag">{GAME_VERSION}</em>{" "}
+            <b>{GAME_COPY.heading[lang]}</b>
+          </span>
+        </button>
+        {gamesOpen ? (
+          <div className="game-icon-grid">
+            {GAMES.map((game) => (
+              <a key={game.slug} href={gamePath(lang, game.slug)} aria-label={game.name[lang]}>
+                <GameIcon slug={game.slug} />
+              </a>
+            ))}
+          </div>
+        ) : null}
+      </section>
+
+      <section className="gx-section gx-apk">
+        <p className="gx-eyebrow">{APK_HELP[lang]}</p>{" "}
         <DeviceCheck lang={lang} />
         <nav className="faq-links" aria-label={APK_HELP[lang]}>
           {XETA_LINKS.map((slug) => {
@@ -457,45 +335,36 @@ export function HomeView({ apps }: { apps: StudioAppRow[] }) {
         </nav>
       </section>
 
-      <section className="nx-split">
-        <div className="nx-why">
-          <div>
-            <p className="nx-kicker">{t("nx_why_k")}</p>{" "}
-            <h2>
-              {t("nx_why_a")}{" "}
-              <span>{t("nx_why_b")}</span>
-            </h2>{" "}
-            <p>{t("nx_why_p")}</p>{" "}
-            <a className="nx-cta" href={localeHref(lang, "/apps")}>
-              {t("b_hero_cta")}
-              <ArrowUpRight className="size-4" />
-            </a>
-          </div>{" "}
-          <ul>
-            <li>
-              <Zap />{" "}
-              <b>{t("nx_w1t")}</b>{" "}
-              <span>{t("nx_w1d")}</span>
-            </li>{" "}
-            <li>
-              <Shield />{" "}
-              <b>{t("nx_w2t")}</b>{" "}
-              <span>{t("nx_w2d")}</span>
-            </li>{" "}
-            <li>
-              <BadgeCheck />{" "}
-              <b>{t("nx_w3t")}</b>{" "}
-              <span>{t("nx_w3d")}</span>
-            </li>{" "}
-            <li>
-              <RefreshCw />{" "}
-              <b>{t("nx_w4t")}</b>{" "}
-              <span>{t("nx_w4d")}</span>
-            </li>
-          </ul>
-        </div>{" "}
-        <aside className="nx-who">
-          <p className="nx-kicker">{t("nx_who_k")}</p>{" "}
+      <section className="gx-section">
+        <p className="gx-eyebrow">{t("nx_why_k")}</p>{" "}
+        <h2 className="gx-h2">
+          {t("nx_why_a")} <span>{t("nx_why_b")}</span>
+        </h2>{" "}
+        <p className="gx-lead">{t("nx_why_p")}</p>{" "}
+        <ul className="gx-why">
+          <li className="gx-glass">
+            <i><Zap /></i>{" "}
+            <b>{t("nx_w1t")}</b>{" "}
+            <span>{t("nx_w1d")}</span>
+          </li>{" "}
+          <li className="gx-glass">
+            <i><Shield /></i>{" "}
+            <b>{t("nx_w2t")}</b>{" "}
+            <span>{t("nx_w2d")}</span>
+          </li>{" "}
+          <li className="gx-glass">
+            <i><BadgeCheck /></i>{" "}
+            <b>{t("nx_w3t")}</b>{" "}
+            <span>{t("nx_w3d")}</span>
+          </li>{" "}
+          <li className="gx-glass">
+            <i><RefreshCw /></i>{" "}
+            <b>{t("nx_w4t")}</b>{" "}
+            <span>{t("nx_w4d")}</span>
+          </li>
+        </ul>{" "}
+        <aside className="gx-glass gx-who">
+          <p className="gx-eyebrow">{t("nx_who_k")}</p>{" "}
           <p>{t("nx_who_1")}</p>{" "}
           <p>{t("nx_who_2")}</p>{" "}
           <p>{t("nx_who_3")}</p>{" "}
@@ -505,7 +374,7 @@ export function HomeView({ apps }: { apps: StudioAppRow[] }) {
         </aside>
       </section>
 
-      <footer className="nx-foot">
+      <footer className="gx-foot">
         <nav className="nx-foot-extra">
           <NavMenu section="resources" />{" "}
           <NavMenu section="guides" />

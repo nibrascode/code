@@ -45,7 +45,7 @@ export const STUDIO_APPS: StudioApp[] = [
     name: "Nibras Arabic",
     icon: "/apps/nibras-arabic-v2.webp",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.nibrasarabic.app",
-    huaweiStoreUrl: "https://urldra.cloud.huawei.com/CkyddvOyXK",
+    huaweiStoreUrl: "https://appgallery.huawei.com/app/C119178497",
     leadKey: "arabic_lead",
     bodyKey: "arabic_body",
     features: ["arabic_f1", "arabic_f2", "arabic_f3", "arabic_f4", "arabic_f5", "arabic_f6"],
@@ -91,7 +91,8 @@ export const STUDIO_APPS: StudioApp[] = [
     slug: "nibras-nova",
     name: "Nibras Nova",
     icon: "/apps/nibras-nova.webp",
-    playStoreUrl: null,
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.nibras.nova",
+    huaweiStoreUrl: "https://appgallery.huawei.com/app/C119593743",
     leadKey: "nova_lead",
     bodyKey: "nova_body",
     features: ["nova_f1", "nova_f2", "nova_f3"],
@@ -182,7 +183,7 @@ export const APP_STATUS: Record<AppSlug, AppStatus> = {
   "nibras-scan": "building",
   "majmu-al-fatawa": "building",
   "nibras-note": "planned",
-  "nibras-nova": "building",
+  "nibras-nova": "ready",
   "nibras-plans": "planned",
 };
 

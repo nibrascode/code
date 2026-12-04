@@ -30,7 +30,8 @@ export function SiteHeader() {
       <div className="site-header-inner">
         <div className="brand-cluster">
           <a href={home} className="brand-mark" aria-label="Nibras Code">
-            <img src="/nibras-icon.png" alt="Nibras Code" className="brand-icon" />
+            <img src="/nibras-icon.png" alt="" className="brand-icon" />
+            <span className="brand-word">Nibras Code</span>
           </a>
           {isHome ? (
             <a href={localeHref(lang, "/about")} className="nav-link about-link">
