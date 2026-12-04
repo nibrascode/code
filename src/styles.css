@@ -12491,3 +12491,176 @@ body[data-scene] .simple-app::before {
   .site-header .header-links { order: 3; flex: 1 1 100%; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; overflow-x: auto; }
   .site-header .back-link { padding: 0 10px; background: rgb(255 255 255 / 0.05); border: 1px solid rgb(255 255 255 / 0.08); }
 }
+
+/* =====================================================================
+   LIGHT THEME (homepage only) — shared structure. Variant tokens live in
+   the variant block below. Everything is scoped to body.is-home so inner
+   pages keep the dark glass theme. No markup / content / SEO changes.
+   ===================================================================== */
+html:has(body.is-home) { background: var(--lt-bg, #fff); }
+body.is-home {
+  --gx-bg: var(--lt-bg);
+  --gx-text: var(--lt-text);
+  --gx-muted: var(--lt-muted);
+  --gx-faint: var(--lt-faint);
+  --gx-glass: var(--lt-card);
+  --gx-line: var(--lt-line);
+  --gx-line-hot: var(--lt-accent);
+  --gx-shadow: var(--lt-shadow);
+  --gx-blue: var(--lt-accent);
+  --gx-cyan: var(--lt-accent2);
+  --color-fg: var(--lt-text);
+  --color-line-strong: var(--lt-line);
+  --color-border: var(--lt-line);
+  background: var(--lt-bg);
+  color: var(--lt-text);
+  color-scheme: light;
+}
+body.is-home .site-backdrop,
+body.is-home .site-bg-base { background: var(--lt-bg); }
+body.is-home .site-backdrop::after { background: none; }
+body.is-home .gx-bg-orb,
+body.is-home .gx-orb { display: none; }
+body.is-home .page-spotlight { display: none; }
+
+/* nav */
+body.is-home .gx-brand { color: var(--lt-text); }
+body.is-home .gx-links { background: var(--lt-nav-bg); border-color: var(--lt-line); box-shadow: var(--lt-nav-shadow, none); }
+body.is-home .gx-links a { color: var(--lt-muted); }
+body.is-home .gx-links a:hover { background: var(--lt-hover); color: var(--lt-text); }
+body.is-home .gx .lang-trigger,
+body.is-home .gx .lang-pick { background-color: var(--lt-nav-bg); border-color: var(--lt-line); color: var(--lt-text); box-shadow: none; }
+body.is-home .gx .lang-trigger *,
+body.is-home .gx .lang-trigger svg { color: var(--lt-text); }
+body.is-home .gx .lang-pick { background-image: linear-gradient(45deg, transparent 50%, var(--lt-muted) 50%), linear-gradient(135deg, var(--lt-muted) 50%, transparent 50%); }
+body.is-home .gx .lang-pick option { background-color: #fff; color: #0f172a; }
+
+/* hero */
+body.is-home .gx-pill { color: var(--lt-pill-text); background: var(--lt-pill-bg); border-color: var(--lt-pill-line); }
+body.is-home .gx-pill b { background: var(--lt-accent); box-shadow: 0 0 0 4px var(--lt-pill-bg); }
+body.is-home .gx .gx-title { color: var(--lt-text); }
+body.is-home .gx .gx-title span { background: var(--lt-title-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+body.is-home .gx .gx-lead { color: var(--lt-muted); }
+body.is-home .gx .gx-note { color: var(--lt-faint); }
+body.is-home .gx-btn { color: var(--lt-text); background: var(--lt-btn2-bg); border-color: var(--lt-btn2-line); box-shadow: var(--lt-btn2-shadow, none); }
+body.is-home .gx-btn:hover { background: var(--lt-btn2-hover); }
+body.is-home .gx-btn.is-primary { color: #fff; background: var(--lt-btn-bg); border-color: var(--lt-btn-line, transparent); box-shadow: var(--lt-btn-shadow); }
+body.is-home .gx-btn.is-primary:hover { background: var(--lt-btn-bg); filter: brightness(1.06); }
+body.is-home .gx-row b { color: var(--lt-text); }
+body.is-home .gx-row small { color: var(--lt-faint); }
+body.is-home .gx-bar { background: var(--lt-bar); }
+body.is-home .gx-bar i { background: var(--lt-bar-fill); }
+
+/* sections */
+body.is-home .gx-eyebrow { color: var(--lt-eyebrow); }
+body.is-home .gx .gx-h2 { color: var(--lt-text); }
+body.is-home .gx .gx-h2 span { color: var(--lt-accent); }
+body.is-home .gx-tag { color: var(--lt-muted); background: var(--lt-tag-bg); }
+body.is-home .gx-app.is-ready .gx-tag { color: #047857; background: #d1fae5; }
+body.is-home .gx-app.is-wide { background: var(--lt-wide); }
+body.is-home .gx-app-name { color: var(--lt-text); }
+body.is-home .gx-chips { color: var(--lt-faint); }
+body.is-home .gx-go { color: var(--lt-faint); }
+body.is-home .gx-store { color: var(--lt-text); background: var(--lt-store-bg); border-color: var(--lt-line); }
+body.is-home .gx-store-play { color: #047857; background: #ecfdf5; border-color: #a7f3d0; }
+body.is-home .gx-store-huawei { color: #b91c1c; background: #fef2f2; border-color: #fecaca; }
+body.is-home .gx-store:hover { filter: brightness(0.97); }
+body.is-home .gx-app.is-soon .gx-tag { color: #92400e; background: #fef3c7; }
+
+/* tool groups */
+body.is-home .gx-tools .nx-c .nx-bar-group-title,
+body.is-home .gx-tools .nx-bar-group-title { color: var(--lt-eyebrow) !important; }
+body.is-home .gx-tools .nx-c::before,
+body.is-home .gx-tools .nx-bar-group::before { display: none !important; }
+body.is-home .gx-tools .nx-c--list .nx-bar-group-grid > a { background: var(--lt-chip-bg) !important; border: 1px solid var(--lt-chip-line) !important; color: var(--lt-text) !important; }
+body.is-home .gx-tools .nx-c--list .nx-bar-group-grid > a:hover { background: var(--lt-chip-hover) !important; border-color: var(--lt-accent) !important; }
+body.is-home .gx-tools .nx-c a,
+body.is-home .gx-tools .nx-c a span,
+body.is-home .gx-tools .nx-c a b,
+body.is-home .gx-tools .nx-c .nx-qr-text b { color: var(--lt-text) !important; }
+body.is-home .gx-tools .nx-c .nx-qr-text small { color: var(--lt-faint); }
+
+/* games / apk */
+body.is-home .gx-play-card b { color: var(--lt-text); }
+body.is-home .gx-play-card.is-open { border-color: var(--lt-accent); }
+body.is-home .gx-apk .faq-links a { background: var(--lt-chip-bg); border-color: var(--lt-chip-line); color: var(--lt-muted); }
+body.is-home .gx-apk .faq-links a:hover { border-color: var(--lt-accent); color: var(--lt-text); }
+
+/* why / who */
+body.is-home .gx-why i { color: #fff; background: var(--lt-icon-bg); box-shadow: var(--lt-icon-shadow, none); }
+body.is-home .gx-why b { color: var(--lt-text); }
+body.is-home .gx-why span { color: var(--lt-muted); }
+body.is-home .gx-who p { color: var(--lt-muted); }
+body.is-home .gx-who .nx-verse { color: var(--lt-text) !important; }
+body.is-home [data-testid="device-check"] { color: var(--lt-text) !important; background: var(--lt-card-solid) !important; }
+
+/* footer */
+body.is-home .gx-foot { border-top-color: var(--lt-line); color: var(--lt-faint); }
+body.is-home .gx-foot .nx-copy,
+body.is-home .site-legal,
+body.is-home .site-legal a { color: var(--lt-faint); }
+body.is-home .gx-foot .nx-foot-extra .footer-faq,
+body.is-home .gx-foot .nx-foot-extra .nav-drop { color: var(--lt-text); background: var(--lt-chip-bg); border-color: var(--lt-chip-line); }
+body.is-home .gx-foot .nx-foot-extra .nav-drop button { color: var(--lt-text); }
+body.is-home .footer-faq:hover,
+body.is-home .site-legal a:hover { color: var(--lt-text); }
+body.is-home .nav-pop { background: #fff; border-color: var(--lt-line); box-shadow: 0 18px 40px rgb(15 23 42 / 0.14); }
+body.is-home .nav-pop a { color: #334155; }
+body.is-home .nav-pop a:hover { background: #f1f5f9; color: #0f172a; }
+body.is-home .app-suggest a { background: var(--lt-card-solid); color: var(--lt-text); box-shadow: inset 0 0 0 1px var(--lt-line); }
+body.is-home .app-suggest small { color: var(--lt-faint); }
+
+/* ---- Variant B: soft warm cream, gentle gradients, frosted glass ---- */
+body.is-home {
+  --lt-bg: #fbf5ec;
+  --lt-text: #2a1f17;
+  --lt-muted: #6a5646;
+  --lt-faint: #8a7767;
+  --lt-accent: #e2552d;
+  --lt-accent2: #f59e0b;
+  --lt-card: linear-gradient(160deg, rgb(255 255 255 / 0.78), rgb(255 255 255 / 0.5));
+  --lt-card-solid: rgb(255 255 255 / 0.7);
+  --lt-line: rgb(120 82 40 / 0.14);
+  --lt-shadow: 0 24px 60px -28px rgb(150 90 40 / 0.35), inset 0 1px 0 rgb(255 255 255 / 0.9);
+  --lt-nav-bg: rgb(255 255 255 / 0.6);
+  --lt-nav-shadow: 0 8px 24px -14px rgb(150 90 40 / 0.3);
+  --lt-hover: rgb(226 85 45 / 0.09);
+  --lt-pill-text: #b4401e;
+  --lt-pill-bg: rgb(255 255 255 / 0.65);
+  --lt-pill-line: rgb(226 85 45 / 0.28);
+  --lt-title-grad: linear-gradient(90deg, #e2552d, #f59e0b 55%, #d6336c);
+  --lt-btn-bg: linear-gradient(135deg, #f0683a, #e2442d);
+  --lt-btn-shadow: 0 14px 34px -10px rgb(226 85 45 / 0.6);
+  --lt-btn2-bg: rgb(255 255 255 / 0.6);
+  --lt-btn2-line: rgb(120 82 40 / 0.2);
+  --lt-btn2-hover: rgb(255 255 255 / 0.9);
+  --lt-bar: rgb(120 82 40 / 0.12);
+  --lt-bar-fill: linear-gradient(90deg, #f59e0b, #e2552d);
+  --lt-eyebrow: #c2461f;
+  --lt-tag-bg: rgb(120 82 40 / 0.09);
+  --lt-wide: linear-gradient(135deg, rgb(253 224 171 / 0.7), rgb(251 207 232 / 0.55));
+  --lt-store-bg: rgb(255 255 255 / 0.8);
+  --lt-chip-bg: rgb(255 255 255 / 0.55);
+  --lt-chip-line: rgb(120 82 40 / 0.12);
+  --lt-chip-hover: rgb(255 255 255 / 0.95);
+  --lt-icon-bg: linear-gradient(135deg, #f59e0b, #e2552d);
+  --lt-icon-shadow: 0 8px 18px -8px rgb(226 85 45 / 0.7);
+}
+body.is-home .gx-orb { display: block; filter: blur(100px); }
+body.is-home .gx-orb.is-blue { background: #ffb88a; opacity: 0.6; }
+body.is-home .gx-orb.is-violet { background: #f5a3c7; opacity: 0.42; }
+body.is-home .gx-orb.is-cyan { background: #fde68a; opacity: 0.65; }
+body.is-home .gx > .gx-orbs::before,
+body.is-home .gx > .gx-orbs::after { content: ""; position: absolute; border-radius: 50%; filter: blur(110px); width: 520px; height: 520px; }
+body.is-home .gx > .gx-orbs::before { left: -160px; top: 2300px; background: #f9c3a0; opacity: 0.5; }
+body.is-home .gx > .gx-orbs::after { right: -160px; top: 3500px; background: #f5b5d2; opacity: 0.45; }
+body.is-home { --gx-radius: 26px; }
+body.is-home .gx-app { border-radius: 26px; }
+body.is-home .gx-glass, body.is-home .gx-app { border-color: rgb(255 255 255 / 0.85); outline: 1px solid rgb(120 82 40 / 0.1); outline-offset: -1px; }
+body.is-home .gx-tools .nx-c { border-radius: 26px !important; border-color: rgb(255 255 255 / 0.85) !important; }
+body.is-home .gx-why li { border-radius: 26px; }
+body.is-home .gx-links { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+body.is-home .gx-app:hover { box-shadow: 0 30px 60px -26px rgb(226 85 45 / 0.4), inset 0 1px 0 #fff; }
+body.is-home .gx .gx-title { font-weight: 700; }
+body.is-home .gx-store-play, body.is-home .gx-store-huawei, body.is-home .gx-store { border-radius: 999px; }
+body.is-home .gx-btn { border-radius: 999px; }
