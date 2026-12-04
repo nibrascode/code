@@ -2,6 +2,7 @@ import { useRouterState } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { LanguageSwitch } from "@/components/language-switch";
 import { NavMenu } from "@/components/nav-menu";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { faqPath } from "@/lib/faq";
 import { gamePath } from "@/lib/games";
 import { useI18n } from "@/lib/i18n-context";
@@ -77,6 +78,7 @@ export function SiteHeader() {
               </a>
             ) : null}
           </div>{" "}
+          <ThemeToggle />{" "}
           <LanguageSwitch />
         </div>
       </div>

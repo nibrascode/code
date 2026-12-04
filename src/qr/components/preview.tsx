@@ -27,7 +27,7 @@ export function QrPreview({
         className,
       )}
     >
-      <div className="w-full [&_svg]:block [&_svg]:h-auto [&_svg]:w-full" dangerouslySetInnerHTML={{ __html: svg }} />
+      <div className="nx-keep-colors w-full [&_svg]:block [&_svg]:h-auto [&_svg]:w-full" dangerouslySetInnerHTML={{ __html: svg }} />
     </div>
   );
 }
