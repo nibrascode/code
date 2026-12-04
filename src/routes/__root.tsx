@@ -64,7 +64,7 @@ export const Route = createRootRoute({
       meta: [
         { charSet: "utf-8" },
         { name: "viewport", content: "width=device-width, initial-scale=1" },
-        { name: "theme-color", content: "#10203a" },
+        { name: "theme-color", content: "#ffffff" },
         { name: "msvalidate.01", content: "68E3EDC6C5786EFB6CA2F8908BEBD488" },
         ...seo.meta,
       ],
@@ -411,7 +411,12 @@ function RootDocument() {
   const htmlLang = isZhPrivacy ? "zh-CN" : lang;
 
   return (
-    <html lang={htmlLang} dir={lang === "ar" && !isZhPrivacy ? "rtl" : "ltr"} suppressHydrationWarning>
+    <html
+        lang={htmlLang}
+        dir={lang === "ar" && !isZhPrivacy ? "rtl" : "ltr"}
+        data-theme={typeof document !== "undefined" ? (document.documentElement.getAttribute("data-theme") ?? "light") : "light"}
+        suppressHydrationWarning
+      >
       <head>
         <HeadContent />
         <SeoLinks />

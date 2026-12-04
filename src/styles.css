@@ -12504,6 +12504,11 @@ body[data-scene] .simple-app::before {
 .theme-toggle:hover { background: rgb(255 255 255 / 0.12); }
 .theme-toggle:focus-visible { outline: 2px solid var(--color-ring, #6d84ff); outline-offset: 2px; }
 .theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .theme-icon-sun { display: none; }
+.theme-toggle .theme-icon-moon { display: block; }
+html[data-theme="dark"] .theme-toggle .theme-icon-sun { display: block; }
+html[data-theme="dark"] .theme-toggle .theme-icon-moon { display: none; }
+
 .gx-nav-end { align-items: center; gap: 8px; }
 .site-header .header-actions { align-items: center; }
 .site-header .theme-toggle { margin-inline-end: 8px; }

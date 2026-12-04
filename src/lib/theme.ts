@@ -1,34 +1,35 @@
-/** Site theme: dark is the default; "light" is an opt-in choice kept in localStorage. */
+/** Site theme: light (P2) is the default; "dark" is an opt-in choice kept in localStorage. */
 export const THEME_KEY = "nibras_theme";
 export type Theme = "dark" | "light";
 export const THEME_COLOR: Record<Theme, string> = { dark: "#10203a", light: "#ffffff" };
 
 /**
- * Tiny blocking script for <head>: sets html[data-theme] (and meta theme-color) before first paint so a
- * saved light choice never flashes dark. Without a saved choice nothing changes (dark stays the default).
+ * Tiny blocking script for <head>: sets html[data-theme] (and meta theme-color) before first paint
+ * so there is no flash. No saved choice, or a saved "light", means light. Only a saved "dark"
+ * switches to dark. Existing visitors who already saved "light" stay on light.
  */
 export const THEME_INIT_SCRIPT =
-  "(function(){try{if(localStorage.getItem('" +
+  "(function(){try{var dark=localStorage.getItem('" +
   THEME_KEY +
-  "')!=='light')return;var d=document.documentElement;d.setAttribute('data-theme','light');var s=function(){var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content','" +
+  "')==='dark';var d=document.documentElement;d.setAttribute('data-theme',dark?'dark':'light');var c=dark?'" +
+  THEME_COLOR.dark +
+  "':'" +
   THEME_COLOR.light +
-  "')};s();document.addEventListener('DOMContentLoaded',s)}catch(e){}})();";
+  "';var s=function(){var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',c);var b=document.querySelector('[data-testid=theme-toggle]');if(b){var l=b.getAttribute(dark?'data-label-dark':'data-label-light');if(l){b.setAttribute('aria-label',l);b.setAttribute('title',l)}}};s();document.addEventListener('DOMContentLoaded',s)}catch(e){try{document.documentElement.setAttribute('data-theme','light')}catch(_){}}})();";
 
 export function readTheme(): Theme {
-  if (typeof document === "undefined") return "dark";
-  return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+  if (typeof document === "undefined") return "light";
+  return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
 }
 
 export function applyTheme(theme: Theme, persist = true) {
   const root = document.documentElement;
-  if (theme === "light") root.setAttribute("data-theme", "light");
-  else root.removeAttribute("data-theme");
+  root.setAttribute("data-theme", theme);
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute("content", THEME_COLOR[theme]);
   if (!persist) return;
   try {
-    if (theme === "light") localStorage.setItem(THEME_KEY, "light");
-    else localStorage.removeItem(THEME_KEY);
+    localStorage.setItem(THEME_KEY, theme);
   } catch {
     /* storage blocked: the choice just lasts for this page view */
   }
