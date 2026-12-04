@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, ChevronDown, Download, ExternalLink, Lock, ShieldCheck, Sparkles, X } from "lucide-react";
+import { StoreMark } from "@/components/store-marks";
 import type { Lang } from "@/lib/i18n";
 import { STUDIO_APPS, appStatus, appStatusLabel, appStoreLinks, statusStoreLinks, type StudioApp } from "@/lib/apps";
 import { effectiveApp, playListed, pick, shotsFor } from "@/lib/app-store";
@@ -178,13 +179,13 @@ export function StoreAppPage({ app: rawApp, live }: { app: StudioApp; live?: Stu
             {stores.map((s) => (
               <a
                 key={s.id}
-                className={`ns-get ns-get-${s.id}`}
+                className={`ns-get ns-get-${s.id} store-keep-colors`}
                 href={s.href}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => countDownload(app.slug)}
               >
-                <Download className="size-4" />
+                <StoreMark kind={s.id} className="store-mark" />
                 {l.get} · {s.label}
               </a>
             ))}

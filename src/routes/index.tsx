@@ -6,6 +6,7 @@ import { AppSuggest } from "@/components/app-suggest";
 import { LanguageSwitch } from "@/components/language-switch";
 import { NavMenu } from "@/components/nav-menu";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { StoreMark } from "@/components/store-marks";
 import { SiteLegal } from "@/components/site-header";
 import { SERVICES_LABEL } from "@/components/services-page";
 import { BAR, BAR_GROUPS, BarGroupView } from "@/components/home-bars";
@@ -307,11 +308,12 @@ export function HomeView({ apps }: { apps: StudioAppRow[] }) {
                   <span className="gx-stores">
                     {stores.map((store) => (
                       <Fragment key={store.id}><a
-                        className={`gx-store gx-store-${store.id}`}
+                        className={`gx-store gx-store-${store.id} store-keep-colors`}
                         href={store.href}
                         target="_blank"
                         rel="noopener noreferrer"
                       >
+                        <StoreMark kind={store.id} />
                         {store.label}
                       </a>{" "}</Fragment>
                     ))}

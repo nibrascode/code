@@ -1,5 +1,6 @@
 import { createFileRoute, redirect } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
+import { StoreMark } from "@/components/store-marks";
 import { STUDIO_APPS, appStatusLabel, statusStoreLinks, type AppSlug } from "@/lib/apps";
 import { effectiveApp, playListed } from "@/lib/app-store";
 import { useI18n } from "@/lib/i18n-context";
@@ -59,7 +60,8 @@ export function AppsIndex({ apps }: { apps: readonly StudioAppRow[] | null | und
               {stores.length ? (
                 <span className="nx-card-stores">
                   {stores.map((store) => (
-                    <a key={store.id} href={store.href} target="_blank" rel="noopener noreferrer">
+                    <a key={store.id} href={store.href} target="_blank" rel="noopener noreferrer" className={`store-keep-colors gx-store-${store.id}`}>
+                      <StoreMark kind={store.id} />
                       {store.label}
                     </a>
                   ))}

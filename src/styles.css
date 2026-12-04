@@ -1240,10 +1240,10 @@ html[dir="rtl"] .marquee-track {
 
 .download-stores .store-play_url,
 .download-stores .store-play_url:hover {
-  background: #01875f;
+  background: #000;
   color: #fff;
-  border-color: #01875f;
-  box-shadow: 0 10px 28px rgb(1 135 95 / 0.28);
+  border-color: #000;
+  box-shadow: 0 10px 28px rgb(0 0 0 / 0.28);
 }
 
 .download-stores .store-huawei_url,
@@ -6043,8 +6043,8 @@ body.is-home .noise {
 }
 
 .nx-store-play {
-  background: #01875f;
-  border-color: #01875f;
+  background: #000;
+  border-color: #000;
   color: #fff !important;
 }
 
@@ -11502,10 +11502,11 @@ body.is-planner .site-backdrop {
 .ns-get.is-soon { background: rgb(255 255 255 / 0.06); color: #b9bfcc; box-shadow: inset 0 0 0 1px var(--ns-line); cursor: not-allowed; }
 
 .ns-get-play {
-  background: #01875f;
-  border-color: #01875f;
+  background: #000;
+  border-color: #000;
   color: #fff;
 }
+.ns-get .store-mark { width: 18px; height: 18px; flex: none; }
 .ns-get-play:hover {
   filter: brightness(1.06);
 }
@@ -12380,10 +12381,11 @@ body[data-scene] .simple-app::before {
 .gx-app-main .gx-tag { margin-top: 10px; }
 .gx-go { position: absolute; top: 20px; inset-inline-end: 20px; width: 18px; height: 18px; color: #7384a8; }
 .gx-stores { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 22px 20px; }
-.gx-store { flex: 1 1 auto; padding: 9px 12px; border-radius: 12px; text-align: center; font-size: 13px; font-weight: 600; color: #fff; background: rgb(255 255 255 / 0.07); border: 1px solid rgb(255 255 255 / 0.12); }
-.gx-store-play { background: rgb(16 163 127 / 0.22); border-color: rgb(52 211 153 / 0.35); }
-.gx-store-huawei { background: rgb(207 10 44 / 0.2); border-color: rgb(248 113 113 / 0.35); }
-.gx-store:hover { filter: brightness(1.15); }
+.gx-store { flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 9px 12px; border-radius: 12px; text-align: center; font-size: 13px; font-weight: 600; color: #fff; background: rgb(255 255 255 / 0.07); border: 1px solid rgb(255 255 255 / 0.12); }
+.gx-store .store-mark { width: 16px; height: 16px; flex: none; }
+.gx-store-play { color: #fff; background: #000; border-color: #000; }
+.gx-store-huawei { color: #fff; background: #cf0a2c; border-color: #c8102e; }
+.gx-store:hover { filter: brightness(1.12); }
 
 .gx-tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; }
 .gx-tools .nx-bar-group { padding: 20px; border-radius: var(--gx-radius); background: var(--gx-glass); border: 1px solid var(--gx-line); box-shadow: var(--gx-shadow); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
@@ -12478,10 +12480,14 @@ body[data-scene] .simple-app::before {
 }
 .gx-tools .nx-c--list .nx-bar-group-grid > a .nx-qr-text b { font-size: 14px !important; font-weight: 600 !important; letter-spacing: 0 !important; text-align: start !important; }
 .nx-card-stores a { display: inline-flex; align-items: center; justify-content: center; padding: 9px 14px; border-radius: 12px; font-size: 13px; font-weight: 600; color: #fff; background: rgb(255 255 255 / 0.07); border: 1px solid rgb(255 255 255 / 0.12); }
-.nx-card-stores a[href*="play.google"] { background: rgb(16 163 127 / 0.22); border-color: rgb(52 211 153 / 0.35); }
+.nx-card-stores a { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.nx-card-stores .store-mark { width: 14px; height: 14px; flex: none; }
+.nx-card-stores a[href*="play.google"],
+.nx-card-stores .gx-store-play { color: #fff; background: #000; border-color: #000; }
 .nx-card-stores a[href*="huawei"],
 .nx-card-stores a[href*="urldra"],
-.nx-card-stores a[href*="appgallery"] { background: rgb(207 10 44 / 0.2); border-color: rgb(248 113 113 / 0.35); }
+.nx-card-stores a[href*="appgallery"],
+.nx-card-stores .gx-store-huawei { color: #fff; background: #cf0a2c; border-color: #c8102e; }
 /* shared header on narrow screens: brand + language on row 1, scrollable links on row 2 */
 .header-links { justify-content: flex-start; }
 @media (max-width: 900px) {
@@ -12998,4 +13004,63 @@ html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .sit
   font-display: swap;
   src: url(/fonts/inter-latin-2.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Official Play / AppGallery badge colours — both themes, including P2 light.
+   Inner pages invert the whole document; store-keep-colors (like images) is
+   inverted again so the brand colours stay true. */
+html[data-theme="light"] body.is-home .gx-store { color: #fff; border: 0; }
+html[data-theme="light"] body.is-home .gx-store-play,
+html[data-theme="light"] body.is-home .gx-store-play:hover {
+  color: #fff; background: #000; border-color: #000;
+}
+html[data-theme="light"] body.is-home .gx-store-huawei,
+html[data-theme="light"] body.is-home .gx-store-huawei:hover {
+  color: #fff; background: #cf0a2c; border-color: #c8102e;
+}
+html[data-theme="light"] body.is-home .gx-store:hover { filter: brightness(1.12); background: unset; }
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .store-keep-colors,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .gx-store-play,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .gx-store-huawei,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .ns-get-play,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .ns-get-huawei,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-store-play,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-store-huawei,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .download-stores .store-play_url,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .download-stores .store-huawei_url,
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-card-stores a[href*="play.google"],
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-card-stores a[href*="huawei"],
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-card-stores a[href*="urldra"],
+html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-card-stores a[href*="appgallery"] {
+  filter: invert(1) hue-rotate(180deg) !important;
+  isolation: isolate;
+}
+
+.ns-get.ns-get-play,
+.ns-get.ns-get-play:hover,
+.download-stores a.store-play_url,
+.download-stores a.store-play_url:hover,
+.nx-store-play,
+.nx-card-stores .gx-store-play,
+.nx-card-stores a[href*="play.google"] {
+  background: #000 !important;
+  background-image: none !important;
+  color: #fff !important;
+  border-color: #000 !important;
+  box-shadow: 0 8px 22px rgb(0 0 0 / 0.22);
+}
+.ns-get.ns-get-huawei,
+.ns-get.ns-get-huawei:hover,
+.download-stores a.store-huawei_url,
+.download-stores a.store-huawei_url:hover,
+.nx-store-huawei,
+.nx-card-stores .gx-store-huawei,
+.nx-card-stores a[href*="huawei"],
+.nx-card-stores a[href*="urldra"],
+.nx-card-stores a[href*="appgallery"] {
+  background: #cf0a2c !important;
+  background-image: none !important;
+  color: #fff !important;
+  border-color: #c8102e !important;
+  box-shadow: 0 8px 22px rgb(207 10 44 / 0.28);
 }
