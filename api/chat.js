@@ -250,7 +250,7 @@ async function handler(req, res) {
       if (out.startsWith("::qrimg::")) {
         const [first, ...rest] = out.split("\n");
         const value = first.slice("::qrimg::".length).trim().slice(0, 500);
-        const url = `https://www.nibrascode.com/api/qr?text=${encodeURIComponent(value)}`;
+        const url = `https://nibrascode.com/api/qr?text=${encodeURIComponent(value)}`;
         res.status(200).json({ success: true, reply: rest.join("\n").trim() || T.qrReady, url, usedAI: false });
         return;
       }

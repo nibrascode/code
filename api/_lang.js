@@ -43,7 +43,7 @@ const M = {
     qrAsk: ["QR xidməti açıqdır. Növü seç, xanaları doldur.", "Ünvan, mətn, telefon, e-poçt, WhatsApp, Wi-Fi, vizit kartı, SMS, yer və ya tədbir.", "Boş xana ilə hazırlanmır. Dolan kimi şəkil və QR səhifəsi açılır."],
     qrExplain: "QR kod bir ünvanı, mətni və ya telefonu kiçik şəklə yığır. Telefon kamerası onu oxuyur.",
     kinds: { whatsapp: "WhatsApp", wifi: "Wi-Fi", vcard: "Vizit kartı", email: "E-poçt", phone: "Telefon", url: "Ünvan", text: "Mətn", qr: "QR" },
-    erase: "Nibras Erase şəklin fonunu silir. Şəkli seç, keyfiyyəti seç, fonu sil, lazımdırsa kənarı fırça ilə düzəlt, sonra PNG, JPG və ya WebP yüklə. Şəkil serverə yüklənmir, hamısı brauzerdə gedir. Səhifə: https://www.nibrascode.com/erase",
+    erase: "Nibras Erase şəklin fonunu silir. Şəkli seç, keyfiyyəti seç, fonu sil, lazımdırsa kənarı fırça ilə düzəlt, sonra PNG, JPG və ya WebP yüklə. Şəkil serverə yüklənmir, hamısı brauzerdə gedir. Səhifə: https://nibrascode.com/erase",
   },
   en: {
     post: "Only POST requests are accepted.",
@@ -55,7 +55,7 @@ const M = {
     qrAsk: ["The QR service is open. Pick a type and fill in the fields.", "Link, text, phone, email, WhatsApp, Wi-Fi, business card, SMS, location or event.", "It will not be created with empty fields. As soon as they are filled, the image and the QR page open."],
     qrExplain: "A QR code packs a link, text or phone number into a small image. A phone camera reads it.",
     kinds: { whatsapp: "WhatsApp", wifi: "Wi-Fi", vcard: "Business card", email: "Email", phone: "Phone", url: "Link", text: "Text", qr: "QR" },
-    erase: "Nibras Erase removes the background of a photo. Pick a photo, pick the quality, remove the background, fix the edge with the brush if needed, then download PNG, JPG or WebP. The photo is not uploaded; everything runs in your browser. Page: https://www.nibrascode.com/en/erase",
+    erase: "Nibras Erase removes the background of a photo. Pick a photo, pick the quality, remove the background, fix the edge with the brush if needed, then download PNG, JPG or WebP. The photo is not uploaded; everything runs in your browser. Page: https://nibrascode.com/en/erase",
   },
   tr: {
     post: "Yalnızca POST isteği kabul edilir.",
@@ -67,7 +67,7 @@ const M = {
     qrAsk: ["QR hizmeti açık. Türü seç, alanları doldur.", "Adres, metin, telefon, e-posta, WhatsApp, Wi-Fi, kartvizit, SMS, konum veya etkinlik.", "Boş alanla hazırlanmaz. Dolunca görsel ve QR sayfası açılır."],
     qrExplain: "QR kod bir adresi, metni veya telefonu küçük bir görsele sığdırır. Telefon kamerası onu okur.",
     kinds: { whatsapp: "WhatsApp", wifi: "Wi-Fi", vcard: "Kartvizit", email: "E-posta", phone: "Telefon", url: "Adres", text: "Metin", qr: "QR" },
-    erase: "Nibras Erase fotoğrafın arka planını siler. Fotoğrafı seç, kaliteyi seç, arka planı sil, gerekirse kenarı fırçayla düzelt, sonra PNG, JPG veya WebP indir. Fotoğraf sunucuya yüklenmez, her şey tarayıcıda olur. Sayfa: https://www.nibrascode.com/erase",
+    erase: "Nibras Erase fotoğrafın arka planını siler. Fotoğrafı seç, kaliteyi seç, arka planı sil, gerekirse kenarı fırçayla düzelt, sonra PNG, JPG veya WebP indir. Fotoğraf sunucuya yüklenmez, her şey tarayıcıda olur. Sayfa: https://nibrascode.com/erase",
   },
   ar: {
     post: "يُقبل طلب POST فقط.",
@@ -79,7 +79,7 @@ const M = {
     qrAsk: ["خدمة QR متاحة. اختر النوع واملأ الحقول.", "رابط، نص، هاتف، بريد إلكتروني، WhatsApp، Wi-Fi، بطاقة عمل، SMS، موقع أو فعالية.", "لا يتم الإنشاء بحقول فارغة. بمجرد ملئها تُفتح الصورة وصفحة QR."],
     qrExplain: "رمز QR يضع رابطاً أو نصاً أو رقم هاتف في صورة صغيرة. تقرؤه كاميرا الهاتف.",
     kinds: { whatsapp: "WhatsApp", wifi: "Wi-Fi", vcard: "بطاقة عمل", email: "بريد إلكتروني", phone: "هاتف", url: "رابط", text: "نص", qr: "QR" },
-    erase: "يزيل Nibras Erase خلفية الصورة. اختر الصورة والجودة، ثم أزل الخلفية، وصحّح الحافة بالفرشاة عند الحاجة، ثم نزّل PNG أو JPG أو WebP. لا تُرفع الصورة إلى خادم، كل شيء يتم في المتصفح. الصفحة: https://www.nibrascode.com/ar/erase",
+    erase: "يزيل Nibras Erase خلفية الصورة. اختر الصورة والجودة، ثم أزل الخلفية، وصحّح الحافة بالفرشاة عند الحاجة، ثم نزّل PNG أو JPG أو WebP. لا تُرفع الصورة إلى خادم، كل شيء يتم في المتصفح. الصفحة: https://nibrascode.com/ar/erase",
   },
   ru: {
     post: "Принимаются только POST-запросы.",
@@ -91,7 +91,7 @@ const M = {
     qrAsk: ["Сервис QR открыт. Выберите тип и заполните поля.", "Ссылка, текст, телефон, e-mail, WhatsApp, Wi-Fi, визитка, SMS, место или событие.", "С пустыми полями QR не создаётся. Как только поля заполнены, откроются изображение и страница QR."],
     qrExplain: "QR-код упаковывает ссылку, текст или телефон в маленькое изображение. Его читает камера телефона.",
     kinds: { whatsapp: "WhatsApp", wifi: "Wi-Fi", vcard: "Визитка", email: "E-mail", phone: "Телефон", url: "Ссылка", text: "Текст", qr: "QR" },
-    erase: "Nibras Erase убирает фон с фото. Выберите фото и качество, уберите фон, при необходимости поправьте край кистью, затем скачайте PNG, JPG или WebP. Фото не загружается на сервер, всё работает в браузере. Страница: https://www.nibrascode.com/ru/erase",
+    erase: "Nibras Erase убирает фон с фото. Выберите фото и качество, уберите фон, при необходимости поправьте край кистью, затем скачайте PNG, JPG или WebP. Фото не загружается на сервер, всё работает в браузере. Страница: https://nibrascode.com/ru/erase",
   },
 };
 

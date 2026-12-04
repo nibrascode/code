@@ -1,6 +1,39 @@
 {
   "redirects": [
     {
+      "source": "/nibrasnova",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nibrascode.com"
+        }
+      ],
+      "destination": "https://nibrascode.com/nibrasnova/",
+      "permanent": true
+    },
+    {
+      "source": "/nibrasnova/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nibrascode.com"
+        }
+      ],
+      "destination": "https://nibrascode.com/nibrasnova/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path+/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nibrascode.com"
+        }
+      ],
+      "destination": "https://nibrascode.com/:path+",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -424,17 +457,6 @@
     {
       "source": "/nibras-ai.html/",
       "destination": "/ai",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.nibrascode.com"
-        }
-      ],
-      "destination": "https://nibrascode.com/:path*",
       "permanent": true
     },
     {

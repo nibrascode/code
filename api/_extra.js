@@ -2,7 +2,7 @@ import { isReligious } from "./_religious.js";
 // Müəyyən suallar modelə getmir: hava, məzənnə, qısa izah, paket.
 // extraReply(message) -> mətn və ya null.
 
-const UA = "NibrasAI/1.0 (https://www.nibrascode.com; nibrascode@gmail.com)";
+const UA = "NibrasAI/1.0 (https://nibrascode.com; nibrascode@gmail.com)";
 
 const FRANKFURTER = "https://api.frankfurter.dev/v1/latest";
 const RATES = "https://open.er-api.com/v6/latest/";

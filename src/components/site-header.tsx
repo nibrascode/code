@@ -108,6 +108,15 @@ export function SiteFooter() {
         ))}{" "}
         <a className="footer-faq" href={localeHref(lang, "/why")}>
           {t("why_btn")}
+        </a>{" "}
+        <a className="footer-faq" href={localeHref(lang, "/apps")}>
+          {t("b_nav_apps")}
+        </a>{" "}
+        <a className="footer-faq" href={localeHref(lang, "/apps/mushafuk")}>
+          Mushafuk
+        </a>{" "}
+        <a className="footer-faq" href={localeHref(lang, "/apps/nibras-tercume")}>
+          Quran Tərcümə
         </a>
       </nav>{" "}
       <div className="footer-end">

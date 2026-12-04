@@ -74,7 +74,7 @@ export async function askModel(provider, model, history) {
   if (!ep) return { skipped: true };
   const apiKey = ep[1].map((k) => env(k)).find(Boolean);
   if (!apiKey) return { skipped: true };
-  const extraHeaders = provider === "openrouter" ? { "HTTP-Referer": "https://www.nibrascode.com", "X-Title": "Nibras AI" } : undefined;
+  const extraHeaders = provider === "openrouter" ? { "HTTP-Referer": "https://nibrascode.com", "X-Title": "Nibras AI" } : undefined;
   const r = await complete({ url: ep[0], apiKey, model, history, extraHeaders });
   countAi(provider, r);
   return r;
@@ -257,7 +257,7 @@ async function askOpenRouter(history) {
       model,
       history,
       extraHeaders: {
-        "HTTP-Referer": "https://www.nibrascode.com",
+        "HTTP-Referer": "https://nibrascode.com",
         "X-Title": "Nibras AI",
       },
     });
