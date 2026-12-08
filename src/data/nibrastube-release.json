@@ -6,13 +6,13 @@
   "files": {
     "arm64-v8a": {
       "name": "NibrasTube-1.2.0-arm64-v8a.apk",
-      "bytes": 19839748,
-      "sha256": "75e3dd3a5dc7dcdac4e6be7018854a596a529e54d321568b9a68d0ceb3f94363"
+      "bytes": 19837884,
+      "sha256": "87ad7f906bc8934a379b20292e7424d9f47f2af14fc116dd9ed082caebe300ec"
     },
     "armeabi-v7a": {
       "name": "NibrasTube-1.2.0-armeabi-v7a.apk",
-      "bytes": 19705478,
-      "sha256": "f71e3dcfadb22d28f94671a04e21028fb7744174b01e11710e9d41950a2afae6"
+      "bytes": 19703602,
+      "sha256": "1ba2830e3b9d084abc70388ec246826a1ea0b5e1a630c385bd749e0916b39da0"
     }
   },
   "latest": "arm64-v8a"

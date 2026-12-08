@@ -1,0 +1,19 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": {
+    "arm64-v8a": "https://nibrascode.com/NibrasTube/NibrasTube-1.2.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://nibrascode.com/NibrasTube/NibrasTube-1.2.0-armeabi-v7a.apk"
+  },
+  "sha256": {
+    "arm64-v8a": "87ad7f906bc8934a379b20292e7424d9f47f2af14fc116dd9ed082caebe300ec",
+    "armeabi-v7a": "1ba2830e3b9d084abc70388ec246826a1ea0b5e1a630c385bd749e0916b39da0"
+  },
+  "changelog": {
+    "az": "• Yeni ad və ikon: NibrasTube\n• Tamamilə yeni premium dizayn (qaranlıq və işıqlı tema)\n• YouTube axtarışı (Kəşf et)\n• Keyfiyyət seçimi: 4K, 2K, Full HD, 60fps nişanları\n• Məxfilik siyasəti, istifadə şərtləri və lisenziyalar\n• Tətbiq daxilində yeniləmə",
+    "en": "• New name and icon: NibrasTube\n• All-new premium design (dark and light themes)\n• YouTube search (Discover)\n• Quality picker with 4K, 2K, Full HD, 60fps badges\n• Privacy policy, terms of use and licenses\n• In-app updates",
+    "tr": "• Yeni ad ve simge: NibrasTube\n• Tamamen yeni premium tasarım (koyu ve açık tema)\n• YouTube araması (Keşfet)\n• 4K, 2K, Full HD, 60fps rozetli kalite seçimi\n• Gizlilik politikası, kullanım koşulları ve lisanslar\n• Uygulama içi güncelleme",
+    "ru": "• Новое имя и значок: NibrasTube\n• Полностью новый премиальный дизайн (тёмная и светлая темы)\n• Поиск на YouTube (Обзор)\n• Выбор качества со значками 4K, 2K, Full HD, 60fps\n• Политика конфиденциальности, условия и лицензии\n• Обновления внутри приложения",
+    "ar": "• اسم وأيقونة جديدان: NibrasTube\n• تصميم مميّز جديد بالكامل (سمة داكنة وفاتحة)\n• البحث في YouTube (استكشف)\n• اختيار الجودة مع شارات 4K و2K وFull HD و60fps\n• سياسة الخصوصية وشروط الاستخدام والتراخيص\n• التحديث من داخل التطبيق"
+  }
+}
