@@ -72,7 +72,7 @@ export function AppsIndex({ apps }: { apps: readonly StudioAppRow[] | null | und
           );
         })}
         <a href={localeHref(lang, "/NibrasTube")} className="app-row">
-          <img src="/NibrasTube/img/icon-192.webp" alt="" width={56} height={56} loading="lazy" decoding="async" />
+          <img src="/NibrasTube/img/icon-v2-192.webp" alt="" width={56} height={56} loading="lazy" decoding="async" />
           <span>
             <em>{NIBRASTUBE_COPY[lang].chip}</em>
             <b>NibrasTube</b>

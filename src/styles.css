@@ -13076,3 +13076,7 @@ html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-
 .ntb .ns-get small { white-space: nowrap; }
 .ntb .ns-get { text-align: center; }
 .ntb .ns-tools { list-style: decimal; }
+
+/* NibrasTube icon: keep original colours in light theme (the global light-mode
+   invert on <html> is cancelled by the invert on <img>; a <picture> wrapper would double it). */
+.ntb .ns-icon { display: inline-flex; }

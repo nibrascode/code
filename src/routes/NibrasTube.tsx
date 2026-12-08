@@ -17,6 +17,7 @@ export const Route = createFileRoute("/NibrasTube")({
     if (lang === "az") return;
     throw redirect({ href: localeHref(lang, "/NibrasTube"), replace: true });
   },
+  head: () => ({ links: [{ rel: "icon", type: "image/webp", href: "/NibrasTube/img/icon-v2-192.webp" }] }),
   component: NibrasTubePage,
 });
 
@@ -37,10 +38,9 @@ export function NibrasTubePage() {
   return (
     <main className="ns-app ntb" data-slug="nibrastube">
       <header className="ns-head">
-        <picture className="ns-icon">
-          <source srcSet="/NibrasTube/img/icon-192.webp" type="image/webp" />
-          <img src="/NibrasTube/img/icon-192.webp" alt="" width={96} height={96} fetchPriority="high" />
-        </picture>
+        <span className="ns-icon">
+          <img src="/NibrasTube/img/icon-v2-192.webp" alt="" width={96} height={96} fetchPriority="high" />
+        </span>
         <div className="ns-title">
           <h1 dir="auto">NibrasTube</h1>
           <a className="ns-dev" href={localeHref(lang, "/about")}>

@@ -1418,6 +1418,7 @@ const LOCALES: Record<Lang, string> = {
 
 function ogImage(path: string) {
   const bare = stripLocalePrefix(path).path;
+  if (bare === "/NibrasTube") return `${SITE}/NibrasTube/img/og-nibrastube.jpg`;
   if (bare === "/ai" || bare.startsWith("/ai/")) return `${SITE}/og-ai.jpg`;
   if (bare === "/studio") return `${SITE}/og-studio.jpg`;
   if (bare === "/qr" || bare.startsWith("/qr/")) return `${SITE}/og-qr.jpg`;
