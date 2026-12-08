@@ -6,6 +6,7 @@ import { effectiveApp, playListed } from "@/lib/app-store";
 import { useI18n } from "@/lib/i18n-context";
 import { localeHref } from "@/lib/locale-path";
 import { readLang } from "@/lib/seo";
+import { NIBRASTUBE_COPY } from "@/lib/nibrastube";
 import { statusText, type StudioAppRow } from "@/lib/studio";
 import { loadStudioBundle } from "@/lib/studio.functions";
 
@@ -70,6 +71,15 @@ export function AppsIndex({ apps }: { apps: readonly StudioAppRow[] | null | und
             </div>
           );
         })}
+        <a href={localeHref(lang, "/NibrasTube")} className="app-row">
+          <img src="/NibrasTube/img/icon-192.webp" alt="" width={56} height={56} loading="lazy" decoding="async" />
+          <span>
+            <em>{NIBRASTUBE_COPY[lang].chip}</em>
+            <b>NibrasTube</b>
+            <p>{NIBRASTUBE_COPY[lang].lead}</p>
+          </span>
+          <ArrowUpRight className="rtl-flip size-4" />
+        </a>
         {extras.map((row) => {
           const badge = statusText(row.status, null, labels);
           return (

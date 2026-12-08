@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as NibrasTubeRouteImport } from './routes/NibrasTube'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ArRouteImport } from './routes/ar'
 import { Route as AudioRouteImport } from './routes/audio'
@@ -65,6 +66,7 @@ import { Route as XetaRouteImport } from './routes/xeta'
 import { Route as ZipRouteImport } from './routes/zip'
 import { Route as AppsIndexRouteImport } from './routes/apps/index'
 import { Route as AppsSlugRouteImport } from './routes/apps/$slug'
+import { Route as ArNibrasTubeRouteImport } from './routes/ar.NibrasTube'
 import { Route as ArAboutRouteImport } from './routes/ar.about'
 import { Route as ArAppsRouteImport } from './routes/ar.apps'
 import { Route as ArAudioRouteImport } from './routes/ar.audio'
@@ -111,6 +113,7 @@ import { Route as ArWifiRouteImport } from './routes/ar.wifi'
 import { Route as ArWorkspaceRouteImport } from './routes/ar.workspace'
 import { Route as ArXetaRouteImport } from './routes/ar.xeta'
 import { Route as ArZipRouteImport } from './routes/ar.zip'
+import { Route as EnNibrasTubeRouteImport } from './routes/en.NibrasTube'
 import { Route as EnAboutRouteImport } from './routes/en.about'
 import { Route as EnAppsRouteImport } from './routes/en.apps'
 import { Route as EnAudioRouteImport } from './routes/en.audio'
@@ -181,6 +184,7 @@ import { Route as ProgrammingTopicRouteImport } from './routes/programming/$topi
 import { Route as ResourcesIndexRouteImport } from './routes/resources/index'
 import { Route as ResourcesTopicRouteRouteImport } from './routes/resources/$topic/route'
 import { Route as ResurslarSlugRouteImport } from './routes/resurslar/$slug'
+import { Route as RuNibrasTubeRouteImport } from './routes/ru.NibrasTube'
 import { Route as RuAboutRouteImport } from './routes/ru.about'
 import { Route as RuAppsRouteImport } from './routes/ru.apps'
 import { Route as RuAudioRouteImport } from './routes/ru.audio'
@@ -229,6 +233,7 @@ import { Route as RuXetaRouteImport } from './routes/ru.xeta'
 import { Route as RuZipRouteImport } from './routes/ru.zip'
 import { Route as SozSlugRouteImport } from './routes/soz.$slug'
 import { Route as ToolsSlugRouteImport } from './routes/tools.$slug'
+import { Route as TrNibrasTubeRouteImport } from './routes/tr.NibrasTube'
 import { Route as TrAboutRouteImport } from './routes/tr.about'
 import { Route as TrAppsRouteImport } from './routes/tr.apps'
 import { Route as TrAudioRouteImport } from './routes/tr.audio'
@@ -345,6 +350,11 @@ import { Route as TrXetaSlugRouteImport } from './routes/tr.xeta.$slug'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NibrasTubeRoute = NibrasTubeRouteImport.update({
+  id: '/NibrasTube',
+  path: '/NibrasTube',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -622,6 +632,11 @@ const AppsSlugRoute = AppsSlugRouteImport.update({
   path: '/apps/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ArNibrasTubeRoute = ArNibrasTubeRouteImport.update({
+  id: '/NibrasTube',
+  path: '/NibrasTube',
+  getParentRoute: () => ArRoute,
+} as any)
 const ArAboutRoute = ArAboutRouteImport.update({
   id: '/about',
   path: '/about',
@@ -851,6 +866,11 @@ const ArZipRoute = ArZipRouteImport.update({
   id: '/zip',
   path: '/zip',
   getParentRoute: () => ArRoute,
+} as any)
+const EnNibrasTubeRoute = EnNibrasTubeRouteImport.update({
+  id: '/NibrasTube',
+  path: '/NibrasTube',
+  getParentRoute: () => EnRoute,
 } as any)
 const EnAboutRoute = EnAboutRouteImport.update({
   id: '/about',
@@ -1202,6 +1222,11 @@ const ResurslarSlugRoute = ResurslarSlugRouteImport.update({
   path: '/resurslar/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RuNibrasTubeRoute = RuNibrasTubeRouteImport.update({
+  id: '/NibrasTube',
+  path: '/NibrasTube',
+  getParentRoute: () => RuRoute,
+} as any)
 const RuAboutRoute = RuAboutRouteImport.update({
   id: '/about',
   path: '/about',
@@ -1441,6 +1466,11 @@ const ToolsSlugRoute = ToolsSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
   getParentRoute: () => ToolsRoute,
+} as any)
+const TrNibrasTubeRoute = TrNibrasTubeRouteImport.update({
+  id: '/NibrasTube',
+  path: '/NibrasTube',
+  getParentRoute: () => TrRoute,
 } as any)
 const TrAboutRoute = TrAboutRouteImport.update({
   id: '/about',
@@ -2006,6 +2036,7 @@ const TrXetaSlugRoute = TrXetaSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/NibrasTube': typeof NibrasTubeRoute
   '/about': typeof AboutRoute
   '/ar': typeof ArRouteWithChildren
   '/audio': typeof AudioRoute
@@ -2061,6 +2092,7 @@ export interface FileRoutesByFullPath {
   '/zip': typeof ZipRoute
   '/resources/$topic': typeof ResourcesTopicRouteRouteWithChildren
   '/apps/$slug': typeof AppsSlugRoute
+  '/ar/NibrasTube': typeof ArNibrasTubeRoute
   '/ar/about': typeof ArAboutRoute
   '/ar/apps': typeof ArAppsRouteWithChildren
   '/ar/audio': typeof ArAudioRoute
@@ -2107,6 +2139,7 @@ export interface FileRoutesByFullPath {
   '/ar/workspace': typeof ArWorkspaceRoute
   '/ar/xeta': typeof ArXetaRouteWithChildren
   '/ar/zip': typeof ArZipRoute
+  '/en/NibrasTube': typeof EnNibrasTubeRoute
   '/en/about': typeof EnAboutRoute
   '/en/apps': typeof EnAppsRouteWithChildren
   '/en/audio': typeof EnAudioRoute
@@ -2173,6 +2206,7 @@ export interface FileRoutesByFullPath {
   '/privacy/nibras-terminal': typeof PrivacyNibrasTerminalRoute
   '/programming/$topic': typeof ProgrammingTopicRoute
   '/resurslar/$slug': typeof ResurslarSlugRoute
+  '/ru/NibrasTube': typeof RuNibrasTubeRoute
   '/ru/about': typeof RuAboutRoute
   '/ru/apps': typeof RuAppsRouteWithChildren
   '/ru/audio': typeof RuAudioRoute
@@ -2221,6 +2255,7 @@ export interface FileRoutesByFullPath {
   '/ru/zip': typeof RuZipRoute
   '/soz/$slug': typeof SozSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
+  '/tr/NibrasTube': typeof TrNibrasTubeRoute
   '/tr/about': typeof TrAboutRoute
   '/tr/apps': typeof TrAppsRouteWithChildren
   '/tr/audio': typeof TrAudioRoute
@@ -2340,6 +2375,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/NibrasTube': typeof NibrasTubeRoute
   '/about': typeof AboutRoute
   '/ar': typeof ArRouteWithChildren
   '/audio': typeof AudioRoute
@@ -2394,6 +2430,7 @@ export interface FileRoutesByTo {
   '/xeta': typeof XetaRouteWithChildren
   '/zip': typeof ZipRoute
   '/apps/$slug': typeof AppsSlugRoute
+  '/ar/NibrasTube': typeof ArNibrasTubeRoute
   '/ar/about': typeof ArAboutRoute
   '/ar/apps': typeof ArAppsRouteWithChildren
   '/ar/audio': typeof ArAudioRoute
@@ -2440,6 +2477,7 @@ export interface FileRoutesByTo {
   '/ar/workspace': typeof ArWorkspaceRoute
   '/ar/xeta': typeof ArXetaRouteWithChildren
   '/ar/zip': typeof ArZipRoute
+  '/en/NibrasTube': typeof EnNibrasTubeRoute
   '/en/about': typeof EnAboutRoute
   '/en/apps': typeof EnAppsRouteWithChildren
   '/en/audio': typeof EnAudioRoute
@@ -2506,6 +2544,7 @@ export interface FileRoutesByTo {
   '/privacy/nibras-terminal': typeof PrivacyNibrasTerminalRoute
   '/programming/$topic': typeof ProgrammingTopicRoute
   '/resurslar/$slug': typeof ResurslarSlugRoute
+  '/ru/NibrasTube': typeof RuNibrasTubeRoute
   '/ru/about': typeof RuAboutRoute
   '/ru/apps': typeof RuAppsRouteWithChildren
   '/ru/audio': typeof RuAudioRoute
@@ -2554,6 +2593,7 @@ export interface FileRoutesByTo {
   '/ru/zip': typeof RuZipRoute
   '/soz/$slug': typeof SozSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
+  '/tr/NibrasTube': typeof TrNibrasTubeRoute
   '/tr/about': typeof TrAboutRoute
   '/tr/apps': typeof TrAppsRouteWithChildren
   '/tr/audio': typeof TrAudioRoute
@@ -2674,6 +2714,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/NibrasTube': typeof NibrasTubeRoute
   '/about': typeof AboutRoute
   '/ar': typeof ArRouteWithChildren
   '/audio': typeof AudioRoute
@@ -2729,6 +2770,7 @@ export interface FileRoutesById {
   '/zip': typeof ZipRoute
   '/resources/$topic': typeof ResourcesTopicRouteRouteWithChildren
   '/apps/$slug': typeof AppsSlugRoute
+  '/ar/NibrasTube': typeof ArNibrasTubeRoute
   '/ar/about': typeof ArAboutRoute
   '/ar/apps': typeof ArAppsRouteWithChildren
   '/ar/audio': typeof ArAudioRoute
@@ -2775,6 +2817,7 @@ export interface FileRoutesById {
   '/ar/workspace': typeof ArWorkspaceRoute
   '/ar/xeta': typeof ArXetaRouteWithChildren
   '/ar/zip': typeof ArZipRoute
+  '/en/NibrasTube': typeof EnNibrasTubeRoute
   '/en/about': typeof EnAboutRoute
   '/en/apps': typeof EnAppsRouteWithChildren
   '/en/audio': typeof EnAudioRoute
@@ -2841,6 +2884,7 @@ export interface FileRoutesById {
   '/privacy/nibras-terminal': typeof PrivacyNibrasTerminalRoute
   '/programming/$topic': typeof ProgrammingTopicRoute
   '/resurslar/$slug': typeof ResurslarSlugRoute
+  '/ru/NibrasTube': typeof RuNibrasTubeRoute
   '/ru/about': typeof RuAboutRoute
   '/ru/apps': typeof RuAppsRouteWithChildren
   '/ru/audio': typeof RuAudioRoute
@@ -2889,6 +2933,7 @@ export interface FileRoutesById {
   '/ru/zip': typeof RuZipRoute
   '/soz/$slug': typeof SozSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
+  '/tr/NibrasTube': typeof TrNibrasTubeRoute
   '/tr/about': typeof TrAboutRoute
   '/tr/apps': typeof TrAppsRouteWithChildren
   '/tr/audio': typeof TrAudioRoute
@@ -3010,6 +3055,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/NibrasTube'
     | '/about'
     | '/ar'
     | '/audio'
@@ -3065,6 +3111,7 @@ export interface FileRouteTypes {
     | '/zip'
     | '/resources/$topic'
     | '/apps/$slug'
+    | '/ar/NibrasTube'
     | '/ar/about'
     | '/ar/apps'
     | '/ar/audio'
@@ -3111,6 +3158,7 @@ export interface FileRouteTypes {
     | '/ar/workspace'
     | '/ar/xeta'
     | '/ar/zip'
+    | '/en/NibrasTube'
     | '/en/about'
     | '/en/apps'
     | '/en/audio'
@@ -3177,6 +3225,7 @@ export interface FileRouteTypes {
     | '/privacy/nibras-terminal'
     | '/programming/$topic'
     | '/resurslar/$slug'
+    | '/ru/NibrasTube'
     | '/ru/about'
     | '/ru/apps'
     | '/ru/audio'
@@ -3225,6 +3274,7 @@ export interface FileRouteTypes {
     | '/ru/zip'
     | '/soz/$slug'
     | '/tools/$slug'
+    | '/tr/NibrasTube'
     | '/tr/about'
     | '/tr/apps'
     | '/tr/audio'
@@ -3344,6 +3394,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/NibrasTube'
     | '/about'
     | '/ar'
     | '/audio'
@@ -3398,6 +3449,7 @@ export interface FileRouteTypes {
     | '/xeta'
     | '/zip'
     | '/apps/$slug'
+    | '/ar/NibrasTube'
     | '/ar/about'
     | '/ar/apps'
     | '/ar/audio'
@@ -3444,6 +3496,7 @@ export interface FileRouteTypes {
     | '/ar/workspace'
     | '/ar/xeta'
     | '/ar/zip'
+    | '/en/NibrasTube'
     | '/en/about'
     | '/en/apps'
     | '/en/audio'
@@ -3510,6 +3563,7 @@ export interface FileRouteTypes {
     | '/privacy/nibras-terminal'
     | '/programming/$topic'
     | '/resurslar/$slug'
+    | '/ru/NibrasTube'
     | '/ru/about'
     | '/ru/apps'
     | '/ru/audio'
@@ -3558,6 +3612,7 @@ export interface FileRouteTypes {
     | '/ru/zip'
     | '/soz/$slug'
     | '/tools/$slug'
+    | '/tr/NibrasTube'
     | '/tr/about'
     | '/tr/apps'
     | '/tr/audio'
@@ -3677,6 +3732,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/NibrasTube'
     | '/about'
     | '/ar'
     | '/audio'
@@ -3732,6 +3788,7 @@ export interface FileRouteTypes {
     | '/zip'
     | '/resources/$topic'
     | '/apps/$slug'
+    | '/ar/NibrasTube'
     | '/ar/about'
     | '/ar/apps'
     | '/ar/audio'
@@ -3778,6 +3835,7 @@ export interface FileRouteTypes {
     | '/ar/workspace'
     | '/ar/xeta'
     | '/ar/zip'
+    | '/en/NibrasTube'
     | '/en/about'
     | '/en/apps'
     | '/en/audio'
@@ -3844,6 +3902,7 @@ export interface FileRouteTypes {
     | '/privacy/nibras-terminal'
     | '/programming/$topic'
     | '/resurslar/$slug'
+    | '/ru/NibrasTube'
     | '/ru/about'
     | '/ru/apps'
     | '/ru/audio'
@@ -3892,6 +3951,7 @@ export interface FileRouteTypes {
     | '/ru/zip'
     | '/soz/$slug'
     | '/tools/$slug'
+    | '/tr/NibrasTube'
     | '/tr/about'
     | '/tr/apps'
     | '/tr/audio'
@@ -4012,6 +4072,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  NibrasTubeRoute: typeof NibrasTubeRoute
   AboutRoute: typeof AboutRoute
   ArRoute: typeof ArRouteWithChildren
   AudioRoute: typeof AudioRoute
@@ -4088,6 +4149,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/NibrasTube': {
+      id: '/NibrasTube'
+      path: '/NibrasTube'
+      fullPath: '/NibrasTube'
+      preLoaderRoute: typeof NibrasTubeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -4475,6 +4543,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ar/NibrasTube': {
+      id: '/ar/NibrasTube'
+      path: '/NibrasTube'
+      fullPath: '/ar/NibrasTube'
+      preLoaderRoute: typeof ArNibrasTubeRouteImport
+      parentRoute: typeof ArRoute
+    }
     '/ar/about': {
       id: '/ar/about'
       path: '/about'
@@ -4796,6 +4871,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/ar/zip'
       preLoaderRoute: typeof ArZipRouteImport
       parentRoute: typeof ArRoute
+    }
+    '/en/NibrasTube': {
+      id: '/en/NibrasTube'
+      path: '/NibrasTube'
+      fullPath: '/en/NibrasTube'
+      preLoaderRoute: typeof EnNibrasTubeRouteImport
+      parentRoute: typeof EnRoute
     }
     '/en/about': {
       id: '/en/about'
@@ -5287,6 +5369,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResurslarSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ru/NibrasTube': {
+      id: '/ru/NibrasTube'
+      path: '/NibrasTube'
+      fullPath: '/ru/NibrasTube'
+      preLoaderRoute: typeof RuNibrasTubeRouteImport
+      parentRoute: typeof RuRoute
+    }
     '/ru/about': {
       id: '/ru/about'
       path: '/about'
@@ -5622,6 +5711,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/tools/$slug'
       preLoaderRoute: typeof ToolsSlugRouteImport
       parentRoute: typeof ToolsRoute
+    }
+    '/tr/NibrasTube': {
+      id: '/tr/NibrasTube'
+      path: '/NibrasTube'
+      fullPath: '/tr/NibrasTube'
+      preLoaderRoute: typeof TrNibrasTubeRouteImport
+      parentRoute: typeof TrRoute
     }
     '/tr/about': {
       id: '/tr/about'
@@ -6509,6 +6605,7 @@ const ArXetaRouteWithChildren =
   ArXetaRoute._addFileChildren(ArXetaRouteChildren)
 
 interface ArRouteChildren {
+  ArNibrasTubeRoute: typeof ArNibrasTubeRoute
   ArAboutRoute: typeof ArAboutRoute
   ArAppsRoute: typeof ArAppsRouteWithChildren
   ArAudioRoute: typeof ArAudioRoute
@@ -6564,6 +6661,7 @@ interface ArRouteChildren {
 }
 
 const ArRouteChildren: ArRouteChildren = {
+  ArNibrasTubeRoute: ArNibrasTubeRoute,
   ArAboutRoute: ArAboutRoute,
   ArAppsRoute: ArAppsRouteWithChildren,
   ArAudioRoute: ArAudioRoute,
@@ -6719,6 +6817,7 @@ const EnXetaRouteWithChildren =
   EnXetaRoute._addFileChildren(EnXetaRouteChildren)
 
 interface EnRouteChildren {
+  EnNibrasTubeRoute: typeof EnNibrasTubeRoute
   EnAboutRoute: typeof EnAboutRoute
   EnAppsRoute: typeof EnAppsRouteWithChildren
   EnAudioRoute: typeof EnAudioRoute
@@ -6774,6 +6873,7 @@ interface EnRouteChildren {
 }
 
 const EnRouteChildren: EnRouteChildren = {
+  EnNibrasTubeRoute: EnNibrasTubeRoute,
   EnAboutRoute: EnAboutRoute,
   EnAppsRoute: EnAppsRouteWithChildren,
   EnAudioRoute: EnAudioRoute,
@@ -7008,6 +7108,7 @@ const RuXetaRouteWithChildren =
   RuXetaRoute._addFileChildren(RuXetaRouteChildren)
 
 interface RuRouteChildren {
+  RuNibrasTubeRoute: typeof RuNibrasTubeRoute
   RuAboutRoute: typeof RuAboutRoute
   RuAppsRoute: typeof RuAppsRouteWithChildren
   RuAudioRoute: typeof RuAudioRoute
@@ -7064,6 +7165,7 @@ interface RuRouteChildren {
 }
 
 const RuRouteChildren: RuRouteChildren = {
+  RuNibrasTubeRoute: RuNibrasTubeRoute,
   RuAboutRoute: RuAboutRoute,
   RuAppsRoute: RuAppsRouteWithChildren,
   RuAudioRoute: RuAudioRoute,
@@ -7240,6 +7342,7 @@ const TrXetaRouteWithChildren =
   TrXetaRoute._addFileChildren(TrXetaRouteChildren)
 
 interface TrRouteChildren {
+  TrNibrasTubeRoute: typeof TrNibrasTubeRoute
   TrAboutRoute: typeof TrAboutRoute
   TrAppsRoute: typeof TrAppsRouteWithChildren
   TrAudioRoute: typeof TrAudioRoute
@@ -7295,6 +7398,7 @@ interface TrRouteChildren {
 }
 
 const TrRouteChildren: TrRouteChildren = {
+  TrNibrasTubeRoute: TrNibrasTubeRoute,
   TrAboutRoute: TrAboutRoute,
   TrAppsRoute: TrAppsRouteWithChildren,
   TrAudioRoute: TrAudioRoute,
@@ -7376,6 +7480,7 @@ const ResourcesTopicRouteRouteWithChildren =
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  NibrasTubeRoute: NibrasTubeRoute,
   AboutRoute: AboutRoute,
   ArRoute: ArRouteWithChildren,
   AudioRoute: AudioRoute,

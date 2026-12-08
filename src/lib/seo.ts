@@ -610,6 +610,28 @@ export const PAGES: Record<string, Copy> = {
     ar: { title: "الشفافية ومستوى الخدمة — Nibras Code", description: "من يدير Nibras Code، ماذا يحدث للملفات، لا تقييمات مزيفة، ومستوى الخدمة. الأدوات تعمل في المتصفح." },
     ru: { title: "Прозрачность и уровень сервиса — Nibras Code", description: "Кто делает Nibras Code, что происходит с файлами, без фальшивых отзывов и уровень сервиса. Инструменты работают в браузере." },
   },
+  "/NibrasTube": {
+    az: {
+      title: "NibrasTube — Android üçün pulsuz video və səs yükləyici — Nibras Code",
+      description: "NibrasTube: linki yapışdırın, keyfiyyəti seçin (4K-ya qədər), video və ya səsi yükləyin. Pulsuz, reklamsız. Android APK, Nibras Code.",
+    },
+    en: {
+      title: "NibrasTube — free video and audio downloader for Android — Nibras Code",
+      description: "NibrasTube: paste a link, choose the quality (up to 4K), download video or audio. Free, no ads. Android APK by Nibras Code.",
+    },
+    tr: {
+      title: "NibrasTube — Android için ücretsiz video ve ses indirici — Nibras Code",
+      description: "NibrasTube: bağlantıyı yapıştırın, kaliteyi seçin (4K’ya kadar), video veya ses indirin. Ücretsiz, reklamsız. Nibras Code Android APK.",
+    },
+    ar: {
+      title: "NibrasTube — منزّل فيديو وصوت مجاني لأندرويد — Nibras Code",
+      description: "NibrasTube: الصق الرابط واختر الجودة (حتى 4K) ونزّل الفيديو أو الصوت. مجاني بلا إعلانات. ملف APK لأندرويد من Nibras Code.",
+    },
+    ru: {
+      title: "NibrasTube — бесплатный загрузчик видео и звука для Android — Nibras Code",
+      description: "NibrasTube: вставьте ссылку, выберите качество (до 4K), скачайте видео или звук. Бесплатно, без рекламы. Android APK от Nibras Code.",
+    },
+  },
   "/terms": {
     az: {
       title: "İstifadə şərtləri — Nibras Code",

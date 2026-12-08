@@ -1,0 +1,19 @@
+{
+  "version": "1.2.0",
+  "versionCode": 3,
+  "date": "2026-12-08",
+  "minAndroid": "7.0",
+  "files": {
+    "arm64-v8a": {
+      "name": "NibrasTube-1.2.0-arm64-v8a.apk",
+      "bytes": 19839748,
+      "sha256": "75e3dd3a5dc7dcdac4e6be7018854a596a529e54d321568b9a68d0ceb3f94363"
+    },
+    "armeabi-v7a": {
+      "name": "NibrasTube-1.2.0-armeabi-v7a.apk",
+      "bytes": 19705478,
+      "sha256": "f71e3dcfadb22d28f94671a04e21028fb7744174b01e11710e9d41950a2afae6"
+    }
+  },
+  "latest": "arm64-v8a"
+}

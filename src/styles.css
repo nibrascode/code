@@ -13064,3 +13064,15 @@ html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-
   border-color: #c8102e !important;
   box-shadow: 0 8px 22px rgb(207 10 44 / 0.28);
 }
+
+/* NibrasTube download page (/NibrasTube) */
+.ntb .ntb-shots .ns-shot { width: clamp(150px, 42vw, 210px); cursor: default; }
+.ntb .ntb-shots .ns-shot img { aspect-ratio: 400 / 867; }
+.ntb .ntb-lead { margin: 22px 0 0; }
+.ntb .ntb-sha { margin: 10px 0 14px; color: #9ea6b8; font-size: 0.85rem; }
+.ntb .ntb-sha summary { cursor: pointer; }
+.ntb .ntb-sha p { margin: 8px 0 0; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.ntb .ntb-sha code { font-size: 0.74rem; word-break: break-all; color: #cfd3dc; }
+.ntb .ns-get small { white-space: nowrap; }
+.ntb .ns-get { text-align: center; }
+.ntb .ns-tools { list-style: decimal; }
