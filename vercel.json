@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/nibrasbot/apk/nibrasbot-latest.apk",
-      "destination": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27-build13/nibrasbot-v1.0.27-build13.apk",
+      "destination": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27-build14/nibrasbot-v1.0.27-build14.apk",
       "permanent": false
     },
     {

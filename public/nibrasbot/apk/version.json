@@ -1,7 +1,7 @@
 {
   "version": "1.0.27",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27-build13/nibrasbot-v1.0.27-build13.apk",
-  "sha256": "e89805c23e42427c8ec64d43825002e79b1dcc2ffb31ab02c3be8a67a3aedf81",
-  "notes": "White-screen-after-splash hardening: shows a loading indicator instead of a blank screen, retries the first redirect, and shows a diagnostic error screen if no screen opens within 15 seconds. Test build signed with the Android debug key: uninstall the release-signed Nibrasbot before installing."
+  "versionCode": 14,
+  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27-build14/nibrasbot-v1.0.27-build14.apk",
+  "sha256": "5ebfc112726919ff5e7cb8ae05b2c24719ce805ce6c173d466202c1a8b12e002",
+  "notes": "Fixes the blank white screen after the splash screen. Test build signed with the Android debug key (installs over build 13)."
 }
