@@ -1,0 +1,7 @@
+{
+  "version": "1.0.26",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.26/nibrasbot-v1.0.26.apk",
+  "notes": "Nibrasbot: no paywall on self-hosted servers, Gemini/Grok/ChatGPT, Azerbaijani, server profiles with live status, model fallback chain, usage by provider.",
+  "mandatory": false
+}
