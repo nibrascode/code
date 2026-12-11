@@ -1,17 +1,18 @@
 {
-  "latestVersionCode": 14,
-  "latestVersionName": "1.0.27",
-  "releasedAt": "2026-12-11T00:00:00Z",
+  "latestVersionCode": 15,
+  "latestVersionName": "1.0.28",
+  "releasedAt": "2026-12-11T21:43:05Z",
   "graceDays": 10,
   "downloadUrl": "https://nibrascode.com/nibrasbot/apk/",
   "releaseNotes": {
-    "az": "Splash ekranından sonra yaranan ağ ekran problemi tamamilə aradan qaldırıldı.",
-    "tr": "Açılış ekranından sonra görülen beyaz ekran sorunu tamamen giderildi.",
-    "en": "Fixes the blank white screen after the splash screen."
+    "az": "v1.0.28: təmiz yalnız ikonlu əsas səhifə, bot qovluqları, Əlsiz/Sürücü rejimi, bağlantı diaqnostikası, Gizli söhbət, Layihə Bilik Bazası, botları müqayisə, / slash promptlar, redaktə və budaqlanma, \"NibrasBot-dan soruş\" mətn menyusu, ayarlardan yüklənən oflayn modellər (! məlumatı ilə), AI API provayderləri (OpenRouter və s.) qənaətcil model idarəetməsi ilə və çatda tokenlə GitHub və digər xidmətlərə qoşulma.",
+    "tr": "v1.0.28: sade simgeli ana sayfa, bot klasörleri, eller serbest mod, bağlantı tanılama, gizli sohbet, proje bilgi tabanı, bot karşılaştırma, / komutları, düzenleme ve dallanma, ayarlardan indirilebilen çevrimdışı modeller, AI API sağlayıcıları (OpenRouter vb.) ve sohbette token ile GitHub bağlantısı.",
+    "en": "v1.0.28: clean icon-only home, bot folders, hands-free mode, connection diagnostics, incognito chat, project knowledge base, compare bots, / slash prompts, edit and branching, optional downloadable offline models, AI API providers (OpenRouter etc.) with cost-saving routing, and in-chat token connections for GitHub and more."
   },
-  "version": "1.0.27",
-  "versionCode": 14,
-  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27-build14/nibrasbot-v1.0.27-build14.apk",
-  "sha256": "5ebfc112726919ff5e7cb8ae05b2c24719ce805ce6c173d466202c1a8b12e002",
-  "notes": "Fixes the blank white screen after the splash screen. Test build signed with the Android debug key (installs over build 13)."
+  "version": "1.0.28",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.28-build15/nibrasbot-v1.0.28-build15.apk",
+  "notes": "v1.0.28: clean icon-only home, bot folders, hands-free mode, connection diagnostics, incognito chat, project knowledge base, compare bots, / slash prompts, edit and branching, optional downloadable offline models, AI API providers (OpenRouter etc.) with cost-saving routing, and in-chat token connections for GitHub and more. Release build signed with the NibrasBot release key.",
+  "latestVersion": "1.0.28",
+  "directApkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.28-build15/nibrasbot-v1.0.28-build15.apk"
 }
