@@ -1,4 +1,14 @@
 {
+  "latestVersionCode": 14,
+  "latestVersionName": "1.0.27",
+  "releasedAt": "2026-12-11T00:00:00Z",
+  "graceDays": 10,
+  "downloadUrl": "https://nibrascode.com/nibrasbot/apk/",
+  "releaseNotes": {
+    "az": "Splash ekranından sonra yaranan ağ ekran problemi tamamilə aradan qaldırıldı.",
+    "tr": "Açılış ekranından sonra görülen beyaz ekran sorunu tamamen giderildi.",
+    "en": "Fixes the blank white screen after the splash screen."
+  },
   "version": "1.0.27",
   "versionCode": 14,
   "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27-build14/nibrasbot-v1.0.27-build14.apk",
