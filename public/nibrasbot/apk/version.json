@@ -1,7 +1,7 @@
 {
-  "version": "1.0.26",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.26/nibrasbot-v1.0.26.apk",
-  "notes": "Nibrasbot: no paywall on self-hosted servers, Gemini/Grok/ChatGPT, Azerbaijani, server profiles with live status, model fallback chain, usage by provider.",
-  "mandatory": false
+  "version": "1.0.27",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27/nibrasbot-v1.0.27.apk",
+  "sha256": "fe1168e50949078e26269acb7f2e8c5b4fbf959aaa357c239b864f50be81694b",
+  "notes": "Fixes the app staying on the splash screen at launch (now opens the server screen on first start and shows any startup error). New Nibrasbot icon."
 }
