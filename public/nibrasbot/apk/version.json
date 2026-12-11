@@ -1,7 +1,7 @@
 {
   "version": "1.0.27",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27/nibrasbot-v1.0.27.apk",
-  "sha256": "fe1168e50949078e26269acb7f2e8c5b4fbf959aaa357c239b864f50be81694b",
-  "notes": "Fixes the app staying on the splash screen at launch (now opens the server screen on first start and shows any startup error). New Nibrasbot icon."
+  "versionCode": 13,
+  "apkUrl": "https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.27-build13/nibrasbot-v1.0.27-build13.apk",
+  "sha256": "e89805c23e42427c8ec64d43825002e79b1dcc2ffb31ab02c3be8a67a3aedf81",
+  "notes": "White-screen-after-splash hardening: shows a loading indicator instead of a blank screen, retries the first redirect, and shows a diagnostic error screen if no screen opens within 15 seconds. Test build signed with the Android debug key: uninstall the release-signed Nibrasbot before installing."
 }
