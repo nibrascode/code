@@ -37,6 +37,16 @@ h1{font-size:clamp(34px,5.4vw,56px);line-height:1.08;margin:0 0 14px;letter-spac
 .btn.ghost{border-color:var(--muted);color:inherit}
 .btn.ghost:hover{border-color:var(--accent)}
 .meta{margin:16px 0 0;font-size:14px;opacity:.65}
+.appicon{width:88px;height:88px;border-radius:22px;display:block;margin:0 0 16px;box-shadow:0 14px 36px -14px rgba(139,92,246,.75)}
+@media (max-width:900px){.appicon{margin-left:auto;margin-right:auto}}
+.btn.big{padding:18px 34px;font-size:20px;border-radius:16px}
+.ver{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+.ver li{font-size:14px;border:1px solid var(--muted);border-radius:999px;padding:4px 12px;background:var(--card)}
+.install{border:1px solid var(--muted);border-radius:20px;padding:24px;background:var(--card);margin:8px 0 24px}
+.install h2{margin:0 0 12px;font-size:22px}
+.install ol{margin:0;padding-left:22px}
+.install li{margin:6px 0}
+.install .note{margin:14px 0 0;font-size:14px;opacity:.75}
 .hero-shot{display:flex;justify-content:center}
 .hero-shot img{width:min(300px,80vw);height:auto;border-radius:34px;box-shadow:0 30px 70px -20px rgba(0,0,0,.55),0 0 0 1px rgba(128,128,128,.25);cursor:zoom-in}
 
@@ -96,13 +106,15 @@ body.locked{overflow:hidden}
 
 <section class="hero">
 <div>
+<img class="appicon" src="/nibrasbot/nibrasbot-icon.png" width="256" height="256" alt="Nibrasbot ikonu">
 <span class="eyebrow">Android</span>
 <h1>NibrasBot</h1>
 <p class="lead">Öz serverinizdəki AI botlarla söhbət edin. Bir neçə serveri eyni anda qoşun, hər bota ayrıca server təyin edin və 25+ xidməti bağlayıcılarla birləşdirin.</p>
 <div class="cta">
-<a class="btn primary" href="/nibrasbot/apk/">APK yüklə</a>
+<a class="btn primary big" href="https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.29-build16/nibrasbot-v1.0.29-build16.apk" download>Yüklə (APK)</a>
 <a class="btn ghost" href="#goruntular">Görüntülərə bax</a>
 </div>
+<ul class="ver" aria-label="Versiya məlumatı"><li>Versiya 1.0.29</li><li>94.4 MB</li><li>Android 7.0 və daha yeni</li><li>64-bit ARM (arm64-v8a)</li></ul>
 <p class="meta">Pulsuz · Açıq mənbə · Məlumatlarınız yalnız sizin cihazınızda və serverinizdə</p>
 </div>
 <div class="hero-shot">
@@ -147,11 +159,21 @@ body.locked{overflow:hidden}
 <p class="hint">Böyütmək üçün görüntüyə toxunun · yana sürüşdürərək digər ekranlara baxın</p>
 </section>
 
+<section class="install" id="qurasdirma">
+<h2>Necə quraşdırmalı</h2>
+<ol>
+<li><b>Yüklə (APK)</b> düyməsinə toxunun və faylın yüklənməsini gözləyin.</li>
+<li>Yüklənmiş faylı açın. Telefon icazə istəsə, bu brauzer və ya fayl meneceri üçün <b>naməlum mənbələrdən quraşdırmaya</b> icazə verin.</li>
+<li><b>Quraşdır</b> düyməsinə toxunun, sonra tətbiqi açın.</li>
+</ol>
+<p class="note">Telefon NibrasBot-un əvvəlki versiyası ilə bağlı xəbərdarlıq göstərib quraşdırmanı dayandırsa, köhnə tətbiqi silin və APK-nı yenidən quraşdırın.</p>
+</section>
+
 <section class="bottom-cta">
 <h2>NibrasBot-u Android-ə yükləyin</h2>
 <p>APK faylını yükləyin və öz serverinizə qoşulun.</p>
 <div class="cta">
-<a class="btn primary" href="/nibrasbot/apk/">APK yüklə</a>
+<a class="btn primary big" href="https://github.com/nibrascode/code/releases/download/nibrasbot-apk-v1.0.29-build16/nibrasbot-v1.0.29-build16.apk" download>Yüklə (APK)</a>
 <a class="btn ghost" href="/nibrasbot/privacy/">Məxfilik Siyasəti</a>
 </div>
 </section>
