@@ -1,7 +1,7 @@
 import { DeviceCheck } from "@/components/device-check";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Fragment, useState } from "react";
-import { ArrowUpRight, BadgeCheck, RefreshCw, Shield, Zap } from "lucide-react";
+import { ArrowUpRight, BadgeCheck, Download, RefreshCw, Shield, Zap } from "lucide-react";
 import { AppSuggest } from "@/components/app-suggest";
 import { LanguageSwitch } from "@/components/language-switch";
 import { NavMenu } from "@/components/nav-menu";
@@ -21,6 +21,7 @@ import { statusText, type StudioAppRow } from "@/lib/studio";
 import { appStatus, appStatusLabel, statusStoreLinks, STUDIO_APPS } from "@/lib/apps";
 import { effectiveApp, playListed } from "@/lib/app-store";
 import { loadHomeApps } from "@/lib/studio.functions";
+import { NIBRASTUBE_COPY, NIBRASTUBE_RELEASE, nibrasTubeSize } from "@/lib/nibrastube";
 import type { Lang, TKey } from "@/lib/i18n";
 
 export const Route = createFileRoute("/")({
@@ -163,6 +164,15 @@ const HERO_PILL: Record<Lang, string> = {
   tr: "Reklamsız · hesapsız · dosya cihazda kalır",
   ar: "بلا إعلانات · بلا حساب · الملف يبقى على جهازك",
   ru: "Без рекламы · без аккаунта · файл остаётся на устройстве",
+};
+
+/** NibrasTube is not in the app stores: it is offered on the homepage as a direct Android APK download. */
+const TUBE_HOME: Record<Lang, { chips: readonly [string, string, string]; download: string; note: string }> = {
+  az: { chips: ["Video yükləmə", "Yalnız səs", "4K-ya qədər"], download: "APK yüklə", note: "Marketlərdə yoxdur: yalnız nibrascode.com-dan birbaşa APK kimi yüklənir." },
+  en: { chips: ["Video download", "Audio only", "Up to 4K"], download: "Download APK", note: "Not in the app stores: downloaded directly from nibrascode.com as an APK only." },
+  tr: { chips: ["Video indirme", "Yalnızca ses", "4K’ya kadar"], download: "APK indir", note: "Mağazalarda yoktur: yalnızca nibrascode.com’dan doğrudan APK olarak indirilir." },
+  ar: { chips: ["تنزيل الفيديو", "الصوت فقط", "حتى 4K"], download: "تنزيل APK", note: "ليس في المتاجر: يُنزَّل مباشرة من nibrascode.com كملف APK فقط." },
+  ru: { chips: ["Скачивание видео", "Только звук", "До 4K"], download: "Скачать APK", note: "Нет в магазинах приложений: скачивается напрямую с nibrascode.com только как APK." },
 };
 
 const TOOLS_HEAD: Record<Lang, string> = {
@@ -322,6 +332,27 @@ export function HomeView({ apps }: { apps: StudioAppRow[] }) {
               </div>
             );
           })}
+          <div className="gx-glass gx-app is-ready" data-app="nibrastube">
+            <a href={localeHref(lang, "/NibrasTube")} className="gx-app-main">
+              <img src="/NibrasTube/img/icon-v2-192.webp" alt="" width={56} height={56} loading="lazy" decoding="async" />{" "}
+              <b className="gx-app-name">NibrasTube</b>{" "}
+              <span className="gx-chips">
+                {TUBE_HOME[lang].chips.map((chip) => (
+                  <Fragment key={chip}><em>{chip}</em>{" "}</Fragment>
+                ))}
+              </span>{" "}
+              <em className="gx-tag">{NIBRASTUBE_COPY[lang].chip} · {NIBRASTUBE_COPY[lang].eyebrow}</em>{" "}
+              <span className="gx-chips gx-tube-note">{TUBE_HOME[lang].note}</span>{" "}
+              <ArrowUpRight className="gx-go" />
+            </a>{" "}
+            <span className="gx-stores">
+              <a className="gx-store gx-store-apk" href="/NibrasTube/apk" download>
+                <Download className="size-4" aria-hidden="true" />
+                {TUBE_HOME[lang].download}
+                <small>v{NIBRASTUBE_RELEASE.version} · {nibrasTubeSize("arm64-v8a")}</small>
+              </a>{" "}
+            </span>
+          </div>{" "}
           {extras.map((row) => (
             <Fragment key={row.slug}><a href={localeHref(lang, `/apps/${row.slug}`)} className="gx-glass gx-app">
               <span className="gx-app-main">

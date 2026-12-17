@@ -45,7 +45,7 @@
 - التواصل: https://nibrascode.com/ar/contact
 
 ## Google Play / AppGallery
-- Mushafuk – Quran: page https://nibrascode.com/apps/mushafuk · Huawei AppGallery https://appgallery.huawei.com/app/C119644671
+- Mushafuk – Quran: page https://nibrascode.com/apps/mushafuk · Google Play https://play.google.com/store/apps/details?id=com.nibras.mushafuk · Huawei AppGallery https://appgallery.huawei.com/app/C119644671
 - Quran Tərcümə: page https://nibrascode.com/apps/nibras-tercume · Huawei AppGallery https://appgallery.huawei.com/app/C119980813
 - Nibras Arabic: page https://nibrascode.com/apps/nibras-arabic · Google Play https://play.google.com/store/apps/details?id=com.nibrasarabic.app · Huawei AppGallery https://appgallery.huawei.com/app/C119178497
 - Nibras Docs: page https://nibrascode.com/apps/nibras-docs
@@ -61,6 +61,7 @@
 - Nibras Media Converter: page https://nibrascode.com/apps/nibras-media-converter · Huawei AppGallery https://appgallery.huawei.com/app/C120061101
 - Nibras Formulas & Calculator: page https://nibrascode.com/apps/nibras-formulas · Huawei AppGallery https://appgallery.huawei.com/app/C120067787
 - Nibras Mind: page https://nibrascode.com/apps/nibras-mind · Huawei AppGallery https://appgallery.huawei.com/app/C119921887
+- NibrasTube: page https://nibrascode.com/NibrasTube · direct APK download https://nibrascode.com/NibrasTube/apk (not in Google Play or other app stores)
 - Huawei AppGallery: https://urldra.cloud.huawei.com/CkyddvOyXK
 
 ## مستوى الخدمة (بصراحة)
