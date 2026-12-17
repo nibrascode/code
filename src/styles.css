@@ -13080,3 +13080,11 @@ html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-
 /* NibrasTube icon: keep original colours in light theme (the global light-mode
    invert on <html> is cancelled by the invert on <img>; a <picture> wrapper would double it). */
 .ntb .ns-icon { display: inline-flex; }
+
+
+/* NibrasTube homepage card: direct APK download (not in app stores). */
+.gx-tube-note { margin-top: 6px; font-size: 12px; }
+.gx-store-apk { flex-basis: 100%; color: #fff; background: #4f46e5; border-color: #4f46e5; }
+.gx-store-apk svg { width: 16px; height: 16px; flex: none; }
+.gx-store-apk small { font-weight: 500; opacity: 0.85; }
+html[data-theme="light"] body.is-home .gx-store-apk { color: #4338ca; background: #eef2ff; }

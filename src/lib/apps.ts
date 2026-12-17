@@ -51,7 +51,7 @@ export const STUDIO_APPS: StudioApp[] = [
     slug: "mushafuk",
     name: "Mushafuk – Quran",
     icon: "/apps/mushafuk.webp",
-    playStoreUrl: null,
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.nibras.mushafuk",
     huaweiStoreUrl: "https://appgallery.huawei.com/app/C119644671",
     leadKey: "mushafuk_lead",
     bodyKey: "mushafuk_body",

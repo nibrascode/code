@@ -31,7 +31,7 @@ const COPY: Record<Lang, Copy> = {
     levelTitle: "Xidmət səviyyəsi",
     levels: [
       ["Pulsuz alətlər", "Brauzerdə işləyir, hesab lazım deyil. Mümkün qədər işlək saxlanılır, amma zəmanət yoxdur."],
-      ["Tətbiqlər", "Google Play və Huawei AppGallery linkləri realdır. Yeniləmələr mağaza vasitəsilə gəlir."],
+      ["Tətbiqlər", "Tətbiqlərin çoxu rəsmi marketlərdədir: Google Play və Huawei AppGallery linkləri realdır və yeniləmələr mağaza vasitəsilə gəlir. NibrasTube marketlərdə yoxdur; o, yalnız nibrascode.com-dan rəsmi APK kimi yüklənir və yenilənir."],
       ["Nibras AI", "Pulsuzdur. Bəzən yavaşlaya və ya müvəqqəti dayana bilər. Cavab səhv ola bilər, yoxla."],
       ["Xəta olarsa", "nibrascode@gmail.com ünvanına yaz: hansı səhifə, nə baş verdi. Məktub oxunur."],
     ],
@@ -49,7 +49,7 @@ const COPY: Record<Lang, Copy> = {
     levelTitle: "Service level",
     levels: [
       ["Free tools", "Run in the browser, no account. Kept working as well as possible, but with no guarantee."],
-      ["Apps", "The Google Play and Huawei AppGallery links are real. Updates come through the store."],
+      ["Apps", "Most apps are on the official stores: the Google Play and Huawei AppGallery links are real, and updates come through the store. NibrasTube is not in the app stores; it is downloaded and updated only from nibrascode.com as an official APK."],
       ["Nibras AI", "Free. It can be slow or stop for a while. An answer can be wrong, so check it."],
       ["If something breaks", "Write to nibrascode@gmail.com: which page and what happened. The letter is read."],
     ],
@@ -67,7 +67,7 @@ const COPY: Record<Lang, Copy> = {
     levelTitle: "Hizmet seviyesi",
     levels: [
       ["Ücretsiz araçlar", "Tarayıcıda çalışır, hesap gerekmez. Mümkün olduğunca çalışır tutulur, ama garanti yoktur."],
-      ["Uygulamalar", "Google Play ve Huawei AppGallery bağlantıları gerçektir. Güncellemeler mağazadan gelir."],
+      ["Uygulamalar", "Uygulamaların çoğu resmi mağazalardadır: Google Play ve Huawei AppGallery bağlantıları gerçektir ve güncellemeler mağazadan gelir. NibrasTube mağazalarda yoktur; yalnızca nibrascode.com’dan resmi APK olarak indirilir ve güncellenir."],
       ["Nibras AI", "Ücretsizdir. Bazen yavaşlayabilir veya geçici durabilir. Cevap yanlış olabilir, kontrol et."],
       ["Hata olursa", "nibrascode@gmail.com adresine yaz: hangi sayfa, ne oldu. Mektup okunur."],
     ],
@@ -85,7 +85,7 @@ const COPY: Record<Lang, Copy> = {
     levelTitle: "مستوى الخدمة",
     levels: [
       ["الأدوات المجانية", "تعمل في المتصفح بلا حساب. نحافظ على عملها قدر الإمكان، دون ضمان."],
-      ["التطبيقات", "روابط Google Play وHuawei AppGallery حقيقية. التحديثات تأتي عبر المتجر."],
+      ["التطبيقات", "معظم التطبيقات متوفرة في المتاجر الرسمية: روابط Google Play وHuawei AppGallery حقيقية، والتحديثات تأتي عبر المتجر. أما NibrasTube فليس في المتاجر، ويُحمَّل ويُحدَّث فقط من nibrascode.com كملف APK رسمي."],
       ["Nibras AI", "مجاني. قد يبطئ أو يتوقف مؤقتاً. قد يكون الجواب خاطئاً، فتحقق منه."],
       ["إن حدث خطأ", "اكتب إلى nibrascode@gmail.com: أي صفحة وماذا حدث. تُقرأ الرسالة."],
     ],
@@ -103,7 +103,7 @@ const COPY: Record<Lang, Copy> = {
     levelTitle: "Уровень сервиса",
     levels: [
       ["Бесплатные инструменты", "Работают в браузере, без аккаунта. Поддерживаются по мере сил, без гарантии."],
-      ["Приложения", "Ссылки Google Play и Huawei AppGallery настоящие. Обновления приходят через магазин."],
+      ["Приложения", "Большинство приложений есть в официальных магазинах: ссылки Google Play и Huawei AppGallery настоящие, обновления приходят через магазин. NibrasTube нет в магазинах: оно скачивается и обновляется только с nibrascode.com как официальный APK."],
       ["Nibras AI", "Бесплатно. Может замедлиться или временно остановиться. Ответ может быть неверным — проверяйте."],
       ["Если что-то сломалось", "Напишите на nibrascode@gmail.com: какая страница и что случилось. Письмо читают."],
     ],
