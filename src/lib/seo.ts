@@ -6,6 +6,7 @@ import { isSplitPage, localeHref, stripLocalePrefix, homePath } from "@/lib/loca
 import { faqAnswerText, faqFromPath, faqPath, faqTopicFromPath, faqTopicPath } from "@/lib/faq";
 import { pdfPairFromPath } from "@/lib/pdf-pairs";
 import { isToolId, toolSeo } from "@/pdf/tool-seo";
+import { ARTICLES_UI, findArticle } from "@/data/articles";
 import { SEARCH_FAQ } from "@/lib/search-faq";
 import { TOOL_IDS } from "@/pdf/tool-text";
 import { KIT, KIT_PATHS, isKitPath } from "@/kit/meta";
@@ -1215,6 +1216,18 @@ export function normalizeTitle(title: string) {
 
 function pageCopy(pathname: string, lang: Lang) {
   const path = pathname.length > 1 ? pathname.replace(/\/$/, "") : "/";
+  const bareArticles = stripLocalePrefix(path).path;
+  if (bareArticles === "/articles") {
+    return {
+      title: `${ARTICLES_UI.all[lang]} — Nibras Code`,
+      description: ARTICLES_UI.allLead[lang],
+    };
+  }
+  const artMatch = bareArticles.match(/^\/articles\/([a-z0-9-]+)$/);
+  if (artMatch) {
+    const art = findArticle(artMatch[1]);
+    if (art) return { title: `${art.title[lang]} — Nibras Code`, description: art.description[lang] };
+  }
   const game = gameSeo(path, lang);
   if (game) return game;
   const topic = faqTopicFromPath(path);
@@ -1475,7 +1488,7 @@ export function buildHead(pathname: string, lang: Lang, notFound = false) {
       { name: "description", content: copy.description },
       ...(copy.keywords ? [{ name: "keywords", content: copy.keywords }] : []),
       { name: "robots", content: "index, follow" },
-      { property: "og:type", content: "website" },
+      { property: "og:type", content: /^\/articles\/[a-z0-9-]+$/.test(stripLocalePrefix(path).path) ? "article" : "website" },
       { property: "og:site_name", content: "Nibras Code" },
       { property: "og:title", content: copy.title },
       { property: "og:description", content: copy.description },
@@ -1502,6 +1515,25 @@ export function buildHead(pathname: string, lang: Lang, notFound = false) {
 }
 
 function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
+  const artBare = stripLocalePrefix(path).path;
+  const artSlug = artBare.match(/^\/articles\/([a-z0-9-]+)$/)?.[1];
+  const art = artSlug ? findArticle(artSlug) : undefined;
+  if (art) {
+    return {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: art.title[lang],
+      description: art.description[lang],
+      datePublished: art.date,
+      dateModified: art.updated ?? art.date,
+      inLanguage: lang,
+      url,
+      mainEntityOfPage: { "@type": "WebPage", "@id": url },
+      image: `${SITE}/og.jpg`,
+      author: { "@type": "Organization", name: "Nibras Code", url: SITE },
+      publisher: { "@type": "Organization", name: "Nibras Code", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/nibras-icon.png` } },
+    };
+  }
   const org = {
     "@type": "Organization",
     name: "Nibras Code",

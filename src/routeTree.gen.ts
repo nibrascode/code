@@ -113,6 +113,8 @@ import { Route as ArWifiRouteImport } from './routes/ar.wifi'
 import { Route as ArWorkspaceRouteImport } from './routes/ar.workspace'
 import { Route as ArXetaRouteImport } from './routes/ar.xeta'
 import { Route as ArZipRouteImport } from './routes/ar.zip'
+import { Route as ArticlesIndexRouteImport } from './routes/articles.index'
+import { Route as ArticlesSlugRouteImport } from './routes/articles.$slug'
 import { Route as EnNibrasTubeRouteImport } from './routes/en.NibrasTube'
 import { Route as EnAboutRouteImport } from './routes/en.about'
 import { Route as EnAppsRouteImport } from './routes/en.apps'
@@ -866,6 +868,16 @@ const ArZipRoute = ArZipRouteImport.update({
   id: '/zip',
   path: '/zip',
   getParentRoute: () => ArRoute,
+} as any)
+const ArticlesIndexRoute = ArticlesIndexRouteImport.update({
+  id: '/articles/',
+  path: '/articles/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArticlesSlugRoute = ArticlesSlugRouteImport.update({
+  id: '/articles/$slug',
+  path: '/articles/$slug',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const EnNibrasTubeRoute = EnNibrasTubeRouteImport.update({
   id: '/NibrasTube',
@@ -2139,6 +2151,7 @@ export interface FileRoutesByFullPath {
   '/ar/workspace': typeof ArWorkspaceRoute
   '/ar/xeta': typeof ArXetaRouteWithChildren
   '/ar/zip': typeof ArZipRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
   '/en/NibrasTube': typeof EnNibrasTubeRoute
   '/en/about': typeof EnAboutRoute
   '/en/apps': typeof EnAppsRouteWithChildren
@@ -2305,6 +2318,7 @@ export interface FileRoutesByFullPath {
   '/video/$tool': typeof VideoToolRoute
   '/xeta/$slug': typeof XetaSlugRoute
   '/apps/': typeof AppsIndexRoute
+  '/articles/': typeof ArticlesIndexRoute
   '/guides/': typeof GuidesIndexRoute
   '/programming/': typeof ProgrammingIndexRoute
   '/resources/': typeof ResourcesIndexRoute
@@ -2477,6 +2491,7 @@ export interface FileRoutesByTo {
   '/ar/workspace': typeof ArWorkspaceRoute
   '/ar/xeta': typeof ArXetaRouteWithChildren
   '/ar/zip': typeof ArZipRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
   '/en/NibrasTube': typeof EnNibrasTubeRoute
   '/en/about': typeof EnAboutRoute
   '/en/apps': typeof EnAppsRouteWithChildren
@@ -2643,6 +2658,7 @@ export interface FileRoutesByTo {
   '/video/$tool': typeof VideoToolRoute
   '/xeta/$slug': typeof XetaSlugRoute
   '/apps': typeof AppsIndexRoute
+  '/articles': typeof ArticlesIndexRoute
   '/guides': typeof GuidesIndexRoute
   '/programming': typeof ProgrammingIndexRoute
   '/resources': typeof ResourcesIndexRoute
@@ -2817,6 +2833,7 @@ export interface FileRoutesById {
   '/ar/workspace': typeof ArWorkspaceRoute
   '/ar/xeta': typeof ArXetaRouteWithChildren
   '/ar/zip': typeof ArZipRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
   '/en/NibrasTube': typeof EnNibrasTubeRoute
   '/en/about': typeof EnAboutRoute
   '/en/apps': typeof EnAppsRouteWithChildren
@@ -2983,6 +3000,7 @@ export interface FileRoutesById {
   '/video_/$tool': typeof VideoToolRoute
   '/xeta/$slug': typeof XetaSlugRoute
   '/apps/': typeof AppsIndexRoute
+  '/articles/': typeof ArticlesIndexRoute
   '/guides/': typeof GuidesIndexRoute
   '/programming/': typeof ProgrammingIndexRoute
   '/resources/': typeof ResourcesIndexRoute
@@ -3158,6 +3176,7 @@ export interface FileRouteTypes {
     | '/ar/workspace'
     | '/ar/xeta'
     | '/ar/zip'
+    | '/articles/$slug'
     | '/en/NibrasTube'
     | '/en/about'
     | '/en/apps'
@@ -3324,6 +3343,7 @@ export interface FileRouteTypes {
     | '/video/$tool'
     | '/xeta/$slug'
     | '/apps/'
+    | '/articles/'
     | '/guides/'
     | '/programming/'
     | '/resources/'
@@ -3496,6 +3516,7 @@ export interface FileRouteTypes {
     | '/ar/workspace'
     | '/ar/xeta'
     | '/ar/zip'
+    | '/articles/$slug'
     | '/en/NibrasTube'
     | '/en/about'
     | '/en/apps'
@@ -3662,6 +3683,7 @@ export interface FileRouteTypes {
     | '/video/$tool'
     | '/xeta/$slug'
     | '/apps'
+    | '/articles'
     | '/guides'
     | '/programming'
     | '/resources'
@@ -3835,6 +3857,7 @@ export interface FileRouteTypes {
     | '/ar/workspace'
     | '/ar/xeta'
     | '/ar/zip'
+    | '/articles/$slug'
     | '/en/NibrasTube'
     | '/en/about'
     | '/en/apps'
@@ -4001,6 +4024,7 @@ export interface FileRouteTypes {
     | '/video_/$tool'
     | '/xeta/$slug'
     | '/apps/'
+    | '/articles/'
     | '/guides/'
     | '/programming/'
     | '/resources/'
@@ -4128,6 +4152,7 @@ export interface RootRouteChildren {
   ZipRoute: typeof ZipRoute
   ResourcesTopicRouteRoute: typeof ResourcesTopicRouteRouteWithChildren
   AppsSlugRoute: typeof AppsSlugRoute
+  ArticlesSlugRoute: typeof ArticlesSlugRoute
   GuidesTopicRoute: typeof GuidesTopicRoute
   HamisiGroupRoute: typeof HamisiGroupRoute
   ImageToolRoute: typeof ImageToolRoute
@@ -4137,6 +4162,7 @@ export interface RootRouteChildren {
   ResurslarSlugRoute: typeof ResurslarSlugRoute
   VideoToolRoute: typeof VideoToolRoute
   AppsIndexRoute: typeof AppsIndexRoute
+  ArticlesIndexRoute: typeof ArticlesIndexRoute
   GuidesIndexRoute: typeof GuidesIndexRoute
   ProgrammingIndexRoute: typeof ProgrammingIndexRoute
   ResourcesIndexRoute: typeof ResourcesIndexRoute
@@ -4871,6 +4897,20 @@ declare module '@tanstack/react-router' {
       fullPath: '/ar/zip'
       preLoaderRoute: typeof ArZipRouteImport
       parentRoute: typeof ArRoute
+    }
+    '/articles/': {
+      id: '/articles/'
+      path: '/articles'
+      fullPath: '/articles/'
+      preLoaderRoute: typeof ArticlesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/articles/$slug': {
+      id: '/articles/$slug'
+      path: '/articles/$slug'
+      fullPath: '/articles/$slug'
+      preLoaderRoute: typeof ArticlesSlugRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/en/NibrasTube': {
       id: '/en/NibrasTube'
@@ -7536,6 +7576,7 @@ const rootRouteChildren: RootRouteChildren = {
   ZipRoute: ZipRoute,
   ResourcesTopicRouteRoute: ResourcesTopicRouteRouteWithChildren,
   AppsSlugRoute: AppsSlugRoute,
+  ArticlesSlugRoute: ArticlesSlugRoute,
   GuidesTopicRoute: GuidesTopicRoute,
   HamisiGroupRoute: HamisiGroupRoute,
   ImageToolRoute: ImageToolRoute,
@@ -7545,6 +7586,7 @@ const rootRouteChildren: RootRouteChildren = {
   ResurslarSlugRoute: ResurslarSlugRoute,
   VideoToolRoute: VideoToolRoute,
   AppsIndexRoute: AppsIndexRoute,
+  ArticlesIndexRoute: ArticlesIndexRoute,
   GuidesIndexRoute: GuidesIndexRoute,
   ProgrammingIndexRoute: ProgrammingIndexRoute,
   ResourcesIndexRoute: ResourcesIndexRoute,

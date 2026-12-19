@@ -6,8 +6,8 @@ import { THEME_KEY, applyTheme } from "@/lib/theme";
 import { useI18n } from "@/lib/i18n-context";
 import type { Lang } from "@/lib/i18n";
 import type { StudioAppRow } from "@/lib/studio";
-import { STUDIO_APPS, statusStoreLinks } from "@/lib/apps";
-import { PlayMark, AppGalleryMark } from "@/components/store-marks";
+import { AppList } from "@/components/nibras-app-list";
+import { ARTICLES_UI, articlesPath, articlePath, formatArticleDate, sortedArticles } from "@/data/articles";
 import "./nibras-home.css";
 
 type L = Record<Lang, string>;
@@ -20,7 +20,7 @@ const T = {
   categories: { en: "Categories", az: "Kateqoriyalar", tr: "Kategoriler", ar: "الفئات", ru: "Категории" },
   popular: { en: "Popular Apps", az: "Populyar tətbiqlər", tr: "Popüler uygulamalar", ar: "التطبيقات الشائعة", ru: "Популярные приложения" },
   seeAll: { en: "See All", az: "Hamısı", tr: "Tümü", ar: "عرض الكل", ru: "Все" },
-  download: { en: "Download", az: "Yüklə", tr: "İndir", ar: "تحميل", ru: "Скачать" },
+
   search: { en: "Search", az: "Axtar", tr: "Ara", ar: "بحث", ru: "Поиск" },
   searchPh: { en: "Search apps, tools, categories…", az: "Tətbiq, alət, kateqoriya axtar…", tr: "Uygulama, araç, kategori ara…", ar: "ابحث عن تطبيقات وأدوات وفئات…", ru: "Поиск приложений, инструментов…" },
   noResults: { en: "No results", az: "Nəticə yoxdur", tr: "Sonuç yok", ar: "لا توجد نتائج", ru: "Ничего не найдено" },
@@ -92,69 +92,6 @@ const P = {
   close: "M6 6l12 12M18 6 6 18",
 };
 
-function Star({ fill = 1, idx = 0 }: { fill?: number; idx?: number }) {
-  const id = "nch-star-" + idx + "-" + Math.round(fill * 100);
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true" className="nch-star">
-      {fill < 1 ? (
-        <defs>
-          <linearGradient id={id}>
-            <stop offset={fill} stopColor="currentColor" />
-            <stop offset={fill} stopColor="rgba(138, 99, 255, 0.25)" />
-          </linearGradient>
-        </defs>
-      ) : null}
-      <path fill={fill < 1 ? "url(#" + id + ")" : "currentColor"} d="M12 2.4l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6L2.5 9.3l6.6-.8z" />
-    </svg>
-  );
-}
-
-/* Verified store ratings (Google Play, AZ listing, checked 20 Dec 2026). Apps without a public rating show no rating row. */
-const STORE_RATINGS: Record<string, number> = { "nibras-arabic": 5.0 };
-
-function storeLinksFor(slug: string, apps: StudioAppRow[] | undefined) {
-  const app = STUDIO_APPS.find((a) => a.slug === slug);
-  if (!app) return [];
-  const live = apps?.find((a) => a.slug === slug) ?? null;
-  return statusStoreLinks(app, live);
-}
-
-function DownloadButtons({ slug, apps, lang, fallbackHref, fallbackDownload }: { slug: string; apps: StudioAppRow[] | undefined; lang: Lang; fallbackHref: string; fallbackDownload?: boolean }) {
-  const label = T.download[lang];
-  const links = storeLinksFor(slug, apps);
-  if (!links.length) {
-    return (
-      <div className="nch-stores">
-        <a className="nch-open" href={fallbackHref} {...(fallbackDownload ? { download: "" } : {})}>
-          <Icon d={P.download} size={15} sw={2.1} />
-          <span>{label}</span>
-        </a>
-      </div>
-    );
-  }
-  return (
-    <div className={"nch-stores" + (links.length > 1 ? " is-multi" : "")}>
-      {links.map((l) => (
-        <a key={l.id} className={"nch-open is-" + l.id} href={l.href} target="_blank" rel="noopener noreferrer" aria-label={l.label + " — " + label}>
-          {l.id === "play" ? <PlayMark className="nch-store-mark" /> : <AppGalleryMark className="nch-store-mark" />}
-          <span>{label}</span>
-        </a>
-      ))}
-    </div>
-  );
-}
-
-function RatingRow({ slug }: { slug: string }) {
-  const r = STORE_RATINGS[slug];
-  if (r == null) return null;
-  return (
-    <span className="nch-rating" aria-label={r.toFixed(1) + " / 5"}>
-      {[0, 1, 2, 3, 4].map((i) => <Star key={i} idx={i} fill={Math.max(0, Math.min(1, r - i))} />)}
-      <em>{r.toFixed(1)}</em>
-    </span>
-  );
-}
-
 export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
   const { lang } = useI18n();
   const t = (k: keyof typeof T) => T[k][lang] ?? T[k].en;
@@ -192,9 +129,6 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
   };
 
   const appsHref = localeHref(lang, "/apps");
-  const arabic = apps?.find((a) => a.slug === "nibras-arabic");
-  const arabicVisible = arabic?.visible !== false;
-  const mushafukVisible = apps?.find((a) => a.slug === "mushafuk")?.visible !== false;
 
   const index = useMemo(() => {
     const items: { label: string; sub: string; href: string; keys: string }[] = [];
@@ -302,7 +236,7 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
         <section className="nch-sec" id="categories">
           <div className="nch-sec-head">
             <h2><i aria-hidden="true" />{t("categories")}</h2>
-            <a href={appsHref} className="nch-seeall">{t("seeAll")}<Icon d={P.chevR} size={16} sw={2} /></a>
+            <a href={toolsPath(lang)} className="nch-seeall">{t("seeAll")}<Icon d={P.chevR} size={16} sw={2} /></a>
           </div>
           <div className="nch-cats">
             {CATS.map((c) => (
@@ -323,42 +257,25 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
             <h2><i aria-hidden="true" />{t("popular")}</h2>
             <a href={appsHref} className="nch-seeall">{t("seeAll")}<Icon d={P.chevR} size={16} sw={2} /></a>
           </div>
-          <div className="nch-apps">
-            {mushafukVisible ? (
-              <div className="nch-app">
-                <a className="nch-app-main" href={localeHref(lang, "/apps/mushafuk")}>
-                  <img src="/apps/mushafuk.webp" alt="" className="nch-app-icon" width={66} height={66} />
-                  <span className="nch-app-text">
-                    <b>Mushafuk – Quran</b>
-                    <small>{t("mushafukSub")}</small>
-                  </span>
-                </a>
-                <DownloadButtons slug="mushafuk" apps={apps} lang={lang} fallbackHref={localeHref(lang, "/apps/mushafuk")} />
-              </div>
-            ) : null}
-            {arabicVisible ? (
-              <div className="nch-app">
-                <a className="nch-app-main" href={localeHref(lang, "/apps/nibras-arabic")}>
-                  <img src="/home/nb/app-arabic.webp" alt="" className="nch-app-icon" width={66} height={66} />
-                  <span className="nch-app-text">
-                    <b>Nibras Arabic</b>
-                    <small>{t("arabicSub")}</small>
-                    <RatingRow slug="nibras-arabic" />
-                  </span>
-                </a>
-                <DownloadButtons slug="nibras-arabic" apps={apps} lang={lang} fallbackHref={localeHref(lang, "/apps/nibras-arabic")} />
-              </div>
-            ) : null}
-            <div className="nch-app">
-              <a className="nch-app-main" href={localeHref(lang, "/NibrasTube")}>
-                <img src="/home/nb/app-tube.webp" alt="" className="nch-app-icon" width={66} height={66} />
-                <span className="nch-app-text">
-                  <b>NibrasTube</b>
-                  <small>{t("tubeSub")}</small>
+          <AppList lang={lang} apps={apps} />
+        </section>
+
+        <section className="nch-sec nch-articles" id="articles">
+          <div className="nch-sec-head">
+            <h2><i aria-hidden="true" />{ARTICLES_UI.latest[lang]}</h2>
+            <a href={articlesPath(lang)} className="nch-seeall">{ARTICLES_UI.seeAll[lang]}<Icon d={P.chevR} size={16} sw={2} /></a>
+          </div>
+          <div className="nch-arts">
+            {sortedArticles().slice(0, 4).map((a) => (
+              <a key={a.slug} className="nch-art" href={articlePath(lang, a.slug)}>
+                <span className="nch-art-body">
+                  <span className="nch-art-meta"><em>{a.category[lang]}</em><time dateTime={a.date}>{formatArticleDate(a.date, lang)}</time></span>
+                  <b>{a.title[lang]}</b>
+                  <small>{a.excerpt[lang]}</small>
                 </span>
+                <span className="nch-art-go" aria-hidden="true"><Icon d={P.arrowR} size={15} sw={2} /></span>
               </a>
-              <DownloadButtons slug="nibrastube" apps={apps} lang={lang} fallbackHref="/NibrasTube/apk" fallbackDownload />
-            </div>
+            ))}
           </div>
         </section>
 

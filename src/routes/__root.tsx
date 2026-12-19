@@ -10,6 +10,7 @@ import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import { VisitMeter } from "@/components/visit-meter";
 import { I18nProvider } from "@/lib/i18n-context";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
+import { NibrasShellHeader, NibrasTabBar } from "@/components/nibras-shell";
 import { SiteBackdrop } from "@/components/site-backdrop";
 import { AppSuggest } from "@/components/app-suggest";
 import appCss from "../styles.css?url";
@@ -64,7 +65,7 @@ export const Route = createRootRoute({
       meta: [
         { charSet: "utf-8" },
         { name: "viewport", content: "width=device-width, initial-scale=1" },
-        { name: "theme-color", content: "#ffffff" },
+        { name: "theme-color", content: "#0b0c12" },
         { name: "msvalidate.01", content: "68E3EDC6C5786EFB6CA2F8908BEBD488" },
         ...seo.meta,
       ],
@@ -403,10 +404,13 @@ function RootDocument() {
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   const searchStr = useRouterState({ select: (state) => state.location.searchStr });
   const isHome = pathname === "/" || /^\/(en|tr|ar|ru)\/?$/.test(pathname);
+  const isAppsIndex = /^\/(?:(?:en|tr|ar|ru)\/)?apps\/?$/.test(pathname);
+  const isArticles = isAppsIndex || /^\/(?:(?:en|tr|ar|ru)\/)?articles(?:\/[^/]+)?\/?$/.test(pathname);
   const isStudio = pathname.startsWith("/nx-studio");
   const isPlanner = /(?:^|\/)planner\/?$/.test(pathname);
   const isPlay = /\/oyun\/[^/]+\/?$/.test(pathname);
   const isZhPrivacy = pathname.startsWith("/zh/privacy/");
+  const isNch = !isHome && !isStudio && !isZhPrivacy;
   const lang = langFromLocation(pathname, searchStr);
   const htmlLang = isZhPrivacy ? "zh-CN" : lang;
 
@@ -414,7 +418,7 @@ function RootDocument() {
     <html
         lang={htmlLang}
         dir={lang === "ar" && !isZhPrivacy ? "rtl" : "ltr"}
-        data-theme={typeof document !== "undefined" ? (document.documentElement.getAttribute("data-theme") ?? "light") : "light"}
+        data-theme={typeof document !== "undefined" ? (document.documentElement.getAttribute("data-theme") ?? "dark") : "dark"}
         suppressHydrationWarning
       >
       <head>
@@ -423,7 +427,7 @@ function RootDocument() {
       </head>
       <body
         className={
-          isHome ? "is-home" : isStudio ? "is-studio" : isPlanner ? "is-planner" : undefined
+          isHome || isArticles ? "is-home" : isNch ? "is-nch" : isStudio ? "is-studio" : isPlanner ? "is-planner" : undefined
         }
         data-scene={isHome || isStudio || isPlanner ? undefined : sceneFor(pathname)}
       >
@@ -432,11 +436,13 @@ function RootDocument() {
         <VisitMeter />
         <AuthProvider>
           <I18nProvider>
-            {isHome || isStudio || isPlanner ? null : <SiteHeader />}
+            {isNch ? <NibrasShellHeader /> : null}
+            {isHome || isArticles || isNch || isStudio || isPlanner ? null : <SiteHeader />}
             <Outlet />
             <PathGuide />
-            {isHome || isStudio || isPlanner || isPlay ? null : <AppSuggest />}
-            {isHome || isStudio || isPlanner || isPlay ? null : <SiteFooter />}
+            {isHome || isArticles || isStudio || isPlanner || isPlay ? null : <AppSuggest />}
+            {isHome || isArticles || isStudio || isPlanner || isPlay ? null : <SiteFooter />}
+            {isNch ? <NibrasTabBar /> : null}
           </I18nProvider>
         </AuthProvider>
         <Scripts />
@@ -448,6 +454,7 @@ function PathGuide() {
   const data = Route.useLoaderData();
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   if (!data?.pathGuide) return null;
+  if (/^\/(?:(?:en|tr|ar|ru)\/)?(?:apps|articles)\/?$/.test(pathname)) return null;
   return (
     <div className="page-guide-wrap">
       <GuideSection

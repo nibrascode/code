@@ -1,5 +1,6 @@
-/** Site theme: light (P2) is the default; "dark" is an opt-in choice kept in localStorage. */
-export const THEME_KEY = "nibras_theme";
+/** Site theme: dark is the default; "light" is an opt-in choice kept in localStorage. */
+/** New key (v2): the dark design is now the default, so an old saved "light" from the previous site no longer forces light. */
+export const THEME_KEY = "nibras_theme_v2";
 export type Theme = "dark" | "light";
 export const THEME_COLOR: Record<Theme, string> = { dark: "#10203a", light: "#ffffff" };
 
@@ -11,15 +12,15 @@ export const THEME_COLOR: Record<Theme, string> = { dark: "#10203a", light: "#ff
 export const THEME_INIT_SCRIPT =
   "(function(){try{var dark=localStorage.getItem('" +
   THEME_KEY +
-  "')==='dark';var d=document.documentElement;d.setAttribute('data-theme',dark?'dark':'light');var c=dark?'" +
+  "')!=='light';var d=document.documentElement;d.setAttribute('data-theme',dark?'dark':'light');var c=dark?'" +
   THEME_COLOR.dark +
   "':'" +
   THEME_COLOR.light +
-  "';var s=function(){var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',c);var b=document.querySelector('[data-testid=theme-toggle]');if(b){var l=b.getAttribute(dark?'data-label-dark':'data-label-light');if(l){b.setAttribute('aria-label',l);b.setAttribute('title',l)}}};s();document.addEventListener('DOMContentLoaded',s)}catch(e){try{document.documentElement.setAttribute('data-theme','light')}catch(_){}}})();";
+  "';var s=function(){var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',c);var b=document.querySelector('[data-testid=theme-toggle]');if(b){var l=b.getAttribute(dark?'data-label-dark':'data-label-light');if(l){b.setAttribute('aria-label',l);b.setAttribute('title',l)}}};s();document.addEventListener('DOMContentLoaded',s)}catch(e){try{document.documentElement.setAttribute('data-theme','dark')}catch(_){}}})();";
 
 export function readTheme(): Theme {
-  if (typeof document === "undefined") return "light";
-  return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+  if (typeof document === "undefined") return "dark";
+  return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
 }
 
 export function applyTheme(theme: Theme, persist = true) {
