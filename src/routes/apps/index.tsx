@@ -6,6 +6,7 @@ import type { StudioAppRow } from "@/lib/studio";
 import { AppList, homeApps } from "@/components/nibras-app-list";
 import { homePath } from "@/lib/locale-path";
 import type { Lang } from "@/lib/i18n";
+import { SocialIcons, ProfileLinks } from "@/components/site-header";
 import "@/components/nibras-home.css";
 import { loadStudioBundle } from "@/lib/studio.functions";
 
@@ -46,7 +47,10 @@ export function AppsIndex({ apps }: { apps: readonly StudioAppRow[] | null | und
             <a href={localeHref(lang, "/about")}>{APPS_ABOUT[lang]}</a>
             <a href={localeHref(lang, "/contact")}>{APPS_CONTACT[lang]}</a>
           </nav>
+          <div className="nch-foot-social"><SocialIcons /></div>
+          <ProfileLinks />
           <p>© 2026 Nibras Code</p>
+          <p className="nch-foot-llms"><a href="/llms.txt">llms.txt</a></p>
         </footer>
       </div>
     </div>

@@ -18,7 +18,7 @@ Many tools (PDF, image, QR, ZIP, audio, and others) run in your browser, so the 
 - **[Android apps](https://nibrascode.com/apps)** — catalog of Nibras apps, with Huawei AppGallery and (where available) Google Play links.
 - **[Nibras AI](https://nibrascode.com/ai)** — a separate assistant for questions, code, and images. Text is sent to a server. A model question is limited to 40 a day; a chat stays in the browser for 24 hours.
 
-## Main app pages
+## Apps (17)
 
 - [Mushafuk – Quran](https://nibrascode.com/apps/mushafuk)
 - [Quran Tərcümə](https://nibrascode.com/apps/nibras-tercume)
@@ -36,6 +36,9 @@ Many tools (PDF, image, QR, ZIP, audio, and others) run in your browser, so the 
 - [Nibras Media Converter](https://nibrascode.com/apps/nibras-media-converter)
 - [Nibras Formulas & Calculator](https://nibrascode.com/apps/nibras-formulas)
 - [Nibras Mind](https://nibrascode.com/apps/nibras-mind)
+- [NibrasTube](https://nibrascode.com/NibrasTube)
+
+All apps: [nibrascode.com/apps](https://nibrascode.com/apps) · [Google Play developer page](https://play.google.com/store/apps/dev?id=7472654955642618926) · [YouTube](https://www.youtube.com/@NibrasCode) · [GitHub](https://github.com/nibrascode)
 
 ## Tech stack
 

@@ -11,6 +11,7 @@ import {
   type Article,
   type Rich,
 } from "@/data/articles";
+import { SocialIcons, ProfileLinks } from "@/components/site-header";
 import "./nibras-home.css";
 
 function Arrow({ size = 15 }: { size?: number }) {
@@ -33,7 +34,10 @@ function Shell({ lang, children }: { lang: Lang; children: React.ReactNode }) {
             <a href={localeHref(lang, "/apps")}>{lang === "az" ? "Tətbiqlər" : lang === "tr" ? "Uygulamalar" : lang === "ar" ? "التطبيقات" : lang === "ru" ? "Приложения" : "Apps"}</a>
             <a href={localeHref(lang, "/about")}>{lang === "az" ? "Haqqında" : lang === "tr" ? "Hakkında" : lang === "ar" ? "حول" : lang === "ru" ? "О нас" : "About"}</a>
           </nav>
+          <div className="nch-foot-social"><SocialIcons /></div>
+          <ProfileLinks />
           <p>© 2026 Nibras Code</p>
+          <p className="nch-foot-llms"><a href="/llms.txt">llms.txt</a></p>
         </footer>
       </div>
     </div>

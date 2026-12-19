@@ -97,7 +97,7 @@ export function NibrasShellHeader() {
       <div className="nch-shell nch-chrome-head">
         <header className="nch-head">
           <a href={homePath(lang)} className="nch-brand" aria-label="Nibras Code">
-            <img src="/home/nb/logo.webp" alt="" width={32} height={31} className="nch-logo" />
+            <img src="/home/nb/logo.webp" alt="Nibras Code" width={32} height={31} className="nch-logo" />
             <span>Nibras Code</span>
           </a>
           <div className="nch-head-actions">

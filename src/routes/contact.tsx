@@ -6,6 +6,7 @@ import { readLang } from "@/lib/seo";
 import type { Lang } from "@/lib/i18n";
 import { useI18n } from "@/lib/i18n-context";
 import { SocialIcons } from "@/components/site-header";
+import { ThinPageInfo } from "@/components/seo-links-block";
 
 export const Route = createFileRoute("/contact")({
   beforeLoad: ({ location }) => {
@@ -60,6 +61,7 @@ export function ContactPage() {
         ))}
       </InfoCards>
       <SocialIcons />
+      <ThinPageInfo lang={lang} page="contact" />
     </main>
   );
 }

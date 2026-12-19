@@ -13088,3 +13088,24 @@ html[data-theme="light"]:not(:has(body.is-home)):not(:has(body.is-planner)) .nx-
 .gx-store-apk svg { width: 16px; height: 16px; flex: none; }
 .gx-store-apk small { font-weight: 500; opacity: 0.85; }
 html[data-theme="light"] body.is-home .gx-store-apk { color: #4338ca; background: #eef2ff; }
+
+/* Thin pages: short explanation + internal links (contact, phone check, package check) */
+.thin-info { width: min(44rem, calc(100% - 32px)); margin: 18px auto 8px; padding: 16px 18px; border-radius: 19px;
+  background: linear-gradient(160deg, #1c1e2a 0%, #16171f 55%, #12131a 100%); border: 1px solid rgba(255, 255, 255, 0.065); color: #cfd0db; }
+.thin-info h2 { margin: 0; font-size: 15px; font-weight: 700; color: #f2f2f6; }
+.thin-info p { margin: 9px 0 0; font-size: 13px; line-height: 1.65; }
+.thin-info nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.thin-info nav a { display: inline-flex; align-items: center; min-height: 32px; padding: 0 11px; border-radius: 999px; font-size: 12px;
+  color: #cfc4ff; background: rgba(139, 108, 255, 0.1); border: 1px solid rgba(139, 108, 255, 0.22); text-decoration: none; }
+
+/* Footer social icons */
+.social-icons a { width: 40px; height: 40px; }
+.social-github { color: #e8e8f0; }
+html[data-theme="light"] .social-github { color: #1b1c2e; }
+
+/* Footer profile text links: Dev.to · Medium · Hashnode · Product Hunt */
+.profile-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 2px; margin: 10px 0 2px; font-size: 12.5px; line-height: 1.4; }
+.profile-links a { display: inline-flex; align-items: center; min-height: 32px; padding: 0 6px; color: #a3a5b5; text-decoration: none; }
+.profile-links a:hover { color: #cfc4ff; text-decoration: underline; }
+.profile-links-sep { color: #6f7180; }
+.site-legal .profile-links { width: 100%; }

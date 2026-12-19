@@ -1,5 +1,5 @@
 import { createFileRoute, Outlet, useRouterState } from "@tanstack/react-router";
-import { ToolsPage } from "@/components/tools-page";
+import { ToolsHub } from "@/components/tools-hub";
 
 export const Route = createFileRoute("/tools")({
   component: Page,
@@ -8,5 +8,5 @@ export const Route = createFileRoute("/tools")({
 function Page() {
   const here = useRouterState({ select: (state) => state.location.pathname }).replace(/\/$/, "");
   if (here !== "/tools") return <Outlet />;
-  return <ToolsPage lang="az" />;
+  return <ToolsHub lang="az" />;
 }

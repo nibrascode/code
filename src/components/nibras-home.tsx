@@ -8,9 +8,21 @@ import type { Lang } from "@/lib/i18n";
 import type { StudioAppRow } from "@/lib/studio";
 import { AppList } from "@/components/nibras-app-list";
 import { ARTICLES_UI, articlesPath, articlePath, formatArticleDate, sortedArticles } from "@/data/articles";
+import { SocialIcons, ProfileLinks } from "@/components/site-header";
+import { SeoLinksBlock } from "@/components/seo-links-block";
 import "./nibras-home.css";
 
 type L = Record<Lang, string>;
+
+const H1_DESC: L = {
+  az: "pulsuz Android tətbiqləri, PDF, QR və onlayn alətlər",
+  en: "free Android apps, PDF, QR and online tools",
+  tr: "ücretsiz Android uygulamaları, PDF, QR ve çevrimiçi araçlar",
+  ar: "تطبيقات أندرويد مجانية وأدوات PDF وQR وأدوات على الإنترنت",
+  ru: "бесплатные Android-приложения, PDF, QR и онлайн-инструменты",
+};
+
+const CAT_DIMS: Record<string, [number, number]> = { education: [92, 78], pdf: [74, 86], ai: [88, 78], dev: [82, 64], productivity: [78, 78], media: [74, 76] };
 
 const T = {
   tagline: { en: "Technology. Simplified.", az: "Texnologiya. Sadələşdirildi.", tr: "Teknoloji. Basitleştirildi.", ar: "التقنية. ببساطة.", ru: "Технологии. Просто." },
@@ -185,7 +197,7 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
       <div className="nch-shell">
         <header className="nch-head">
           <a href={homePath(lang)} className="nch-brand" aria-label="Nibras Code">
-            <img src="/home/nb/logo.webp" alt="" width={32} height={31} className="nch-logo" />
+            <img src="/home/nb/logo.webp" alt="Nibras Code" width={32} height={31} className="nch-logo" />
             <span>Nibras Code</span>
           </a>
           <div className="nch-head-actions">
@@ -216,9 +228,9 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
             }
           }}
         >
-          <img src="/home/nb/hero-art2.webp" alt="" className="nch-hero-art" aria-hidden="true" />
+          <img src="/home/nb/hero-art2.webp" alt="" className="nch-hero-art" aria-hidden="true" width={278} height={450} />
           <div className="nch-hero-copy" key={slide}>
-            <h1 className="nch-hero-title">{s.title[lang]}</h1>
+            <h1 className="nch-hero-title">{s.title[lang]}<span className="nch-sr-only">{" — " + H1_DESC[lang]}</span></h1>
             <p className="nch-hero-tag">{s.tag[lang]}</p>
             <p className="nch-hero-desc">{s.d1[lang]}<br />{s.d2[lang]}</p>
             <a className="nch-cta" href={appsHref}>
@@ -241,7 +253,7 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
           <div className="nch-cats">
             {CATS.map((c) => (
               <a key={c.id} href={catHref(lang, c.id)} className={c.id === "dev" ? "nch-cat is-dev" : "nch-cat"}>
-                <span className="nch-cat-icon"><img src={"/home/nb/cat-" + c.id + ".webp"} alt="" /></span>
+                <span className="nch-cat-icon"><img src={"/home/nb/cat-" + c.id + ".webp"} alt={c.title[lang]} width={CAT_DIMS[c.id][0]} height={CAT_DIMS[c.id][1]} loading="lazy" decoding="async" /></span>
                 <span className="nch-cat-text">
                   <b>{c.title[lang]}</b>
                   <small>{c.sub[lang]}</small>
@@ -279,6 +291,8 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
           </div>
         </section>
 
+        <SeoLinksBlock lang={lang} />
+
         <footer className="nch-foot">
           <nav aria-label="Nibras Code">
             <a href={localeHref(lang, "/about")}>{t("about")}</a>
@@ -286,7 +300,10 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
             <a href={localeHref(lang, "/privacy")}>{t("privacy")}</a>
             <a href={localeHref(lang, "/terms")}>{t("terms")}</a>
           </nav>
+          <div className="nch-foot-social"><SocialIcons /></div>
+          <ProfileLinks />
           <p>© 2026 Nibras Code</p>
+          <p className="nch-foot-llms"><a href="/llms.txt">llms.txt</a></p>
         </footer>
       </div>
 

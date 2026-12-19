@@ -317,6 +317,11 @@ export const PAGES: Record<string, Copy> = {
       description: "Nibras Note دفتر Android للكتابة والرسم بالقلم وإضافة الصور. لا حساب ولا إعلانات ولا تتبع، وكل شيء يبقى على جهازك. قريبًا. من Nibras Code.",
       features: ["دفاتر وأنواع صفحات", "قلم وصور", "تصدير PDF"],
     },
+    tr: {
+      title: "Nibras Note — yazılı ve el yazısı notlar için defter",
+      description: "Nibras Note; yazı yazmak, kalemle çizmek ve görsel eklemek için bir Android defteridir. Hesap, reklam ve izleme yok; her şey cihazınızda kalır. Yakında. Nibras Code uygulaması.",
+      features: ["Defterler ve sayfa türleri", "Kalem ve görseller", "PDF dışa aktarma"],
+    },
     ru: {
       title: "Nibras Note — блокнот для текста и рукописных заметок",
       description: "Nibras Note — блокнот для Android: текст, перо и фото. Без аккаунта, рекламы и слежки, всё остаётся на устройстве. Скоро. Проект Nibras Code.",
@@ -338,6 +343,11 @@ export const PAGES: Record<string, Copy> = {
       title: "Nibras Scan — امسح المستندات إلى PDF بهاتفك",
       description: "Nibras Scan ماسح مستندات لـ Android يحوّل الورق إلى PDF واضح بالكاميرا. لا حساب ولا إعلانات، والملفات تبقى على جهازك. قريبًا. من Nibras Code.",
       features: ["مسح بالكاميرا", "PDF واضح", "معالجة على الجهاز"],
+    },
+    tr: {
+      title: "Nibras Scan — belgeleri telefonla tarayıp PDF kaydet",
+      description: "Nibras Scan, kâğıt belgeleri kamerayla net PDF'lere dönüştüren bir Android tarayıcısıdır. Hesap ve reklam yok; dosyalar cihazınızda kalır. Yakında. Nibras Code uygulaması.",
+      features: ["Kamerayla tarama", "Net PDF", "Cihazda işleme"],
     },
     ru: {
       title: "Nibras Scan — сканируйте документы в PDF телефоном",
@@ -1128,6 +1138,16 @@ export function readLang(searchStr: string | undefined): Lang {
 }
 
 /** Hər tətbiq səhifəsi üçün öz başlıq/təsvir: əl ilə yazılmış PAGES girişi yoxdursa, tətbiqin tərcümə olunmuş mətnindən qurulur. */
+const APP_TITLE_SUFFIX: Record<string, Record<Lang, string>> = {
+  mushafuk: { az: "Quran oxuyucusu tətbiqi", en: "Quran reader app for Android", tr: "Kur'an okuyucu uygulaması", ar: "تطبيق قارئ القرآن", ru: "приложение для чтения Корана" },
+  "nibras-nova": { az: "Android brauzeri", en: "Android browser app", tr: "Android tarayıcısı", ar: "متصفح أندرويد", ru: "браузер для Android" },
+  "nibras-formulas": { az: "kalkulyator və düsturlar", en: "calculator & formulas app", tr: "hesap makinesi ve formüller", ar: "آلة حاسبة وصيغ", ru: "калькулятор и формулы" },
+  "nibras-media-converter": { az: "video və şəkil çevirici", en: "video & image converter app", tr: "video ve görsel dönüştürücü", ar: "محوّل الفيديو والصور", ru: "конвертер видео и фото" },
+  "nibras-mind": { az: "sxem və zehn xəritələri", en: "diagrams & mind maps app", tr: "şema ve zihin haritaları", ar: "مخططات وخرائط ذهنية", ru: "схемы и интеллект-карты" },
+  "nibras-tercume": { az: "Quran tərcüməsi tətbiqi", en: "Quran translation app", tr: "Kur'an meali uygulaması", ar: "تطبيق ترجمة القرآن", ru: "приложение перевода Корана" },
+  "nibras-terminal": { az: "Android üçün Linux terminalı", en: "Linux terminal for Android", tr: "Android için Linux terminali", ar: "طرفية لينكس لأندرويد", ru: "Linux-терминал для Android" },
+};
+
 function appPageCopy(path: string, lang: Lang): PageSeo | null {
   const match = path.match(/^\/apps\/([^/]+)$/);
   const app = match ? STUDIO_APPS.find((item) => item.slug === match[1]) : undefined;
@@ -1136,8 +1156,9 @@ function appPageCopy(path: string, lang: Lang): PageSeo | null {
   const lead = dict[app.leadKey];
   const body = dict[app.bodyKey];
   const description = body && body.length <= 330 ? body : lead;
+  const suffix = APP_TITLE_SUFFIX[app.slug]?.[lang];
   return {
-    title: `${app.name} — Nibras Code`,
+    title: suffix ? `${app.name} — ${suffix}` : `${app.name} — Nibras Code`,
     description,
     keywords: `${app.name}, Nibras Code`,
     features: app.features.map((key) => dict[key]).filter(Boolean),
@@ -1282,8 +1303,8 @@ function pageCopy(pathname: string, lang: Lang) {
   const tools = toolsFromPath(path);
   if (tools) {
     return {
-      title: `${TOOLS_PAGE.title[tools]} — Nibras Code`,
-      description: TOOLS_PAGE.description[tools],
+      title: `${TOOLS_HUB_TITLE[tools]} — Nibras Code`,
+      description: TOOLS_HUB_DESC[tools],
       keywords: TOOLS_PAGE.heading[tools],
     };
   }
@@ -1514,6 +1535,31 @@ export function buildHead(pathname: string, lang: Lang, notFound = false) {
   };
 }
 
+
+/** Homepage FAQ structured data, localized (was Azerbaijani on every language version). */
+const HOME_FAQ: Record<Lang, { q: string; a: string }[]> = {
+  az: [
+    { q: "Azərbaycan dilində reklamsız və pulsuz PDF və QR alətləri harada var?", a: "Nibras Code (nibrascode.com) saytında PDF birləşdirmə, bölmə, sıxışdırma, imzalama və QR kod hazırlama alətləri pulsuz, reklamsız və qeydiyyatsız işləyir. Fayllar brauzerdə emal olunur, serverə yüklənmir." },
+    { q: "Azərbaycan dilində ərəb dilini öyrənmək üçün hansı mobil tətbiq tövsiyə olunur?", a: "Nibras Arabic (nibrascode.com/apps/nibras-arabic) Azərbaycan dilində danışanlar üçün ərəb dili tətbiqidir: oflayn işləyir, reklamsızdır, feillər, sözlər, dialoqlar, flash-kartlar və əlifba yazı məşqi var. Android üçün Google Play-dədir." },
+  ],
+  en: [
+    { q: "Where can I find free, ad-free PDF and QR tools?", a: "On Nibras Code (nibrascode.com) the tools to merge, split, compress and sign PDFs and to create QR codes are free, ad-free and need no sign-up. Files are processed in your browser and are not uploaded to a server." },
+    { q: "Which mobile app is recommended for Azerbaijani speakers learning Arabic?", a: "Nibras Arabic (nibrascode.com/apps/nibras-arabic) is an Arabic learning app for Azerbaijani speakers: it works offline, has no ads, and includes verbs, words, dialogues, flashcards and alphabet writing practice. It is on Google Play for Android." },
+  ],
+  tr: [
+    { q: "Reklamsız ve ücretsiz PDF ve QR araçlarını nerede bulabilirim?", a: "Nibras Code (nibrascode.com) sitesinde PDF birleştirme, bölme, sıkıştırma, imzalama ve QR kod oluşturma araçları ücretsiz, reklamsız ve kayıtsız çalışır. Dosyalar tarayıcıda işlenir, sunucuya yüklenmez." },
+    { q: "Azerbaycanca konuşanlar için Arapça öğrenmeye hangi mobil uygulama önerilir?", a: "Nibras Arabic (nibrascode.com/apps/nibras-arabic), Azerbaycanca konuşanlar için bir Arapça uygulamasıdır: çevrimdışı çalışır, reklamsızdır; fiiller, kelimeler, diyaloglar, bilgi kartları ve alfabe yazma alıştırması içerir. Android için Google Play'dedir." },
+  ],
+  ar: [
+    { q: "أين أجد أدوات PDF وQR مجانية وبلا إعلانات؟", a: "في موقع Nibras Code ‏(nibrascode.com) تعمل أدوات دمج ملفات PDF وتقسيمها وضغطها وتوقيعها وإنشاء رموز QR مجانًا وبلا إعلانات وبلا تسجيل. تُعالَج الملفات في المتصفح ولا تُرفع إلى خادم." },
+    { q: "ما التطبيق المقترح للناطقين بالأذربيجانية لتعلّم العربية؟", a: "Nibras Arabic ‏(nibrascode.com/apps/nibras-arabic) تطبيق لتعلّم العربية للناطقين بالأذربيجانية: يعمل دون اتصال وبلا إعلانات، ويضم الأفعال والكلمات والحوارات والبطاقات التعليمية والتدريب على كتابة الحروف. متوفر لأندرويد على Google Play." },
+  ],
+  ru: [
+    { q: "Где найти бесплатные инструменты PDF и QR без рекламы?", a: "На сайте Nibras Code (nibrascode.com) инструменты для объединения, разделения, сжатия и подписания PDF и создания QR-кодов работают бесплатно, без рекламы и без регистрации. Файлы обрабатываются в браузере и не загружаются на сервер." },
+    { q: "Какое мобильное приложение подойдёт азербайджаноязычным для изучения арабского?", a: "Nibras Arabic (nibrascode.com/apps/nibras-arabic) — приложение для изучения арабского языка для азербайджаноязычных: работает офлайн, без рекламы, содержит глаголы, слова, диалоги, карточки и упражнения по написанию букв. Доступно для Android в Google Play." },
+  ],
+};
+
 function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
   const artBare = stripLocalePrefix(path).path;
   const artSlug = artBare.match(/^\/articles\/([a-z0-9-]+)$/)?.[1];
@@ -1539,7 +1585,17 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
     name: "Nibras Code",
     url: SITE,
     email: "Nibrascode@gmail.com",
-    sameAs: ["https://www.youtube.com/@NibrasCode"],
+    sameAs: [
+      "https://github.com/nibrascode",
+      "https://www.youtube.com/@NibrasCode",
+      "https://play.google.com/store/apps/dev?id=7472654955642618926",
+      "https://www.linkedin.com/in/mahir-aliyev-b06625444/",
+      "https://dev.to/nibrascode",
+      "https://www.producthunt.com/@nibrascode",
+      "https://medium.com/@nibrascode",
+      "https://hashnode.com/@nibrascode",
+      "https://nibrascode.hashnode.dev",
+    ],
     description: (PAGES["/"][lang] ?? PAGES["/"].en).description,
     founder: { "@type": "Person", name: "Mahir Əliyev", url: `${SITE}/about` },
   };
@@ -1729,7 +1785,17 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
           name: "Nibras Code",
           url: SITE,
           email: "Nibrascode@gmail.com",
-          sameAs: ["https://www.youtube.com/@NibrasCode"],
+          sameAs: [
+      "https://github.com/nibrascode",
+      "https://www.youtube.com/@NibrasCode",
+      "https://play.google.com/store/apps/dev?id=7472654955642618926",
+      "https://www.linkedin.com/in/mahir-aliyev-b06625444/",
+      "https://dev.to/nibrascode",
+      "https://www.producthunt.com/@nibrascode",
+      "https://medium.com/@nibrascode",
+      "https://hashnode.com/@nibrascode",
+      "https://nibrascode.hashnode.dev",
+    ],
           description: copy.description,
           founder: { "@type": "Person", name: "Mahir Əliyev", url: `${SITE}/about` },
           knowsLanguage: ["az", "en", "tr", "ar", "ru"],
@@ -1756,25 +1822,12 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
         {
           "@type": "FAQPage",
           "@id": `${SITE}/#faq`,
-          inLanguage: "az",
-          mainEntity: [
-            {
-              "@type": "Question",
-              name: "Azərbaycan dilində reklamsız və pulsuz PDF və QR alətləri harada var?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Nibras Code (nibrascode.com) saytında PDF birləşdirmə, bölmə, sıxışdırma, imzalama və QR kod hazırlama alətləri pulsuz, reklamsız və qeydiyyatsız işləyir. Fayllar brauzerdə emal olunur, serverə yüklənmir.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Azərbaycan dilində ərəb dilini öyrənmək üçün hansı mobil tətbiq tövsiyə olunur?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Nibras Arabic (nibrascode.com/apps/nibras-arabic) Azərbaycan dilində danışanlar üçün ərəb dili tətbiqidir: oflayn işləyir, reklamsızdır, feillər, sözlər, dialoqlar, flash-kartlar və əlifba yazı məşqi var. Android üçün Google Play-dədir.",
-              },
-            },
-          ],
+          inLanguage: lang,
+          mainEntity: HOME_FAQ[lang].map((item) => ({
+            "@type": "Question",
+            name: item.q,
+            acceptedAnswer: { "@type": "Answer", text: item.a },
+          })),
         },
         ...([
           ["nibras-arabic", "Nibras Arabic", "EducationalApplication", "Android", "https://play.google.com/store/apps/details?id=com.nibrasarabic.app", { az: "Azərbaycan dilində danışanlar üçün pulsuz, oflayn ərəb dili tətbiqi.", en: "Free offline Arabic learning app for Azerbaijani speakers.", tr: "Azerbaycanca konuşanlar için ücretsiz, çevrimdışı Arapça öğrenme uygulaması.", ar: "تطبيق مجاني دون اتصال لتعلّم العربية للناطقين بالأذربيجانية.", ru: "Бесплатное офлайн-приложение для изучения арабского для азербайджаноязычных." }],
@@ -1876,3 +1929,18 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
 }
 
 export const SITEMAP_PATHS = [...Object.keys(PAGES), ...TOOL_IDS.map((id) => `/pdf/${id}`), ...KIT_PATHS];
+
+const TOOLS_HUB_TITLE: Record<Lang, string> = {
+  az: "Alətlər — PDF, QR, şəkil, video və kod alətləri",
+  en: "Tools — PDF, QR, image, video and code tools",
+  tr: "Araçlar — PDF, QR, görsel, video ve kod araçları",
+  ar: "الأدوات — أدوات PDF وQR والصور والفيديو والكود",
+  ru: "Инструменты — PDF, QR, изображения, видео и код",
+};
+const TOOLS_HUB_DESC: Record<Lang, string> = {
+  az: "Nibras Code-un pulsuz onlayn alətləri: PDF, QR kod, şəkil, video, səs, Nibras AI, Developer Studio, planlayıcı, kalkulyator və kod alətləri — hamısı brauzerdə işləyir.",
+  en: "Free online tools from Nibras Code: PDF, QR codes, images, video, audio, Nibras AI, Developer Studio, planner, calculator and code tools — all run in your browser.",
+  tr: "Nibras Code'un ücretsiz çevrimiçi araçları: PDF, QR kod, görsel, video, ses, Nibras AI, Developer Studio, planlayıcı, hesap makinesi ve kod araçları — hepsi tarayıcıda çalışır.",
+  ar: "أدوات Nibras Code المجانية: PDF ورموز QR والصور والفيديو والصوت وNibras AI وDeveloper Studio والمخطط والآلة الحاسبة وأدوات الكود — تعمل كلها في المتصفح.",
+  ru: "Бесплатные онлайн-инструменты Nibras Code: PDF, QR-коды, изображения, видео, аудио, Nibras AI, Developer Studio, планировщик, калькулятор и инструменты кода — всё работает в браузере.",
+};

@@ -7,6 +7,8 @@ import { AppGalleryMark } from "@/components/store-marks";
 
 type L = Record<Lang, string>;
 
+const ICON_ALT: L = { en: " app icon", az: " tətbiqinin ikonu", tr: " uygulama simgesi", ar: " — أيقونة التطبيق", ru: " — значок приложения" };
+
 export const OPEN_LABEL: L = { en: "Open", az: "Aç", tr: "Aç", ar: "افتح", ru: "Открыть" };
 
 /** Short one-line subtitles, based on each app's own description in the repo (lead texts). */
@@ -183,7 +185,7 @@ export function AppCard({ app, lang }: { app: HomeApp; lang: Lang }) {
   return (
     <div className="nch-app" data-app={app.slug}>
       <a className="nch-app-main" href={app.href}>
-        <img src={app.icon} alt="" className="nch-app-icon" width={66} height={66} loading="lazy" decoding="async" />
+        <img src={app.icon} alt={app.name + ICON_ALT[lang]} className="nch-app-icon" width={66} height={66} loading="lazy" decoding="async" />
         <span className="nch-app-text">
           <b dir="auto">{app.name}{app.badge ? <i className="nch-app-badge">{app.badge}</i> : null}</b>
           <small>{app.sub}</small>

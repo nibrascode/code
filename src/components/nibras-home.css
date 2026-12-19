@@ -225,7 +225,8 @@ body.is-nch::before { content: ""; position: fixed; inset: 0; pointer-events: no
 body.is-nch > * { position: relative; z-index: 1; }
 body.is-nch > .nch-chrome .nch-tabbar, body.is-nch .nch-tabbar { z-index: 40; }
 body.is-nch .nch-search { z-index: 60; }
-html[data-theme="light"] body.is-nch { background: #f3f2fa !important; color-scheme: light; }
+/* Inner pages are colour-inverted by <html> in light mode, so keep the dark source background here. */
+html[data-theme="light"] body.is-nch { background: #0b0c12 !important; }
 html[data-theme="light"] body.is-nch::before { background: radial-gradient(60% 22% at 100% 0%, rgba(140, 110, 255, 0.18), transparent 70%); }
 
 /* Dark glass surfaces on inner pages */
@@ -235,3 +236,75 @@ body.is-nch .nch-page .nch-shell { padding-top: 0; }
 body.is-nch .nch-page { background: transparent; }
 body.is-nch .nch-page .nch-ambient { display: none; }
 .nch-page .nch-shell { padding-bottom: 120px; }
+
+/* Screen-reader / crawler only text (keeps the visual design unchanged) */
+.nch-sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* Footer social icons (Gmail, YouTube, GitHub) on the new dark-glass pages */
+.nch-foot-social { margin-top: 14px; display: flex; justify-content: center; }
+.nch-foot-social .social-icons { margin-inline: 0; gap: 10px; }
+.nch-foot-social .social-icons a { width: 40px; height: 40px; border-radius: 12px; }
+.nch-foot .social-github { color: #e8e8f0; }
+.nch-foot-llms { margin-top: 8px !important; font-size: 11px; }
+.nch-foot-llms a { color: inherit; opacity: 0.85; }
+.nch-foot nav a { display: inline-flex; align-items: center; min-height: 32px; padding: 0 2px; }
+.nch .nch-foot { color: #8e90a0; }
+.nch.is-light .nch-foot, html[data-theme="light"] .nch.nch-page .nch-foot { color: #55576a; }
+.nch.is-light .nch-foot .social-github, html[data-theme="light"] .nch.nch-page .social-github { color: #1b1c2e; }
+
+/* Carousel dots: 24px touch targets, same 7px visual dot */
+.nch-dot { width: 24px; height: 24px; background: transparent; position: relative; margin: 0 -6px; }
+.nch-dot::before { content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; border-radius: 50%; background: #3a3c4a; transition: background 200ms, box-shadow 200ms; }
+.nch-dot.is-active { background: transparent; box-shadow: none; }
+.nch-dot.is-active::before { background: #8b6cff; box-shadow: 0 0 8px rgba(139, 108, 255, 0.8); }
+
+/* Homepage "about" text + internal links */
+.nch-seo { margin-top: 30px; padding: 16px 16px 14px; border-radius: 19px; background: linear-gradient(160deg, #171923 0%, #12131a 100%); border: 1px solid var(--line); }
+.nch-seo h2 { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: #f2f2f6; }
+.nch-seo h2 i { display: block; width: 3px; height: 15px; border-radius: 3px; background: linear-gradient(180deg, #9a7bff, #6d4cf0); }
+.nch-seo p { margin-top: 9px !important; font-size: 12px; line-height: 1.6; color: #a6a8b8; }
+.nch-seo nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.nch-seo nav a { display: inline-flex; align-items: center; min-height: 32px; padding: 0 11px; border-radius: 999px; font-size: 11.5px; color: #cfc4ff; background: rgba(139, 108, 255, 0.1); border: 1px solid rgba(139, 108, 255, 0.22); }
+.nch.is-light .nch-seo { background: linear-gradient(160deg, #ffffff, #f6f5fc); border-color: rgba(20, 20, 60, 0.07); }
+.nch.is-light .nch-seo h2 { color: #15162a; }
+.nch.is-light .nch-seo p { color: #55576a; }
+.nch.is-light .nch-seo nav a { color: #4b34c4; }
+
+/* Tools hub (/tools): same glass cards as the apps list */
+.nch-tools-page .nch-sec-head { margin-top: 18px; }
+.nch-tools-page .nch-page-lead { margin-bottom: 4px; }
+.nch-tools-page .nch-app { height: 68px; }
+.nch-tool-icon { flex: none; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: #b9a8ff;
+  background: linear-gradient(160deg, rgba(139, 108, 255, 0.2), rgba(139, 108, 255, 0.07)); border: 1px solid rgba(139, 108, 255, 0.22); }
+.nch-tool-icon svg { width: 23px; height: 23px; }
+.nch-tool .nch-app-main { gap: 13px; }
+.nch-tool .nch-app-text b { font-size: 12.5px; }
+.nch-tool .nch-app-text small { font-size: 10.5px; }
+.nch-tool .nch-open { min-width: 62px; }
+html[data-theme="light"] .nch-tool-icon { color: #5b3bee; background: #eeebfc; border-color: rgba(91, 59, 238, 0.14); }
+
+/* Light mode on the apps / articles / tools pages (body.is-home, no invert trick) */
+html[data-theme="light"] body.is-home .nch.nch-page { background: #f3f2fa; color: #15162a; --text: #15162a; --sub: #5d5f70; color-scheme: light; }
+html[data-theme="light"] body.is-home:has(.nch-page) { background: #f3f2fa !important; }
+html[data-theme="light"] body.is-home .nch-page .nch-page-title,
+html[data-theme="light"] body.is-home .nch-page .nch-sec-head h2,
+html[data-theme="light"] body.is-home .nch-page .nch-app-text b,
+html[data-theme="light"] body.is-home .nch-page .nch-art b { color: #17182c; }
+html[data-theme="light"] body.is-home .nch-page .nch-app,
+html[data-theme="light"] body.is-home .nch-page .nch-art { background: linear-gradient(160deg, #ffffff, #f6f5fc); border-color: rgba(20, 20, 60, 0.07); }
+html[data-theme="light"] body.is-home .nch-page .nch-article { background: #fff; border-color: rgba(20, 20, 60, 0.07); }
+html[data-theme="light"] body.is-home .nch-page .nch-article h1,
+html[data-theme="light"] body.is-home .nch-page .nch-article h2 { color: #15162a; }
+html[data-theme="light"] body.is-home .nch-page .nch-article p,
+html[data-theme="light"] body.is-home .nch-page .nch-article li { color: #33354a; }
+
+/* Inner pages: light mode used a colour-inversion filter on <html>, which turned the new light
+   header/tab bar dark again. Undo the inversion for that shared chrome only. */
+html[data-theme="light"] body.is-nch .nch-chrome { filter: invert(1) hue-rotate(180deg); }
+html[data-theme="light"] body.is-nch .nch-chrome img,
+html[data-theme="light"] body.is-nch .nch-chrome video { filter: invert(1) hue-rotate(180deg); }
+
+/* Compact profile links row in the dark-glass footer */
+.nch-foot .profile-links { margin: 10px 0 0; }
+.nch-foot .profile-links a { color: #a3a5b5; }
+.nch.is-light .nch-foot .profile-links a, html[data-theme="light"] .nch.nch-page .profile-links a { color: #4c4e60; }

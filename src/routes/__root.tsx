@@ -406,6 +406,7 @@ function RootDocument() {
   const isHome = pathname === "/" || /^\/(en|tr|ar|ru)\/?$/.test(pathname);
   const isAppsIndex = /^\/(?:(?:en|tr|ar|ru)\/)?apps\/?$/.test(pathname);
   const isArticles = isAppsIndex || /^\/(?:(?:en|tr|ar|ru)\/)?articles(?:\/[^/]+)?\/?$/.test(pathname);
+  const isToolsIndex = /^(?:\/(?:en|tr|ar|ru))?\/tools\/?$/.test(pathname);
   const isStudio = pathname.startsWith("/nx-studio");
   const isPlanner = /(?:^|\/)planner\/?$/.test(pathname);
   const isPlay = /\/oyun\/[^/]+\/?$/.test(pathname);
@@ -423,11 +424,12 @@ function RootDocument() {
       >
       <head>
         <HeadContent />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
         <SeoLinks />
       </head>
       <body
         className={
-          isHome || isArticles ? "is-home" : isNch ? "is-nch" : isStudio ? "is-studio" : isPlanner ? "is-planner" : undefined
+          isHome || isArticles || isToolsIndex ? "is-home" : isNch ? "is-nch" : isStudio ? "is-studio" : isPlanner ? "is-planner" : undefined
         }
         data-scene={isHome || isStudio || isPlanner ? undefined : sceneFor(pathname)}
       >
@@ -437,11 +439,11 @@ function RootDocument() {
         <AuthProvider>
           <I18nProvider>
             {isNch ? <NibrasShellHeader /> : null}
-            {isHome || isArticles || isNch || isStudio || isPlanner ? null : <SiteHeader />}
+            {isHome || isArticles || isToolsIndex || isNch || isStudio || isPlanner ? null : <SiteHeader />}
             <Outlet />
             <PathGuide />
-            {isHome || isArticles || isStudio || isPlanner || isPlay ? null : <AppSuggest />}
-            {isHome || isArticles || isStudio || isPlanner || isPlay ? null : <SiteFooter />}
+            {isHome || isArticles || isToolsIndex || isStudio || isPlanner || isPlay ? null : <AppSuggest />}
+            {isHome || isArticles || isToolsIndex || isStudio || isPlanner || isPlay ? null : <SiteFooter />}
             {isNch ? <NibrasTabBar /> : null}
           </I18nProvider>
         </AuthProvider>

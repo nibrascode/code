@@ -13,7 +13,6 @@ import { VIDEO_KIT } from "@/kit/video-meta";
 type L = Record<Lang, string>;
 const T = (az: string, en: string, tr: string, ar: string, ru: string): L => ({ az, en, tr, ar, ru });
 
-const TITLE = T("Services", "Services", "Services", "Services", "Services");
 const DESC = T(
   "Nibras Code xidmətləri: PDF, video, səs, QR, şəkil, kod alətləri, tətbiqlər, Studio və Nibras AI — hamısı bir siyahıda.",
   "Nibras Code services: PDF, video, audio, QR, images, code tools, apps, Studio and Nibras AI — all in one list.",
@@ -113,7 +112,8 @@ const CATS: Cat[] = [
   },
 ];
 
-export const SERVICES_LABEL = TITLE;
+export const SERVICES_LABEL = T("Xidmətlər", "Services", "Hizmetler", "الخدمات", "Сервисы");
+const TITLE = T("Xidmətlər — bütün alətlər və tətbiqlər", "Services — all tools and apps", "Hizmetler — tüm araçlar ve uygulamalar", "الخدمات — كل الأدوات والتطبيقات", "Сервисы — все инструменты и приложения");
 
 export function servicesMeta(lang: Lang) {
   const title = `${TITLE[lang]} — Nibras Code`;

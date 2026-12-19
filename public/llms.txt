@@ -39,7 +39,7 @@
 - Nibras AI assistant: https://nibrascode.com/ai
 - Android apps: https://nibrascode.com/apps
 - How-to guides: https://nibrascode.com/nece
-- What is Nibras Code (short): https://nibrascode.com/nedir (also /en/nedir, /tr/nedir, /ar/nedir, /ru/nedir)
+- What is Nibras Code (short): https://nibrascode.com/nedir (also /en/what-is, /tr/nedir, /ar/nedir, /ru/nedir)
 - All privacy policies: https://nibrascode.com/privacy
 - Security contact: https://nibrascode.com/.well-known/security.txt
 - Transparency and service level: https://nibrascode.com/trust
@@ -80,7 +80,7 @@
 
 ## Documentation
 - FAQ: https://nibrascode.com/faq (English: https://nibrascode.com/en/faq)
-- What is Nibras Code: https://nibrascode.com/nedir (English: https://nibrascode.com/en/nedir)
+- What is Nibras Code: https://nibrascode.com/nedir (English: https://nibrascode.com/en/what-is)
 
 ## Other languages (site)
 - English: https://nibrascode.com/en · Turkish: https://nibrascode.com/tr · Arabic: https://nibrascode.com/ar · Russian: https://nibrascode.com/ru
@@ -92,3 +92,11 @@
 - العربية (ar): https://nibrascode.com/llms-ar.txt
 - Русский (ru): https://nibrascode.com/llms-ru.txt
 - Condensed full maps: https://nibrascode.com/llms-full-az.txt · https://nibrascode.com/llms-full-en.txt · https://nibrascode.com/llms-full-tr.txt · https://nibrascode.com/llms-full-ar.txt · https://nibrascode.com/llms-full-ru.txt
+
+## Articles
+- Articles hub: https://nibrascode.com/articles (all languages: /articles, /en/articles, /tr/articles, /ar/articles, /ru/articles)
+- [AI models: how to choose the right assistant for code and everyday work](https://nibrascode.com/articles/ai-model-secimi-kod-ve-gundelik-is)
+- [Using AI tools effectively on phone and in the browser](https://nibrascode.com/articles/sunii-intellekt-aletleri-telefon-ve-brauzer)
+- [Apps for reading the Quran offline and learning Arabic: a short guide](https://nibrascode.com/articles/oflayn-quran-ve-ereb-dili-tetbiqleri)
+- [PDF and web productivity tools in one place](https://nibrascode.com/articles/pdf-ve-veb-mehsuldarliq-aletleri)
+- Online tools directory: https://nibrascode.com/tools
