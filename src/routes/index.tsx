@@ -1,3 +1,4 @@
+import { NibrasHome } from "@/components/nibras-home";
 import { DeviceCheck } from "@/components/device-check";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Fragment, useState } from "react";
@@ -199,6 +200,11 @@ const XETA_LINKS = ["apk-qurulmur", "paket-etibarsizdir", "play-protect-bloklayi
 const HERO_ORDER = ["nibras-arabic", "nibras-pdf", "nibras-office", "nibras-qr", "nibras-docs", "nibras-plans", "nibras-scan", "nibras-note", "nibras-nova", "majmu-al-fatawa", "nibras-terminal", "nibras-tercume", "nibras-media-converter", "nibras-formulas", "mushafuk", "nibras-mind"];
 
 export function HomeView({ apps }: { apps: StudioAppRow[] }) {
+  return <NibrasHome apps={apps} />;
+}
+
+// Previous homepage (kept for reference).
+export function LegacyHomeView({ apps }: { apps: StudioAppRow[] }) {
   const { t, lang } = useI18n();
   const [gamesOpen, setGamesOpen] = useState(false);
   const rows = apps;
