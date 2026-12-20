@@ -83,6 +83,9 @@
 ## Articles
 - Articles hub: https://nibrascode.com/ru/articles (all languages: /articles, /en/articles, /tr/articles, /ar/articles, /ru/articles)
 - [GPT-6.2 и GPT-6.3 Astra: отличия, цены и какую модель выбрать](https://nibrascode.com/ru/articles/gpt-6-2-ve-gpt-6-3-astra)
+- [Офлайн-приложения для Корана и проверка чтения на устройстве (2026)](https://nibrascode.com/ru/articles/oflayn-quran-tetbiqleri-qiraet-yoxlamasi)
+- [Изучение арабского для говорящих на азербайджанском: практическое руководство](https://nibrascode.com/ru/articles/azerbaycan-dilinde-ereb-dili-oyrenmek)
+- [Бесплатное офлайн-редактирование, объединение и обрезка PDF на Android и в вебе](https://nibrascode.com/ru/articles/oflayn-pdf-redakte-birlesdirme-kesme)
 - [AI models: how to choose the right assistant for code and everyday work](https://nibrascode.com/ru/articles/ai-model-secimi-kod-ve-gundelik-is)
 - [Using AI tools effectively on phone and in the browser](https://nibrascode.com/ru/articles/sunii-intellekt-aletleri-telefon-ve-brauzer)
 - [Apps for reading the Quran offline and learning Arabic: a short guide](https://nibrascode.com/ru/articles/oflayn-quran-ve-ereb-dili-tetbiqleri)

@@ -83,8 +83,10 @@ function RichText({ value, lang }: { value: Rich; lang: Lang }) {
       {value.map((part, i) =>
         typeof part === "string" ? (
           <Fragment key={i}>{part}</Fragment>
-        ) : (
-          <a key={i} href={localeHref(lang, part.href)}>{part.t}</a>
+        ) : /^https?:\/\//.test(part.href) ? (
+            <a key={i} href={part.href} target="_blank" rel="noopener noreferrer">{part.t}</a>
+          ) : (
+            <a key={i} href={localeHref(lang, part.href)}>{part.t}</a>
         ),
       )}
     </>

@@ -9,6 +9,7 @@ import { RU_RESOURCES, type RuResource } from "@/lib/ru-resources";
 import type { Lang } from "@/lib/i18n";
 import { useI18n } from "@/lib/i18n-context";
 import { localeHref } from "@/lib/locale-path";
+import { NibrasArabicCta } from "@/components/nibras-arabic-cta";
 
 const BACK = { az: "Resurslar", en: "Resources", tr: "Kaynaklar", ar: "موارد", ru: "Ресурсы" } as const;
 const MORE = { az: "Digər yazılar", en: "Other articles", tr: "Diğer yazılar", ar: "مقالات أخرى", ru: "Другие статьи" } as const;
@@ -27,6 +28,7 @@ function ArticleBody({
   others,
   to,
   topic,
+  after,
 }: {
   title: string;
   paragraphs: readonly string[];
@@ -37,6 +39,7 @@ function ArticleBody({
   others: readonly { slug: string; title: string }[];
   to: "/resurslar/$slug" | "/ru/resources/$slug" | "/resources/$topic/$article";
   topic?: string;
+  after?: React.ReactNode;
 }) {
   const { lang } = useI18n();
   return (
@@ -85,6 +88,7 @@ function ArticleBody({
           })}
         </InfoCards>
       ) : null}
+      {after}
       <section>
         <h2>{moreLabel}</h2>
         <ul className="lib-list">
@@ -157,6 +161,7 @@ export function ResourceArticleView({ article, lang }: { article: ResourceArticl
       others={siblings.map((item) => ({ slug: item.slug, title: item.title[lang] }))}
       to="/resources/$topic/$article"
       topic={article.topic}
+      after={article.topic === "ereb-dili" ? <NibrasArabicCta lang={lang} /> : null}
     />
   );
 }

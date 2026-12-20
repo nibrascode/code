@@ -363,6 +363,9 @@ Android app, offline, ad-free, version 2.0.1. Alphabet with letter forms and tou
 ## Articles
 - Articles hub: https://nibrascode.com/articles (all languages: /articles, /en/articles, /tr/articles, /ar/articles, /ru/articles)
 - [GPT-6.2 and GPT-6.3 Astra: differences, pricing and which one to choose](https://nibrascode.com/articles/gpt-6-2-ve-gpt-6-3-astra)
+- [Oflayn Quran tətbiqləri və cihazda qiraət yoxlaması (2026)](https://nibrascode.com/articles/oflayn-quran-tetbiqleri-qiraet-yoxlamasi)
+- [Azərbaycan dilində danışanlar üçün ərəb dili öyrənmək: praktik bələdçi](https://nibrascode.com/articles/azerbaycan-dilinde-ereb-dili-oyrenmek)
+- [Android və vebdə pulsuz oflayn PDF redaktəsi, birləşdirmə və kəsmə](https://nibrascode.com/articles/oflayn-pdf-redakte-birlesdirme-kesme)
 - [AI models: how to choose the right assistant for code and everyday work](https://nibrascode.com/articles/ai-model-secimi-kod-ve-gundelik-is)
 - [Using AI tools effectively on phone and in the browser](https://nibrascode.com/articles/sunii-intellekt-aletleri-telefon-ve-brauzer)
 - [Apps for reading the Quran offline and learning Arabic: a short guide](https://nibrascode.com/articles/oflayn-quran-ve-ereb-dili-tetbiqleri)

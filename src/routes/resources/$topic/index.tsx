@@ -6,6 +6,7 @@ import { findTopic } from "@/lib/library";
 import { loadStudioBundle } from "@/lib/studio.functions";
 import { useI18n } from "@/lib/i18n-context";
 import { articlesForTopic } from "@/lib/resource-topics";
+import { NibrasArabicCta } from "@/components/nibras-arabic-cta";
 
 const MORE = {
   az: "Bu bölmədəki yazılar",
@@ -41,6 +42,11 @@ function TopicRoute() {
   return (
     <>
       <LibraryTopicPage section="resources" topic={topic} rows={privacy} />
+      {topic.slug === "ereb-dili" ? (
+        <div className="page-guide-wrap">
+          <NibrasArabicCta lang={lang} />
+        </div>
+      ) : null}
       {articles.length ? (
         <div className="page-guide-wrap">
           <section className="page-guide" lang={lang} dir={lang === "ar" ? "rtl" : "ltr"}>

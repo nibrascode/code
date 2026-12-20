@@ -83,6 +83,9 @@
 ## Articles
 - Articles hub: https://nibrascode.com/ar/articles (all languages: /articles, /en/articles, /tr/articles, /ar/articles, /ru/articles)
 - [GPT-6.2 وGPT-6.3 Astra: الفروق والأسعار وأيهما تختار](https://nibrascode.com/ar/articles/gpt-6-2-ve-gpt-6-3-astra)
+- [تطبيقات القرآن دون إنترنت والتحقق من التلاوة على الجهاز (2026)](https://nibrascode.com/ar/articles/oflayn-quran-tetbiqleri-qiraet-yoxlamasi)
+- [تعلّم العربية للناطقين بالأذربيجانية: دليل عملي](https://nibrascode.com/ar/articles/azerbaycan-dilinde-ereb-dili-oyrenmek)
+- [تحرير PDF ودمجه وقصّه مجانًا دون إنترنت على أندرويد والويب](https://nibrascode.com/ar/articles/oflayn-pdf-redakte-birlesdirme-kesme)
 - [AI models: how to choose the right assistant for code and everyday work](https://nibrascode.com/ar/articles/ai-model-secimi-kod-ve-gundelik-is)
 - [Using AI tools effectively on phone and in the browser](https://nibrascode.com/ar/articles/sunii-intellekt-aletleri-telefon-ve-brauzer)
 - [Apps for reading the Quran offline and learning Arabic: a short guide](https://nibrascode.com/ar/articles/oflayn-quran-ve-ereb-dili-tetbiqleri)

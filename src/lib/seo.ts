@@ -1172,6 +1172,16 @@ const TOOL_TAIL: Record<Lang, string> = {
   ar: "أداة مجانية على الإنترنت",
   ru: "бесплатный онлайн-инструмент",
 };
+/** GSC-də çox göstərilən, amma klik almayan "necə" səhifələri üçün axtarış sorğusuna uyğun başlıq. */
+const HOWTO_SEO_OVERRIDE: Record<string, Partial<Record<Lang, { title: string; description: string }>>> = {
+  "pdf-kesmek": {
+    az: { title: "PDF səhifəsinin kənarları necə kəsilir — pulsuz, onlayn", description: "Skan edilmiş PDF-dəki geniş ağ və ya qara kənarları millimetrlə kəsin: bütün səhifələr və ya seçilmiş aralıq. Pulsuz, brauzerdə, fayl serverə göndərilmir." },
+    en: { title: "How to crop a PDF online — trim page margins for free", description: "Trim wide white or black margins from a scanned PDF in millimetres, on all pages or a selected range. Free, in your browser, and the file is never uploaded." },
+    tr: { title: "PDF nasıl kırpılır — sayfa kenarlarını ücretsiz kesin", description: "Taranmış PDF'teki geniş beyaz veya siyah kenarları milimetre ile kırpın: tüm sayfalar veya seçilen aralık. Ücretsiz, tarayıcıda, dosya sunucuya gönderilmez." },
+    ar: { title: "كيف تقص ملف PDF أونلاين — قص هوامش الصفحات مجانًا", description: "اقص الهوامش البيضاء أو السوداء العريضة من ملف PDF ممسوح ضوئيًا بالمليمتر، لكل الصفحات أو لنطاق محدد. مجانًا في المتصفح، ولا يُرفع الملف إلى خادم." },
+    ru: { title: "Как обрезать PDF онлайн — убрать поля страниц бесплатно", description: "Обрежьте широкие белые или чёрные поля отсканированного PDF в миллиметрах: все страницы или выбранный диапазон. Бесплатно, в браузере, без загрузки на сервер." },
+  },
+};
 /** GSC-də çox göstərilən, amma klik almayan alət səhifələri üçün axtarış sorğusuna uyğun başlıq. */
 const TOOL_COPY_OVERRIDE: Record<string, Partial<Record<Lang, { title: string; description: string }>>> = {
   chars: {
@@ -1179,7 +1189,7 @@ const TOOL_COPY_OVERRIDE: Record<string, Partial<Record<Lang, { title: string; d
     en: { title: "Character counter — count characters in text online", description: "Free character counter: shows how many characters a text has and the 160-character limit for meta descriptions. Works in your browser, no sign-up." },
     tr: { title: "Karakter sayacı — metindeki karakter sayısını çevrimiçi hesapla", description: "Ücretsiz karakter sayacı: metindeki karakter sayısını ve meta açıklama için 160 karakter sınırını gösterir. Tarayıcıda çalışır, kayıt gerekmez." },
     ar: { title: "عداد الحروف — احسب عدد الأحرف في النص أونلاين", description: "عداد أحرف مجاني: يعرض عدد الأحرف في النص وحد 160 حرفًا للوصف التعريفي. يعمل في المتصفح بلا تسجيل." },
-    ru: { title: "Счётчик символов онлайн — посчитать количество символов", description: "Бесплатный счётчик символов: показывает количество символов в тексте и лимит 160 символов для meta-описания. Работает в браузере, без регистрации." },
+    ru: { title: "Счётчик символов онлайн — посчитать количество символов в тексте", description: "Бесплатный счётчик символов онлайн: вставьте текст и узнайте количество символов и укладывается ли он в лимит 160 для meta description. Без регистрации." },
   },
 };
 const TOOL_DESC_TAIL: Record<Lang, string> = {
@@ -1262,6 +1272,8 @@ function pageCopy(pathname: string, lang: Lang) {
   const searched = searchTopicFromPath(path);
   if (searched) {
     const fixTail = FIX_TAIL[searched.lang];
+    const howTo = HOWTO_SEO_OVERRIDE[searched.item.slug]?.[searched.lang];
+    if (searched.kind === "nece" && howTo) return { ...howTo, keywords: searched.piece.title + ", Nibras Code" };
     return {
       title:
         searched.kind === "xeta" && !searched.piece.title.toLowerCase().includes(fixTail.split(" ")[0].toLowerCase())

@@ -13109,3 +13109,36 @@ html[data-theme="light"] .social-github { color: #1b1c2e; }
 .profile-links a:hover { color: #cfc4ff; text-decoration: underline; }
 .profile-links-sep { color: #6f7180; }
 .site-legal .profile-links { width: 100%; }
+
+.na-cta {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin: 28px 0 8px;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgb(139 124 255 / 0.28);
+  background: linear-gradient(135deg, rgb(109 92 255 / 0.14), rgb(255 255 255 / 0.04));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.na-cta-icon { flex: 0 0 auto; width: 56px; height: 56px; border-radius: 14px; }
+.na-cta-body { min-width: 0; }
+.na-cta-title { margin: 0 0 6px; font-weight: 700; font-size: 1.05rem; }
+.na-cta-text { margin: 0 0 12px; font-size: 0.95rem; line-height: 1.5; opacity: 0.85; }
+.na-cta-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.na-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid rgb(139 124 255 / 0.35);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: inherit;
+}
+.na-cta-primary { background: #6d5cff; border-color: #6d5cff; color: #fff; }
+@media (max-width: 520px) {
+  .na-cta { flex-direction: column; gap: 12px; padding: 16px; }
+}
