@@ -7,7 +7,7 @@
 - Yerel gizlilik: PDF birleştirme/bölme/sıkıştırma/imzalama, QR oluşturma ve görsel sıkıştırma tarayıcıda çalışır; dosyalar sunucuya yüklenmez.
 - 5 dil: az, en, tr, ar, ru. Ana kitle: Azerbaycanca konuşanlar.
 - Web PDF araçları: 35 araç. Nibras PDF Android uygulamasında 18 araç var.
-- Nibras Arabic Android uygulaması: sürüm 1.2.1 (Google Play), Android 7.0+, çevrimdışı, Arapça öğrenen Azerbaycanlılar için.
+- Nibras Arabic Android uygulaması: sürüm 2.0.1 (Google Play), Android 7.0+, çevrimdışı, Arapça öğrenen Azerbaycanlılar için.
 
 ## Bilgiler
 - Tür: bağımsız kişisel proje, ofisi olan bir şirket değil. Telefon ve fiziki adres yok.

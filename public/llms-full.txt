@@ -17,7 +17,7 @@ Machine-readable catalog: https://nibrascode.com/tools.json
 - Languages: 5 (az, en, tr, ar, ru)
 - Ads: 0 · Account required: no · Bytes uploaded by PDF/QR/image tools: 0
 - Nibras PDF Android app: 18 tools (Google Play: com.nibras.pdf)
-- Nibras Arabic Android app: v1.2.1, Android 7.0+, offline (Google Play: com.nibrasarabic.app)
+- Nibras Arabic Android app: v2.0.1, Android 7.0+, offline (Google Play: com.nibrasarabic.app)
 
 ## PDF tools (35)
 
@@ -333,7 +333,7 @@ Save a web page's text and images as PDF. Azerbaijani: «URL-dən PDF» https://
 - yamljson: The YAML to JSON tool converts data written in YAML format into JSON format. This conversion transforms YAML’s readable, structured syntax into JSON’s widely used, machine-friendly representation.
 
 ## Nibras Arabic (learning Arabic for Azerbaijani speakers)
-Android app, offline, ad-free, version 1.2.1. Alphabet with letter forms and touch handwriting practice, verbs with past/present/imperative forms and audio, vocabulary, dialogues, quizzes and spaced-repetition flashcards. App page: https://nibrascode.com/apps/nibras-arabic · Google Play: https://play.google.com/store/apps/details?id=com.nibrasarabic.app
+Android app, offline, ad-free, version 2.0.1. Alphabet with letter forms and touch handwriting practice, verbs with past/present/imperative forms and audio, vocabulary, dialogues, quizzes and spaced-repetition flashcards. App page: https://nibrascode.com/apps/nibras-arabic · Google Play: https://play.google.com/store/apps/details?id=com.nibrasarabic.app
 
 ## Android apps (official pages, store links and direct APK)
 - Mushafuk – Quran: page https://nibrascode.com/apps/mushafuk · Google Play https://play.google.com/store/apps/details?id=com.nibras.mushafuk · Huawei AppGallery https://appgallery.huawei.com/app/C119644671

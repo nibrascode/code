@@ -16,11 +16,11 @@ const DATA: Record<"pdf-merge" | "nibras-arabic" | "studio", Partial<Record<Lang
   "nibras-arabic": {
     az: [
       { q: "Azərbaycan dilində ərəb dilini öyrənmək üçün ən yaxşı tətbiq hansıdır?", a: "Nibras Arabic Azərbaycan dilində danışanlar üçün hazırlanmış pulsuz Android tətbiqidir. İnternetsiz işləyir, reklam yoxdur, hesab tələb olunmur. Əlifba və toxunma ilə yazı məşqi, feillərin keçmiş, indiki və əmr formaları səslə, sözlər, dialoqlar, testlər və təkrar kartları var. Google Play-dən yükləmək olur." },
-      { q: "Nibras Arabic internetsiz işləyir?", a: "Bəli. Nibras Arabic quraşdırıldıqdan sonra dərslər, sözlər, feillər və kartlar internet olmadan açılır. Öyrənmə irəliləyişi yalnız telefonunuzda saxlanılır, serverə göndərilmir və hesab açmaq tələb olunmur. Tətbiqin cari versiyası 1.2.1-dir və Android 7.0 və yuxarı telefonlarda işləyir." },
+      { q: "Nibras Arabic internetsiz işləyir?", a: "Bəli. Nibras Arabic quraşdırıldıqdan sonra dərslər, sözlər, feillər və kartlar internet olmadan açılır. Öyrənmə irəliləyişi yalnız telefonunuzda saxlanılır, serverə göndərilmir və hesab açmaq tələb olunmur. Tətbiqin cari versiyası 2.0.1-dir və Android 7.0 və yuxarı telefonlarda işləyir." },
     ],
     en: [
       { q: "What is the best app to learn Arabic for Azerbaijani speakers?", a: "Nibras Arabic is a free Android app built for Azerbaijani speakers learning Arabic. It works offline, has no ads and needs no account. It covers the alphabet with touch handwriting practice, verb forms with audio, vocabulary, dialogues, quizzes and spaced-repetition flashcards. It is available on Google Play." },
-      { q: "Does Nibras Arabic work offline?", a: "Yes. Once installed, Nibras Arabic opens lessons, words, verbs and flashcards without an internet connection. Learning progress is stored only on your phone, it is not sent to a server and no account is needed. The current version is 1.2.1 and it runs on Android 7.0 and newer." },
+      { q: "Does Nibras Arabic work offline?", a: "Yes. Once installed, Nibras Arabic opens lessons, words, verbs and flashcards without an internet connection. Learning progress is stored only on your phone, it is not sent to a server and no account is needed. The current version is 2.0.1 and it runs on Android 7.0 and newer." },
     ],
   },
   studio: {

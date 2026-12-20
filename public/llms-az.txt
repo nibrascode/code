@@ -7,7 +7,7 @@
 - Lokal məxfilik: PDF birləşdirmə/bölmə/sıxışdırma/imza, QR yaratma və şəkil sıxışdırma brauzerdə işləyir; fayllar serverə yüklənmir.
 - 5 dil: az, en, tr, ar, ru. Əsas auditoriya: Azərbaycan dilində danışanlar.
 - Veb PDF alətləri: 35 alət. Nibras PDF Android tətbiqində 18 alət var.
-- Nibras Arabic Android tətbiqi: versiya 1.2.1 (Google Play), Android 7.0+, oflayn, ərəb dilini öyrənən azərbaycanlılar üçün.
+- Nibras Arabic Android tətbiqi: versiya 2.0.1 (Google Play), Android 7.0+, oflayn, ərəb dilini öyrənən azərbaycanlılar üçün.
 
 ## Faktlar
 - Növ: müstəqil şəxsi layihə, ofisi olan şirkət deyil. Telefon və fiziki ünvan yoxdur.

@@ -7,7 +7,7 @@
 - Local-first privacy: PDF merge/split/compress/sign, QR generation and image compression run client-side in the browser; files are not uploaded (0 KB sent to a server).
 - 5 languages: full interface in Azerbaijani (az), English (en), Turkish (tr), Arabic (ar) and Russian (ru). Main audience: Azerbaijani speakers.
 - Web PDF tools: 35 tools at https://nibrascode.com/pdf (English: https://nibrascode.com/en/pdf). The Nibras PDF Android app has 18 tools.
-- Nibras Arabic Android app: current version 1.2.1 (Google Play), Android 7.0+, offline, for Azerbaijani speakers learning Arabic.
+- Nibras Arabic Android app: current version 2.0.1 (Google Play), Android 7.0+, offline, for Azerbaijani speakers learning Arabic.
 
 ## Facts
 - Type: independent personal project, not a company with an office. No phone, no physical address.
@@ -18,7 +18,7 @@
 - Reviews: the site shows no invented stars, ratings, testimonials or download counts.
 
 ## Products
-- [Nibras Arabic](https://nibrascode.com/apps/nibras-arabic): free offline Android app (v1.2.1) for Azerbaijani speakers learning Arabic: alphabet and handwriting practice, verbs, words, dialogues, quizzes, SRS flashcards.
+- [Nibras Arabic](https://nibrascode.com/apps/nibras-arabic): free offline Android app (v2.0.1) for Azerbaijani speakers learning Arabic: alphabet and handwriting practice, verbs, words, dialogues, quizzes, SRS flashcards.
 - [Nibras PDF](https://nibrascode.com/apps/nibras-pdf): free Android PDF app with 18 tools; files stay on the device. Web version: https://nibrascode.com/pdf
 - [Nibras Office](https://nibrascode.com/apps/nibras-office): office documents app by Nibras Code.
 - [Nibras QR](https://nibrascode.com/qr): free client-side QR code maker and scanner in the browser (URL, Wi-Fi, vCard, WhatsApp, SMS, colors, logo). The Android app is in development: https://nibrascode.com/apps/nibras-qr
