@@ -2,6 +2,7 @@ import { delocalizeSection } from "@/lib/section-slugs";
 import { groupFromPath, groupLocalePath } from "@/lib/group-path";
 import { LANGS, translations, type Lang } from "@/lib/i18n";
 import { STUDIO_APPS, appStatus } from "@/lib/apps";
+import { effectiveApp } from "@/lib/app-store";
 import { isSplitPage, localeHref, stripLocalePrefix, homePath } from "@/lib/locale-path";
 import { faqAnswerText, faqFromPath, faqPath, faqTopicFromPath, faqTopicPath } from "@/lib/faq";
 import { pdfPairFromPath } from "@/lib/pdf-pairs";
@@ -373,27 +374,27 @@ export const PAGES: Record<string, Copy> = {
     az: {
       title: "Tətbiqlər — Nibras Code",
       description:
-        "Nibras Code tətbiqləri: Nibras Arabic, Nibras PDF, Nibras Docs və Nibras Plans. Hər tətbiqin qısa təqdimatı və səhifəsi.",
+        "Mushafuk – Quran, Nibras Arabic, Nibras PDF və Nibras Nova: Halal Brauzer — Nibras Code-un Android tətbiqləri. Hər tətbiqin qısa təqdimatı və səhifəsi.",
     },
     en: {
       title: "Apps — Nibras Code",
       description:
-        "Nibras Code apps: Nibras Arabic, Nibras PDF, Nibras Docs, and Nibras Plans. A short introduction and a page for each app.",
+        "Mushafuk – Quran, Nibras Arabic, Nibras PDF and Nibras Nova: Halal Browser — Nibras Code Android apps. A short introduction and a page for each app.",
     },
     ar: {
       title: "التطبيقات — Nibras Code",
       description:
-        "تطبيقات Nibras Code: Nibras Arabic وNibras PDF وNibras Docs وNibras Plans. تعريف قصير وصفحة لكل تطبيق.",
+        "Mushafuk – Quran وNibras Arabic وNibras PDF وNibras Nova: متصفح حلال — تطبيقات أندرويد من Nibras Code. تعريف قصير وصفحة لكل تطبيق.",
     },
     ru: {
       title: "Приложения — Nibras Code",
       description:
-        "Приложения Nibras Code: Nibras Arabic, Nibras PDF, Nibras Docs и Nibras Plans. Короткое представление и страница каждого.",
+        "Mushafuk – Quran, Nibras Arabic, Nibras PDF и Nibras Nova: Halal Browser — Android-приложения Nibras Code. Короткое представление и страница каждого.",
     },
     tr: {
       title: "Uygulamalar — Nibras Code",
       description:
-        "Nibras Code uygulamaları: Nibras Arabic, Nibras PDF, Nibras Docs ve Nibras Plans. Her uygulamanın kısa tanıtımı ve sayfası.",
+        "Mushafuk – Quran, Nibras Arabic, Nibras PDF ve Nibras Nova: Helal Tarayıcı — Nibras Code Android uygulamaları. Her uygulamanın kısa tanıtımı ve sayfası.",
     },
   },
   "/resources": {
@@ -1140,7 +1141,7 @@ export function readLang(searchStr: string | undefined): Lang {
 /** Hər tətbiq səhifəsi üçün öz başlıq/təsvir: əl ilə yazılmış PAGES girişi yoxdursa, tətbiqin tərcümə olunmuş mətnindən qurulur. */
 const APP_TITLE_SUFFIX: Record<string, Record<Lang, string>> = {
   mushafuk: { az: "Quran oxuyucusu tətbiqi", en: "Quran reader app for Android", tr: "Kur'an okuyucu uygulaması", ar: "تطبيق قارئ القرآن", ru: "приложение для чтения Корана" },
-  "nibras-nova": { az: "Android brauzeri", en: "Android browser app", tr: "Android tarayıcısı", ar: "متصفح أندرويد", ru: "браузер для Android" },
+  "nibras-nova": { az: "Halal Brauzer — ailə üçün təhlükəsiz Android brauzeri", en: "Halal Browser — family-safe Android browser", tr: "Helal Tarayıcı (Halal Browser) — aile için güvenli Android tarayıcısı", ar: "متصفح حلال (Halal Browser) — متصفح أندرويد آمن للعائلة", ru: "Halal Browser — безопасный для семьи браузер для Android" },
   "nibras-formulas": { az: "kalkulyator və düsturlar", en: "calculator & formulas app", tr: "hesap makinesi ve formüller", ar: "آلة حاسبة وصيغ", ru: "калькулятор и формулы" },
   "nibras-media-converter": { az: "video və şəkil çevirici", en: "video & image converter app", tr: "video ve görsel dönüştürücü", ar: "محوّل الفيديو والصور", ru: "конвертер видео и фото" },
   "nibras-mind": { az: "sxem və zehn xəritələri", en: "diagrams & mind maps app", tr: "şema ve zihin haritaları", ar: "مخططات وخرائط ذهنية", ru: "схемы и интеллект-карты" },
@@ -1155,7 +1156,8 @@ function appPageCopy(path: string, lang: Lang): PageSeo | null {
   const dict = translations[lang] ?? translations.en;
   const lead = dict[app.leadKey];
   const body = dict[app.bodyKey];
-  const description = body && body.length <= 330 ? body : lead;
+  const novaMeta = app.slug === "nibras-nova" ? (dict as Record<string, string>).nova_meta : undefined;
+  const description = novaMeta || (body && body.length <= 330 ? body : lead);
   const suffix = APP_TITLE_SUFFIX[app.slug]?.[lang];
   return {
     title: suffix ? `${app.name} — ${suffix}` : `${app.name} — Nibras Code`,
@@ -1733,6 +1735,15 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
     };
     const storeApp = STUDIO_APPS.find((app) => `/apps/${app.slug}` === path);
     const huaweiUrl = storeApp && appStatus(storeApp.slug) === "ready" ? storeApp.huaweiStoreUrl : null;
+    const eff = storeApp ? effectiveApp(storeApp) : null;
+    const playUrl = eff?.app.playStoreUrl ?? null;
+    const huaweiEff = eff && appStatus(eff.app.slug) === "ready" ? eff.app.huaweiStoreUrl ?? null : huaweiUrl;
+    // Google Play-də yoxlanmış versiyalar (21 dekabr 2026). Mushafuk play-facts.json-da yoxdur.
+    const PLAY_VERSION: Record<string, string> = { mushafuk: "1.1.2" };
+    const version = storeApp ? PLAY_VERSION[storeApp.slug] ?? eff?.facts.version : undefined;
+    const stores = [playUrl, huaweiEff].filter((u): u is string => Boolean(u));
+    const shots = storeApp?.shots ?? [];
+    const abs = (p: string) => (p.startsWith("http") ? p : `${SITE}${p}`);
     return {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
@@ -1755,6 +1766,12 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
       url,
       publisher: org,
       author: org,
+      ...(storeApp ? { image: abs(storeApp.icon) } : {}),
+      ...(version ? { softwareVersion: version } : {}),
+      ...(shots.length ? { screenshot: shots.map(abs) } : {}),
+      ...(playUrl ? { installUrl: playUrl } : huaweiEff ? { installUrl: huaweiEff } : {}),
+      ...(stores.length ? { sameAs: stores } : {}),
+      ...(storeApp?.slug === "nibras-nova" ? { alternateName: "Nibras Nova: Halal Browser" } : {}),
     };
   }
 

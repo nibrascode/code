@@ -635,7 +635,18 @@ export const ARTICLES: Article[] = [
           ],
           [
             { t: "PDF birləşdir", href: "/pdf/merge" },
-            " və digər PDF alətləri.",
+            " — bir neçə PDF-i bir faylda toplamaq.",
+          ],
+          [
+            { t: "PDF sıxışdırmaq", href: "/pdf/compress" },
+            " — PDF faylının ölçüsünü kiçiltmək; «Yüngül» üsul mətni saxlayır, «Güclü» üsul skan fayllarını xeyli kiçildir.",
+          ],
+          [
+            "Addım-addım izahlar: ",
+            { t: "PDF faylını necə sıxışdırmaq olar?", href: "/resurslar/pdf-sixisdirmak" },
+            " və ",
+            { t: "PDF fayllarını necə birləşdirmək olar?", href: "/resurslar/pdf-birlesdirmek" },
+            ".",
           ],
           [
             "Addım-addım izah: ",
@@ -695,7 +706,11 @@ export const ARTICLES: Article[] = [
           ],
           [
             { t: "Merge PDF", href: "/pdf/merge" },
-            " and other PDF tools.",
+            " — combine several PDFs into one file.",
+          ],
+          [
+            { t: "Compress PDF", href: "/pdf/compress" },
+            " — reduce a PDF file size; the Light method keeps text, the Strong method makes scanned files much smaller.",
           ],
           [
             "Step by step: ",
@@ -755,7 +770,11 @@ export const ARTICLES: Article[] = [
           ],
           [
             { t: "PDF birleştir", href: "/pdf/merge" },
-            " ve diğer PDF araçları.",
+            " — birkaç PDF'yi tek dosyada toplama.",
+          ],
+          [
+            { t: "PDF sıkıştırma", href: "/pdf/compress" },
+            " — PDF dosya boyutunu küçültme; “Hafif” yöntem metni korur, “Güçlü” yöntem taranmış dosyaları çok küçültür.",
           ],
           [
             "Adım adım: ",
@@ -815,7 +834,11 @@ export const ARTICLES: Article[] = [
           ],
           [
             { t: "دمج PDF", href: "/pdf/merge" },
-            " وأدوات PDF أخرى.",
+            " — جمع عدة ملفات PDF في ملف واحد.",
+          ],
+          [
+            { t: "ضغط PDF", href: "/pdf/compress" },
+            " — تقليل حجم ملف PDF؛ الطريقة الخفيفة تحافظ على النص، والقوية تصغّر الملفات الممسوحة كثيراً.",
           ],
           [
             "خطوة بخطوة: ",
@@ -875,7 +898,18 @@ export const ARTICLES: Article[] = [
           ],
           [
             { t: "Объединить PDF", href: "/pdf/merge" },
-            " и другие инструменты PDF.",
+            " — собрать несколько PDF в один файл.",
+          ],
+          [
+            { t: "Сжать PDF", href: "/pdf/compress" },
+            " — уменьшить размер PDF; лёгкий способ сохраняет текст, сильный заметно уменьшает отсканированные файлы.",
+          ],
+          [
+            "Подробнее: ",
+            { t: "как сжать PDF", href: "/ru/resources/szhat-pdf" },
+            " и ",
+            { t: "как объединить PDF", href: "/ru/resources/obedinit-pdf" },
+            ".",
           ],
           [
             "Пошагово: ",

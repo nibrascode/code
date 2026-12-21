@@ -8,6 +8,9 @@ const { PAGES } = await vite.ssrLoadModule("/src/lib/seo.ts");
 const { KIT } = await vite.ssrLoadModule("/src/kit/meta.ts");
 const { TOOL_IDS, TOOL_TEXT } = await vite.ssrLoadModule("/src/pdf/tool-text.ts");
 const { BAR } = await vite.ssrLoadModule("/src/components/home-bars.tsx");
+const { TOOLS } = await vite.ssrLoadModule("/src/lib/tools.ts");
+const { TOOL_SLUG, TOOL_LEAD } = await vite.ssrLoadModule("/src/lib/tools-seo.ts");
+const HUB = await vite.ssrLoadModule("/src/components/tools-hub.tsx");
 await vite.close();
 
 const SITE = "https://nibrascode.com";
@@ -89,6 +92,21 @@ fromPage("learn", "/learn", "learn");
 fromPage("logic-lab", "/learn/logic", "learn");
 fromPage("planner", "/planner", "utility");
 
+// Code/text tools listed on /tools (/tools/<slug>), plus the hub cards missing above (/audio, /paket).
+for (const t of TOOLS) {
+  const path = `/tools/${TOOL_SLUG[t.id]}`;
+  const lead = TOOL_LEAD[t.id];
+  add({ id: `tools-${TOOL_SLUG[t.id]}`, path, category: "studio", names: t.label, descriptions: lead ? per((l) => first(lead[l].split("\n")[0])) : per((l) => t.label[l]) });
+}
+for (const path of ["/audio", "/paket"]) {
+  const c = copy(path);
+  if (c) { fromPage(path.slice(1), path, path === "/audio" ? "media" : "utility"); continue; }
+  const HUBTEXT = {
+    "/audio": { names: { az: "Səs yazıcı və redaktor", en: "Audio recorder & editor", tr: "Ses kaydedici ve düzenleyici", ar: "مسجّل ومحرر الصوت", ru: "Запись и редактор звука" }, descriptions: { az: "Səs yaz, kəs və saxla.", en: "Record, trim and save audio.", tr: "Ses kaydet, kes ve kaydet.", ar: "سجّل الصوت واقصصه واحفظه.", ru: "Запись, обрезка и сохранение звука." } },
+    "/paket": { names: { az: "Paket adı yoxlama", en: "APK package check", tr: "Paket adı kontrolü", ar: "فحص اسم الحزمة", ru: "Проверка имени пакета" }, descriptions: { az: "APK-nın paket adı və versiyası.", en: "Package name and version of an APK.", tr: "APK'nın paket adı ve sürümü.", ar: "اسم حزمة APK وإصداره.", ru: "Имя пакета и версия APK." } },
+  };
+  add({ id: path.slice(1), path, category: path === "/audio" ? "media" : "utility", ...HUBTEXT[path] });
+}
 // Android apps (store links only where the site already publishes them).
 const PLAY = { "nibras-arabic": "com.nibrasarabic.app", "nibras-pdf": "com.nibras.pdf", "nibras-qr": "com.nibras.qr" };
 for (const p of Object.keys(PAGES).filter((p) => p.startsWith("/apps/"))) {
@@ -101,8 +119,8 @@ const categories = {};
 for (const t of tools) categories[t.category] = (categories[t.category] ?? 0) + 1;
 const catalog = {
   name: "Nibras Code tools catalog", publisher: "Nibras Code", author: "Mahir Aliyev", url: SITE, contact: "nibrascode@gmail.com",
-  updated: TODAY, version: 2, count: tools.length, languages: LANGS,
-  note: "clientSide:true means files are processed in the user's browser and are not uploaded to a server.",
+  updated: TODAY, version: 2, count: 128, toolEntries: tools.filter((t) => t.category !== "app").length, androidApps: tools.filter((t) => t.category === "app").length, languages: LANGS,
+  note: "count is the number of tools shown on https://nibrascode.com/tools (128). toolEntries counts the tool rows in this file, which also lists the individual PDF, video and image tool pages; androidApps counts the app rows. clientSide:true means files are processed in the user's browser and are not uploaded to a server.",
   privacyNote: "PDF, QR, image, video, audio, ZIP, background removal and most studio tools run in the browser (clientSide:true). Nibras AI and Error Help send the text you type to an AI service; SEO Check and Site Doctor fetch the address you enter on the server (clientSide:false, see dataHandling). Apps are Android apps (platform:android).",
   links: {
     self: `${SITE}/tools.json`, llms: `${SITE}/llms.txt`, llmsFull: `${SITE}/llms-full.txt`,

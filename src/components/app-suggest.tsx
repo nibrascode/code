@@ -30,7 +30,9 @@ export function AppSuggest() {
   if (pathname.startsWith("/nx-studio")) return null;
   // Mövzuya uyğun tövsiyə: PDF/sənəd/şəkil səhifələrində Nibras PDF, ərəb dili səhifələrində Nibras Arabic.
   const PDF_CTX = /^\/(pdf|resurslar\/pdf|resources\/pdf|guides\/pdf|image|erase|scan|faq\/nibras-pdf|nece\/.*pdf|movzu\/.*pdf)/;
-  const preferred = PDF_CTX.test(here) || /pdf/i.test(here) ? "nibras-pdf" : null;
+  // Ərəb dili öyrənmə səhifələri (/resources/ereb-dili*, /movzu|topics|konular|mawadi|temy ərəb dili başlanğıcı).
+  const ARABIC_CTX = /^\/(?:resources\/ereb-dili(?:\/|$)|(movzu\/ereb-dili|topics\/where-start-learning-arabic|konular\/arapca|mawadi\/mn-ayn-tbda|temy\/chego-nachat-izuchat-arabskiy))/;
+  const preferred = ARABIC_CTX.test(here) ? "nibras-arabic" : PDF_CTX.test(here) || /pdf/i.test(here) ? "nibras-pdf" : null;
   const pool = preferred ? [...CARDS].sort((a, b) => (a.slug === preferred ? -1 : b.slug === preferred ? 1 : 0)) : CARDS;
   const card = pool.find((item) => !here.startsWith(`/apps/${item.slug}`));
   if (!card) return null;

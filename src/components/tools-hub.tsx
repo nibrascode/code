@@ -100,6 +100,21 @@ const MAIN: Tool[] = [
   { path: "/vcard", icon: "qr", name: l("Vizit kartı QR", "Contact card QR", "Kartvizit QR", "رمز QR لبطاقة الاتصال", "QR-код визитки"), desc: l("Əlaqə məlumatı üçün vCard QR", "vCard QR code with contact details", "İletişim bilgileri için vCard QR", "رمز vCard QR لبيانات الاتصال", "vCard QR-код с контактами") },
 ];
 
+const HUB_LINKS: { title: L; links: { path: string; label: L }[] } = {
+  title: l("PDF alətləri: sıxışdırmaq, birləşdirmək, kəsmək", "PDF tools: compress, merge, crop", "PDF araçları: sıkıştırma, birleştirme, kırpma", "أدوات PDF: الضغط والدمج والقص", "PDF-инструменты: сжать, объединить, обрезать"),
+  links: [
+    { path: "/pdf/compress", label: l("PDF sıxışdırmaq", "Compress PDF", "PDF sıkıştırma", "ضغط PDF", "Сжать PDF") },
+    { path: "/pdf/merge", label: l("PDF birləşdirmək", "Merge PDF", "PDF birleştirme", "دمج PDF", "Объединить PDF") },
+    { path: "/pdf/crop", label: l("PDF kəsmək", "Crop PDF", "PDF kırpma", "قص PDF", "Обрезать PDF") },
+    { path: "/pdf/split", label: l("PDF bölmək", "Split PDF", "PDF bölme", "تقسيم PDF", "Разделить PDF") },
+    { path: "/resurslar/pdf-sixisdirmak", label: l("PDF faylını necə sıxışdırmaq olar?", "How to compress a PDF", "PDF nasıl sıkıştırılır?", "كيف تضغط ملف PDF؟", "Как сжать PDF") },
+    { path: "/resurslar/pdf-birlesdirmek", label: l("PDF fayllarını necə birləşdirmək olar?", "How to merge PDF files", "PDF dosyaları nasıl birleştirilir?", "كيف تدمج ملفات PDF؟", "Как объединить PDF") },
+    { path: "/articles/oflayn-pdf-redakte-birlesdirme-kesme", label: l("Oflayn PDF redaktəsi, birləşdirmə və kəsmə", "Offline PDF editing, merging and cropping", "Çevrimdışı PDF düzenleme, birleştirme ve kırpma", "تحرير PDF ودمجه وقصّه دون إنترنت", "Офлайн-редактирование, объединение и обрезка PDF") },
+  ],
+};
+
+const RU_GUIDE: Record<string, string> = { "/resurslar/pdf-sixisdirmak": "/ru/resources/szhat-pdf", "/resurslar/pdf-birlesdirmek": "/ru/resources/obedinit-pdf" };
+
 function Icon({ name }: { name: IconName }) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -163,6 +178,14 @@ export function ToolsHub({ lang }: { lang: Lang }) {
             ))}
           </div>
         </section>
+
+        <nav className="nch-sec hub-links" aria-label={HUB_LINKS.title[lang]} style={{ display: "flex", flexWrap: "wrap", gap: "8px 16px", padding: "8px 4px 16px" }}>
+          <b style={{ width: "100%" }}>{HUB_LINKS.title[lang]}</b>
+          {HUB_LINKS.links.map((x) => (
+            <a key={x.path} href={lang === "ru" && RU_GUIDE[x.path] ? RU_GUIDE[x.path] : localeHref(lang, x.path)}>{x.label[lang]}</a>
+          ))}
+          {lang === "ru" ? <a href="/ru/tools/character-count">Счётчик символов: количество символов в тексте</a> : null}
+        </nav>
 
         <footer className="nch-foot">
           <nav aria-label="Nibras Code">

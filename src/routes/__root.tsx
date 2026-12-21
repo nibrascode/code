@@ -41,6 +41,7 @@ import { paketFromPath, paketPath } from "@/lib/paket";
 import { toolFromPath, toolPath, toolsFromPath, toolsPath } from "@/lib/tools";
 import { loadPathGuide } from "@/lib/guides";
 import { GuideSection } from "@/components/guide-section";
+import { ContextLinks } from "@/components/context-links";
 import { groupFromPath, groupLocalePath } from "@/lib/group-path";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 
@@ -442,6 +443,7 @@ function RootDocument() {
             {isHome || isArticles || isToolsIndex || isNch || isStudio || isPlanner ? null : <SiteHeader />}
             <Outlet />
             <PathGuide />
+            <ContextLinks />
             {isHome || isArticles || isToolsIndex || isStudio || isPlanner || isPlay ? null : <AppSuggest />}
             {isHome || isArticles || isToolsIndex || isStudio || isPlanner || isPlay ? null : <SiteFooter />}
             {isNch ? <NibrasTabBar /> : null}

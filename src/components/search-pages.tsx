@@ -23,6 +23,7 @@ import { Bot, Sparkles } from "lucide-react";
 import type { Lang } from "@/lib/i18n";
 import { SEARCH, searchPath, searchTopicPath, type SearchKind } from "@/lib/search-pages";
 import { localeHref } from "@/lib/locale-path";
+import { NibrasArabicCta } from "@/components/nibras-arabic-cta";
 import type { ApkError } from "@/lib/apk-errors-types";
 import { APK_LABELS } from "@/lib/apk-errors-types";
 import { TOOLS, TOOLS_PAGE, pageTools, toolPath } from "@/lib/tools";
@@ -260,6 +261,7 @@ export function SearchTopic({
           ) : null}
         </InfoCards>
       )}
+      {kind === "movzu" && slug === "ereb-dili-baslangic" ? <NibrasArabicCta lang={lang} /> : null}
       {item.links?.length ? (
         <nav className="faq-links" aria-label={text.title}>
           {item.links.map((link) => (

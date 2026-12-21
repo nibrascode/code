@@ -4,9 +4,11 @@
   "author": "Mahir Aliyev",
   "url": "https://nibrascode.com",
   "contact": "nibrascode@gmail.com",
-  "updated": "2026-11-02",
+  "updated": "2026-12-21",
   "version": 2,
-  "count": 85,
+  "count": 128,
+  "toolEntries": 175,
+  "androidApps": 9,
   "languages": [
     "az",
     "en",
@@ -14,7 +16,7 @@
     "ar",
     "ru"
   ],
-  "note": "clientSide:true means files are processed in the user's browser and are not uploaded to a server.",
+  "note": "count is the number of tools shown on https://nibrascode.com/tools (128). toolEntries counts the tool rows in this file, which also lists the individual PDF, video and image tool pages; androidApps counts the app rows. clientSide:true means files are processed in the user's browser and are not uploaded to a server.",
   "privacyNote": "PDF, QR, image, video, audio, ZIP, background removal and most studio tools run in the browser (clientSide:true). Nibras AI and Error Help send the text you type to an AI service; SEO Check and Site Doctor fetch the address you enter on the server (clientSide:false, see dataHandling). Apps are Android apps (platform:android).",
   "links": {
     "self": "https://nibrascode.com/tools.json",
@@ -48,10 +50,10 @@
     "ai": 1,
     "pdf": 36,
     "qr": 3,
-    "media": 10,
+    "media": 11,
     "image": 5,
-    "utility": 7,
-    "studio": 11,
+    "utility": 8,
+    "studio": 108,
     "learn": 3,
     "app": 9
   },
@@ -1579,21 +1581,21 @@
     {
       "id": "pdf-compare",
       "category": "pdf",
-      "name": "Compare PDFs",
+      "name": "Compare PDF/DOCX",
       "names": {
-        "az": "PDF-ləri müqayisə et",
-        "en": "Compare PDFs",
-        "tr": "PDF karşılaştır",
-        "ar": "مقارنة ملفات PDF",
-        "ru": "Сравнить PDF"
+        "az": "PDF/DOCX müqayisə et",
+        "en": "Compare PDF/DOCX",
+        "tr": "PDF/DOCX karşılaştır",
+        "ar": "مقارنة PDF/DOCX",
+        "ru": "Сравнить PDF/DOCX"
       },
-      "description": "Find text differences between two PDFs.",
+      "description": "See word-level red/green differences between two files.",
       "descriptions": {
-        "az": "İki PDF-in mətn fərqini tap.",
-        "en": "Find text differences between two PDFs.",
-        "tr": "İki PDF arasındaki metin farkını bul.",
-        "ar": "اعثر على فروق النص بين ملفي PDF.",
-        "ru": "Найти различия текста двух PDF."
+        "az": "İki faylın fərqini söz-söz, qırmızı/yaşıl gör.",
+        "en": "See word-level red/green differences between two files.",
+        "tr": "İki dosyanın farkını kelime kelime, kırmızı/yeşil gör.",
+        "ar": "شاهد الفروق كلمةً بكلمة بالأحمر والأخضر بين ملفين.",
+        "ru": "Различия двух файлов по словам: красным и зелёным."
       },
       "audience": {
         "az": "Sənədlə işləyən tələbə, ofis işçisi və sahibkarlar",
@@ -1901,13 +1903,13 @@
     {
       "id": "voice",
       "category": "media",
-      "name": "Record audio",
+      "name": "Audio recorder & editor",
       "names": {
-        "az": "Səs yaz",
-        "en": "Record audio",
-        "tr": "Ses kaydet",
-        "ar": "سجّل الصوت",
-        "ru": "Записать звук"
+        "az": "Səs yazıcı və redaktor",
+        "en": "Audio recorder & editor",
+        "tr": "Ses kaydedici ve editör",
+        "ar": "مسجّل ومحرّر الصوت",
+        "ru": "Запись и редактор звука"
       },
       "description": "Record audio with your microphone in the browser and download the file.",
       "descriptions": {
@@ -3558,6 +3560,4560 @@
       "clientSide": true
     },
     {
+      "id": "tools-json",
+      "category": "studio",
+      "name": "JSON formatter",
+      "names": {
+        "az": "JSON düzəlt",
+        "en": "JSON formatter",
+        "tr": "JSON düzenle",
+        "ar": "تنسيق JSON",
+        "ru": "Формат JSON"
+      },
+      "description": "Breaks JSON onto separate lines. A bad bracket or comma shows up here.",
+      "descriptions": {
+        "az": "JSON mətnini sətirlərə ayırır. Səhv mötərizə və ya vergül burada görünür.",
+        "en": "Breaks JSON onto separate lines. A bad bracket or comma shows up here.",
+        "tr": "JSON metnini satırlara ayırır. Hatalı parantez veya virgül burada görünür.",
+        "ar": "يفصل JSON على أسطر. القوس أو الفاصلة الخطأ تظهر هنا.",
+        "ru": "Разбивает JSON на строки. Плохая скобка или запятая видны здесь."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/json",
+      "urls": {
+        "az": "https://nibrascode.com/tools/json",
+        "en": "https://nibrascode.com/en/tools/json",
+        "tr": "https://nibrascode.com/tr/tools/json",
+        "ar": "https://nibrascode.com/ar/tools/json",
+        "ru": "https://nibrascode.com/ru/tools/json"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-base64",
+      "category": "studio",
+      "name": "Base64",
+      "names": {
+        "az": "Base64",
+        "en": "Base64",
+        "tr": "Base64",
+        "ar": "Base64",
+        "ru": "Base64"
+      },
+      "description": "Turns text into Base64 and reads a Base64 code back.",
+      "descriptions": {
+        "az": "Mətni Base64 koduna çevirir və kodu geri oxuyur.",
+        "en": "Turns text into Base64 and reads a Base64 code back.",
+        "tr": "Metni Base64 koduna çevirir ve kodu geri okur.",
+        "ar": "يحوّل النص إلى Base64 ويقرأ الرمز مرة أخرى.",
+        "ru": "Переводит текст в Base64 и читает код обратно."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/base64",
+      "urls": {
+        "az": "https://nibrascode.com/tools/base64",
+        "en": "https://nibrascode.com/en/tools/base64",
+        "tr": "https://nibrascode.com/tr/tools/base64",
+        "ar": "https://nibrascode.com/ar/tools/base64",
+        "ru": "https://nibrascode.com/ru/tools/base64"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-uuid",
+      "category": "studio",
+      "name": "UUID",
+      "names": {
+        "az": "UUID",
+        "en": "UUID",
+        "tr": "UUID",
+        "ar": "UUID",
+        "ru": "UUID"
+      },
+      "description": "Makes a random UUID. Each press gives a new identifier.",
+      "descriptions": {
+        "az": "Təsadüfi UUID yaradır. Hər basışda yeni identifikator çıxır.",
+        "en": "Makes a random UUID. Each press gives a new identifier.",
+        "tr": "Rastgele UUID üretir. Her basışta yeni bir kimlik çıkar.",
+        "ar": "ينشئ UUID عشوائيًا. كل ضغطة تعطي معرفًا جديدًا.",
+        "ru": "Создаёт случайный UUID. Каждое нажатие даёт новый идентификатор."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/uuid",
+      "urls": {
+        "az": "https://nibrascode.com/tools/uuid",
+        "en": "https://nibrascode.com/en/tools/uuid",
+        "tr": "https://nibrascode.com/tr/tools/uuid",
+        "ar": "https://nibrascode.com/ar/tools/uuid",
+        "ru": "https://nibrascode.com/ru/tools/uuid"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-password",
+      "category": "studio",
+      "name": "Random password",
+      "names": {
+        "az": "Təsadüfi şifrə",
+        "en": "Random password",
+        "tr": "Rastgele parola",
+        "ar": "كلمة سر عشوائية",
+        "ru": "Случайный пароль"
+      },
+      "description": "Builds a password from letters, digits, and signs.",
+      "descriptions": {
+        "az": "Hərflərdən, rəqəmlərdən və işarələrdən şifrə düzəldir.",
+        "en": "Builds a password from letters, digits, and signs.",
+        "tr": "Harflerden, rakamlardan ve işaretlerden parola kurar.",
+        "ar": "يبني كلمة سر من حروف وأرقام وعلامات. أنت تختار الطول.",
+        "ru": "Собирает пароль из букв, цифр и знаков. Длину выбираешь сам."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/password",
+      "urls": {
+        "az": "https://nibrascode.com/tools/password",
+        "en": "https://nibrascode.com/en/tools/password",
+        "tr": "https://nibrascode.com/tr/tools/password",
+        "ar": "https://nibrascode.com/ar/tools/password",
+        "ru": "https://nibrascode.com/ru/tools/password"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-url",
+      "category": "studio",
+      "name": "URL code",
+      "names": {
+        "az": "URL kodu",
+        "en": "URL code",
+        "tr": "URL kodu",
+        "ar": "ترميز URL",
+        "ru": "Код URL"
+      },
+      "description": "Encodes a space or sign in an address, and opens the code again.",
+      "descriptions": {
+        "az": "Ünvandakı boşluğu və işarəni kodlayır, kodu geri açır.",
+        "en": "Encodes a space or sign in an address, and opens the code again.",
+        "tr": "Adresteki boşluğu ve işareti kodlar, kodu geri açar.",
+        "ar": "يرمّز الفراغ والعلامة في العنوان، ثم يفتح الرمز.",
+        "ru": "Кодирует пробел и знак в адресе и открывает код обратно."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/url",
+      "urls": {
+        "az": "https://nibrascode.com/tools/url",
+        "en": "https://nibrascode.com/en/tools/url",
+        "tr": "https://nibrascode.com/tr/tools/url",
+        "ar": "https://nibrascode.com/ar/tools/url",
+        "ru": "https://nibrascode.com/ru/tools/url"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-md5",
+      "category": "studio",
+      "name": "MD5",
+      "names": {
+        "az": "MD5",
+        "en": "MD5",
+        "tr": "MD5",
+        "ar": "MD5",
+        "ru": "MD5"
+      },
+      "description": "Makes an MD5 hash from text. This is not encryption.",
+      "descriptions": {
+        "az": "Mətndən MD5 hash çıxarır. Bu şifrələmə deyil.",
+        "en": "Makes an MD5 hash from text. This is not encryption.",
+        "tr": "Metinden MD5 hash çıkarır. Bu şifreleme değildir.",
+        "ar": "يخرج MD5 من النص. هذا ليس تشفيرًا. النص نفسه يعطي الرمز نفسه دائمًا.",
+        "ru": "Делает MD5 из текста. Это не шифрование. Один и тот же текст всегда даёт тот же код."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/md5",
+      "urls": {
+        "az": "https://nibrascode.com/tools/md5",
+        "en": "https://nibrascode.com/en/tools/md5",
+        "tr": "https://nibrascode.com/tr/tools/md5",
+        "ar": "https://nibrascode.com/ar/tools/md5",
+        "ru": "https://nibrascode.com/ru/tools/md5"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-sha-256",
+      "category": "studio",
+      "name": "SHA-256",
+      "names": {
+        "az": "SHA-256",
+        "en": "SHA-256",
+        "tr": "SHA-256",
+        "ar": "SHA-256",
+        "ru": "SHA-256"
+      },
+      "description": "Makes a SHA-256 hash from text. This is not encryption.",
+      "descriptions": {
+        "az": "Mətndən SHA-256 hash çıxarır. Bu şifrələmə deyil.",
+        "en": "Makes a SHA-256 hash from text. This is not encryption.",
+        "tr": "Metinden SHA-256 hash çıkarır. Bu şifreleme değildir.",
+        "ar": "يخرج SHA-256 من النص. هذا ليس تشفيرًا. النتيجة رمز من 64 حرفًا.",
+        "ru": "Делает SHA-256 из текста. Это не шифрование. Результат — код из 64 знаков."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/sha-256",
+      "urls": {
+        "az": "https://nibrascode.com/tools/sha-256",
+        "en": "https://nibrascode.com/en/tools/sha-256",
+        "tr": "https://nibrascode.com/tr/tools/sha-256",
+        "ar": "https://nibrascode.com/ar/tools/sha-256",
+        "ru": "https://nibrascode.com/ru/tools/sha-256"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-lorem-ipsum",
+      "category": "studio",
+      "name": "Lorem Ipsum",
+      "names": {
+        "az": "Lorem Ipsum",
+        "en": "Lorem Ipsum",
+        "tr": "Lorem Ipsum",
+        "ar": "Lorem Ipsum",
+        "ru": "Lorem Ipsum"
+      },
+      "description": "Writes Lorem Ipsum paragraphs for a page sample.",
+      "descriptions": {
+        "az": "Səhifə nümunəsi üçün Lorem Ipsum abzasları yazır.",
+        "en": "Writes Lorem Ipsum paragraphs for a page sample.",
+        "tr": "Sayfa örneği için Lorem Ipsum paragrafları yazar.",
+        "ar": "يكتب فقرات Lorem Ipsum لنموذج صفحة.",
+        "ru": "Пишет абзацы Lorem Ipsum для образца страницы."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/lorem-ipsum",
+      "urls": {
+        "az": "https://nibrascode.com/tools/lorem-ipsum",
+        "en": "https://nibrascode.com/en/tools/lorem-ipsum",
+        "tr": "https://nibrascode.com/tr/tools/lorem-ipsum",
+        "ar": "https://nibrascode.com/ar/tools/lorem-ipsum",
+        "ru": "https://nibrascode.com/ru/tools/lorem-ipsum"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-json-minifier",
+      "category": "studio",
+      "name": "JSON minifier",
+      "names": {
+        "az": "JSON sıx",
+        "en": "JSON minifier",
+        "tr": "JSON sıkıştır",
+        "ar": "ضغط JSON",
+        "ru": "Сжатие JSON"
+      },
+      "description": "Removes the spaces from JSON. It stays on one line.",
+      "descriptions": {
+        "az": "JSON mətnindən boşluqları çıxarır. Bir sətirdə qalır.",
+        "en": "Removes the spaces from JSON. It stays on one line.",
+        "tr": "JSON metnindeki boşlukları çıkarır. Tek satırda kalır.",
+        "ar": "يحذف الفراغات من JSON. يبقى في سطر واحد.",
+        "ru": "Убирает пробелы из JSON. Остаётся одна строка."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/json-minifier",
+      "urls": {
+        "az": "https://nibrascode.com/tools/json-minifier",
+        "en": "https://nibrascode.com/en/tools/json-minifier",
+        "tr": "https://nibrascode.com/tr/tools/json-minifier",
+        "ar": "https://nibrascode.com/ar/tools/json-minifier",
+        "ru": "https://nibrascode.com/ru/tools/json-minifier"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-html",
+      "category": "studio",
+      "name": "HTML code",
+      "names": {
+        "az": "HTML kodu",
+        "en": "HTML code",
+        "tr": "HTML kodu",
+        "ar": "ترميز HTML",
+        "ru": "Код HTML"
+      },
+      "description": "Encodes HTML signs so a page shows them as text.",
+      "descriptions": {
+        "az": "HTML işarələrini kodlayır ki, səhifə onları mətn kimi göstərsin.",
+        "en": "Encodes HTML signs so a page shows them as text.",
+        "tr": "HTML işaretlerini kodlar ki sayfa onları metin gibi göstersin.",
+        "ar": "يرمّز علامات HTML كي تعرضها الصفحة كنص. ويعيد فتح الرمز.",
+        "ru": "Кодирует знаки HTML, чтобы страница показала их как текст."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/html",
+      "urls": {
+        "az": "https://nibrascode.com/tools/html",
+        "en": "https://nibrascode.com/en/tools/html",
+        "tr": "https://nibrascode.com/tr/tools/html",
+        "ar": "https://nibrascode.com/ar/tools/html",
+        "ru": "https://nibrascode.com/ru/tools/html"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-hash",
+      "category": "studio",
+      "name": "Hash",
+      "names": {
+        "az": "Hash",
+        "en": "Hash",
+        "tr": "Hash",
+        "ar": "Hash",
+        "ru": "Hash"
+      },
+      "description": "Makes a SHA-1 hash from text. This is not encryption.",
+      "descriptions": {
+        "az": "Mətndən SHA-1 hash çıxarır. Bu şifrələmə deyil.",
+        "en": "Makes a SHA-1 hash from text. This is not encryption.",
+        "tr": "Metinden SHA-1 hash çıkarır. Bu şifreleme değildir.",
+        "ar": "يخرج SHA-1 من النص. هذا ليس تشفيرًا. MD5 وSHA-256 في صفحتين منفصلتين.",
+        "ru": "Делает SHA-1 из текста. Это не шифрование. MD5 и SHA-256 на отдельных страницах."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/hash",
+      "urls": {
+        "az": "https://nibrascode.com/tools/hash",
+        "en": "https://nibrascode.com/en/tools/hash",
+        "tr": "https://nibrascode.com/tr/tools/hash",
+        "ar": "https://nibrascode.com/ar/tools/hash",
+        "ru": "https://nibrascode.com/ru/tools/hash"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-css",
+      "category": "studio",
+      "name": "CSS formatter",
+      "names": {
+        "az": "CSS düzəlt",
+        "en": "CSS formatter",
+        "tr": "CSS düzenle",
+        "ar": "تنسيق CSS",
+        "ru": "Формат CSS"
+      },
+      "description": "Breaks CSS rules onto lines. The inside of a brace is indented.",
+      "descriptions": {
+        "az": "CSS qaydalarını sətirlərə ayırır. Mötərizənin içi içəri çəkilir.",
+        "en": "Breaks CSS rules onto lines. The inside of a brace is indented.",
+        "tr": "CSS kurallarını satırlara ayırır. Parantezin içi içeri çekilir.",
+        "ar": "يفصل قواعد CSS على أسطر. داخل القوس يتراجع.",
+        "ru": "Разбивает правила CSS на строки. Внутри скобки делается отступ."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/css",
+      "urls": {
+        "az": "https://nibrascode.com/tools/css",
+        "en": "https://nibrascode.com/en/tools/css",
+        "tr": "https://nibrascode.com/tr/tools/css",
+        "ar": "https://nibrascode.com/ar/tools/css",
+        "ru": "https://nibrascode.com/ru/tools/css"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-javascript",
+      "category": "studio",
+      "name": "JavaScript formatter",
+      "names": {
+        "az": "JavaScript düzəlt",
+        "en": "JavaScript formatter",
+        "tr": "JavaScript düzenle",
+        "ar": "تنسيق JavaScript",
+        "ru": "Формат JavaScript"
+      },
+      "description": "Breaks JavaScript onto lines. A brace and a semicolon start a new line.",
+      "descriptions": {
+        "az": "JavaScript mətnini sətirlərə ayırır. Mötərizə və nöqtəli vergül yeni sətir açır.",
+        "en": "Breaks JavaScript onto lines. A brace and a semicolon start a new line.",
+        "tr": "JavaScript metnini satırlara ayırır. Parantez ve noktalı virgül yeni satır açar.",
+        "ar": "يفصل JavaScript على أسطر. القوس والفاصلة المنقوطة يفتحان سطرًا.",
+        "ru": "Разбивает JavaScript на строки. Скобка и точка с запятой открывают новую строку."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/javascript",
+      "urls": {
+        "az": "https://nibrascode.com/tools/javascript",
+        "en": "https://nibrascode.com/en/tools/javascript",
+        "tr": "https://nibrascode.com/tr/tools/javascript",
+        "ar": "https://nibrascode.com/ar/tools/javascript",
+        "ru": "https://nibrascode.com/ru/tools/javascript"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-html-minifier",
+      "category": "studio",
+      "name": "HTML minifier",
+      "names": {
+        "az": "HTML sıx",
+        "en": "HTML minifier",
+        "tr": "HTML sıkıştır",
+        "ar": "ضغط HTML",
+        "ru": "Сжатие HTML"
+      },
+      "description": "Removes extra space and comments inside HTML.",
+      "descriptions": {
+        "az": "HTML içindəki artıq boşluğu və şərhi çıxarır.",
+        "en": "Removes extra space and comments inside HTML.",
+        "tr": "HTML içindeki fazla boşluğu ve yorumu çıkarır.",
+        "ar": "يحذف الفراغ الزائد والتعليق من HTML.",
+        "ru": "Убирает лишний пробел и комментарий из HTML."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/html-minifier",
+      "urls": {
+        "az": "https://nibrascode.com/tools/html-minifier",
+        "en": "https://nibrascode.com/en/tools/html-minifier",
+        "tr": "https://nibrascode.com/tr/tools/html-minifier",
+        "ar": "https://nibrascode.com/ar/tools/html-minifier",
+        "ru": "https://nibrascode.com/ru/tools/html-minifier"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-css-minifier",
+      "category": "studio",
+      "name": "CSS minifier",
+      "names": {
+        "az": "CSS sıx",
+        "en": "CSS minifier",
+        "tr": "CSS sıkıştır",
+        "ar": "ضغط CSS",
+        "ru": "Сжатие CSS"
+      },
+      "description": "Removes space and comments from CSS. A rule stays on one line.",
+      "descriptions": {
+        "az": "CSS içindəki boşluğu və şərhi çıxarır. Qayda bir sətirdə qalır.",
+        "en": "Removes space and comments from CSS. A rule stays on one line.",
+        "tr": "CSS içindeki boşluğu ve yorumu çıkarır. Kural tek satırda kalır.",
+        "ar": "يحذف الفراغ والتعليق من CSS. القاعدة تبقى في سطر.",
+        "ru": "Убирает пробел и комментарий из CSS. Правило остаётся в одной строке."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/css-minifier",
+      "urls": {
+        "az": "https://nibrascode.com/tools/css-minifier",
+        "en": "https://nibrascode.com/en/tools/css-minifier",
+        "tr": "https://nibrascode.com/tr/tools/css-minifier",
+        "ar": "https://nibrascode.com/ar/tools/css-minifier",
+        "ru": "https://nibrascode.com/ru/tools/css-minifier"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-random-number",
+      "category": "studio",
+      "name": "Random number",
+      "names": {
+        "az": "Təsadüfi rəqəm",
+        "en": "Random number",
+        "tr": "Rastgele sayı",
+        "ar": "رقم عشوائي",
+        "ru": "Случайное число"
+      },
+      "description": "Picks a random number between the two values you give.",
+      "descriptions": {
+        "az": "Verdiyin iki ədədin arasından təsadüfi rəqəm seçir.",
+        "en": "Picks a random number between the two values you give.",
+        "tr": "Verdiğin iki sayının arasından rastgele sayı seçer.",
+        "ar": "يختار رقمًا عشوائيًا بين القيمتين اللتين تكتبهما.",
+        "ru": "Выбирает случайное число между двумя заданными значениями."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/random-number",
+      "urls": {
+        "az": "https://nibrascode.com/tools/random-number",
+        "en": "https://nibrascode.com/en/tools/random-number",
+        "tr": "https://nibrascode.com/tr/tools/random-number",
+        "ar": "https://nibrascode.com/ar/tools/random-number",
+        "ru": "https://nibrascode.com/ru/tools/random-number"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-xml",
+      "category": "studio",
+      "name": "XML formatter",
+      "names": {
+        "az": "XML düzəlt",
+        "en": "XML formatter",
+        "tr": "XML düzenle",
+        "ar": "تنسيق XML",
+        "ru": "Формат XML"
+      },
+      "description": "Breaks XML tags onto lines. A nested tag is indented.",
+      "descriptions": {
+        "az": "XML teqlərini sətirlərə ayırır. İç-içə teq içəri çəkilir.",
+        "en": "Breaks XML tags onto lines. A nested tag is indented.",
+        "tr": "XML etiketlerini satırlara ayırır. İç içe etiket içeri çekilir.",
+        "ar": "يفصل وسوم XML على أسطر. الوسم الداخلي يتراجع.",
+        "ru": "Разбивает теги XML на строки. Вложенный тег получает отступ."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/xml",
+      "urls": {
+        "az": "https://nibrascode.com/tools/xml",
+        "en": "https://nibrascode.com/en/tools/xml",
+        "tr": "https://nibrascode.com/tr/tools/xml",
+        "ar": "https://nibrascode.com/ar/tools/xml",
+        "ru": "https://nibrascode.com/ru/tools/xml"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-sql",
+      "category": "studio",
+      "name": "SQL formatter",
+      "names": {
+        "az": "SQL düzəlt",
+        "en": "SQL formatter",
+        "tr": "SQL düzenle",
+        "ar": "تنسيق SQL",
+        "ru": "Формат SQL"
+      },
+      "description": "Puts SELECT, FROM, and WHERE on their own lines in an SQL sentence.",
+      "descriptions": {
+        "az": "SQL cümləsində SELECT, FROM və WHERE sözlərini ayrı sətirə qoyur.",
+        "en": "Puts SELECT, FROM, and WHERE on their own lines in an SQL sentence.",
+        "tr": "SQL cümlesinde SELECT, FROM ve WHERE sözlerini ayrı satıra koyar.",
+        "ar": "يضع SELECT وFROM وWHERE في أسطر منفصلة داخل جملة SQL.",
+        "ru": "Ставит SELECT, FROM и WHERE на отдельные строки в фразе SQL."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/sql",
+      "urls": {
+        "az": "https://nibrascode.com/tools/sql",
+        "en": "https://nibrascode.com/en/tools/sql",
+        "tr": "https://nibrascode.com/tr/tools/sql",
+        "ar": "https://nibrascode.com/ar/tools/sql",
+        "ru": "https://nibrascode.com/ru/tools/sql"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-random-text",
+      "category": "studio",
+      "name": "Random text",
+      "names": {
+        "az": "Təsadüfi mətn",
+        "en": "Random text",
+        "tr": "Rastgele metin",
+        "ar": "نص عشوائي",
+        "ru": "Случайный текст"
+      },
+      "description": "Builds text from short random words. Enough for a test.",
+      "descriptions": {
+        "az": "Qısa təsadüfi sözlərdən mətn düzəldir. Sınaq üçün kifayətdir.",
+        "en": "Builds text from short random words. Enough for a test.",
+        "tr": "Kısa rastgele sözlerden metin kurar. Deneme için yeter.",
+        "ar": "يبني نصًا من كلمات عشوائية قصيرة. يكفي للتجربة.",
+        "ru": "Собирает текст из коротких случайных слов. Хватает для пробы."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/random-text",
+      "urls": {
+        "az": "https://nibrascode.com/tools/random-text",
+        "en": "https://nibrascode.com/en/tools/random-text",
+        "tr": "https://nibrascode.com/tr/tools/random-text",
+        "ar": "https://nibrascode.com/ar/tools/random-text",
+        "ru": "https://nibrascode.com/ru/tools/random-text"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-random-name",
+      "category": "studio",
+      "name": "Random name",
+      "names": {
+        "az": "Təsadüfi ad",
+        "en": "Random name",
+        "tr": "Rastgele ad",
+        "ar": "اسم عشوائي",
+        "ru": "Случайное имя"
+      },
+      "description": "Writes a random first and last name. It is a sample, not a real person.",
+      "descriptions": {
+        "az": "Təsadüfi ad və soyad yazır. Nümunə siyahı üçündür, real şəxs deyil.",
+        "en": "Writes a random first and last name. It is a sample, not a real person.",
+        "tr": "Rastgele ad ve soyad yazar. Örnek listedir, gerçek kişi değildir.",
+        "ar": "يكتب اسمًا ولقبًا عشوائيين. هذا نموذج، وليس شخصًا حقيقيًا.",
+        "ru": "Пишет случайные имя и фамилию. Это образец, не настоящий человек."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/random-name",
+      "urls": {
+        "az": "https://nibrascode.com/tools/random-name",
+        "en": "https://nibrascode.com/en/tools/random-name",
+        "tr": "https://nibrascode.com/tr/tools/random-name",
+        "ar": "https://nibrascode.com/ar/tools/random-name",
+        "ru": "https://nibrascode.com/ru/tools/random-name"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-letter-case",
+      "category": "studio",
+      "name": "Letter case",
+      "names": {
+        "az": "Hərf forması",
+        "en": "Letter case",
+        "tr": "Harf biçimi",
+        "ar": "شكل الحرف",
+        "ru": "Регистр"
+      },
+      "description": "Shows text as upper case, lower case, camelCase, snake_case, and a slug.",
+      "descriptions": {
+        "az": "Mətni böyük, kiçik, camelCase, snake_case və slug formasında göstərir.",
+        "en": "Shows text as upper case, lower case, camelCase, snake_case, and a slug.",
+        "tr": "Metni büyük, küçük, camelCase, snake_case ve slug biçiminde gösterir.",
+        "ar": "يعرض النص بحروف كبيرة وصغيرة وcamelCase وsnake_case وslug.",
+        "ru": "Показывает текст в верхнем и нижнем регистре, camelCase, snake_case и slug."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/letter-case",
+      "urls": {
+        "az": "https://nibrascode.com/tools/letter-case",
+        "en": "https://nibrascode.com/en/tools/letter-case",
+        "tr": "https://nibrascode.com/tr/tools/letter-case",
+        "ar": "https://nibrascode.com/ar/tools/letter-case",
+        "ru": "https://nibrascode.com/ru/tools/letter-case"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-word-count",
+      "category": "studio",
+      "name": "Word count",
+      "names": {
+        "az": "Söz sayğacı",
+        "en": "Word count",
+        "tr": "Söz sayacı",
+        "ar": "عدّاد الكلمات",
+        "ru": "Счётчик слов"
+      },
+      "description": "Shows how many words, characters, characters without spaces, and lines are in the text.",
+      "descriptions": {
+        "az": "Mətndə sözün, simvolun, boşluqsuz simvolun və sətrin sayını göstərir.",
+        "en": "Shows how many words, characters, characters without spaces, and lines are in the text.",
+        "tr": "Metindeki söz, karakter, boşluksuz karakter ve satır sayısını gösterir.",
+        "ar": "يعرض عدد الكلمات والحروف والحروف بلا فراغ والأسطر.",
+        "ru": "Показывает число слов, символов, символов без пробелов и строк."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/word-count",
+      "urls": {
+        "az": "https://nibrascode.com/tools/word-count",
+        "en": "https://nibrascode.com/en/tools/word-count",
+        "tr": "https://nibrascode.com/tr/tools/word-count",
+        "ar": "https://nibrascode.com/ar/tools/word-count",
+        "ru": "https://nibrascode.com/ru/tools/word-count"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-text-diff",
+      "category": "studio",
+      "name": "Text difference",
+      "names": {
+        "az": "Mətn fərqi",
+        "en": "Text difference",
+        "tr": "Metin farkı",
+        "ar": "فرق النص",
+        "ru": "Разница текста"
+      },
+      "description": "Compares two texts line by line. A removed line has a minus, a new line has a plus.",
+      "descriptions": {
+        "az": "İki mətni sətir-sətir tutuşdurur. Çıxan sətir minus, gələn sətir plus ilə görünür.",
+        "en": "Compares two texts line by line. A removed line has a minus, a new line has a plus.",
+        "tr": "İki metni satır satır karşılaştırır. Çıkan satır eksi, gelen satır artı ile görünür.",
+        "ar": "يقارن نصين سطرًا بسطر. السطر المحذوف بناقص، والسطر الجديد بزائد.",
+        "ru": "Сравнивает два текста построчно. Ушедшая строка с минусом, новая с плюсом."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/text-diff",
+      "urls": {
+        "az": "https://nibrascode.com/tools/text-diff",
+        "en": "https://nibrascode.com/en/tools/text-diff",
+        "tr": "https://nibrascode.com/tr/tools/text-diff",
+        "ar": "https://nibrascode.com/ar/tools/text-diff",
+        "ru": "https://nibrascode.com/ru/tools/text-diff"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-regex",
+      "category": "studio",
+      "name": "Regex",
+      "names": {
+        "az": "Regex",
+        "en": "Regex",
+        "tr": "Regex",
+        "ar": "Regex",
+        "ru": "Regex"
+      },
+      "description": "Looks for a pattern inside text. Matching pieces are listed one under another.",
+      "descriptions": {
+        "az": "Nümunəni mətnin içində axtarır. Uyğun gələn parçaları alt-alta yazır.",
+        "en": "Looks for a pattern inside text. Matching pieces are listed one under another.",
+        "tr": "Kalıbı metnin içinde arar. Eşleşen parçaları alt alta yazar.",
+        "ar": "يبحث عن نمط داخل النص. الأجزاء المطابقة تُكتب واحدًا تحت الآخر.",
+        "ru": "Ищет шаблон в тексте. Совпавшие куски пишет один под другим."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/regex",
+      "urls": {
+        "az": "https://nibrascode.com/tools/regex",
+        "en": "https://nibrascode.com/en/tools/regex",
+        "tr": "https://nibrascode.com/tr/tools/regex",
+        "ar": "https://nibrascode.com/ar/tools/regex",
+        "ru": "https://nibrascode.com/ru/tools/regex"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-unix-time",
+      "category": "studio",
+      "name": "Unix time",
+      "names": {
+        "az": "Unix vaxtı",
+        "en": "Unix time",
+        "tr": "Unix zamanı",
+        "ar": "وقت يونكس",
+        "ru": "Время Unix"
+      },
+      "description": "Turns seconds into a date, and a date into Unix seconds.",
+      "descriptions": {
+        "az": "Saniyəni tarixə, tarixi Unix saniyəsinə çevirir.",
+        "en": "Turns seconds into a date, and a date into Unix seconds.",
+        "tr": "Saniyeyi tarihe, tarihi Unix saniyesine çevirir.",
+        "ar": "يحوّل الثواني إلى تاريخ، والتاريخ إلى ثوان يونكس.",
+        "ru": "Переводит секунды в дату, а дату в секунды Unix."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/unix-time",
+      "urls": {
+        "az": "https://nibrascode.com/tools/unix-time",
+        "en": "https://nibrascode.com/en/tools/unix-time",
+        "tr": "https://nibrascode.com/tr/tools/unix-time",
+        "ar": "https://nibrascode.com/ar/tools/unix-time",
+        "ru": "https://nibrascode.com/ru/tools/unix-time"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-color",
+      "category": "studio",
+      "name": "Color code",
+      "names": {
+        "az": "Rəng kodu",
+        "en": "Color code",
+        "tr": "Renk kodu",
+        "ar": "رمز اللون",
+        "ru": "Код цвета"
+      },
+      "description": "Converts a HEX, RGB, and HSL color code into the others.",
+      "descriptions": {
+        "az": "HEX, RGB və HSL rəng kodunu bir-birinə çevirir.",
+        "en": "Converts a HEX, RGB, and HSL color code into the others.",
+        "tr": "HEX, RGB ve HSL renk kodunu birbirine çevirir.",
+        "ar": "يحوّل رمز اللون بين HEX وRGB وHSL.",
+        "ru": "Переводит код цвета между HEX, RGB и HSL."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/color",
+      "urls": {
+        "az": "https://nibrascode.com/tools/color",
+        "en": "https://nibrascode.com/en/tools/color",
+        "tr": "https://nibrascode.com/tr/tools/color",
+        "ar": "https://nibrascode.com/ar/tools/color",
+        "ru": "https://nibrascode.com/ru/tools/color"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-json-csv",
+      "category": "studio",
+      "name": "JSON and CSV",
+      "names": {
+        "az": "JSON və CSV",
+        "en": "JSON and CSV",
+        "tr": "JSON ve CSV",
+        "ar": "JSON و CSV",
+        "ru": "JSON и CSV"
+      },
+      "description": "Turns a JSON list into a CSV table, and a CSV table into a JSON list.",
+      "descriptions": {
+        "az": "JSON siyahısını CSV cədvəlinə, CSV cədvəlini JSON siyahısına çevirir.",
+        "en": "Turns a JSON list into a CSV table, and a CSV table into a JSON list.",
+        "tr": "JSON listesini CSV tablosuna, CSV tablosunu JSON listesine çevirir.",
+        "ar": "يحوّل قائمة JSON إلى جدول CSV، وجدول CSV إلى قائمة JSON.",
+        "ru": "Переводит список JSON в таблицу CSV, а таблицу CSV в список JSON."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/json-csv",
+      "urls": {
+        "az": "https://nibrascode.com/tools/json-csv",
+        "en": "https://nibrascode.com/en/tools/json-csv",
+        "tr": "https://nibrascode.com/tr/tools/json-csv",
+        "ar": "https://nibrascode.com/ar/tools/json-csv",
+        "ru": "https://nibrascode.com/ru/tools/json-csv"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-binary-hex",
+      "category": "studio",
+      "name": "Binary and hex",
+      "names": {
+        "az": "İkilik və onaltılıq",
+        "en": "Binary and hex",
+        "tr": "İkilik ve onaltılık",
+        "ar": "ثنائي وست عشري",
+        "ru": "Двоичный и шестнадцатеричный"
+      },
+      "description": "Shows a number in decimal, binary, and hex.",
+      "descriptions": {
+        "az": "Ədədi 10-luq, 2-lik və 16-lıq formada göstərir.",
+        "en": "Shows a number in decimal, binary, and hex.",
+        "tr": "Sayıyı 10'luk, 2'lik ve 16'lık biçimde gösterir.",
+        "ar": "يعرض العدد بالنظام العشري والثنائي والست عشري.",
+        "ru": "Показывает число в десятичном, двоичном и шестнадцатеричном виде."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/binary-hex",
+      "urls": {
+        "az": "https://nibrascode.com/tools/binary-hex",
+        "en": "https://nibrascode.com/en/tools/binary-hex",
+        "tr": "https://nibrascode.com/tr/tools/binary-hex",
+        "ar": "https://nibrascode.com/ar/tools/binary-hex",
+        "ru": "https://nibrascode.com/ru/tools/binary-hex"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-px-rem",
+      "category": "studio",
+      "name": "px and rem",
+      "names": {
+        "az": "px və rem",
+        "en": "px and rem",
+        "tr": "px ve rem",
+        "ar": "px و rem",
+        "ru": "px и rem"
+      },
+      "description": "Converts pixels and rem. The root size is usually 16.",
+      "descriptions": {
+        "az": "Piksel və rem ölçüsünü bir-birinə çevirir. Kök ölçü adətən 16-dır.",
+        "en": "Converts pixels and rem. The root size is usually 16.",
+        "tr": "Piksel ve rem ölçüsünü birbirine çevirir. Kök ölçü genelde 16'dır.",
+        "ar": "يحوّل البكسل وrem. حجم الجذر عادة 16.",
+        "ru": "Переводит пиксели и rem. Корневой размер обычно 16."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/px-rem",
+      "urls": {
+        "az": "https://nibrascode.com/tools/px-rem",
+        "en": "https://nibrascode.com/en/tools/px-rem",
+        "tr": "https://nibrascode.com/tr/tools/px-rem",
+        "ar": "https://nibrascode.com/ar/tools/px-rem",
+        "ru": "https://nibrascode.com/ru/tools/px-rem"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-jwt",
+      "category": "studio",
+      "name": "Read a JWT",
+      "names": {
+        "az": "JWT oxuma",
+        "en": "Read a JWT",
+        "tr": "JWT oku",
+        "ar": "قراءة JWT",
+        "ru": "Чтение JWT"
+      },
+      "description": "This is not encryption. It reads the header and the inside of a JWT.",
+      "descriptions": {
+        "az": "Bu şifrələmə deyil. JWT tokenin başlığını və içini oxuyur.",
+        "en": "This is not encryption. It reads the header and the inside of a JWT.",
+        "tr": "Bu şifreleme değildir. JWT tokenin başlığını ve içini okur.",
+        "ar": "هذا ليس تشفيرًا. يقرأ رأس JWT وداخله. لا يفحص التوقيع ولا يرسل الرمز إلى أي مكان.",
+        "ru": "Это не шифрование. Читает заголовок и содержимое JWT."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/jwt",
+      "urls": {
+        "az": "https://nibrascode.com/tools/jwt",
+        "en": "https://nibrascode.com/en/tools/jwt",
+        "tr": "https://nibrascode.com/tr/tools/jwt",
+        "ar": "https://nibrascode.com/ar/tools/jwt",
+        "ru": "https://nibrascode.com/ru/tools/jwt"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-cron",
+      "category": "studio",
+      "name": "Cron explainer",
+      "names": {
+        "az": "Cron izahı",
+        "en": "Cron explainer",
+        "tr": "Cron açıklaması",
+        "ar": "شرح Cron",
+        "ru": "Пояснение Cron"
+      },
+      "description": "Turns a cron line into plain words. Five places: minute, hour, day, month, weekday.",
+      "descriptions": {
+        "az": "Cron sətrini insan dilinə çevirir. Beş yer olur: dəqiqə, saat, gün, ay, həftənin günü.",
+        "en": "Turns a cron line into plain words. Five places: minute, hour, day, month, weekday.",
+        "tr": "Cron satırını insan diline çevirir. Beş yer vardır: dakika, saat, gün, ay, haftanın günü.",
+        "ar": "يحوّل سطر Cron إلى كلام واضح. خمسة مواضع: الدقيقة والساعة واليوم والشهر ويوم الأسبوع.",
+        "ru": "Переводит строку cron на обычный язык. Пять мест: минута, час, день, месяц, день недели."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/cron",
+      "urls": {
+        "az": "https://nibrascode.com/tools/cron",
+        "en": "https://nibrascode.com/en/tools/cron",
+        "tr": "https://nibrascode.com/tr/tools/cron",
+        "ar": "https://nibrascode.com/ar/tools/cron",
+        "ru": "https://nibrascode.com/ru/tools/cron"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-chmod",
+      "category": "studio",
+      "name": "chmod",
+      "names": {
+        "az": "chmod",
+        "en": "chmod",
+        "tr": "chmod",
+        "ar": "chmod",
+        "ru": "chmod"
+      },
+      "description": "Converts 755 and rwxr-xr-x. Three digits are three groups: owner, group, others.",
+      "descriptions": {
+        "az": "755 və rwxr-xr-x bir-birinə çevirir. Üç rəqəm üç qrupdur: sahibi, qrup, qalanlar.",
+        "en": "Converts 755 and rwxr-xr-x. Three digits are three groups: owner, group, others.",
+        "tr": "755 ve rwxr-xr-x birbirine çevirir. Üç rakam üç gruptur: sahip, grup, diğerleri.",
+        "ar": "يحوّل 755 وrwxr-xr-x. ثلاثة أرقام ثلاث مجموعات: المالك والمجموعة والباقون.",
+        "ru": "Переводит 755 и rwxr-xr-x. Три цифры — три группы: владелец, группа, остальные."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/chmod",
+      "urls": {
+        "az": "https://nibrascode.com/tools/chmod",
+        "en": "https://nibrascode.com/en/tools/chmod",
+        "tr": "https://nibrascode.com/tr/tools/chmod",
+        "ar": "https://nibrascode.com/ar/tools/chmod",
+        "ru": "https://nibrascode.com/ru/tools/chmod"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-robots-txt",
+      "category": "studio",
+      "name": "robots.txt",
+      "names": {
+        "az": "robots.txt",
+        "en": "robots.txt",
+        "tr": "robots.txt",
+        "ar": "robots.txt",
+        "ru": "robots.txt"
+      },
+      "description": "Writes a site's robots.txt file. Leave it empty and every page stays open.",
+      "descriptions": {
+        "az": "Saytın robots.txt faylını yazır. Boş buraxsan, bütün səhifələr açıq qalır.",
+        "en": "Writes a site's robots.txt file. Leave it empty and every page stays open.",
+        "tr": "Sitenin robots.txt dosyasını yazar. Boş bırakırsan bütün sayfalar açık kalır.",
+        "ar": "يكتب ملف robots.txt للموقع. إذا تركته فارغًا تبقى كل الصفحات مفتوحة.",
+        "ru": "Пишет файл robots.txt сайта. Если оставить пустым, все страницы открыты."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/robots-txt",
+      "urls": {
+        "az": "https://nibrascode.com/tools/robots-txt",
+        "en": "https://nibrascode.com/en/tools/robots-txt",
+        "tr": "https://nibrascode.com/tr/tools/robots-txt",
+        "ar": "https://nibrascode.com/ar/tools/robots-txt",
+        "ru": "https://nibrascode.com/ru/tools/robots-txt"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-color-contrast",
+      "category": "studio",
+      "name": "Color contrast",
+      "names": {
+        "az": "Rəng kontrastı",
+        "en": "Color contrast",
+        "tr": "Renk kontrastı",
+        "ar": "تباين اللون",
+        "ru": "Контраст цвета"
+      },
+      "description": "Shows whether two colors are readable as text.",
+      "descriptions": {
+        "az": "İki rəngin yazı üçün oxunub-oxunmadığını göstərir.",
+        "en": "Shows whether two colors are readable as text.",
+        "tr": "İki rengin yazı için okunup okunmadığını gösterir.",
+        "ar": "يبيّن هل اللونان يُقرآن كنص.",
+        "ru": "Показывает, читаются ли два цвета как текст."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/color-contrast",
+      "urls": {
+        "az": "https://nibrascode.com/tools/color-contrast",
+        "en": "https://nibrascode.com/en/tools/color-contrast",
+        "tr": "https://nibrascode.com/tr/tools/color-contrast",
+        "ar": "https://nibrascode.com/ar/tools/color-contrast",
+        "ru": "https://nibrascode.com/ru/tools/color-contrast"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-slug",
+      "category": "studio",
+      "name": "Slug",
+      "names": {
+        "az": "Slug",
+        "en": "Slug",
+        "tr": "Slug",
+        "ar": "Slug",
+        "ru": "Slug"
+      },
+      "description": "Makes an address from a title. A space becomes a hyphen and capitals become small.",
+      "descriptions": {
+        "az": "Başlıqdan ünvan düzəldir. Boşluq xətt olur, böyük hərf kiçilir.",
+        "en": "Makes an address from a title. A space becomes a hyphen and capitals become small.",
+        "tr": "Başlıktan adres kurar. Boşluk çizgi olur, büyük harf küçülür.",
+        "ar": "يصنع عنوانًا من العنوان. الفراغ يصبح شرطة والحرف الكبير يصغر.",
+        "ru": "Делает адрес из заголовка. Пробел становится чёрточкой, большие буквы маленькими."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/slug",
+      "urls": {
+        "az": "https://nibrascode.com/tools/slug",
+        "en": "https://nibrascode.com/en/tools/slug",
+        "tr": "https://nibrascode.com/tr/tools/slug",
+        "ar": "https://nibrascode.com/ar/tools/slug",
+        "ru": "https://nibrascode.com/ru/tools/slug"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-percent",
+      "category": "studio",
+      "name": "Percent",
+      "names": {
+        "az": "Faiz",
+        "en": "Percent",
+        "tr": "Yüzde",
+        "ar": "نسبة مئوية",
+        "ru": "Процент"
+      },
+      "description": "Calculates a percent. 15 200 is 15 percent of 200.",
+      "descriptions": {
+        "az": "Faiz hesablayır. 15 200 yazsan, 200-ün 15 faizi çıxır.",
+        "en": "Calculates a percent. 15 200 is 15 percent of 200.",
+        "tr": "Yüzde hesaplar. 15 200 yazarsan 200'ün yüzde 15'i çıkar.",
+        "ar": "يحسب النسبة. 15 200 تعني 15 بالمئة من 200. 80/100 تعني كم 80 من 100.",
+        "ru": "Считает процент. 15 200 — это 15 процентов от 200."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/percent",
+      "urls": {
+        "az": "https://nibrascode.com/tools/percent",
+        "en": "https://nibrascode.com/en/tools/percent",
+        "tr": "https://nibrascode.com/tr/tools/percent",
+        "ar": "https://nibrascode.com/ar/tools/percent",
+        "ru": "https://nibrascode.com/ru/tools/percent"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-mime",
+      "category": "studio",
+      "name": "MIME",
+      "names": {
+        "az": "MIME",
+        "en": "MIME",
+        "tr": "MIME",
+        "ar": "MIME",
+        "ru": "MIME"
+      },
+      "description": "Shows the MIME code from a file ending.",
+      "descriptions": {
+        "az": "Fayl sonundan MIME kodunu göstərir.",
+        "en": "Shows the MIME code from a file ending.",
+        "tr": "Dosya sonundan MIME kodunu gösterir.",
+        "ar": "يُظهر رمز MIME من نهاية الملف.",
+        "ru": "Показывает код MIME по окончанию файла."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/mime",
+      "urls": {
+        "az": "https://nibrascode.com/tools/mime",
+        "en": "https://nibrascode.com/en/tools/mime",
+        "tr": "https://nibrascode.com/tr/tools/mime",
+        "ar": "https://nibrascode.com/ar/tools/mime",
+        "ru": "https://nibrascode.com/ru/tools/mime"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-meta",
+      "category": "studio",
+      "name": "Meta",
+      "names": {
+        "az": "Meta",
+        "en": "Meta",
+        "tr": "Meta",
+        "ar": "Meta",
+        "ru": "Meta"
+      },
+      "description": "Writes title and Open Graph lines from a title and a description.",
+      "descriptions": {
+        "az": "Başlıq və təsvirdən title və Open Graph sətirlərini yazır.",
+        "en": "Writes title and Open Graph lines from a title and a description.",
+        "tr": "Başlık ve açıklamadan title ve Open Graph satırlarını yazar.",
+        "ar": "يكتب أسطر title وOpen Graph من عنوان ووصف.",
+        "ru": "Пишет строки title и Open Graph из заголовка и описания."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/meta",
+      "urls": {
+        "az": "https://nibrascode.com/tools/meta",
+        "en": "https://nibrascode.com/en/tools/meta",
+        "tr": "https://nibrascode.com/tr/tools/meta",
+        "ar": "https://nibrascode.com/ar/tools/meta",
+        "ru": "https://nibrascode.com/ru/tools/meta"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-sitemap",
+      "category": "studio",
+      "name": "Sitemap",
+      "names": {
+        "az": "Sitemap",
+        "en": "Sitemap",
+        "tr": "Sitemap",
+        "ar": "Sitemap",
+        "ru": "Sitemap"
+      },
+      "description": "Writes sitemap.xml from page addresses. Each address is on its own line.",
+      "descriptions": {
+        "az": "Səhifə ünvanlarından sitemap.xml yazır. Hər ünvan ayrı sətirdədir.",
+        "en": "Writes sitemap.xml from page addresses. Each address is on its own line.",
+        "tr": "Sayfa adreslerinden sitemap.xml yazar. Her adres ayrı satırdadır.",
+        "ar": "يكتب sitemap.xml من عناوين الصفحات. كل عنوان في سطر.",
+        "ru": "Пишет sitemap.xml из адресов страниц. Каждый адрес на своей строке."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/sitemap",
+      "urls": {
+        "az": "https://nibrascode.com/tools/sitemap",
+        "en": "https://nibrascode.com/en/tools/sitemap",
+        "tr": "https://nibrascode.com/tr/tools/sitemap",
+        "ar": "https://nibrascode.com/ar/tools/sitemap",
+        "ru": "https://nibrascode.com/ru/tools/sitemap"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-utm",
+      "category": "studio",
+      "name": "UTM",
+      "names": {
+        "az": "UTM",
+        "en": "UTM",
+        "tr": "UTM",
+        "ar": "UTM",
+        "ru": "UTM"
+      },
+      "description": "Adds utm_source and utm_campaign to a link.",
+      "descriptions": {
+        "az": "Linkə utm_source və utm_campaign əlavə edir.",
+        "en": "Adds utm_source and utm_campaign to a link.",
+        "tr": "Linke utm_source ve utm_campaign ekler.",
+        "ar": "يضيف utm_source وutm_campaign إلى الرابط.",
+        "ru": "Добавляет utm_source и utm_campaign к ссылке."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/utm",
+      "urls": {
+        "az": "https://nibrascode.com/tools/utm",
+        "en": "https://nibrascode.com/en/tools/utm",
+        "tr": "https://nibrascode.com/tr/tools/utm",
+        "ar": "https://nibrascode.com/ar/tools/utm",
+        "ru": "https://nibrascode.com/ru/tools/utm"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-date-diff",
+      "category": "studio",
+      "name": "Date difference",
+      "names": {
+        "az": "Tarix fərqi",
+        "en": "Date difference",
+        "tr": "Tarih farkı",
+        "ar": "فرق التاريخ",
+        "ru": "Разница дат"
+      },
+      "description": "Shows the days between two dates.",
+      "descriptions": {
+        "az": "İki tarixin arasındakı günü göstərir.",
+        "en": "Shows the days between two dates.",
+        "tr": "İki tarihin arasındaki günü gösterir.",
+        "ar": "يُظهر الأيام بين تاريخين.",
+        "ru": "Показывает дни между двумя датами."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/date-diff",
+      "urls": {
+        "az": "https://nibrascode.com/tools/date-diff",
+        "en": "https://nibrascode.com/en/tools/date-diff",
+        "tr": "https://nibrascode.com/tr/tools/date-diff",
+        "ar": "https://nibrascode.com/ar/tools/date-diff",
+        "ru": "https://nibrascode.com/ru/tools/date-diff"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-css-shadow",
+      "category": "studio",
+      "name": "CSS shadow",
+      "names": {
+        "az": "CSS kölgə",
+        "en": "CSS shadow",
+        "tr": "CSS gölge",
+        "ar": "ظل CSS",
+        "ru": "Тень CSS"
+      },
+      "description": "Makes a box-shadow line from numbers.",
+      "descriptions": {
+        "az": "Rəqəmlərdən box-shadow sətri çıxarır.",
+        "en": "Makes a box-shadow line from numbers.",
+        "tr": "Rakamlardan box-shadow satırı çıkarır.",
+        "ar": "يصنع سطر box-shadow من أرقام.",
+        "ru": "Делает строку box-shadow из чисел."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/css-shadow",
+      "urls": {
+        "az": "https://nibrascode.com/tools/css-shadow",
+        "en": "https://nibrascode.com/en/tools/css-shadow",
+        "tr": "https://nibrascode.com/tr/tools/css-shadow",
+        "ar": "https://nibrascode.com/ar/tools/css-shadow",
+        "ru": "https://nibrascode.com/ru/tools/css-shadow"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-htaccess",
+      "category": "studio",
+      "name": "htaccess",
+      "names": {
+        "az": "htaccess",
+        "en": "htaccess",
+        "tr": "htaccess",
+        "ar": "htaccess",
+        "ru": "htaccess"
+      },
+      "description": "Writes a Redirect 301 line from an old address to a new one.",
+      "descriptions": {
+        "az": "Köhnə ünvandan yeni ünvana Redirect 301 sətri yazır.",
+        "en": "Writes a Redirect 301 line from an old address to a new one.",
+        "tr": "Eski adresten yeni adrese Redirect 301 satırı yazar.",
+        "ar": "يكتب سطر Redirect 301 من عنوان قديم إلى جديد.",
+        "ru": "Пишет строку Redirect 301 со старого адреса на новый."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/htaccess",
+      "urls": {
+        "az": "https://nibrascode.com/tools/htaccess",
+        "en": "https://nibrascode.com/en/tools/htaccess",
+        "tr": "https://nibrascode.com/tr/tools/htaccess",
+        "ar": "https://nibrascode.com/ar/tools/htaccess",
+        "ru": "https://nibrascode.com/ru/tools/htaccess"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-css-gradient",
+      "category": "studio",
+      "name": "CSS gradient",
+      "names": {
+        "az": "CSS gradient",
+        "en": "CSS gradient",
+        "tr": "CSS gradient",
+        "ar": "تدرج CSS",
+        "ru": "Градиент CSS"
+      },
+      "description": "Makes a linear-gradient line from two colors.",
+      "descriptions": {
+        "az": "İki rəngdən linear-gradient sətri çıxarır.",
+        "en": "Makes a linear-gradient line from two colors.",
+        "tr": "İki renkten linear-gradient satırı çıkarır.",
+        "ar": "يصنع سطر linear-gradient من لونين.",
+        "ru": "Делает строку linear-gradient из двух цветов."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/css-gradient",
+      "urls": {
+        "az": "https://nibrascode.com/tools/css-gradient",
+        "en": "https://nibrascode.com/en/tools/css-gradient",
+        "tr": "https://nibrascode.com/tr/tools/css-gradient",
+        "ar": "https://nibrascode.com/ar/tools/css-gradient",
+        "ru": "https://nibrascode.com/ru/tools/css-gradient"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-password-strength",
+      "category": "studio",
+      "name": "Password strength",
+      "names": {
+        "az": "Şifrə gücü",
+        "en": "Password strength",
+        "tr": "Parola gücü",
+        "ar": "قوة كلمة السر",
+        "ru": "Надёжность пароля"
+      },
+      "description": "Shows if a password is short, repeated, or weak.",
+      "descriptions": {
+        "az": "Şifrənin qısa, təkrar və ya zəif olduğunu göstərir.",
+        "en": "Shows if a password is short, repeated, or weak.",
+        "tr": "Parolanın kısa, tekrarlı veya zayıf olduğunu gösterir.",
+        "ar": "يُظهر إن كانت كلمة السر قصيرة أو مكررة أو ضعيفة.",
+        "ru": "Показывает, короткий, повторный или слабый пароль."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/password-strength",
+      "urls": {
+        "az": "https://nibrascode.com/tools/password-strength",
+        "en": "https://nibrascode.com/en/tools/password-strength",
+        "tr": "https://nibrascode.com/tr/tools/password-strength",
+        "ar": "https://nibrascode.com/ar/tools/password-strength",
+        "ru": "https://nibrascode.com/ru/tools/password-strength"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-html-table",
+      "category": "studio",
+      "name": "HTML table",
+      "names": {
+        "az": "HTML cədvəl",
+        "en": "HTML table",
+        "tr": "HTML tablo",
+        "ar": "جدول HTML",
+        "ru": "Таблица HTML"
+      },
+      "description": "Makes an HTML table from comma-separated text.",
+      "descriptions": {
+        "az": "Vergüllə ayrılmış mətndən HTML cədvəli çıxarır.",
+        "en": "Makes an HTML table from comma-separated text.",
+        "tr": "Virgülle ayrılmış metinden HTML tablosu çıkarır.",
+        "ar": "يصنع جدول HTML من نص مفصول بفواصل.",
+        "ru": "Делает таблицу HTML из текста через запятую."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/html-table",
+      "urls": {
+        "az": "https://nibrascode.com/tools/html-table",
+        "en": "https://nibrascode.com/en/tools/html-table",
+        "tr": "https://nibrascode.com/tr/tools/html-table",
+        "ar": "https://nibrascode.com/ar/tools/html-table",
+        "ru": "https://nibrascode.com/ru/tools/html-table"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-css-radius",
+      "category": "studio",
+      "name": "CSS radius",
+      "names": {
+        "az": "CSS radius",
+        "en": "CSS radius",
+        "tr": "CSS radius",
+        "ar": "انحناء CSS",
+        "ru": "Радиус CSS"
+      },
+      "description": "Makes a border-radius line from a number.",
+      "descriptions": {
+        "az": "Rəqəmdən border-radius sətri çıxarır.",
+        "en": "Makes a border-radius line from a number.",
+        "tr": "Rakamdan border-radius satırı çıkarır.",
+        "ar": "يصنع سطر border-radius من رقم.",
+        "ru": "Делает строку border-radius из числа."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/css-radius",
+      "urls": {
+        "az": "https://nibrascode.com/tools/css-radius",
+        "en": "https://nibrascode.com/en/tools/css-radius",
+        "tr": "https://nibrascode.com/tr/tools/css-radius",
+        "ar": "https://nibrascode.com/ar/tools/css-radius",
+        "ru": "https://nibrascode.com/ru/tools/css-radius"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-trim-spaces",
+      "category": "studio",
+      "name": "Trim spaces",
+      "names": {
+        "az": "Boşluq təmizlə",
+        "en": "Trim spaces",
+        "tr": "Boşluk temizle",
+        "ar": "تنظيف الفراغ",
+        "ru": "Убрать пробелы"
+      },
+      "description": "Removes extra spaces at the start, at the end, and between words.",
+      "descriptions": {
+        "az": "Mətnin əvvəlindəki, sonundakı və sətir arasındakı artıq boşluğu silir.",
+        "en": "Removes extra spaces at the start, at the end, and between words.",
+        "tr": "Metnin başındaki, sonundaki ve satır arasındaki fazla boşluğu siler.",
+        "ar": "يحذف الفراغ الزائد في أول النص وآخره وبين الكلمات.",
+        "ru": "Убирает лишние пробелы в начале, в конце и между словами."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/trim-spaces",
+      "urls": {
+        "az": "https://nibrascode.com/tools/trim-spaces",
+        "en": "https://nibrascode.com/en/tools/trim-spaces",
+        "tr": "https://nibrascode.com/tr/tools/trim-spaces",
+        "ar": "https://nibrascode.com/ar/tools/trim-spaces",
+        "ru": "https://nibrascode.com/ru/tools/trim-spaces"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-line-numbers",
+      "category": "studio",
+      "name": "Line numbers",
+      "names": {
+        "az": "Sətir nömrəsi",
+        "en": "Line numbers",
+        "tr": "Satır numarası",
+        "ar": "أرقام الأسطر",
+        "ru": "Номера строк"
+      },
+      "description": "Puts a number at the start of each line.",
+      "descriptions": {
+        "az": "Hər sətirin əvvəlinə nömrə qoyur.",
+        "en": "Puts a number at the start of each line.",
+        "tr": "Her satırın başına numara koyar.",
+        "ar": "يضع رقمًا في أول كل سطر.",
+        "ru": "Ставит номер в начало каждой строки."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/line-numbers",
+      "urls": {
+        "az": "https://nibrascode.com/tools/line-numbers",
+        "en": "https://nibrascode.com/en/tools/line-numbers",
+        "tr": "https://nibrascode.com/tr/tools/line-numbers",
+        "ar": "https://nibrascode.com/ar/tools/line-numbers",
+        "ru": "https://nibrascode.com/ru/tools/line-numbers"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-json-to-csv",
+      "category": "studio",
+      "name": "JSON to CSV",
+      "names": {
+        "az": "JSON-dan CSV",
+        "en": "JSON to CSV",
+        "tr": "JSON'dan CSV",
+        "ar": "من JSON إلى CSV",
+        "ru": "JSON в CSV"
+      },
+      "description": "Makes a CSV table from a JSON list.",
+      "descriptions": {
+        "az": "JSON siyahısından CSV cədvəli çıxarır.",
+        "en": "Makes a CSV table from a JSON list.",
+        "tr": "JSON listesinden CSV tablosu çıkarır.",
+        "ar": "يصنع جدول CSV من قائمة JSON.",
+        "ru": "Делает таблицу CSV из списка JSON."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/json-to-csv",
+      "urls": {
+        "az": "https://nibrascode.com/tools/json-to-csv",
+        "en": "https://nibrascode.com/en/tools/json-to-csv",
+        "tr": "https://nibrascode.com/tr/tools/json-to-csv",
+        "ar": "https://nibrascode.com/ar/tools/json-to-csv",
+        "ru": "https://nibrascode.com/ru/tools/json-to-csv"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-color-palette",
+      "category": "studio",
+      "name": "Color palette",
+      "names": {
+        "az": "Rəng palitrası",
+        "en": "Color palette",
+        "tr": "Renk paleti",
+        "ar": "لوحة الألوان",
+        "ru": "Палитра"
+      },
+      "description": "Makes a lighter and a darker variant from one color.",
+      "descriptions": {
+        "az": "Bir rəngdən açıq və tünd variant çıxarır.",
+        "en": "Makes a lighter and a darker variant from one color.",
+        "tr": "Bir renkten açık ve koyu varyant çıkarır.",
+        "ar": "يصنع درجة أفتح وأغمق من لون واحد.",
+        "ru": "Делает более светлый и более тёмный вариант из одного цвета."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/color-palette",
+      "urls": {
+        "az": "https://nibrascode.com/tools/color-palette",
+        "en": "https://nibrascode.com/en/tools/color-palette",
+        "tr": "https://nibrascode.com/tr/tools/color-palette",
+        "ar": "https://nibrascode.com/ar/tools/color-palette",
+        "ru": "https://nibrascode.com/ru/tools/color-palette"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-html-formatter",
+      "category": "studio",
+      "name": "HTML formatter",
+      "names": {
+        "az": "HTML düzəlt",
+        "en": "HTML formatter",
+        "tr": "HTML düzenle",
+        "ar": "تنسيق HTML",
+        "ru": "Формат HTML"
+      },
+      "description": "Breaks HTML onto lines. Each tag sits in its place.",
+      "descriptions": {
+        "az": "HTML kodunu sətirlərə ayırır. Hər etiket öz yerində durur.",
+        "en": "Breaks HTML onto lines. Each tag sits in its place.",
+        "tr": "HTML kodunu satırlara ayırır. Her etiket kendi yerinde durur.",
+        "ar": "يفصل HTML على أسطر. كل وسم يقف في مكانه.",
+        "ru": "Разбивает HTML на строки. Каждый тег стоит на своём месте."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/html-formatter",
+      "urls": {
+        "az": "https://nibrascode.com/tools/html-formatter",
+        "en": "https://nibrascode.com/en/tools/html-formatter",
+        "tr": "https://nibrascode.com/tr/tools/html-formatter",
+        "ar": "https://nibrascode.com/ar/tools/html-formatter",
+        "ru": "https://nibrascode.com/ru/tools/html-formatter"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-javascript-minifier",
+      "category": "studio",
+      "name": "JavaScript minifier",
+      "names": {
+        "az": "JavaScript sıx",
+        "en": "JavaScript minifier",
+        "tr": "JavaScript sıkıştır",
+        "ar": "ضغط JavaScript",
+        "ru": "Сжатие JavaScript"
+      },
+      "description": "Removes spaces and comments from JavaScript. It stays on one line.",
+      "descriptions": {
+        "az": "JavaScript-dən boşluq və şərhi çıxarır. Bir sətirdə qalır.",
+        "en": "Removes spaces and comments from JavaScript. It stays on one line.",
+        "tr": "JavaScript'ten boşluk ve yorumu çıkarır. Tek satırda kalır.",
+        "ar": "يحذف الفراغ والتعليق من JavaScript. يبقى في سطر واحد.",
+        "ru": "Убирает пробелы и комментарии из JavaScript. Остаётся одна строка."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/javascript-minifier",
+      "urls": {
+        "az": "https://nibrascode.com/tools/javascript-minifier",
+        "en": "https://nibrascode.com/en/tools/javascript-minifier",
+        "tr": "https://nibrascode.com/tr/tools/javascript-minifier",
+        "ar": "https://nibrascode.com/ar/tools/javascript-minifier",
+        "ru": "https://nibrascode.com/ru/tools/javascript-minifier"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-python",
+      "category": "studio",
+      "name": "Python formatter",
+      "names": {
+        "az": "Python düzəlt",
+        "en": "Python formatter",
+        "tr": "Python düzenle",
+        "ar": "تنسيق Python",
+        "ru": "Формат Python"
+      },
+      "description": "Removes the space at the end of a Python line and turns a tab into four spaces.",
+      "descriptions": {
+        "az": "Python kodunun sətir sonundakı boşluğu silir və tabı dörd boşluğa çevirir.",
+        "en": "Removes the space at the end of a Python line and turns a tab into four spaces.",
+        "tr": "Python kodunun satır sonundaki boşluğu siler ve tabı dört boşluğa çevirir.",
+        "ar": "يحذف الفراغ في آخر سطر Python ويحوّل tab إلى أربعة فراغات.",
+        "ru": "Убирает пробел в конце строки Python и превращает tab в четыре пробела."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/python",
+      "urls": {
+        "az": "https://nibrascode.com/tools/python",
+        "en": "https://nibrascode.com/en/tools/python",
+        "tr": "https://nibrascode.com/tr/tools/python",
+        "ar": "https://nibrascode.com/ar/tools/python",
+        "ru": "https://nibrascode.com/ru/tools/python"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-php",
+      "category": "studio",
+      "name": "PHP formatter",
+      "names": {
+        "az": "PHP düzəlt",
+        "en": "PHP formatter",
+        "tr": "PHP düzenle",
+        "ar": "تنسيق PHP",
+        "ru": "Формат PHP"
+      },
+      "description": "Breaks PHP onto lines. A brace sits on its own line.",
+      "descriptions": {
+        "az": "PHP kodunu sətirlərə ayırır. Mötərizə öz sətirində durur.",
+        "en": "Breaks PHP onto lines. A brace sits on its own line.",
+        "tr": "PHP kodunu satırlara ayırır. Parantez kendi satırında durur.",
+        "ar": "يفصل PHP على أسطر. القوس يقف في سطره.",
+        "ru": "Разбивает PHP на строки. Скобка стоит на своей строке."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/php",
+      "urls": {
+        "az": "https://nibrascode.com/tools/php",
+        "en": "https://nibrascode.com/en/tools/php",
+        "tr": "https://nibrascode.com/tr/tools/php",
+        "ar": "https://nibrascode.com/ar/tools/php",
+        "ru": "https://nibrascode.com/ru/tools/php"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-sql-minifier",
+      "category": "studio",
+      "name": "SQL minifier",
+      "names": {
+        "az": "SQL sıx",
+        "en": "SQL minifier",
+        "tr": "SQL sıkıştır",
+        "ar": "ضغط SQL",
+        "ru": "Сжатие SQL"
+      },
+      "description": "Removes spaces and comments from SQL. It stays on one line.",
+      "descriptions": {
+        "az": "SQL mətnindən boşluq və şərhi çıxarır. Bir sətirdə qalır.",
+        "en": "Removes spaces and comments from SQL. It stays on one line.",
+        "tr": "SQL metninden boşluk ve yorumu çıkarır. Tek satırda kalır.",
+        "ar": "يحذف الفراغ والتعليق من SQL. يبقى في سطر واحد.",
+        "ru": "Убирает пробелы и комментарии из SQL. Остаётся одна строка."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/sql-minifier",
+      "urls": {
+        "az": "https://nibrascode.com/tools/sql-minifier",
+        "en": "https://nibrascode.com/en/tools/sql-minifier",
+        "tr": "https://nibrascode.com/tr/tools/sql-minifier",
+        "ar": "https://nibrascode.com/ar/tools/sql-minifier",
+        "ru": "https://nibrascode.com/ru/tools/sql-minifier"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-xml-minifier",
+      "category": "studio",
+      "name": "XML minifier",
+      "names": {
+        "az": "XML sıx",
+        "en": "XML minifier",
+        "tr": "XML sıkıştır",
+        "ar": "ضغط XML",
+        "ru": "Сжатие XML"
+      },
+      "description": "Removes spaces and comments from XML.",
+      "descriptions": {
+        "az": "XML mətnindən boşluğu və şərhi çıxarır.",
+        "en": "Removes spaces and comments from XML.",
+        "tr": "XML metninden boşluğu ve yorumu çıkarır.",
+        "ar": "يحذف الفراغ والتعليق من XML.",
+        "ru": "Убирает пробелы и комментарии из XML."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/xml-minifier",
+      "urls": {
+        "az": "https://nibrascode.com/tools/xml-minifier",
+        "en": "https://nibrascode.com/en/tools/xml-minifier",
+        "tr": "https://nibrascode.com/tr/tools/xml-minifier",
+        "ar": "https://nibrascode.com/ar/tools/xml-minifier",
+        "ru": "https://nibrascode.com/ru/tools/xml-minifier"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-css-variable",
+      "category": "studio",
+      "name": "CSS variable",
+      "names": {
+        "az": "CSS dəyişən",
+        "en": "CSS variable",
+        "tr": "CSS değişken",
+        "ar": "متغير CSS",
+        "ru": "Переменная CSS"
+      },
+      "description": "Makes a CSS variable line from a color.",
+      "descriptions": {
+        "az": "Rəngdən CSS dəyişən sətri çıxarır.",
+        "en": "Makes a CSS variable line from a color.",
+        "tr": "Renkten CSS değişken satırı çıkarır.",
+        "ar": "يصنع سطر متغير CSS من لون.",
+        "ru": "Делает строку переменной CSS из цвета."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/css-variable",
+      "urls": {
+        "az": "https://nibrascode.com/tools/css-variable",
+        "en": "https://nibrascode.com/en/tools/css-variable",
+        "tr": "https://nibrascode.com/tr/tools/css-variable",
+        "ar": "https://nibrascode.com/ar/tools/css-variable",
+        "ru": "https://nibrascode.com/ru/tools/css-variable"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-link-check",
+      "category": "studio",
+      "name": "Check a link",
+      "names": {
+        "az": "Link yoxla",
+        "en": "Check a link",
+        "tr": "Link kontrol",
+        "ar": "فحص الرابط",
+        "ru": "Проверка ссылки"
+      },
+      "description": "Shows whether an address starts with http and whether it has a space.",
+      "descriptions": {
+        "az": "Ünvanın http ilə başlayıb-başlamadığını və boşluq olub-olmadığını göstərir.",
+        "en": "Shows whether an address starts with http and whether it has a space.",
+        "tr": "Adresin http ile başlayıp başlamadığını ve boşluk olup olmadığını gösterir.",
+        "ar": "يُظهر هل يبدأ العنوان بـ http وهل فيه فراغ. لا يفتح الموقع.",
+        "ru": "Показывает, начинается ли адрес с http и есть ли в нём пробел."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/link-check",
+      "urls": {
+        "az": "https://nibrascode.com/tools/link-check",
+        "en": "https://nibrascode.com/en/tools/link-check",
+        "tr": "https://nibrascode.com/tr/tools/link-check",
+        "ar": "https://nibrascode.com/ar/tools/link-check",
+        "ru": "https://nibrascode.com/ru/tools/link-check"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-character-count",
+      "category": "studio",
+      "name": "Character count",
+      "names": {
+        "az": "Simvol sayğacı",
+        "en": "Character count",
+        "tr": "Karakter sayacı",
+        "ar": "عدّاد الحروف",
+        "ru": "Счётчик символов"
+      },
+      "description": "Shows the character count and a limit of 160.",
+      "descriptions": {
+        "az": "Mətnin simvol sayını və 160 limitini göstərir.",
+        "en": "Shows the character count and a limit of 160.",
+        "tr": "Metnin karakter sayısını ve 160 limitini gösterir.",
+        "ar": "يُظهر عدد الحروف وحد 160. يُستخدم لوصف meta.",
+        "ru": "Показывает число символов и лимит 160. Нужно для meta-описания."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/character-count",
+      "urls": {
+        "az": "https://nibrascode.com/tools/character-count",
+        "en": "https://nibrascode.com/en/tools/character-count",
+        "tr": "https://nibrascode.com/tr/tools/character-count",
+        "ar": "https://nibrascode.com/ar/tools/character-count",
+        "ru": "https://nibrascode.com/ru/tools/character-count"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-yaml",
+      "category": "studio",
+      "name": "YAML formatter",
+      "names": {
+        "az": "YAML düzəlt",
+        "en": "YAML formatter",
+        "tr": "YAML düzenle",
+        "ar": "تنسيق YAML",
+        "ru": "Формат YAML"
+      },
+      "description": "Removes the space at the end of a YAML line and turns a tab into two spaces.",
+      "descriptions": {
+        "az": "YAML mətninin sətir sonundakı boşluğu silir və tabı iki boşluğa çevirir.",
+        "en": "Removes the space at the end of a YAML line and turns a tab into two spaces.",
+        "tr": "YAML satırının sonundaki boşluğu siler ve tabı iki boşluğa çevirir.",
+        "ar": "يحذف الفراغ في آخر سطر YAML ويحوّل tab إلى فراغين.",
+        "ru": "Убирает пробел в конце строки YAML и превращает tab в два пробела."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/yaml",
+      "urls": {
+        "az": "https://nibrascode.com/tools/yaml",
+        "en": "https://nibrascode.com/en/tools/yaml",
+        "tr": "https://nibrascode.com/tr/tools/yaml",
+        "ar": "https://nibrascode.com/ar/tools/yaml",
+        "ru": "https://nibrascode.com/ru/tools/yaml"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-markdown-html",
+      "category": "studio",
+      "name": "Markdown to HTML",
+      "names": {
+        "az": "Markdown-dan HTML",
+        "en": "Markdown to HTML",
+        "tr": "Markdown'dan HTML",
+        "ar": "من Markdown إلى HTML",
+        "ru": "Markdown в HTML"
+      },
+      "description": "Makes simple HTML from Markdown. A heading, bold text, and a link are recognized.",
+      "descriptions": {
+        "az": "Markdown-dan sadə HTML çıxarır. Başlıq, qalın və əlaqə tanınır.",
+        "en": "Makes simple HTML from Markdown. A heading, bold text, and a link are recognized.",
+        "tr": "Markdown'dan basit HTML çıkarır. Başlık, kalın ve bağlantı tanınır.",
+        "ar": "يصنع HTML بسيطًا من Markdown. يُعرف العنوان والخط العريض والرابط.",
+        "ru": "Делает простой HTML из Markdown. Заголовок, жирный текст и ссылка узнаются."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/markdown-html",
+      "urls": {
+        "az": "https://nibrascode.com/tools/markdown-html",
+        "en": "https://nibrascode.com/en/tools/markdown-html",
+        "tr": "https://nibrascode.com/tr/tools/markdown-html",
+        "ar": "https://nibrascode.com/ar/tools/markdown-html",
+        "ru": "https://nibrascode.com/ru/tools/markdown-html"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-email-check",
+      "category": "studio",
+      "name": "Check an email",
+      "names": {
+        "az": "E-poçt yoxla",
+        "en": "Check an email",
+        "tr": "E-posta kontrol",
+        "ar": "فحص البريد",
+        "ru": "Проверка почты"
+      },
+      "description": "Shows whether an email has @ and a dot. It does not send a letter.",
+      "descriptions": {
+        "az": "E-poçtda @ və nöqtə olub-olmadığını göstərir.",
+        "en": "Shows whether an email has @ and a dot. It does not send a letter.",
+        "tr": "E-postada @ ve nokta olup olmadığını gösterir.",
+        "ar": "يُظهر هل في البريد @ ونقطة. لا يرسل رسالة.",
+        "ru": "Показывает, есть ли в почте @ и точка. Письмо не отправляет."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/email-check",
+      "urls": {
+        "az": "https://nibrascode.com/tools/email-check",
+        "en": "https://nibrascode.com/en/tools/email-check",
+        "tr": "https://nibrascode.com/tr/tools/email-check",
+        "ar": "https://nibrascode.com/ar/tools/email-check",
+        "ru": "https://nibrascode.com/ru/tools/email-check"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-number-words",
+      "category": "studio",
+      "name": "Number to words",
+      "names": {
+        "az": "Ədəd sözə",
+        "en": "Number to words",
+        "tr": "Sayıdan söze",
+        "ar": "من رقم إلى كلمة",
+        "ru": "Число словами"
+      },
+      "description": "Turns a number into words. It writes in the language of the page.",
+      "descriptions": {
+        "az": "Ədədi sözə çevirir. Səhifənin dilində yazır.",
+        "en": "Turns a number into words. It writes in the language of the page.",
+        "tr": "Sayıyı söze çevirir. Sayfanın dilinde yazar.",
+        "ar": "يحوّل الرقم إلى كلمات. يكتب بلغة الصفحة.",
+        "ru": "Переводит число в слова. Пишет на языке страницы."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/number-words",
+      "urls": {
+        "az": "https://nibrascode.com/tools/number-words",
+        "en": "https://nibrascode.com/en/tools/number-words",
+        "tr": "https://nibrascode.com/tr/tools/number-words",
+        "ar": "https://nibrascode.com/ar/tools/number-words",
+        "ru": "https://nibrascode.com/ru/tools/number-words"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-ip-check",
+      "category": "studio",
+      "name": "Check an IPv4",
+      "names": {
+        "az": "IPv4 yoxla",
+        "en": "Check an IPv4",
+        "tr": "IPv4 kontrol",
+        "ar": "فحص IPv4",
+        "ru": "Проверка IPv4"
+      },
+      "description": "Checks IPv4 only. The four parts must be between 0 and 255.",
+      "descriptions": {
+        "az": "Yalnız IPv4 yoxlayır. Dörd hissə 0 ilə 255 arasında olmalıdır.",
+        "en": "Checks IPv4 only. The four parts must be between 0 and 255.",
+        "tr": "Yalnız IPv4 kontrol eder. Dört parça 0 ile 255 arasında olmalıdır.",
+        "ar": "يفحص IPv4 فقط. الأجزاء الأربعة يجب أن تكون بين 0 و255.",
+        "ru": "Проверяет только IPv4. Четыре части должны быть от 0 до 255."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/ip-check",
+      "urls": {
+        "az": "https://nibrascode.com/tools/ip-check",
+        "en": "https://nibrascode.com/en/tools/ip-check",
+        "tr": "https://nibrascode.com/tr/tools/ip-check",
+        "ar": "https://nibrascode.com/ar/tools/ip-check",
+        "ru": "https://nibrascode.com/ru/tools/ip-check"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-sort-lines",
+      "category": "studio",
+      "name": "Sort lines",
+      "names": {
+        "az": "Sətir sırala",
+        "en": "Sort lines",
+        "tr": "Satır sırala",
+        "ar": "ترتيب الأسطر",
+        "ru": "Сортировка строк"
+      },
+      "description": "Sorts lines in alphabet order.",
+      "descriptions": {
+        "az": "Sətirləri əlifba sırasına düzür.",
+        "en": "Sorts lines in alphabet order.",
+        "tr": "Satırları alfabe sırasına dizer.",
+        "ar": "يرتّب الأسطر حسب الأبجدية.",
+        "ru": "Сортирует строки по алфавиту."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/sort-lines",
+      "urls": {
+        "az": "https://nibrascode.com/tools/sort-lines",
+        "en": "https://nibrascode.com/en/tools/sort-lines",
+        "tr": "https://nibrascode.com/tr/tools/sort-lines",
+        "ar": "https://nibrascode.com/ar/tools/sort-lines",
+        "ru": "https://nibrascode.com/ru/tools/sort-lines"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-remove-duplicates",
+      "category": "studio",
+      "name": "Remove duplicates",
+      "names": {
+        "az": "Təkrarı sil",
+        "en": "Remove duplicates",
+        "tr": "Tekrarı sil",
+        "ar": "حذف التكرار",
+        "ru": "Убрать повторы"
+      },
+      "description": "Keeps the same line once. It removes repeats.",
+      "descriptions": {
+        "az": "Eyni sətiri bir dəfə saxlayır. Təkrarları silir.",
+        "en": "Keeps the same line once. It removes repeats.",
+        "tr": "Aynı satırı bir kez tutar. Tekrarları siler.",
+        "ar": "يبقي السطر نفسه مرة واحدة. يحذف التكرار.",
+        "ru": "Оставляет одинаковую строку один раз. Повторы удаляет."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/remove-duplicates",
+      "urls": {
+        "az": "https://nibrascode.com/tools/remove-duplicates",
+        "en": "https://nibrascode.com/en/tools/remove-duplicates",
+        "tr": "https://nibrascode.com/tr/tools/remove-duplicates",
+        "ar": "https://nibrascode.com/ar/tools/remove-duplicates",
+        "ru": "https://nibrascode.com/ru/tools/remove-duplicates"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-json-keys",
+      "category": "studio",
+      "name": "JSON keys",
+      "names": {
+        "az": "JSON açarları",
+        "en": "JSON keys",
+        "tr": "JSON anahtarları",
+        "ar": "مفاتيح JSON",
+        "ru": "Ключи JSON"
+      },
+      "description": "Lists the keys of a JSON object.",
+      "descriptions": {
+        "az": "JSON obyektinin açarlarını siyahıya çıxarır.",
+        "en": "Lists the keys of a JSON object.",
+        "tr": "JSON nesnesinin anahtarlarını listeye çıkarır.",
+        "ar": "يسرد مفاتيح كائن JSON.",
+        "ru": "Выводит ключи объекта JSON списком."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/json-keys",
+      "urls": {
+        "az": "https://nibrascode.com/tools/json-keys",
+        "en": "https://nibrascode.com/en/tools/json-keys",
+        "tr": "https://nibrascode.com/tr/tools/json-keys",
+        "ar": "https://nibrascode.com/ar/tools/json-keys",
+        "ru": "https://nibrascode.com/ru/tools/json-keys"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-html-to-text",
+      "category": "studio",
+      "name": "Text from HTML",
+      "names": {
+        "az": "HTML-dən mətn",
+        "en": "Text from HTML",
+        "tr": "HTML'den metin",
+        "ar": "نص من HTML",
+        "ru": "Текст из HTML"
+      },
+      "description": "Removes HTML tags and keeps the text.",
+      "descriptions": {
+        "az": "HTML etiketini silir, mətni saxlayır.",
+        "en": "Removes HTML tags and keeps the text.",
+        "tr": "HTML etiketini siler, metni tutar.",
+        "ar": "يحذف وسم HTML ويبقي النص.",
+        "ru": "Удаляет тег HTML и оставляет текст."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/html-to-text",
+      "urls": {
+        "az": "https://nibrascode.com/tools/html-to-text",
+        "en": "https://nibrascode.com/en/tools/html-to-text",
+        "tr": "https://nibrascode.com/tr/tools/html-to-text",
+        "ar": "https://nibrascode.com/ar/tools/html-to-text",
+        "ru": "https://nibrascode.com/ru/tools/html-to-text"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-qr-code",
+      "category": "studio",
+      "name": "QR code",
+      "names": {
+        "az": "QR kod",
+        "en": "QR code",
+        "tr": "QR kod",
+        "ar": "رمز QR",
+        "ru": "QR-код"
+      },
+      "description": "Makes a QR code from text or an address. The picture is made in your browser.",
+      "descriptions": {
+        "az": "Mətndən və ya ünvandan QR kod çıxarır. Şəkil sənin brauzerində hazırlanır.",
+        "en": "Makes a QR code from text or an address. The picture is made in your browser.",
+        "tr": "Metinden veya adresten QR kod çıkarır. Resim senin tarayıcında hazırlanır.",
+        "ar": "يصنع رمز QR من نص أو عنوان. الصورة تُصنع في متصفحك.",
+        "ru": "Делает QR-код из текста или адреса. Картинка готовится в твоём браузере."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/qr-code",
+      "urls": {
+        "az": "https://nibrascode.com/tools/qr-code",
+        "en": "https://nibrascode.com/en/tools/qr-code",
+        "tr": "https://nibrascode.com/tr/tools/qr-code",
+        "ar": "https://nibrascode.com/ar/tools/qr-code",
+        "ru": "https://nibrascode.com/ru/tools/qr-code"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-json-to-yaml",
+      "category": "studio",
+      "name": "JSON to YAML",
+      "names": {
+        "az": "JSON-dan YAML",
+        "en": "JSON to YAML",
+        "tr": "JSON'dan YAML",
+        "ar": "من JSON إلى YAML",
+        "ru": "JSON в YAML"
+      },
+      "description": "Makes YAML from JSON. A key and a value go on separate lines.",
+      "descriptions": {
+        "az": "JSON-dan YAML çıxarır. Açar və dəyər ayrı sətirə düşür.",
+        "en": "Makes YAML from JSON. A key and a value go on separate lines.",
+        "tr": "JSON'dan YAML çıkarır. Anahtar ve değer ayrı satıra düşer.",
+        "ar": "يصنع YAML من JSON. المفتاح والقيمة يذهبان إلى سطرين.",
+        "ru": "Делает YAML из JSON. Ключ и значение идут на разные строки."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/json-to-yaml",
+      "urls": {
+        "az": "https://nibrascode.com/tools/json-to-yaml",
+        "en": "https://nibrascode.com/en/tools/json-to-yaml",
+        "tr": "https://nibrascode.com/tr/tools/json-to-yaml",
+        "ar": "https://nibrascode.com/ar/tools/json-to-yaml",
+        "ru": "https://nibrascode.com/ru/tools/json-to-yaml"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-yaml-to-json",
+      "category": "studio",
+      "name": "YAML to JSON",
+      "names": {
+        "az": "YAML-dan JSON",
+        "en": "YAML to JSON",
+        "tr": "YAML'dan JSON",
+        "ar": "من YAML إلى JSON",
+        "ru": "YAML в JSON"
+      },
+      "description": "Makes JSON from YAML.",
+      "descriptions": {
+        "az": "YAML-dan JSON çıxarır.",
+        "en": "Makes JSON from YAML.",
+        "tr": "YAML'dan JSON çıkarır.",
+        "ar": "يصنع JSON من YAML.",
+        "ru": "Делает JSON из YAML."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/yaml-to-json",
+      "urls": {
+        "az": "https://nibrascode.com/tools/yaml-to-json",
+        "en": "https://nibrascode.com/en/tools/yaml-to-json",
+        "tr": "https://nibrascode.com/tr/tools/yaml-to-json",
+        "ar": "https://nibrascode.com/ar/tools/yaml-to-json",
+        "ru": "https://nibrascode.com/ru/tools/yaml-to-json"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-roman-numeral",
+      "category": "studio",
+      "name": "Roman numeral",
+      "names": {
+        "az": "Roma rəqəmi",
+        "en": "Roman numeral",
+        "tr": "Roma rakamı",
+        "ar": "رقم روماني",
+        "ru": "Римское число"
+      },
+      "description": "Turns a number into a Roman numeral and a Roman numeral into a number.",
+      "descriptions": {
+        "az": "Ədədi Roma rəqəminə və Roma rəqəmini ədədə çevirir.",
+        "en": "Turns a number into a Roman numeral and a Roman numeral into a number.",
+        "tr": "Sayıyı Roma rakamına ve Roma rakamını sayıya çevirir.",
+        "ar": "يحوّل الرقم إلى رقم روماني والرقم الروماني إلى رقم.",
+        "ru": "Переводит число в римское и римское в число."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/roman-numeral",
+      "urls": {
+        "az": "https://nibrascode.com/tools/roman-numeral",
+        "en": "https://nibrascode.com/en/tools/roman-numeral",
+        "tr": "https://nibrascode.com/tr/tools/roman-numeral",
+        "ar": "https://nibrascode.com/ar/tools/roman-numeral",
+        "ru": "https://nibrascode.com/ru/tools/roman-numeral"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-morse-code",
+      "category": "studio",
+      "name": "Morse code",
+      "names": {
+        "az": "Morze",
+        "en": "Morse code",
+        "tr": "Mors kodu",
+        "ar": "شفرة مورس",
+        "ru": "Азбука Морзе"
+      },
+      "description": "Turns text into Morse code and Morse code into text.",
+      "descriptions": {
+        "az": "Mətni Morze koduna və Morze kodunu mətnə çevirir.",
+        "en": "Turns text into Morse code and Morse code into text.",
+        "tr": "Metni Mors koduna ve Mors kodunu metne çevirir.",
+        "ar": "يحوّل النص إلى مورس ومورس إلى نص.",
+        "ru": "Переводит текст в Морзе и Морзе в текст."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/morse-code",
+      "urls": {
+        "az": "https://nibrascode.com/tools/morse-code",
+        "en": "https://nibrascode.com/en/tools/morse-code",
+        "tr": "https://nibrascode.com/tr/tools/morse-code",
+        "ar": "https://nibrascode.com/ar/tools/morse-code",
+        "ru": "https://nibrascode.com/ru/tools/morse-code"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-reading-time",
+      "category": "studio",
+      "name": "Reading time",
+      "names": {
+        "az": "Oxuma vaxtı",
+        "en": "Reading time",
+        "tr": "Okuma süresi",
+        "ar": "وقت القراءة",
+        "ru": "Время чтения"
+      },
+      "description": "Shows the word count and the reading time. It counts 200 words a minute.",
+      "descriptions": {
+        "az": "Mətnin söz sayını və oxuma vaxtını göstərir. Dəqiqədə 200 söz sayılır.",
+        "en": "Shows the word count and the reading time. It counts 200 words a minute.",
+        "tr": "Metnin söz sayısını ve okuma süresini gösterir.",
+        "ar": "يُظهر عدد الكلمات ووقت القراءة. يحسب 200 كلمة في الدقيقة.",
+        "ru": "Показывает число слов и время чтения. Считает 200 слов в минуту."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/reading-time",
+      "urls": {
+        "az": "https://nibrascode.com/tools/reading-time",
+        "en": "https://nibrascode.com/en/tools/reading-time",
+        "tr": "https://nibrascode.com/tr/tools/reading-time",
+        "ar": "https://nibrascode.com/ar/tools/reading-time",
+        "ru": "https://nibrascode.com/ru/tools/reading-time"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-binary-text",
+      "category": "studio",
+      "name": "Binary text",
+      "names": {
+        "az": "İkili kod",
+        "en": "Binary text",
+        "tr": "İkili kod",
+        "ar": "نص ثنائي",
+        "ru": "Двоичный текст"
+      },
+      "description": "Turns text into binary and binary into text.",
+      "descriptions": {
+        "az": "Mətni ikili koda və ikili kodu mətnə çevirir.",
+        "en": "Turns text into binary and binary into text.",
+        "tr": "Metni ikili koda ve ikili kodu metne çevirir.",
+        "ar": "يحوّل النص إلى ثنائي والثنائي إلى نص.",
+        "ru": "Переводит текст в двоичный код и двоичный код в текст."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/binary-text",
+      "urls": {
+        "az": "https://nibrascode.com/tools/binary-text",
+        "en": "https://nibrascode.com/en/tools/binary-text",
+        "tr": "https://nibrascode.com/tr/tools/binary-text",
+        "ar": "https://nibrascode.com/ar/tools/binary-text",
+        "ru": "https://nibrascode.com/ru/tools/binary-text"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-hex-text",
+      "category": "studio",
+      "name": "Hex text",
+      "names": {
+        "az": "Hex kod",
+        "en": "Hex text",
+        "tr": "Hex kod",
+        "ar": "نص سداسي",
+        "ru": "Шестнадцатеричный текст"
+      },
+      "description": "Turns text into hex and hex into text.",
+      "descriptions": {
+        "az": "Mətni hex koda və hex kodu mətnə çevirir.",
+        "en": "Turns text into hex and hex into text.",
+        "tr": "Metni hex koda ve hex kodu metne çevirir.",
+        "ar": "يحوّل النص إلى سداسي والسداسي إلى نص.",
+        "ru": "Переводит текст в hex и hex в текст."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/hex-text",
+      "urls": {
+        "az": "https://nibrascode.com/tools/hex-text",
+        "en": "https://nibrascode.com/en/tools/hex-text",
+        "tr": "https://nibrascode.com/tr/tools/hex-text",
+        "ar": "https://nibrascode.com/ar/tools/hex-text",
+        "ru": "https://nibrascode.com/ru/tools/hex-text"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-temperature",
+      "category": "studio",
+      "name": "Temperature",
+      "names": {
+        "az": "Temperatur",
+        "en": "Temperature",
+        "tr": "Sıcaklık",
+        "ar": "درجة الحرارة",
+        "ru": "Температура"
+      },
+      "description": "Converts between Celsius and Fahrenheit.",
+      "descriptions": {
+        "az": "Selsi və Farengeyt arasında çevirir.",
+        "en": "Converts between Celsius and Fahrenheit.",
+        "tr": "Selsiyus ve Fahrenhayt arasında çevirir.",
+        "ar": "يحوّل بين مئوية وفهرنهايت.",
+        "ru": "Переводит между Цельсием и Фаренгейтом."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/temperature",
+      "urls": {
+        "az": "https://nibrascode.com/tools/temperature",
+        "en": "https://nibrascode.com/en/tools/temperature",
+        "tr": "https://nibrascode.com/tr/tools/temperature",
+        "ar": "https://nibrascode.com/ar/tools/temperature",
+        "ru": "https://nibrascode.com/ru/tools/temperature"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-extract-domain",
+      "category": "studio",
+      "name": "Extract domain",
+      "names": {
+        "az": "Domen çıxar",
+        "en": "Extract domain",
+        "tr": "Alan adı çıkar",
+        "ar": "استخراج النطاق",
+        "ru": "Домен из ссылки"
+      },
+      "description": "Takes the domain name out of an address.",
+      "descriptions": {
+        "az": "Ünvandan domen adını çıxarır.",
+        "en": "Takes the domain name out of an address.",
+        "tr": "Adresten alan adını çıkarır.",
+        "ar": "يستخرج اسم النطاق من العنوان.",
+        "ru": "Достаёт имя домена из адреса."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/extract-domain",
+      "urls": {
+        "az": "https://nibrascode.com/tools/extract-domain",
+        "en": "https://nibrascode.com/en/tools/extract-domain",
+        "tr": "https://nibrascode.com/tr/tools/extract-domain",
+        "ar": "https://nibrascode.com/ar/tools/extract-domain",
+        "ru": "https://nibrascode.com/ru/tools/extract-domain"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-centimeter",
+      "category": "studio",
+      "name": "Centimeter",
+      "names": {
+        "az": "Santimetr",
+        "en": "Centimeter",
+        "tr": "Santimetre",
+        "ar": "سنتيمتر",
+        "ru": "Сантиметр"
+      },
+      "description": "Converts between centimeters and inches.",
+      "descriptions": {
+        "az": "Santimetr və düym arasında çevirir.",
+        "en": "Converts between centimeters and inches.",
+        "tr": "Santimetre ve inç arasında çevirir.",
+        "ar": "يحوّل بين سنتيمتر وإنش.",
+        "ru": "Переводит между сантиметрами и дюймами."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/centimeter",
+      "urls": {
+        "az": "https://nibrascode.com/tools/centimeter",
+        "en": "https://nibrascode.com/en/tools/centimeter",
+        "tr": "https://nibrascode.com/tr/tools/centimeter",
+        "ar": "https://nibrascode.com/ar/tools/centimeter",
+        "ru": "https://nibrascode.com/ru/tools/centimeter"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-weight",
+      "category": "studio",
+      "name": "Weight",
+      "names": {
+        "az": "Çəki",
+        "en": "Weight",
+        "tr": "Ağırlık",
+        "ar": "وزن",
+        "ru": "Вес"
+      },
+      "description": "Converts between kilograms and pounds.",
+      "descriptions": {
+        "az": "Kiloqram və funt arasında çevirir.",
+        "en": "Converts between kilograms and pounds.",
+        "tr": "Kilogram ve libre arasında çevirir.",
+        "ar": "يحوّل بين كيلوغرام ورطل.",
+        "ru": "Переводит между килограммами и фунтами."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/weight",
+      "urls": {
+        "az": "https://nibrascode.com/tools/weight",
+        "en": "https://nibrascode.com/en/tools/weight",
+        "tr": "https://nibrascode.com/tr/tools/weight",
+        "ar": "https://nibrascode.com/ar/tools/weight",
+        "ru": "https://nibrascode.com/ru/tools/weight"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-join-lines",
+      "category": "studio",
+      "name": "Join lines",
+      "names": {
+        "az": "Sətir birləşdir",
+        "en": "Join lines",
+        "tr": "Satır birleştir",
+        "ar": "دمج الأسطر",
+        "ru": "Склеить строки"
+      },
+      "description": "Joins lines into one line with commas.",
+      "descriptions": {
+        "az": "Sətirləri bir sətirdə vergüllə birləşdirir.",
+        "en": "Joins lines into one line with commas.",
+        "tr": "Satırları tek satırda virgülle birleştirir.",
+        "ar": "يدمج الأسطر في سطر واحد بفواصل.",
+        "ru": "Склеивает строки в одну через запятую."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/join-lines",
+      "urls": {
+        "az": "https://nibrascode.com/tools/join-lines",
+        "en": "https://nibrascode.com/en/tools/join-lines",
+        "tr": "https://nibrascode.com/tr/tools/join-lines",
+        "ar": "https://nibrascode.com/ar/tools/join-lines",
+        "ru": "https://nibrascode.com/ru/tools/join-lines"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-json-escape",
+      "category": "studio",
+      "name": "JSON escape",
+      "names": {
+        "az": "JSON qaçış",
+        "en": "JSON escape",
+        "tr": "JSON kaçış",
+        "ar": "تهريب JSON",
+        "ru": "Экранирование JSON"
+      },
+      "description": "Escapes text for a JSON string. A quote and a backslash are hidden.",
+      "descriptions": {
+        "az": "Mətni JSON sətirinə qaçırır. Dırnaq və əks xətt gizlənir.",
+        "en": "Escapes text for a JSON string. A quote and a backslash are hidden.",
+        "tr": "Metni JSON dizisine kaçırır. Tırnak ve ters çizgi gizlenir.",
+        "ar": "يهرب النص لسلسلة JSON. علامة الاقتباس والشرطة المائلة تُخفيان.",
+        "ru": "Экранирует текст для строки JSON. Кавычка и обратная косая прячутся."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/json-escape",
+      "urls": {
+        "az": "https://nibrascode.com/tools/json-escape",
+        "en": "https://nibrascode.com/en/tools/json-escape",
+        "tr": "https://nibrascode.com/tr/tools/json-escape",
+        "ar": "https://nibrascode.com/ar/tools/json-escape",
+        "ru": "https://nibrascode.com/ru/tools/json-escape"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-remove-blank-lines",
+      "category": "studio",
+      "name": "Remove blank lines",
+      "names": {
+        "az": "Boş sətir sil",
+        "en": "Remove blank lines",
+        "tr": "Boş satır sil",
+        "ar": "حذف الأسطر الفارغة",
+        "ru": "Убрать пустые строки"
+      },
+      "description": "Removes blank lines. Lines with writing stay.",
+      "descriptions": {
+        "az": "Boş sətirləri silir. Yazısı olan sətirlər qalır.",
+        "en": "Removes blank lines. Lines with writing stay.",
+        "tr": "Boş satırları siler. Yazısı olan satırlar kalır.",
+        "ar": "يحذف الأسطر الفارغة. الأسطر المكتوبة تبقى.",
+        "ru": "Удаляет пустые строки. Строки с текстом остаются."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/remove-blank-lines",
+      "urls": {
+        "az": "https://nibrascode.com/tools/remove-blank-lines",
+        "en": "https://nibrascode.com/en/tools/remove-blank-lines",
+        "tr": "https://nibrascode.com/tr/tools/remove-blank-lines",
+        "ar": "https://nibrascode.com/ar/tools/remove-blank-lines",
+        "ru": "https://nibrascode.com/ru/tools/remove-blank-lines"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-speed",
+      "category": "studio",
+      "name": "Speed",
+      "names": {
+        "az": "Sürət",
+        "en": "Speed",
+        "tr": "Hız",
+        "ar": "سرعة",
+        "ru": "Скорость"
+      },
+      "description": "Converts between kilometers and miles.",
+      "descriptions": {
+        "az": "Kilometr və mil arasında çevirir.",
+        "en": "Converts between kilometers and miles.",
+        "tr": "Kilometre ve mil arasında çevirir.",
+        "ar": "يحوّل بين كيلومتر وميل.",
+        "ru": "Переводит между километрами и милями."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/speed",
+      "urls": {
+        "az": "https://nibrascode.com/tools/speed",
+        "en": "https://nibrascode.com/en/tools/speed",
+        "tr": "https://nibrascode.com/tr/tools/speed",
+        "ar": "https://nibrascode.com/ar/tools/speed",
+        "ru": "https://nibrascode.com/ru/tools/speed"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-area",
+      "category": "studio",
+      "name": "Area",
+      "names": {
+        "az": "Sahə",
+        "en": "Area",
+        "tr": "Alan",
+        "ar": "مساحة",
+        "ru": "Площадь"
+      },
+      "description": "Converts between square meters and square feet.",
+      "descriptions": {
+        "az": "Kvadrat metr və kvadrat fut arasında çevirir.",
+        "en": "Converts between square meters and square feet.",
+        "tr": "Metrekare ve fit kare arasında çevirir.",
+        "ar": "يحوّل بين متر مربع وقدم مربع.",
+        "ru": "Переводит между квадратными метрами и квадратными футами."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/area",
+      "urls": {
+        "az": "https://nibrascode.com/tools/area",
+        "en": "https://nibrascode.com/en/tools/area",
+        "tr": "https://nibrascode.com/tr/tools/area",
+        "ar": "https://nibrascode.com/ar/tools/area",
+        "ru": "https://nibrascode.com/ru/tools/area"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-vat",
+      "category": "studio",
+      "name": "VAT",
+      "names": {
+        "az": "ƏDV",
+        "en": "VAT",
+        "tr": "KDV",
+        "ar": "ضريبة",
+        "ru": "НДС"
+      },
+      "description": "Adds VAT to an amount. The second box is the percent.",
+      "descriptions": {
+        "az": "Məbləğə ƏDV əlavə edir. İkinci yer faizdir, boşdursa 18 sayılır.",
+        "en": "Adds VAT to an amount. The second box is the percent.",
+        "tr": "Tutara KDV ekler. İkinci yer yüzdedir, boşsa 18 sayılır.",
+        "ar": "يضيف الضريبة إلى مبلغ. الخانة الثانية النسبة، وإذا فرغت تُحسب 18.",
+        "ru": "Добавляет НДС к сумме. Второе поле — процент, пустое значит 18."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/vat",
+      "urls": {
+        "az": "https://nibrascode.com/tools/vat",
+        "en": "https://nibrascode.com/en/tools/vat",
+        "tr": "https://nibrascode.com/tr/tools/vat",
+        "ar": "https://nibrascode.com/ar/tools/vat",
+        "ru": "https://nibrascode.com/ru/tools/vat"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-weekday",
+      "category": "studio",
+      "name": "Weekday",
+      "names": {
+        "az": "Həftə günü",
+        "en": "Weekday",
+        "tr": "Haftanın günü",
+        "ar": "يوم الأسبوع",
+        "ru": "День недели"
+      },
+      "description": "Shows the weekday of a date.",
+      "descriptions": {
+        "az": "Tarixin həftə gününü göstərir.",
+        "en": "Shows the weekday of a date.",
+        "tr": "Tarihin haftanın gününü gösterir.",
+        "ar": "يُظهر يوم الأسبوع لتاريخ.",
+        "ru": "Показывает день недели даты."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/weekday",
+      "urls": {
+        "az": "https://nibrascode.com/tools/weekday",
+        "en": "https://nibrascode.com/en/tools/weekday",
+        "tr": "https://nibrascode.com/tr/tools/weekday",
+        "ar": "https://nibrascode.com/ar/tools/weekday",
+        "ru": "https://nibrascode.com/ru/tools/weekday"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-add-to-lines",
+      "category": "studio",
+      "name": "Add to lines",
+      "names": {
+        "az": "Sətirə əlavə",
+        "en": "Add to lines",
+        "tr": "Satıra ekle",
+        "ar": "إضافة للأسطر",
+        "ru": "Добавить к строкам"
+      },
+      "description": "Puts text at the start of each line. The second box is the addition.",
+      "descriptions": {
+        "az": "Hər sətirin əvvəlinə yazı qoyur. İkinci yer əlavədir.",
+        "en": "Puts text at the start of each line. The second box is the addition.",
+        "tr": "Her satırın başına yazı koyar. İkinci yer ektir.",
+        "ar": "يضع نصًا في أول كل سطر. الخانة الثانية هي الإضافة.",
+        "ru": "Ставит текст в начало каждой строки. Второе поле — добавка."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/add-to-lines",
+      "urls": {
+        "az": "https://nibrascode.com/tools/add-to-lines",
+        "en": "https://nibrascode.com/en/tools/add-to-lines",
+        "tr": "https://nibrascode.com/tr/tools/add-to-lines",
+        "ar": "https://nibrascode.com/ar/tools/add-to-lines",
+        "ru": "https://nibrascode.com/ru/tools/add-to-lines"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-find-replace",
+      "category": "studio",
+      "name": "Find and replace",
+      "names": {
+        "az": "Tap və dəyiş",
+        "en": "Find and replace",
+        "tr": "Bul ve değiştir",
+        "ar": "ابحث واستبدل",
+        "ru": "Найти и заменить"
+      },
+      "description": "Replaces one word with another in the text. The second box is old=>new.",
+      "descriptions": {
+        "az": "Mətndə bir sözü başqası ilə əvəz edir. İkinci yer köhnə=>yeni şəklində yazılır.",
+        "en": "Replaces one word with another in the text. The second box is old=>new.",
+        "tr": "Metinde bir sözü başkasıyla değiştirir. İkinci yer eski=>yeni biçiminde yazılır.",
+        "ar": "يستبدل كلمة بأخرى في النص. الخانة الثانية تُكتب قديم=>جديد.",
+        "ru": "Заменяет одно слово другим в тексте. Второе поле пишется как старое=>новое."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/find-replace",
+      "urls": {
+        "az": "https://nibrascode.com/tools/find-replace",
+        "en": "https://nibrascode.com/en/tools/find-replace",
+        "tr": "https://nibrascode.com/tr/tools/find-replace",
+        "ar": "https://nibrascode.com/ar/tools/find-replace",
+        "ru": "https://nibrascode.com/ru/tools/find-replace"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-word-frequency",
+      "category": "studio",
+      "name": "Word frequency",
+      "names": {
+        "az": "Söz tezliyi",
+        "en": "Word frequency",
+        "tr": "Söz sıklığı",
+        "ar": "تكرار الكلمات",
+        "ru": "Частота слов"
+      },
+      "description": "Shows how many times each word appears. The most common one stays on top.",
+      "descriptions": {
+        "az": "Hansı sözün neçə dəfə keçdiyini göstərir. Ən çox keçən yuxarıda durur.",
+        "en": "Shows how many times each word appears. The most common one stays on top.",
+        "tr": "Hangi sözün kaç kez geçtiğini gösterir. En çok geçen üstte durur.",
+        "ar": "يُظهر كم مرة تظهر كل كلمة. الأكثر ظهورًا يبقى في الأعلى.",
+        "ru": "Показывает, сколько раз встречается каждое слово."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/word-frequency",
+      "urls": {
+        "az": "https://nibrascode.com/tools/word-frequency",
+        "en": "https://nibrascode.com/en/tools/word-frequency",
+        "tr": "https://nibrascode.com/tr/tools/word-frequency",
+        "ar": "https://nibrascode.com/ar/tools/word-frequency",
+        "ru": "https://nibrascode.com/ru/tools/word-frequency"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-html-to-markdown",
+      "category": "studio",
+      "name": "HTML to Markdown",
+      "names": {
+        "az": "HTML-dən Markdown",
+        "en": "HTML to Markdown",
+        "tr": "HTML'den Markdown",
+        "ar": "من HTML إلى Markdown",
+        "ru": "HTML в Markdown"
+      },
+      "description": "Makes simple Markdown from HTML. A heading, bold text, and a link are recognized.",
+      "descriptions": {
+        "az": "HTML-dən sadə Markdown çıxarır. Başlıq, qalın və əlaqə tanınır.",
+        "en": "Makes simple Markdown from HTML. A heading, bold text, and a link are recognized.",
+        "tr": "HTML'den basit Markdown çıkarır. Başlık, kalın ve bağlantı tanınır.",
+        "ar": "يصنع Markdown بسيطًا من HTML. يُعرف العنوان والخط العريض والرابط.",
+        "ru": "Делает простой Markdown из HTML. Заголовок, жирный текст и ссылка узнаются."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/html-to-markdown",
+      "urls": {
+        "az": "https://nibrascode.com/tools/html-to-markdown",
+        "en": "https://nibrascode.com/en/tools/html-to-markdown",
+        "tr": "https://nibrascode.com/tr/tools/html-to-markdown",
+        "ar": "https://nibrascode.com/ar/tools/html-to-markdown",
+        "ru": "https://nibrascode.com/ru/tools/html-to-markdown"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-discount",
+      "category": "studio",
+      "name": "Discount",
+      "names": {
+        "az": "Endirim",
+        "en": "Discount",
+        "tr": "İndirim",
+        "ar": "خصم",
+        "ru": "Скидка"
+      },
+      "description": "Takes a discount off an amount. The second box is the percent.",
+      "descriptions": {
+        "az": "Məbləğdən endirim çıxır. İkinci yer faizdir.",
+        "en": "Takes a discount off an amount. The second box is the percent.",
+        "tr": "Tutardan indirim çıkarır. İkinci yer yüzdedir.",
+        "ar": "يخصم من المبلغ. الخانة الثانية هي النسبة.",
+        "ru": "Снимает скидку с суммы. Второе поле — процент."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/discount",
+      "urls": {
+        "az": "https://nibrascode.com/tools/discount",
+        "en": "https://nibrascode.com/en/tools/discount",
+        "tr": "https://nibrascode.com/tr/tools/discount",
+        "ar": "https://nibrascode.com/ar/tools/discount",
+        "ru": "https://nibrascode.com/ru/tools/discount"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-tip",
+      "category": "studio",
+      "name": "Tip",
+      "names": {
+        "az": "Çay pulu",
+        "en": "Tip",
+        "tr": "Bahşiş",
+        "ar": "بقشيش",
+        "ru": "Чаевые"
+      },
+      "description": "Adds a tip to an amount. The second box is the percent.",
+      "descriptions": {
+        "az": "Məbləğə çay pulu əlavə edir. İkinci yer faizdir, boşdursa 10 sayılır.",
+        "en": "Adds a tip to an amount. The second box is the percent.",
+        "tr": "Tutara bahşiş ekler. İkinci yer yüzdedir, boşsa 10 sayılır.",
+        "ar": "يضيف بقشيشًا إلى المبلغ. الخانة الثانية النسبة، وإذا فرغت تُحسب 10.",
+        "ru": "Добавляет чаевые к сумме. Второе поле — процент, пустое значит 10."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/tip",
+      "urls": {
+        "az": "https://nibrascode.com/tools/tip",
+        "en": "https://nibrascode.com/en/tools/tip",
+        "tr": "https://nibrascode.com/tr/tools/tip",
+        "ar": "https://nibrascode.com/ar/tools/tip",
+        "ru": "https://nibrascode.com/ru/tools/tip"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-split-bill",
+      "category": "studio",
+      "name": "Split a bill",
+      "names": {
+        "az": "Hesab böl",
+        "en": "Split a bill",
+        "tr": "Hesap böl",
+        "ar": "تقسيم الحساب",
+        "ru": "Разделить счёт"
+      },
+      "description": "Splits a bill by people. The second box is the number of people.",
+      "descriptions": {
+        "az": "Hesabı adama bölür. İkinci yer adam sayıdır, boşdursa 2 sayılır.",
+        "en": "Splits a bill by people. The second box is the number of people.",
+        "tr": "Hesabı kişiye böler. İkinci yer kişi sayısıdır, boşsa 2 sayılır.",
+        "ar": "يقسم الحساب على الأشخاص. الخانة الثانية عدد الأشخاص، وإذا فرغت تُحسب 2.",
+        "ru": "Делит счёт на людей. Второе поле — число людей, пустое значит 2."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/split-bill",
+      "urls": {
+        "az": "https://nibrascode.com/tools/split-bill",
+        "en": "https://nibrascode.com/en/tools/split-bill",
+        "tr": "https://nibrascode.com/tr/tools/split-bill",
+        "ar": "https://nibrascode.com/ar/tools/split-bill",
+        "ru": "https://nibrascode.com/ru/tools/split-bill"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-leap-year",
+      "category": "studio",
+      "name": "Leap year",
+      "names": {
+        "az": "Artıq il",
+        "en": "Leap year",
+        "tr": "Artık yıl",
+        "ar": "سنة كبيسة",
+        "ru": "Високосный год"
+      },
+      "description": "Shows whether a year is a leap year.",
+      "descriptions": {
+        "az": "İlin artıq il olub-olmadığını göstərir.",
+        "en": "Shows whether a year is a leap year.",
+        "tr": "Yılın artık yıl olup olmadığını gösterir.",
+        "ar": "يُظهر هل السنة كبيسة.",
+        "ru": "Показывает, високосный ли год."
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/leap-year",
+      "urls": {
+        "az": "https://nibrascode.com/tools/leap-year",
+        "en": "https://nibrascode.com/en/tools/leap-year",
+        "tr": "https://nibrascode.com/tr/tools/leap-year",
+        "ar": "https://nibrascode.com/ar/tools/leap-year",
+        "ru": "https://nibrascode.com/ru/tools/leap-year"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "tools-query-string",
+      "category": "studio",
+      "name": "Query string",
+      "names": {
+        "az": "Sorğu çıxar",
+        "en": "Query string",
+        "tr": "Sorgu çıkar",
+        "ar": "استخراج الاستعلام",
+        "ru": "Параметры ссылки"
+      },
+      "description": "Takes the query part out of an address. Pairs after ?",
+      "descriptions": {
+        "az": "Ünvandan sorğu hissəsini çıxarır. ? işarəsindən sonrakı cütlər ayrı sətir olur.",
+        "en": "Takes the query part out of an address. Pairs after ?",
+        "tr": "Adresten sorgu kısmını çıkarır. ? işaretinden sonraki çiftler ayrı satır olur.",
+        "ar": "يستخرج جزء الاستعلام من العنوان. الأزواج بعد ?",
+        "ru": "Достаёт часть запроса из адреса. Пары после ?"
+      },
+      "audience": {
+        "az": "Proqramçılar, sayt sahibləri və kod öyrənənlər",
+        "en": "Developers, site owners and people learning to code",
+        "tr": "Geliştiriciler, site sahipleri ve kod öğrenenler",
+        "ar": "المطورون وأصحاب المواقع ومتعلمو البرمجة",
+        "ru": "Разработчики, владельцы сайтов и те, кто учится программировать"
+      },
+      "url": "https://nibrascode.com/en/tools/query-string",
+      "urls": {
+        "az": "https://nibrascode.com/tools/query-string",
+        "en": "https://nibrascode.com/en/tools/query-string",
+        "tr": "https://nibrascode.com/tr/tools/query-string",
+        "ar": "https://nibrascode.com/ar/tools/query-string",
+        "ru": "https://nibrascode.com/ru/tools/query-string"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "audio",
+      "category": "media",
+      "name": "Audio recorder & editor",
+      "names": {
+        "az": "Səs yazıcı və redaktor",
+        "en": "Audio recorder & editor",
+        "tr": "Ses kaydedici ve düzenleyici",
+        "ar": "مسجّل ومحرر الصوت",
+        "ru": "Запись и редактор звука"
+      },
+      "description": "Record, trim and save audio.",
+      "descriptions": {
+        "az": "Səs yaz, kəs və saxla.",
+        "en": "Record, trim and save audio.",
+        "tr": "Ses kaydet, kes ve kaydet.",
+        "ar": "سجّل الصوت واقصصه واحفظه.",
+        "ru": "Запись, обрезка и сохранение звука."
+      },
+      "audience": {
+        "az": "Qısa video və ya səs yazısı hazırlayanlar",
+        "en": "People making short videos or voice recordings",
+        "tr": "Kısa video veya ses kaydı hazırlayanlar",
+        "ar": "من يعدّ مقاطع فيديو قصيرة أو تسجيلات صوتية",
+        "ru": "Те, кто делает короткие видео или аудиозаписи"
+      },
+      "url": "https://nibrascode.com/en/audio",
+      "urls": {
+        "az": "https://nibrascode.com/audio",
+        "en": "https://nibrascode.com/en/audio",
+        "tr": "https://nibrascode.com/tr/audio",
+        "ar": "https://nibrascode.com/ar/audio",
+        "ru": "https://nibrascode.com/ru/audio"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
+      "id": "paket",
+      "category": "utility",
+      "name": "APK package check",
+      "names": {
+        "az": "Paket adı yoxlama",
+        "en": "APK package check",
+        "tr": "Paket adı kontrolü",
+        "ar": "فحص اسم الحزمة",
+        "ru": "Проверка имени пакета"
+      },
+      "description": "Package name and version of an APK.",
+      "descriptions": {
+        "az": "APK-nın paket adı və versiyası.",
+        "en": "Package name and version of an APK.",
+        "tr": "APK'nın paket adı ve sürümü.",
+        "ar": "اسم حزمة APK وإصداره.",
+        "ru": "Имя пакета и версия APK."
+      },
+      "audience": {
+        "az": "Gündəlik hesab, arxiv və ya cihaz yoxlaması lazım olanlar",
+        "en": "Everyday users needing a quick calculation, archive or device check",
+        "tr": "Günlük hesap, arşiv veya cihaz kontrolü gerekenler",
+        "ar": "المستخدمون الذين يحتاجون حساباً سريعاً أو أرشيفاً أو فحص جهاز",
+        "ru": "Все, кому нужен быстрый расчёт, архив или проверка устройства"
+      },
+      "url": "https://nibrascode.com/en/paket",
+      "urls": {
+        "az": "https://nibrascode.com/paket",
+        "en": "https://nibrascode.com/en/paket",
+        "tr": "https://nibrascode.com/tr/paket",
+        "ar": "https://nibrascode.com/ar/paket",
+        "ru": "https://nibrascode.com/ru/paket"
+      },
+      "languages": [
+        "az",
+        "en",
+        "tr",
+        "ar",
+        "ru"
+      ],
+      "free": true,
+      "account": false,
+      "ads": false,
+      "clientSide": true
+    },
+    {
       "id": "app-nibras-arabic",
       "category": "app",
       "name": "Nibras Arabic",
@@ -3762,7 +8318,7 @@
       "descriptions": {
         "az": "Nibras Note mətn yazmaq, qələmlə çəkmək və şəkil əlavə etmək üçün Android dəftəridir.",
         "en": "Nibras Note is an Android notebook for typing, pen drawing, and images.",
-        "tr": "Nibras Note is an Android notebook for typing, pen drawing, and images.",
+        "tr": "Nibras Note; yazı yazmak, kalemle çizmek ve görsel eklemek için bir Android defteridir.",
         "ar": "Nibras Note دفتر Android للكتابة والرسم بالقلم وإضافة الصور.",
         "ru": "Nibras Note — блокнот для Android: текст, перо и фото."
       },
@@ -3808,7 +8364,7 @@
       "descriptions": {
         "az": "Nibras Scan kağız sənədi kamera ilə aydın PDF-ə çevirən Android skaneridir.",
         "en": "Nibras Scan is an Android document scanner that turns paper into clear PDFs with your camera.",
-        "tr": "Nibras Scan is an Android document scanner that turns paper into clear PDFs with your camera.",
+        "tr": "Nibras Scan, kâğıt belgeleri kamerayla net PDF'lere dönüştüren bir Android tarayıcısıdır.",
         "ar": "Nibras Scan ماسح مستندات لـ Android يحوّل الورق إلى PDF واضح بالكاميرا.",
         "ru": "Nibras Scan — сканер документов для Android: бумага в чёткий PDF камерой."
       },
