@@ -162,6 +162,7 @@ export function NibrasHome({ apps }: { apps: StudioAppRow[] }) {
       ["Nibras Media Converter", "", "/apps/nibras-media-converter"],
       ["Nibras Formulas & Calculator", "", "/apps/nibras-formulas"],
       ["Nibras Mind", "", "/apps/nibras-mind"],
+      ["الأربعون", "", "/apps/arbaun"],
     ];
     for (const [n, s, p] of appList) {
       const slug = p.split("/").pop();

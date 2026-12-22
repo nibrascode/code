@@ -21,7 +21,7 @@
 - [Nibras Arabic](https://nibrascode.com/apps/nibras-arabic): free offline Android app (v2.0.1) for Azerbaijani speakers learning Arabic: alphabet and handwriting practice, verbs, words, dialogues, quizzes, SRS flashcards.
 - [Nibras PDF](https://nibrascode.com/apps/nibras-pdf): free Android PDF app with 18 tools; files stay on the device. Web version: https://nibrascode.com/pdf
 - [Nibras Office](https://nibrascode.com/apps/nibras-office): office documents app by Nibras Code.
-- [Nibras QR](https://nibrascode.com/qr): free client-side QR code maker and scanner in the browser (URL, Wi-Fi, vCard, WhatsApp, SMS, colors, logo). The Android app is in development: https://nibrascode.com/apps/nibras-qr
+- [Nibras QR](https://nibrascode.com/qr): free client-side QR code maker and scanner in the browser (URL, Wi-Fi, vCard, WhatsApp, SMS, colors, logo). The Android app is on Huawei AppGallery: https://nibrascode.com/apps/nibras-qr
 - [Nibras AI](https://nibrascode.com/ai): free AI assistant for questions, code and images (text is sent to a server).
 - [Nibras Dev / Studio](https://nibrascode.com/studio): write code in the browser (https://dev.nibrascode.com) and build an APK (https://studio.nibrascode.com).
 - [Nibras X-Ray](https://nibrascode.com/xray): 3D code X-ray; analyzes code structure and issues entirely in the browser, code is never uploaded.
@@ -56,13 +56,14 @@
 - Nibras Nova Browser: page https://nibrascode.com/apps/nibras-nova · Google Play https://play.google.com/store/apps/details?id=com.nibras.nova · Huawei AppGallery https://appgallery.huawei.com/app/C119593743
 - Nibras Scan: page https://nibrascode.com/apps/nibras-scan
 - Nibras PDF: page https://nibrascode.com/apps/nibras-pdf · Google Play https://play.google.com/store/apps/details?id=com.nibras.pdf
-- Nibras QR: page https://nibrascode.com/apps/nibras-qr
+- Nibras QR: page https://nibrascode.com/apps/nibras-qr · Huawei AppGallery https://appgallery.huawei.com/app/C120002599
 - PDF Reader & Editor – Nibras: page https://nibrascode.com/apps/nibras-office · Huawei AppGallery https://appgallery.huawei.com/app/C119512365
 - مجموع الفتاوى - ابن تيمية: page https://nibrascode.com/apps/majmu-al-fatawa · Huawei AppGallery https://appgallery.huawei.com/app/C119401661
 - Nibras Terminal Linux: page https://nibrascode.com/apps/nibras-terminal · Huawei AppGallery https://appgallery.huawei.com/app/C119954469
 - Nibras Media Converter: page https://nibrascode.com/apps/nibras-media-converter · Huawei AppGallery https://appgallery.huawei.com/app/C120061101
 - Nibras Formulas & Calculator: page https://nibrascode.com/apps/nibras-formulas · Huawei AppGallery https://appgallery.huawei.com/app/C120067787
 - Nibras Mind: page https://nibrascode.com/apps/nibras-mind · Huawei AppGallery https://appgallery.huawei.com/app/C119921887
+- الأربعون (Arbaun Nawawi): page https://nibrascode.com/apps/arbaun · Huawei AppGallery https://appgallery.huawei.com/app/C119969257
 - NibrasTube: page https://nibrascode.com/NibrasTube · direct APK download https://nibrascode.com/NibrasTube/apk (not in Google Play or other app stores)
 - Huawei AppGallery: https://urldra.cloud.huawei.com/CkyddvOyXK
 

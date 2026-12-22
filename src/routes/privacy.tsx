@@ -144,6 +144,7 @@ const APPS = [
   ["nibras-media-converter", "Nibras Media Converter"],
   ["nibras-formulas", "Nibras Formulas & Calculator"],
   ["nibras-mind", "Nibras Mind"],
+  ["arbaun", "الأربعون"],
   ["nibras-tercume", "Quran Tərcümə"],
 ] as const;
 

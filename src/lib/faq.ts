@@ -170,7 +170,7 @@ export const FAQ: Record<Lang, FaqCopy> = {
       {
         id: "yukleme",
         q: "Tətbiqi haradan yükləmək olar?",
-        a: "Yükləmə linki hazır olanda həmin tətbiqin səhifəsində görünür. Tətbiqlərin çoxu rəsmi marketlərdədir (Google Play, Huawei AppGallery); NibrasTube isə marketlərdə yoxdur və yalnız nibrascode.com-dan rəsmi APK kimi yüklənir (https://nibrascode.com/NibrasTube). Google Play, Huawei, App Store, Galaxy Store və Xiaomi üçün boş link göstərilmir. Hazırda Nibras Arabic Google Play və Huawei-də, Nibras PDF isə Google Play-dədir. Nibras Nova Google Play və Huawei-dədir. Nibras QR, Nibras Docs və Nibras Plans tezliklə olduğu üçün onların səhifəsində yükləmə düyməsi yoxdur. Yeni link çıxanda o, tətbiqin öz səhifəsinə yazılır. Saytda olmayan mağaza ünvanı uydurulmur.",
+        a: "Yükləmə linki hazır olanda həmin tətbiqin səhifəsində görünür. Tətbiqlərin çoxu rəsmi marketlərdədir (Google Play, Huawei AppGallery); NibrasTube isə marketlərdə yoxdur və yalnız nibrascode.com-dan rəsmi APK kimi yüklənir (https://nibrascode.com/NibrasTube). Google Play, Huawei, App Store, Galaxy Store və Xiaomi üçün boş link göstərilmir. Hazırda Nibras Arabic Google Play və Huawei-də, Nibras PDF isə Google Play-dədir. Nibras Nova Google Play və Huawei-dədir. Nibras QR və Nibras Plans Huawei AppGallery-dədir. Nibras Docs hələ hazırlandığı üçün onun səhifəsində yükləmə düyməsi yoxdur. Yeni link çıxanda o, tətbiqin öz səhifəsinə yazılır. Saytda olmayan mağaza ünvanı uydurulmur.",
       },
       {
         id: "mexfilik",
@@ -321,7 +321,7 @@ export const FAQ: Record<Lang, FaqCopy> = {
       {
         id: "yukleme",
         q: "Where can I download an app?",
-        a: "A download link appears on that app’s page when it is ready. Most apps are on the official stores (Google Play, Huawei AppGallery); NibrasTube is not in the app stores and is downloaded only from nibrascode.com as an official APK (https://nibrascode.com/NibrasTube). Empty links for Google Play, Huawei, the App Store, Galaxy Store, and Xiaomi are not shown. Nibras Arabic is on Google Play and Huawei. Nibras PDF is on Google Play. Nibras Nova is on Google Play and Huawei. Nibras QR, Nibras Docs and Nibras Plans are coming soon, so their pages have no download button. A new link is added on that app’s own page. A store address that is not real is not invented on the site.",
+        a: "A download link appears on that app’s page when it is ready. Most apps are on the official stores (Google Play, Huawei AppGallery); NibrasTube is not in the app stores and is downloaded only from nibrascode.com as an official APK (https://nibrascode.com/NibrasTube). Empty links for Google Play, Huawei, the App Store, Galaxy Store, and Xiaomi are not shown. Nibras Arabic is on Google Play and Huawei. Nibras PDF is on Google Play. Nibras Nova is on Google Play and Huawei. Nibras QR and Nibras Plans are on Huawei AppGallery. Nibras Docs is still in development, so its page has no download button. A new link is added on that app’s own page. A store address that is not real is not invented on the site.",
       },
       {
         id: "mexfilik",
@@ -472,7 +472,7 @@ export const FAQ: Record<Lang, FaqCopy> = {
       {
         id: "yukleme",
         q: "Uygulama nereden indirilir?",
-        a: "İndirme bağlantısı hazır olduğunda o uygulamanın sayfasında görünür. Uygulamaların çoğu resmi mağazalardadır (Google Play, Huawei AppGallery); NibrasTube ise mağazalarda yoktur ve yalnızca nibrascode.com’dan resmi APK olarak indirilir (https://nibrascode.com/NibrasTube). Google Play, Huawei, App Store, Galaxy Store ve Xiaomi için boş bağlantı gösterilmez. Şu anda Nibras Arabic Google Play ve Huawei’de, Nibras PDF ise Google Play’dedir. Nibras Nova Google Play ve Huawei’dedir. Nibras QR, Nibras Docs ve Nibras Plans yakında olduğu için sayfalarında indirme düğmesi yoktur. Yeni bağlantı o uygulamanın kendi sayfasına yazılır. Gerçek olmayan bir mağaza adresi sitede uydurulmaz.",
+        a: "İndirme bağlantısı hazır olduğunda o uygulamanın sayfasında görünür. Uygulamaların çoğu resmi mağazalardadır (Google Play, Huawei AppGallery); NibrasTube ise mağazalarda yoktur ve yalnızca nibrascode.com’dan resmi APK olarak indirilir (https://nibrascode.com/NibrasTube). Google Play, Huawei, App Store, Galaxy Store ve Xiaomi için boş bağlantı gösterilmez. Şu anda Nibras Arabic Google Play ve Huawei’de, Nibras PDF ise Google Play’dedir. Nibras Nova Google Play ve Huawei’dedir. Nibras QR ve Nibras Plans Huawei AppGallery'dedir. Nibras Docs hâlâ geliştirildiği için sayfasında indirme düğmesi yoktur. Yeni bağlantı o uygulamanın kendi sayfasına yazılır. Gerçek olmayan bir mağaza adresi sitede uydurulmaz.",
       },
       {
         id: "mexfilik",
@@ -623,7 +623,7 @@ export const FAQ: Record<Lang, FaqCopy> = {
       {
         id: "yukleme",
         q: "من أين يُحمَّل التطبيق؟",
-        a: "يظهر رابط التحميل في صفحة ذلك التطبيق عندما يكون جاهزًا. معظم التطبيقات متوفرة في المتاجر الرسمية (Google Play وHuawei AppGallery)، أما NibrasTube فليس في المتاجر ويُحمَّل فقط من nibrascode.com كملف APK رسمي (https://nibrascode.com/NibrasTube). لا تُعرض روابط فارغة لـ Google Play أو Huawei أو App Store أو Galaxy Store أو Xiaomi. Nibras Arabic موجود على Google Play وHuawei، وNibras PDF على Google Play. Nibras Nova على Google Play وHuawei. Nibras QR وNibras Docs وNibras Plans قريبًا، لذلك لا زر تحميل في صفحاتهما. الرابط الجديد يُكتب في صفحة التطبيق نفسه. عنوان متجر غير موجود لا يُختلق في الموقع.",
+        a: "يظهر رابط التحميل في صفحة ذلك التطبيق عندما يكون جاهزًا. معظم التطبيقات متوفرة في المتاجر الرسمية (Google Play وHuawei AppGallery)، أما NibrasTube فليس في المتاجر ويُحمَّل فقط من nibrascode.com كملف APK رسمي (https://nibrascode.com/NibrasTube). لا تُعرض روابط فارغة لـ Google Play أو Huawei أو App Store أو Galaxy Store أو Xiaomi. Nibras Arabic موجود على Google Play وHuawei، وNibras PDF على Google Play. Nibras Nova على Google Play وHuawei. Nibras QR وNibras Plans متوفران على Huawei AppGallery. أما Nibras Docs فما زال قيد التطوير، لذلك لا يوجد زر تحميل في صفحته. الرابط الجديد يُكتب في صفحة التطبيق نفسه. عنوان متجر غير موجود لا يُختلق في الموقع.",
       },
       {
         id: "mexfilik",
@@ -774,7 +774,7 @@ export const FAQ: Record<Lang, FaqCopy> = {
       {
         id: "yukleme",
         q: "Откуда скачать приложение?",
-        a: "Ссылка на загрузку появляется на странице этого приложения, когда она готова. Большинство приложений есть в официальных магазинах (Google Play, Huawei AppGallery); NibrasTube нет в магазинах, оно скачивается только с nibrascode.com как официальный APK (https://nibrascode.com/NibrasTube). Пустые ссылки Google Play, Huawei, App Store, Galaxy Store и Xiaomi не показываются. Сейчас Nibras Arabic есть в Google Play и Huawei, а Nibras PDF — в Google Play. Nibras Nova есть в Google Play и Huawei. Nibras QR, Nibras Docs и Nibras Plans скоро, поэтому на их страницах нет кнопки загрузки. Новая ссылка пишется на странице самого приложения. Несуществующий адрес магазина на сайте не выдумывается.",
+        a: "Ссылка на загрузку появляется на странице этого приложения, когда она готова. Большинство приложений есть в официальных магазинах (Google Play, Huawei AppGallery); NibrasTube нет в магазинах, оно скачивается только с nibrascode.com как официальный APK (https://nibrascode.com/NibrasTube). Пустые ссылки Google Play, Huawei, App Store, Galaxy Store и Xiaomi не показываются. Сейчас Nibras Arabic есть в Google Play и Huawei, а Nibras PDF — в Google Play. Nibras Nova есть в Google Play и Huawei. Nibras QR и Nibras Plans есть в Huawei AppGallery. Nibras Docs ещё в разработке, поэтому на его странице нет кнопки загрузки. Новая ссылка пишется на странице самого приложения. Несуществующий адрес магазина на сайте не выдумывается.",
       },
       {
         id: "mexfilik",

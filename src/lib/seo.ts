@@ -1146,6 +1146,7 @@ const APP_TITLE_SUFFIX: Record<string, Record<Lang, string>> = {
   "nibras-media-converter": { az: "video və şəkil çevirici", en: "video & image converter app", tr: "video ve görsel dönüştürücü", ar: "محوّل الفيديو والصور", ru: "конвертер видео и фото" },
   "nibras-mind": { az: "sxem və zehn xəritələri", en: "diagrams & mind maps app", tr: "şema ve zihin haritaları", ar: "مخططات وخرائط ذهنية", ru: "схемы и интеллект-карты" },
   "nibras-tercume": { az: "Quran tərcüməsi tətbiqi", en: "Quran translation app", tr: "Kur'an meali uygulaması", ar: "تطبيق ترجمة القرآن", ru: "приложение перевода Корана" },
+  arbaun: { az: "Ərbəin Nəvəvi — 50 hədis ərəbcə, oflayn", en: "Arbaun Nawawi — 50 hadith in Arabic, offline", tr: "Kırk Hadis – Nevevî — 50 hadis Arapça, çevrimdışı", ar: "الأربعون النووية وزيادات ابن رجب — دون إنترنت", ru: "Арбаун Навави — 50 хадисов на арабском, офлайн" },
   "nibras-terminal": { az: "Android üçün Linux terminalı", en: "Linux terminal for Android", tr: "Android için Linux terminali", ar: "طرفية لينكس لأندرويد", ru: "Linux-терминал для Android" },
 };
 
@@ -1732,6 +1733,7 @@ function jsonLd(path: string, lang: Lang, copy: PageSeo, url: string) {
       "/apps/nibras-media-converter": "MultimediaApplication",
       "/apps/nibras-formulas": "EducationalApplication",
       "/apps/nibras-mind": "BusinessApplication",
+      "/apps/arbaun": "ReferenceApplication",
     };
     const storeApp = STUDIO_APPS.find((app) => `/apps/${app.slug}` === path);
     const huaweiUrl = storeApp && appStatus(storeApp.slug) === "ready" ? storeApp.huaweiStoreUrl : null;

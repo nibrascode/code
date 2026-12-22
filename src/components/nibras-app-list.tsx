@@ -28,6 +28,7 @@ const SUBS: Record<string, L> = {
   "nibras-mind": { en: "Diagrams & mind maps", az: "Sxemlər və zehn xəritələri", tr: "Şemalar ve zihin haritaları", ar: "مخططات وخرائط ذهنية", ru: "Схемы и интеллект-карты" },
   "nibras-docs": { en: "Write & edit documents", az: "Sənəd yaz və redaktə et", tr: "Belge yaz ve düzenle", ar: "اكتب المستندات وحرّرها", ru: "Пишите и правьте документы" },
   "nibras-qr": { en: "Create, design & scan QR", az: "QR düzəlt, dizayn et, skan et", tr: "QR oluştur, tasarla, tara", ar: "أنشئ وصمّم وامسح QR", ru: "Создавайте и сканируйте QR" },
+  arbaun: { en: "Arbaun Nawawi · 50 hadith", az: "Ərbəin Nəvəvi · 50 hədis", tr: "Kırk Hadis – Nevevî · 50 hadis", ar: "الأربعون النووية وزيادات ابن رجب", ru: "Арбаун Навави · 50 хадисов" },
   "nibras-scan": { en: "Document scanner", az: "Sənəd skaneri", tr: "Belge tarayıcı", ar: "ماسح مستندات", ru: "Сканер документов" },
   nibrastube: { en: "Watch & Download", az: "İzlə və yüklə", tr: "İzle ve indir", ar: "شاهد ونزّل", ru: "Смотрите и скачивайте" },
 };
@@ -50,8 +51,9 @@ export const APP_ORDER = [
   "nibras-media-converter",
   "nibras-formulas",
   "nibras-mind",
-  "nibras-docs",
   "nibras-qr",
+  "arbaun",
+  "nibras-docs",
   "nibras-scan",
   "nibrastube",
 ] as const;

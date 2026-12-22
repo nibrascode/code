@@ -145,6 +145,7 @@ export const STORE: Partial<Record<AppSlug, StoreFacts>> = {
   "nibras-formulas": { soon: false, pkg: "com.nibrascode.mathphysics", privacyUrl: "/privacy/nibras-formulas" },
   "mushafuk": { soon: false, pkg: "com.nibras.mushafuk", privacyUrl: "/privacy/mushafuk" },
   "nibras-mind": { soon: false, pkg: "com.nibras.mind", privacyUrl: "/privacy/nibras-mind" },
+  arbaun: { soon: false, pkg: "com.nibras.arbaun", version: "1.0.3", category: BOOKS, privacyUrl: "https://nihomaho9-ui.github.io/fifty-hadith/privacy.html" },
 
 };
 

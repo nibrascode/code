@@ -30,6 +30,7 @@ export type AppSlug =
   | "nibras-formulas"
   | "mushafuk"
   | "nibras-mind"
+  | "arbaun"
 ;
 
 export type StudioApp = {
@@ -154,6 +155,7 @@ export const STUDIO_APPS: StudioApp[] = [
     name: "Nibras QR",
     icon: "/apps/nibras-qr-v2.jpg",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.nibras.qr",
+    huaweiStoreUrl: "https://appgallery.huawei.com/app/C120002599",
     leadKey: "qr_lead",
     bodyKey: "qr_body",
     features: ["qr_f1", "qr_f2", "qr_f3"],
@@ -225,6 +227,17 @@ export const STUDIO_APPS: StudioApp[] = [
     features: ["mind_f1", "mind_f2", "mind_f3"],
     shots: [],
   },
+  {
+    slug: "arbaun",
+    name: "الأربعون",
+    icon: "/apps/arbaun.webp",
+    playStoreUrl: null,
+    huaweiStoreUrl: "https://appgallery.huawei.com/app/C119969257",
+    leadKey: "arbaun_lead",
+    bodyKey: "arbaun_body",
+    features: ["arbaun_f1", "arbaun_f2", "arbaun_f3"],
+    shots: [],
+  },
 ];
 
 for (const app of STUDIO_APPS) app.playStoreUrl = syncedPlayUrl(app.slug, app.playStoreUrl);
@@ -255,7 +268,7 @@ export const APP_STATUS: Record<AppSlug, AppStatus> = {
   "nibras-pdf": "ready",
   "nibras-office": "ready",
   "nibras-docs": "building",
-  "nibras-qr": "building",
+  "nibras-qr": "ready",
   "nibras-scan": "building",
   "majmu-al-fatawa": "ready",
   "nibras-note": "ready",
@@ -267,6 +280,7 @@ export const APP_STATUS: Record<AppSlug, AppStatus> = {
   "nibras-formulas": "ready",
   "mushafuk": "ready",
   "nibras-mind": "ready",
+  arbaun: "ready",
 };
 
 export const APP_STATUS_LABEL: Record<AppStatus, Record<"az" | "en" | "tr" | "ar" | "ru", string>> = {

@@ -64,6 +64,7 @@ const NAMES: Record<string, string> = {
   "nibras-media-converter": "Nibras Media Converter",
   "nibras-formulas": "Nibras Formulas & Calculator",
   "nibras-mind": "Nibras Mind",
+  arbaun: "الأربعون",
   "nibras-tercume": "Quran Tərcümə",
   "nibras-system-x": "Nibras System X",
   "nibras-note": "Nibras Note",

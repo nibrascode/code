@@ -59,6 +59,7 @@ export const CATALOG = [
   { slug: "nibras-media-converter", name: "Nibras Media Converter" },
   { slug: "nibras-formulas", name: "Nibras Formulas & Calculator" },
   { slug: "nibras-mind", name: "Nibras Mind" },
+  { slug: "arbaun", name: "الأربعون" },
   { slug: "nibras-scan", name: "Nibras Scan" },
 ] as const;
 
@@ -76,6 +77,7 @@ export const ICONS: Record<string, string> = {
   "nibras-formulas": "/apps/nibras-formulas.webp",
   "mushafuk": "/apps/mushafuk.webp",
   "nibras-mind": "/apps/nibras-mind.webp",
+  arbaun: "/apps/arbaun.webp",
 };
 
 export const STORE_FIELDS = [
