@@ -5,6 +5,7 @@ import { localeHref } from "@/lib/locale-path";
 import { PageAssistant } from "@/components/page-assistant";
 import { PhoneReceive } from "@/components/phone-receive";
 import { FactsLine } from "@/components/answer-blocks";
+import { AppCta } from "@/components/app-cta";
 import type { Lang } from "@/lib/i18n";
 
 // The whole tool (generator, designer, exports) is its own chunk.
@@ -44,6 +45,7 @@ export function QrRoutePage() {
       ) : (
         <div className="h-96 animate-pulse rounded-2xl bg-bg-elevated" />
       )}
+      <AppCta app="qr" lang={lang as Lang} />
       <PageAssistant topic="qr" />
     </main>
   );

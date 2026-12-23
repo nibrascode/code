@@ -50,6 +50,7 @@ import { Route as SozSayiRouteImport } from './routes/soz-sayi'
 import { Route as StudioRouteImport } from './routes/studio'
 import { Route as TelefonRouteImport } from './routes/telefon'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TeshkilRouteImport } from './routes/teshkil'
 import { Route as ToolsRouteImport } from './routes/tools'
 import { Route as ToolsLegalRouteImport } from './routes/tools-legal'
 import { Route as TrRouteImport } from './routes/tr'
@@ -102,6 +103,7 @@ import { Route as ArSozSayiRouteImport } from './routes/ar.soz-sayi'
 import { Route as ArStudioRouteImport } from './routes/ar.studio'
 import { Route as ArTelefonRouteImport } from './routes/ar.telefon'
 import { Route as ArTermsRouteImport } from './routes/ar.terms'
+import { Route as ArTeshkilRouteImport } from './routes/ar.teshkil'
 import { Route as ArToolsRouteImport } from './routes/ar.tools'
 import { Route as ArToolsLegalRouteImport } from './routes/ar.tools-legal'
 import { Route as ArTrustRouteImport } from './routes/ar.trust'
@@ -151,6 +153,7 @@ import { Route as EnSozSayiRouteImport } from './routes/en.soz-sayi'
 import { Route as EnStudioRouteImport } from './routes/en.studio'
 import { Route as EnTelefonRouteImport } from './routes/en.telefon'
 import { Route as EnTermsRouteImport } from './routes/en.terms'
+import { Route as EnTeshkilRouteImport } from './routes/en.teshkil'
 import { Route as EnToolsRouteImport } from './routes/en.tools'
 import { Route as EnToolsLegalRouteImport } from './routes/en.tools-legal'
 import { Route as EnTrustRouteImport } from './routes/en.trust'
@@ -222,6 +225,7 @@ import { Route as RuSozSayiRouteImport } from './routes/ru.soz-sayi'
 import { Route as RuStudioRouteImport } from './routes/ru.studio'
 import { Route as RuTelefonRouteImport } from './routes/ru.telefon'
 import { Route as RuTermsRouteImport } from './routes/ru.terms'
+import { Route as RuTeshkilRouteImport } from './routes/ru.teshkil'
 import { Route as RuToolsRouteImport } from './routes/ru.tools'
 import { Route as RuToolsLegalRouteImport } from './routes/ru.tools-legal'
 import { Route as RuTrustRouteImport } from './routes/ru.trust'
@@ -271,6 +275,7 @@ import { Route as TrSozSayiRouteImport } from './routes/tr.soz-sayi'
 import { Route as TrStudioRouteImport } from './routes/tr.studio'
 import { Route as TrTelefonRouteImport } from './routes/tr.telefon'
 import { Route as TrTermsRouteImport } from './routes/tr.terms'
+import { Route as TrTeshkilRouteImport } from './routes/tr.teshkil'
 import { Route as TrToolsRouteImport } from './routes/tr.tools'
 import { Route as TrToolsLegalRouteImport } from './routes/tr.tools-legal'
 import { Route as TrTrustRouteImport } from './routes/tr.trust'
@@ -554,6 +559,11 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TeshkilRoute = TeshkilRouteImport.update({
+  id: '/teshkil',
+  path: '/teshkil',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ToolsRoute = ToolsRouteImport.update({
   id: '/tools',
   path: '/tools',
@@ -814,6 +824,11 @@ const ArTermsRoute = ArTermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => ArRoute,
 } as any)
+const ArTeshkilRoute = ArTeshkilRouteImport.update({
+  id: '/teshkil',
+  path: '/teshkil',
+  getParentRoute: () => ArRoute,
+} as any)
 const ArToolsRoute = ArToolsRouteImport.update({
   id: '/tools',
   path: '/tools',
@@ -1057,6 +1072,11 @@ const EnTelefonRoute = EnTelefonRouteImport.update({
 const EnTermsRoute = EnTermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => EnRoute,
+} as any)
+const EnTeshkilRoute = EnTeshkilRouteImport.update({
+  id: '/teshkil',
+  path: '/teshkil',
   getParentRoute: () => EnRoute,
 } as any)
 const EnToolsRoute = EnToolsRouteImport.update({
@@ -1414,6 +1434,11 @@ const RuTermsRoute = RuTermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => RuRoute,
 } as any)
+const RuTeshkilRoute = RuTeshkilRouteImport.update({
+  id: '/teshkil',
+  path: '/teshkil',
+  getParentRoute: () => RuRoute,
+} as any)
 const RuToolsRoute = RuToolsRouteImport.update({
   id: '/tools',
   path: '/tools',
@@ -1657,6 +1682,11 @@ const TrTelefonRoute = TrTelefonRouteImport.update({
 const TrTermsRoute = TrTermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => TrRoute,
+} as any)
+const TrTeshkilRoute = TrTeshkilRouteImport.update({
+  id: '/teshkil',
+  path: '/teshkil',
   getParentRoute: () => TrRoute,
 } as any)
 const TrToolsRoute = TrToolsRouteImport.update({
@@ -2088,6 +2118,7 @@ export interface FileRoutesByFullPath {
   '/studio': typeof StudioRoute
   '/telefon': typeof TelefonRoute
   '/terms': typeof TermsRoute
+  '/teshkil': typeof TeshkilRoute
   '/tools': typeof ToolsRouteWithChildren
   '/tools-legal': typeof ToolsLegalRoute
   '/tr': typeof TrRouteWithChildren
@@ -2140,6 +2171,7 @@ export interface FileRoutesByFullPath {
   '/ar/studio': typeof ArStudioRoute
   '/ar/telefon': typeof ArTelefonRoute
   '/ar/terms': typeof ArTermsRoute
+  '/ar/teshkil': typeof ArTeshkilRoute
   '/ar/tools': typeof ArToolsRouteWithChildren
   '/ar/tools-legal': typeof ArToolsLegalRoute
   '/ar/trust': typeof ArTrustRoute
@@ -2188,6 +2220,7 @@ export interface FileRoutesByFullPath {
   '/en/studio': typeof EnStudioRoute
   '/en/telefon': typeof EnTelefonRoute
   '/en/terms': typeof EnTermsRoute
+  '/en/teshkil': typeof EnTeshkilRoute
   '/en/tools': typeof EnToolsRouteWithChildren
   '/en/tools-legal': typeof EnToolsLegalRoute
   '/en/trust': typeof EnTrustRoute
@@ -2255,6 +2288,7 @@ export interface FileRoutesByFullPath {
   '/ru/studio': typeof RuStudioRoute
   '/ru/telefon': typeof RuTelefonRoute
   '/ru/terms': typeof RuTermsRoute
+  '/ru/teshkil': typeof RuTeshkilRoute
   '/ru/tools': typeof RuToolsRouteWithChildren
   '/ru/tools-legal': typeof RuToolsLegalRoute
   '/ru/trust': typeof RuTrustRoute
@@ -2304,6 +2338,7 @@ export interface FileRoutesByFullPath {
   '/tr/studio': typeof TrStudioRoute
   '/tr/telefon': typeof TrTelefonRoute
   '/tr/terms': typeof TrTermsRoute
+  '/tr/teshkil': typeof TrTeshkilRoute
   '/tr/tools': typeof TrToolsRouteWithChildren
   '/tr/tools-legal': typeof TrToolsLegalRoute
   '/tr/trust': typeof TrTrustRoute
@@ -2429,6 +2464,7 @@ export interface FileRoutesByTo {
   '/studio': typeof StudioRoute
   '/telefon': typeof TelefonRoute
   '/terms': typeof TermsRoute
+  '/teshkil': typeof TeshkilRoute
   '/tools': typeof ToolsRouteWithChildren
   '/tools-legal': typeof ToolsLegalRoute
   '/tr': typeof TrRouteWithChildren
@@ -2480,6 +2516,7 @@ export interface FileRoutesByTo {
   '/ar/studio': typeof ArStudioRoute
   '/ar/telefon': typeof ArTelefonRoute
   '/ar/terms': typeof ArTermsRoute
+  '/ar/teshkil': typeof ArTeshkilRoute
   '/ar/tools': typeof ArToolsRouteWithChildren
   '/ar/tools-legal': typeof ArToolsLegalRoute
   '/ar/trust': typeof ArTrustRoute
@@ -2528,6 +2565,7 @@ export interface FileRoutesByTo {
   '/en/studio': typeof EnStudioRoute
   '/en/telefon': typeof EnTelefonRoute
   '/en/terms': typeof EnTermsRoute
+  '/en/teshkil': typeof EnTeshkilRoute
   '/en/tools': typeof EnToolsRouteWithChildren
   '/en/tools-legal': typeof EnToolsLegalRoute
   '/en/trust': typeof EnTrustRoute
@@ -2595,6 +2633,7 @@ export interface FileRoutesByTo {
   '/ru/studio': typeof RuStudioRoute
   '/ru/telefon': typeof RuTelefonRoute
   '/ru/terms': typeof RuTermsRoute
+  '/ru/teshkil': typeof RuTeshkilRoute
   '/ru/tools': typeof RuToolsRouteWithChildren
   '/ru/tools-legal': typeof RuToolsLegalRoute
   '/ru/trust': typeof RuTrustRoute
@@ -2644,6 +2683,7 @@ export interface FileRoutesByTo {
   '/tr/studio': typeof TrStudioRoute
   '/tr/telefon': typeof TrTelefonRoute
   '/tr/terms': typeof TrTermsRoute
+  '/tr/teshkil': typeof TrTeshkilRoute
   '/tr/tools': typeof TrToolsRouteWithChildren
   '/tr/tools-legal': typeof TrToolsLegalRoute
   '/tr/trust': typeof TrTrustRoute
@@ -2770,6 +2810,7 @@ export interface FileRoutesById {
   '/studio': typeof StudioRoute
   '/telefon': typeof TelefonRoute
   '/terms': typeof TermsRoute
+  '/teshkil': typeof TeshkilRoute
   '/tools': typeof ToolsRouteWithChildren
   '/tools-legal': typeof ToolsLegalRoute
   '/tr': typeof TrRouteWithChildren
@@ -2822,6 +2863,7 @@ export interface FileRoutesById {
   '/ar/studio': typeof ArStudioRoute
   '/ar/telefon': typeof ArTelefonRoute
   '/ar/terms': typeof ArTermsRoute
+  '/ar/teshkil': typeof ArTeshkilRoute
   '/ar/tools': typeof ArToolsRouteWithChildren
   '/ar/tools-legal': typeof ArToolsLegalRoute
   '/ar/trust': typeof ArTrustRoute
@@ -2870,6 +2912,7 @@ export interface FileRoutesById {
   '/en/studio': typeof EnStudioRoute
   '/en/telefon': typeof EnTelefonRoute
   '/en/terms': typeof EnTermsRoute
+  '/en/teshkil': typeof EnTeshkilRoute
   '/en/tools': typeof EnToolsRouteWithChildren
   '/en/tools-legal': typeof EnToolsLegalRoute
   '/en/trust': typeof EnTrustRoute
@@ -2937,6 +2980,7 @@ export interface FileRoutesById {
   '/ru/studio': typeof RuStudioRoute
   '/ru/telefon': typeof RuTelefonRoute
   '/ru/terms': typeof RuTermsRoute
+  '/ru/teshkil': typeof RuTeshkilRoute
   '/ru/tools': typeof RuToolsRouteWithChildren
   '/ru/tools-legal': typeof RuToolsLegalRoute
   '/ru/trust': typeof RuTrustRoute
@@ -2986,6 +3030,7 @@ export interface FileRoutesById {
   '/tr/studio': typeof TrStudioRoute
   '/tr/telefon': typeof TrTelefonRoute
   '/tr/terms': typeof TrTermsRoute
+  '/tr/teshkil': typeof TrTeshkilRoute
   '/tr/tools': typeof TrToolsRouteWithChildren
   '/tr/tools-legal': typeof TrToolsLegalRoute
   '/tr/trust': typeof TrTrustRoute
@@ -3113,6 +3158,7 @@ export interface FileRouteTypes {
     | '/studio'
     | '/telefon'
     | '/terms'
+    | '/teshkil'
     | '/tools'
     | '/tools-legal'
     | '/tr'
@@ -3165,6 +3211,7 @@ export interface FileRouteTypes {
     | '/ar/studio'
     | '/ar/telefon'
     | '/ar/terms'
+    | '/ar/teshkil'
     | '/ar/tools'
     | '/ar/tools-legal'
     | '/ar/trust'
@@ -3213,6 +3260,7 @@ export interface FileRouteTypes {
     | '/en/studio'
     | '/en/telefon'
     | '/en/terms'
+    | '/en/teshkil'
     | '/en/tools'
     | '/en/tools-legal'
     | '/en/trust'
@@ -3280,6 +3328,7 @@ export interface FileRouteTypes {
     | '/ru/studio'
     | '/ru/telefon'
     | '/ru/terms'
+    | '/ru/teshkil'
     | '/ru/tools'
     | '/ru/tools-legal'
     | '/ru/trust'
@@ -3329,6 +3378,7 @@ export interface FileRouteTypes {
     | '/tr/studio'
     | '/tr/telefon'
     | '/tr/terms'
+    | '/tr/teshkil'
     | '/tr/tools'
     | '/tr/tools-legal'
     | '/tr/trust'
@@ -3454,6 +3504,7 @@ export interface FileRouteTypes {
     | '/studio'
     | '/telefon'
     | '/terms'
+    | '/teshkil'
     | '/tools'
     | '/tools-legal'
     | '/tr'
@@ -3505,6 +3556,7 @@ export interface FileRouteTypes {
     | '/ar/studio'
     | '/ar/telefon'
     | '/ar/terms'
+    | '/ar/teshkil'
     | '/ar/tools'
     | '/ar/tools-legal'
     | '/ar/trust'
@@ -3553,6 +3605,7 @@ export interface FileRouteTypes {
     | '/en/studio'
     | '/en/telefon'
     | '/en/terms'
+    | '/en/teshkil'
     | '/en/tools'
     | '/en/tools-legal'
     | '/en/trust'
@@ -3620,6 +3673,7 @@ export interface FileRouteTypes {
     | '/ru/studio'
     | '/ru/telefon'
     | '/ru/terms'
+    | '/ru/teshkil'
     | '/ru/tools'
     | '/ru/tools-legal'
     | '/ru/trust'
@@ -3669,6 +3723,7 @@ export interface FileRouteTypes {
     | '/tr/studio'
     | '/tr/telefon'
     | '/tr/terms'
+    | '/tr/teshkil'
     | '/tr/tools'
     | '/tr/tools-legal'
     | '/tr/trust'
@@ -3794,6 +3849,7 @@ export interface FileRouteTypes {
     | '/studio'
     | '/telefon'
     | '/terms'
+    | '/teshkil'
     | '/tools'
     | '/tools-legal'
     | '/tr'
@@ -3846,6 +3902,7 @@ export interface FileRouteTypes {
     | '/ar/studio'
     | '/ar/telefon'
     | '/ar/terms'
+    | '/ar/teshkil'
     | '/ar/tools'
     | '/ar/tools-legal'
     | '/ar/trust'
@@ -3894,6 +3951,7 @@ export interface FileRouteTypes {
     | '/en/studio'
     | '/en/telefon'
     | '/en/terms'
+    | '/en/teshkil'
     | '/en/tools'
     | '/en/tools-legal'
     | '/en/trust'
@@ -3961,6 +4019,7 @@ export interface FileRouteTypes {
     | '/ru/studio'
     | '/ru/telefon'
     | '/ru/terms'
+    | '/ru/teshkil'
     | '/ru/tools'
     | '/ru/tools-legal'
     | '/ru/trust'
@@ -4010,6 +4069,7 @@ export interface FileRouteTypes {
     | '/tr/studio'
     | '/tr/telefon'
     | '/tr/terms'
+    | '/tr/teshkil'
     | '/tr/tools'
     | '/tr/tools-legal'
     | '/tr/trust'
@@ -4136,6 +4196,7 @@ export interface RootRouteChildren {
   StudioRoute: typeof StudioRoute
   TelefonRoute: typeof TelefonRoute
   TermsRoute: typeof TermsRoute
+  TeshkilRoute: typeof TeshkilRoute
   ToolsRoute: typeof ToolsRouteWithChildren
   ToolsLegalRoute: typeof ToolsLegalRoute
   TrRoute: typeof TrRouteWithChildren
@@ -4455,6 +4516,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/teshkil': {
+      id: '/teshkil'
+      path: '/teshkil'
+      fullPath: '/teshkil'
+      preLoaderRoute: typeof TeshkilRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tools': {
@@ -4821,6 +4889,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArTermsRouteImport
       parentRoute: typeof ArRoute
     }
+    '/ar/teshkil': {
+      id: '/ar/teshkil'
+      path: '/teshkil'
+      fullPath: '/ar/teshkil'
+      preLoaderRoute: typeof ArTeshkilRouteImport
+      parentRoute: typeof ArRoute
+    }
     '/ar/tools': {
       id: '/ar/tools'
       path: '/tools'
@@ -5162,6 +5237,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/en/terms'
       preLoaderRoute: typeof EnTermsRouteImport
+      parentRoute: typeof EnRoute
+    }
+    '/en/teshkil': {
+      id: '/en/teshkil'
+      path: '/teshkil'
+      fullPath: '/en/teshkil'
+      preLoaderRoute: typeof EnTeshkilRouteImport
       parentRoute: typeof EnRoute
     }
     '/en/tools': {
@@ -5661,6 +5743,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RuTermsRouteImport
       parentRoute: typeof RuRoute
     }
+    '/ru/teshkil': {
+      id: '/ru/teshkil'
+      path: '/teshkil'
+      fullPath: '/ru/teshkil'
+      preLoaderRoute: typeof RuTeshkilRouteImport
+      parentRoute: typeof RuRoute
+    }
     '/ru/tools': {
       id: '/ru/tools'
       path: '/tools'
@@ -6002,6 +6091,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/tr/terms'
       preLoaderRoute: typeof TrTermsRouteImport
+      parentRoute: typeof TrRoute
+    }
+    '/tr/teshkil': {
+      id: '/tr/teshkil'
+      path: '/teshkil'
+      fullPath: '/tr/teshkil'
+      preLoaderRoute: typeof TrTeshkilRouteImport
       parentRoute: typeof TrRoute
     }
     '/tr/tools': {
@@ -6681,6 +6777,7 @@ interface ArRouteChildren {
   ArStudioRoute: typeof ArStudioRoute
   ArTelefonRoute: typeof ArTelefonRoute
   ArTermsRoute: typeof ArTermsRoute
+  ArTeshkilRoute: typeof ArTeshkilRoute
   ArToolsRoute: typeof ArToolsRouteWithChildren
   ArToolsLegalRoute: typeof ArToolsLegalRoute
   ArTrustRoute: typeof ArTrustRoute
@@ -6737,6 +6834,7 @@ const ArRouteChildren: ArRouteChildren = {
   ArStudioRoute: ArStudioRoute,
   ArTelefonRoute: ArTelefonRoute,
   ArTermsRoute: ArTermsRoute,
+  ArTeshkilRoute: ArTeshkilRoute,
   ArToolsRoute: ArToolsRouteWithChildren,
   ArToolsLegalRoute: ArToolsLegalRoute,
   ArTrustRoute: ArTrustRoute,
@@ -6893,6 +6991,7 @@ interface EnRouteChildren {
   EnStudioRoute: typeof EnStudioRoute
   EnTelefonRoute: typeof EnTelefonRoute
   EnTermsRoute: typeof EnTermsRoute
+  EnTeshkilRoute: typeof EnTeshkilRoute
   EnToolsRoute: typeof EnToolsRouteWithChildren
   EnToolsLegalRoute: typeof EnToolsLegalRoute
   EnTrustRoute: typeof EnTrustRoute
@@ -6949,6 +7048,7 @@ const EnRouteChildren: EnRouteChildren = {
   EnStudioRoute: EnStudioRoute,
   EnTelefonRoute: EnTelefonRoute,
   EnTermsRoute: EnTermsRoute,
+  EnTeshkilRoute: EnTeshkilRoute,
   EnToolsRoute: EnToolsRouteWithChildren,
   EnToolsLegalRoute: EnToolsLegalRoute,
   EnTrustRoute: EnTrustRoute,
@@ -7184,6 +7284,7 @@ interface RuRouteChildren {
   RuStudioRoute: typeof RuStudioRoute
   RuTelefonRoute: typeof RuTelefonRoute
   RuTermsRoute: typeof RuTermsRoute
+  RuTeshkilRoute: typeof RuTeshkilRoute
   RuToolsRoute: typeof RuToolsRouteWithChildren
   RuToolsLegalRoute: typeof RuToolsLegalRoute
   RuTrustRoute: typeof RuTrustRoute
@@ -7241,6 +7342,7 @@ const RuRouteChildren: RuRouteChildren = {
   RuStudioRoute: RuStudioRoute,
   RuTelefonRoute: RuTelefonRoute,
   RuTermsRoute: RuTermsRoute,
+  RuTeshkilRoute: RuTeshkilRoute,
   RuToolsRoute: RuToolsRouteWithChildren,
   RuToolsLegalRoute: RuToolsLegalRoute,
   RuTrustRoute: RuTrustRoute,
@@ -7418,6 +7520,7 @@ interface TrRouteChildren {
   TrStudioRoute: typeof TrStudioRoute
   TrTelefonRoute: typeof TrTelefonRoute
   TrTermsRoute: typeof TrTermsRoute
+  TrTeshkilRoute: typeof TrTeshkilRoute
   TrToolsRoute: typeof TrToolsRouteWithChildren
   TrToolsLegalRoute: typeof TrToolsLegalRoute
   TrTrustRoute: typeof TrTrustRoute
@@ -7474,6 +7577,7 @@ const TrRouteChildren: TrRouteChildren = {
   TrStudioRoute: TrStudioRoute,
   TrTelefonRoute: TrTelefonRoute,
   TrTermsRoute: TrTermsRoute,
+  TrTeshkilRoute: TrTeshkilRoute,
   TrToolsRoute: TrToolsRouteWithChildren,
   TrToolsLegalRoute: TrToolsLegalRoute,
   TrTrustRoute: TrTrustRoute,
@@ -7560,6 +7664,7 @@ const rootRouteChildren: RootRouteChildren = {
   StudioRoute: StudioRoute,
   TelefonRoute: TelefonRoute,
   TermsRoute: TermsRoute,
+  TeshkilRoute: TeshkilRoute,
   ToolsRoute: ToolsRouteWithChildren,
   ToolsLegalRoute: ToolsLegalRoute,
   TrRoute: TrRouteWithChildren,

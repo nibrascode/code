@@ -939,6 +939,20 @@ export const PAGES: Record<string, Copy> = {
     ar: { title: "Nibras Workspace — PDF وأسئلة ومستندات وكود في مكان واحد", description: "افتح PDF واستخرج النص وأنشئ أسئلة واحفظها Word/PDF. اكتب كوداً وشغّله ونزّل ZIP. مجاناً، والملفات تبقى في المتصفح." },
     ru: { title: "Nibras Workspace — PDF, вопросы, документы и код в одном месте", description: "Откройте PDF, извлеките текст, составьте вопросы, сохраните в Word/PDF. Пишите код, запускайте, скачивайте ZIP. Бесплатно, файлы остаются в браузере." },
   },
+  "/hicri": {
+    az: { title: "Hicri tarix çevirici — Miladi ↔ Hicri, bu günün Hicri tarixi", description: "Miladi tarixi Hicri tarixə və Hicri tarixi Miladiyə çevir. Bu günün Hicri tarixi dərhal görünür. Ümmül-Qura hesabı, pulsuz, brauzerdə." },
+    en: { title: "Hijri date converter — Gregorian ↔ Hijri, today's Hijri date", description: "Convert Gregorian dates to Hijri and Hijri dates to Gregorian. See today's Hijri date instantly. Umm al-Qura calendar, free, in your browser." },
+    tr: { title: "Hicri tarih çevirici — Miladi ↔ Hicri, bugünün Hicri tarihi", description: "Miladi tarihi Hicri tarihe ve Hicri tarihi Miladi tarihe çevir. Bugünün Hicri tarihini hemen gör. Ümmü'l-Kurâ takvimi, ücretsiz, tarayıcıda." },
+    ar: { title: "محوّل التاريخ الهجري والميلادي — تاريخ اليوم الهجري", description: "حوّل التاريخ الميلادي إلى هجري والهجري إلى ميلادي، واعرف تاريخ اليوم بالهجري فوراً. وفق تقويم أم القرى، مجاناً وفي المتصفح." },
+    ru: { title: "Конвертер дат хиджры — григорианский ↔ хиджра, сегодня по хиджре", description: "Переведите григорианскую дату в хиджру и дату хиджры в григорианскую. Сегодняшняя дата по хиджре сразу. Календарь Умм аль-Кура, бесплатно, в браузере." },
+  },
+  "/teshkil": {
+    az: { title: "Ərəb hərəkələrini sil — təşkil silici və mətn analizi, pulsuz", description: "Ərəb mətnindən hərəkələri və tətvili sil, əlif və ya hərflərini normallaşdır, söz və hərf sayını gör. Pulsuz, mətn brauzerdə qalır." },
+    en: { title: "Arabic tashkeel remover — remove diacritics & analyze text, free", description: "Remove harakat/tashkeel and tatweel from Arabic text, normalize alef and ya, and see word and letter counts. Free, the text stays in your browser." },
+    tr: { title: "Arapça hareke silici — teşkil kaldırma ve metin analizi, ücretsiz", description: "Arapça metinden harekeleri ve tatvili sil, elif ve ye harflerini normalleştir, kelime ve harf sayısını gör. Ücretsiz, metin tarayıcıda kalır." },
+    ar: { title: "إزالة التشكيل من النص العربي — حذف الحركات وتحليل النص مجاناً", description: "احذف الحركات والتطويل من النص العربي، ووحّد الألف والياء، واعرف عدد الكلمات والحروف. مجاناً، والنص يبقى في المتصفح." },
+    ru: { title: "Удаление огласовок из арабского текста — ташкиль и анализ, бесплатно", description: "Удалите огласовки и татвиль из арабского текста, нормализуйте алиф и йа, узнайте число слов и букв. Бесплатно, текст остаётся в браузере." },
+  },
   "/wifi": {
     az: { title: "Wi-Fi QR — pulsuz", description: "Şəbəkə adı və şifrədən QR kod hazırla. Qonaq skan edib qoşulsun. Şifrə yüklənmir." },
     en: { title: "Wi-Fi QR code — free", description: "Make a QR code from a network name and password. A guest scans and joins. The password is not uploaded." },
