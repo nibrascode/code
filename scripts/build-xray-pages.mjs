@@ -60,7 +60,7 @@ for (const l of LANGS) {
     `<meta property="og:url" content="${url(l)}" />`,
     `<meta http-equiv="Content-Security-Policy" content="${CSP}" />`,
     `<meta name="referrer" content="no-referrer" />`,
-    `<link rel="icon" href="/favicon.svg" type="image/svg+xml" />`,
+    `<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />`,
   ].join("\n  ");
   const banner = `<div id="nxOfflineNote" dir="${l === "ar" ? "rtl" : "ltr"}" style="font:12px/1.4 system-ui,sans-serif;background:#0b1120;color:#cbd5e1;border-bottom:1px solid #1e293b;padding:6px 12px;display:flex;gap:10px;align-items:center"><a href="${l === "az" ? "/" : "/" + l}" style="color:#22d3ee;text-decoration:none;font-weight:600;white-space:nowrap">← ${t.back}</a><span>🔒 ${esc(t.note)}</span></div>`;
   let html = src
