@@ -47,40 +47,48 @@
   <header class="site-header is-scrolled sticky top-0 z-40">
     <div class="site-header-inner rust-header-inner">
       <div class="brand-cluster">
-        <button id="mobile-menu-btn" type="button" class="rust-menu-btn lg:hidden" aria-label="Menu">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-        <a id="brand-home-btn" class="brand-mark" href="/en" aria-label="Nibras Code">
-          <img src="/nibras-icon.png" alt="" class="brand-icon" width="28" height="28" />
+        <a id="brand-home-btn" class="brand-mark" href="/" aria-label="Nibras Code">
+          <img src="/home/nb/logo.webp" alt="" class="brand-icon" width="33" height="32" />
           <span class="brand-word">Nibras Code</span>
         </a>
-        <span id="brand-sub" class="rust-brand-sub">undefined</span>
+        <span id="brand-sub" class="rust-brand-sub" hidden>RUST</span>
       </div>
 
+      <div class="header-actions rust-header-actions">
+        <button id="rust-search-btn" type="button" class="rust-circle" aria-label="Axtar" aria-expanded="false" aria-controls="rust-search-panel">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.35-4.35"/></svg>
+        </button>
+        <button id="toggle-theme-btn" type="button" class="rust-circle theme-toggle" data-testid="theme-toggle" title="Theme" aria-label="Theme">
+          <svg class="theme-icon-sun" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+          <svg class="theme-icon-moon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.6 14.6A8.6 8.6 0 0 1 9.4 3.4a.6.6 0 0 0-.8-.75A9.6 9.6 0 1 0 21.35 15.4a.6.6 0 0 0-.75-.8z"/></svg>
+        </button>
+        <div id="lang-switcher" class="rust-lang"></div>
+      </div>
+    </div>
+  </header>
+
+  <div id="rust-search-panel" class="rust-search-overlay hidden" hidden>
+    <div class="rust-search-card" role="dialog" aria-modal="true" aria-label="Axtar">
       <div class="relative rust-search">
         <input id="global-search" type="search" autocomplete="off"
           class="w-full rounded-full px-3 py-1.5 text-xs sm:text-sm"
           placeholder="Search... (/ , Ctrl+K)" />
         <div id="search-dropdown" class="hidden absolute left-0 right-0 mt-1.5 rounded-xl shadow-2xl max-h-80 overflow-y-auto z-50"></div>
       </div>
-
-      <div class="header-actions rust-header-actions">
-        <nav class="header-links rust-site-links" aria-label="Nibras Code">
-          <a class="back-link" href="/en/tools">Tools</a>
-          <a class="back-link" href="/en/apps">Apps</a>
-          <a class="back-link" href="/en/learn">Learn</a>
-          <a id="site-back-link" class="back-link" href="/en">Home</a>
-        </nav>
-        <button type="button" class="rust-playground-btn" data-nav="playground">▶</button>
-        <button id="toggle-theme-btn" type="button" class="theme-toggle" data-testid="theme-toggle" title="Theme" aria-label="Theme">
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z"/></svg>
-        </button>
-        <button id="toggle-3d-btn" type="button" title="3D Terminal" class="rust-3d-btn hidden sm:inline-flex">3D ON</button>
-        <div id="lang-switcher" class="rust-lang"></div>
-      </div>
+      <button id="rust-search-close" type="button" class="rust-circle" aria-label="Bağla">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
     </div>
-  </header>
+  </div>
+
+  <div class="rust-subbar">
+    <button id="mobile-menu-btn" type="button" class="rust-sub-btn" aria-label="Menu" aria-controls="mobile-drawer">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span id="rust-sections-label">Bölmələr</span>
+    </button>
+    <button type="button" class="rust-playground-btn rust-sub-btn" data-nav="playground">Kod Sınağı</button>
+  </div>
+
 
   <div class="rust-shell max-w-[1280px] w-full mx-auto flex-1 flex relative">
     <aside id="sidebar" class="hidden lg:block w-60 shrink-0 p-3 overflow-y-auto sticky top-[72px] h-[calc(100vh-72px)]">
@@ -100,6 +108,7 @@
           <button id="mobile-close-btn" type="button" class="px-2 py-1 text-xs rounded-full">✕</button>
         </div>
         <nav id="mobile-nav" class="space-y-1"></nav>
+        <button id="toggle-3d-btn" type="button" class="rust-3d-btn" title="3D Terminal">3D ON</button>
       </div>
     </div>
 
@@ -127,5 +136,25 @@
 
   <script src="/rust/db.js"></script>
   <script src="/rust/app.js"></script>
+
+  <nav class="nch-tabbar rust-tabbar" aria-label="Main">
+    <a href="/" class="nch-tab" data-tab="home" id="rust-tab-home">
+      <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.2 10.6 11.2 3.7a1.2 1.2 0 0 1 1.6 0l8 6.9c.5.4.2 1.2-.4 1.2H19v7.1a1.6 1.6 0 0 1-1.6 1.6h-3v-5.3a.9.9 0 0 0-.9-.9h-3a.9.9 0 0 0-.9.9v5.3h-3A1.6 1.6 0 0 1 5 18.9v-7.1H3.6c-.6 0-.9-.8-.4-1.2z"/></svg>
+      <span>Ana səhifə</span>
+    </a>
+    <a href="/apps" class="nch-tab" data-tab="apps" id="rust-tab-apps">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>
+      <span>Tətbiqlər</span>
+    </a>
+    <a href="/tools" class="nch-tab" data-tab="tools" id="rust-tab-tools">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2.6"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5M3 12.5h18M10.5 12.5v1.8h3v-1.8"/></svg>
+      <span>Alətlər</span>
+    </a>
+    <a href="/about" class="nch-tab" data-tab="about" id="rust-tab-about">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="0.6" fill="currentColor"/></svg>
+      <span>Haqqında</span>
+    </a>
+  </nav>
+
 </body>
 </html>

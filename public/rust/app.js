@@ -257,7 +257,37 @@
       document.title = seo.title;
       const descEl = document.querySelector('meta[name="description"]');
       if (descEl) descEl.setAttribute('content', seo.description);
-      document.getElementById('brand-sub').textContent = ui('brandSub');
+      const brandSub = document.getElementById('brand-sub');
+      if (brandSub) brandSub.textContent = ui('brandSub');
+      const tabText = {
+        az: { home: 'Ana səhifə', apps: 'Tətbiqlər', tools: 'Alətlər', about: 'Haqqında', sections: 'Bölmələr', search: 'Axtar', close: 'Bağla' },
+        en: { home: 'Home', apps: 'Apps', tools: 'Tools', about: 'About', sections: 'Sections', search: 'Search', close: 'Close' },
+        tr: { home: 'Ana sayfa', apps: 'Uygulamalar', tools: 'Araçlar', about: 'Hakkında', sections: 'Bölümler', search: 'Ara', close: 'Kapat' },
+        ar: { home: 'الرئيسية', apps: 'التطبيقات', tools: 'الأدوات', about: 'حول', sections: 'الأقسام', search: 'بحث', close: 'إغلاق' },
+        ru: { home: 'Главная', apps: 'Приложения', tools: 'Инструменты', about: 'О нас', sections: 'Разделы', search: 'Поиск', close: 'Закрыть' }
+      }[state.lang] || null;
+      if (tabText) {
+        const setSpan = (id, text) => { const el = document.querySelector('#' + id + ' span'); if (el) el.textContent = text; };
+        setSpan('rust-tab-home', tabText.home);
+        setSpan('rust-tab-apps', tabText.apps);
+        setSpan('rust-tab-tools', tabText.tools);
+        setSpan('rust-tab-about', tabText.about);
+        const sec = document.getElementById('rust-sections-label');
+        if (sec) sec.textContent = tabText.sections;
+        const sb = document.getElementById('rust-search-btn');
+        if (sb) sb.setAttribute('aria-label', tabText.search);
+        const sc = document.getElementById('rust-search-close');
+        if (sc) sc.setAttribute('aria-label', tabText.close);
+        const prefix = state.lang === 'az' ? '' : '/' + state.lang;
+        const homeTab = document.getElementById('rust-tab-home');
+        if (homeTab) homeTab.setAttribute('href', prefix || '/');
+        const appsTab = document.getElementById('rust-tab-apps');
+        if (appsTab) appsTab.setAttribute('href', prefix + '/apps');
+        const toolsTab = document.getElementById('rust-tab-tools');
+        if (toolsTab) toolsTab.setAttribute('href', prefix + '/tools');
+        const aboutTab = document.getElementById('rust-tab-about');
+        if (aboutTab) aboutTab.setAttribute('href', prefix + '/about');
+      }
       document.querySelectorAll('.rust-playground-btn').forEach(btn => {
         btn.textContent = '▶ ' + ui('runnerTitle');
         btn.setAttribute('title', ui('runnerTitle'));
@@ -272,12 +302,42 @@
       if (mobileSite) mobileSite.setAttribute('href', home);
     }
 
+    let langMenuOpen = false;
+    function setLangMenu(open) {
+      langMenuOpen = !!open;
+      const btn = document.getElementById('rust-lang-toggle');
+      const pop = document.getElementById('rust-lang-pop');
+      if (btn) btn.setAttribute('aria-expanded', langMenuOpen ? 'true' : 'false');
+      if (pop) pop.hidden = !langMenuOpen;
+    }
+    function openRustSearch() {
+      const panel = document.getElementById('rust-search-panel');
+      const btn = document.getElementById('rust-search-btn');
+      if (!panel) return;
+      panel.hidden = false;
+      panel.classList.remove('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'true');
+      const input = document.getElementById('global-search');
+      if (input) { input.focus(); input.select(); }
+    }
+    function closeRustSearch() {
+      const panel = document.getElementById('rust-search-panel');
+      const btn = document.getElementById('rust-search-btn');
+      if (!panel) return;
+      panel.hidden = true;
+      panel.classList.add('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
     function renderLangSwitcher() {
       const wrap = document.getElementById('lang-switcher');
-      wrap.innerHTML = Object.keys(DB.i18n.languages).map(code => {
+      if (!wrap) return;
+      const current = DB.i18n.languages[state.lang];
+      const items = Object.keys(DB.i18n.languages).map(code => {
+        const meta = DB.i18n.languages[code];
         const active = code === state.lang;
-        return `<button type="button" data-set-lang="${code}" class="rust-lang-btn ${active ? 'is-active' : ''}">${DB.i18n.languages[code].short}</button>`;
+        return `<button type="button" role="option" aria-selected="${active ? 'true' : 'false'}" data-set-lang="${code}" class="rust-lang-option ${active ? 'is-active' : ''}"><span>${escHtml(meta.name)}</span><b>${escHtml(meta.short)}</b></button>`;
       }).join('');
+      wrap.innerHTML = `<button type="button" id="rust-lang-toggle" class="rust-lang-toggle" aria-haspopup="listbox" aria-expanded="${langMenuOpen ? 'true' : 'false'}" aria-label="${escHtml(current.name)}"><span>${escHtml(current.short)}</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div id="rust-lang-pop" class="rust-lang-pop" role="listbox" ${langMenuOpen ? '' : 'hidden'}>${items}</div>`;
     }
 
     const NAV_KEYS = ['home','learn','docs','commands','examples','projects','exercises','errors','cheatsheets','reference','glossary','roadmap','playground'];
@@ -1045,11 +1105,26 @@
       if (!e.target.closest('#global-search') && !e.target.closest('#search-dropdown')) {
         searchDrop.classList.add('hidden');
       }
+      const langToggle = e.target.closest('#rust-lang-toggle');
+      if (langToggle) {
+        setLangMenu(!langMenuOpen);
+        return;
+      }
       const langBtn = e.target.closest('[data-set-lang]');
       if (langBtn) {
         state.lang = langBtn.getAttribute('data-set-lang');
+        langMenuOpen = false;
         savePrefs();
         renderMain();
+        return;
+      }
+      if (!e.target.closest('#lang-switcher')) setLangMenu(false);
+      if (e.target.closest('#rust-search-btn')) {
+        openRustSearch();
+        return;
+      }
+      if (e.target.closest('#rust-search-close') || e.target.id === 'rust-search-panel') {
+        closeRustSearch();
         return;
       }
       const navBtn = e.target.closest('[data-nav]');
@@ -1227,7 +1302,10 @@
       toggle3dBtn.addEventListener('click', () => {
         state.term3d = !state.term3d;
         savePrefs();
-        document.addEventListener('keydown', e => {
+        applyTerm3dMode();
+      });
+    }
+    document.addEventListener('keydown', e => {
       if (e.key === 'Tab' && e.target && e.target.classList && e.target.classList.contains('rust-runner-code')) {
         e.preventDefault();
         const ta = e.target;
@@ -1239,17 +1317,14 @@
       }
       if (((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') || (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA')) {
         e.preventDefault();
-        searchInput.focus();
-        searchInput.select();
+        openRustSearch();
       } else if (e.key === 'Escape') {
         searchDrop.classList.add('hidden');
         document.getElementById('mobile-drawer').classList.add('hidden');
+        setLangMenu(false);
+        closeRustSearch();
       }
     });
-    applyTheme();
-    applyTerm3dMode();
-      });
-    }
     applyTerm3dMode();
 
     // Interactive 3D perspective tilt & dynamic glass specular highlight on pointer move
