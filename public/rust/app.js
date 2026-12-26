@@ -39,8 +39,8 @@
       state.doneArticles = JSON.parse(localStorage.getItem('nc_rust_done_articles') || '{}');
       state.doneExercises = JSON.parse(localStorage.getItem('nc_rust_done_exercises') || '{}');
       state.quizBest = Number(localStorage.getItem('nc_rust_quiz_best') || '0') || 0;
-      const savedTheme = localStorage.getItem('nc_rust_theme');
-      if (savedTheme === 'light' || savedTheme === 'dark') state.theme = savedTheme;
+      const siteTheme = localStorage.getItem('nibras_theme_v2');
+      state.theme = siteTheme === 'light' ? 'light' : 'dark';
       const saved3d = localStorage.getItem('nc_rust_term3d');
       if (saved3d !== null) state.term3d = saved3d === '1';
     } catch (e) {}
@@ -53,6 +53,7 @@
         localStorage.setItem('nc_rust_done_articles', JSON.stringify(state.doneArticles));
         localStorage.setItem('nc_rust_done_exercises', JSON.stringify(state.doneExercises));
         localStorage.setItem('nc_rust_quiz_best', String(state.quizBest));
+        localStorage.setItem('nibras_theme_v2', state.theme);
         localStorage.setItem('nc_rust_theme', state.theme);
         localStorage.setItem('nc_rust_term3d', state.term3d ? '1' : '0');
       } catch (e) {}
@@ -60,10 +61,12 @@
 
     function applyTheme() {
       const isLight = state.theme === 'light';
-      document.documentElement.classList.toggle('light', isLight);
-      document.documentElement.classList.toggle('dark', !isLight);
-      const btn = document.getElementById('toggle-theme-btn');
-      if (btn) btn.textContent = isLight ? '☀' : '☾';
+      const root = document.documentElement;
+      root.classList.toggle('light', isLight);
+      root.classList.toggle('dark', !isLight);
+      root.setAttribute('data-theme', isLight ? 'light' : 'dark');
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', isLight ? '#ffffff' : '#10203a');
     }
 
     function getMasteryStats() {
@@ -257,18 +260,20 @@
       if (descEl) descEl.setAttribute('content', seo.description);
       document.getElementById('brand-sub').textContent = ui('brandSub');
       document.getElementById('global-search').placeholder = ui('searchPlaceholder') + ' (/ , Ctrl+K)';
+      const home = state.lang === 'az' ? '/' : '/' + state.lang;
+      const brand = document.getElementById('brand-home-btn');
+      if (brand) brand.setAttribute('href', home);
       const backLink = document.getElementById('site-back-link');
-      if (backLink) {
-        backLink.href = state.lang === 'az' ? '/' : '/' + state.lang;
-        backLink.textContent = ui('backToSite');
-      }
+      if (backLink) backLink.href = home;
+      const mobileSite = document.getElementById('mobile-site-link');
+      if (mobileSite) mobileSite.setAttribute('href', home);
     }
 
     function renderLangSwitcher() {
       const wrap = document.getElementById('lang-switcher');
       wrap.innerHTML = Object.keys(DB.i18n.languages).map(code => {
         const active = code === state.lang;
-        return `<button type="button" data-set-lang="${code}" class="px-2 py-1 text-[11px] font-mono rounded ${active ? 'bg-orange-500 text-black font-bold' : 'text-slate-400 hover:text-white'}">${DB.i18n.languages[code].short}</button>`;
+        return `<button type="button" data-set-lang="${code}" class="rust-lang-btn ${active ? 'is-active' : ''}">${DB.i18n.languages[code].short}</button>`;
       }).join('');
     }
 
@@ -1023,7 +1028,7 @@
       }
     });
 
-    document.getElementById('brand-home-btn').addEventListener('click', () => { state.section = 'home'; state.articleSlug = null; renderMain(); });
+    // Brand mark links to the localized nibrascode.com home page.
     document.getElementById('mobile-menu-btn').addEventListener('click', () => document.getElementById('mobile-drawer').classList.remove('hidden'));
     document.getElementById('mobile-close-btn').addEventListener('click', () => document.getElementById('mobile-drawer').classList.add('hidden'));
     document.getElementById('mobile-backdrop').addEventListener('click', () => document.getElementById('mobile-drawer').classList.add('hidden'));
