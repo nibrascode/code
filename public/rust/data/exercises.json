@@ -1,0 +1,408 @@
+[
+  {
+    "id": "ex-1",
+    "difficulty": "beginner",
+    "type": "exercise",
+    "title": {
+      "az": "1. Selsi-Farenheyt Çeviricisi və Pattern Matching",
+      "en": "1. Safe Temperature Converter with Match",
+      "tr": "1. Match ile Güvenli Sıcaklık Dönüştürücü",
+      "ar": "1. محول درجات الحرارة الآمن بـ Match",
+      "ru": "1. Безопасный конвертер температур с match"
+    },
+    "prompt": {
+      "az": "Unit enum-u (Celsius(f64), Fahrenheit(f64)) hazırlayın və match ilə çevirmə funksiyası yazın.",
+      "en": "Define a Temp enum (Celsius(f64), Fahrenheit(f64)) and convert between units using exhaustive match.",
+      "tr": "Temp enum'u tanımlayın ve match ile sıcaklık dönüşümü yapın.",
+      "ar": "عرّف تعداد Temp وحوّل بين السلسيوس والفهرنهايت باستخدام match.",
+      "ru": "Создайте enum Temp и преобразуйте единицы с помощью match."
+    },
+    "starterCode": "enum Temp { Celsius(f64), Fahrenheit(f64) }\nfn to_celsius(t: Temp) -> f64 {\n    // implement match\n    0.0\n}",
+    "solutionCode": "enum Temp { Celsius(f64), Fahrenheit(f64) }\n\nfn to_celsius(t: Temp) -> f64 {\n    match t {\n        Temp::Celsius(c) => c,\n        Temp::Fahrenheit(f) => (f - 32.0) * 5.0 / 9.0,\n    }\n}\n\nfn main() {\n    println!(\"{:.1}°C\", to_celsius(Temp::Fahrenheit(212.0)));\n}",
+    "expectedOutput": "100.0°C",
+    "explanation": {
+      "az": "Enum variantlarının içindəki dəyərlər match qollarında birbaşa açılır və bütün hallar kompilyator tərəfindən yoxlanılır.",
+      "en": "Pattern matching destructures enum payloads directly with compile-time exhaustiveness checking.",
+      "tr": "Enum verileri match dallarında güvenle ayrıştırılır.",
+      "ar": "يفكك match القيم داخل Enum مع ضمان شمول جميع الحالات.",
+      "ru": "match безопасно извлекает данные из вариантов enum и проверяет полноту."
+    }
+  },
+  {
+    "id": "ex-2",
+    "difficulty": "beginner",
+    "type": "exercise",
+    "title": {
+      "az": "2. Sahibliyi Köçürmədən İlk Sözü Tapmaq (&str Slice)",
+      "en": "2. First Word Extractor Without Copying (&str)",
+      "tr": "2. Kopyalamadan İlk Kelimeyi Bulan Dilim (&str)",
+      "ar": "2. استخراج الكلمة الأولى دون نسخ (&str)",
+      "ru": "2. Извлечение первого слова без копирования (&str)"
+    },
+    "prompt": {
+      "az": "String kopyalamadan mətnin ilk sözünü `&str` slice olaraq qaytaran funksiya yazın.",
+      "en": "Write a zero-allocation function returning the first whitespace-delimited word as `&str`.",
+      "tr": "Bellek ayırmadan metnin ilk kelimesini `&str` olarak döndürün.",
+      "ar": "اكتب دالة تعيد الكلمة الأولى كشريحة `&str` دون تخصيص ذاكرة جديدة.",
+      "ru": "Напишите функцию без аллокаций, возвращающую первое слово как `&str`."
+    },
+    "starterCode": "fn first_word(s: &str) -> &str {\n    // return slice up to first space\n    s\n}",
+    "solutionCode": "fn first_word(s: &str) -> &str {\n    match s.find(' ') {\n        Some(idx) => &s[..idx],\n        None => s,\n    }\n}\n\nfn main() {\n    println!(\"{}\", first_word(\"nibrascode rust guide\"));\n}",
+    "expectedOutput": "nibrascode",
+    "explanation": {
+      "az": "`&s[..idx]` yeni Heap yaddaşı ayırmır; mövcud mətn buferinə O(1) baxış qaytarır.",
+      "en": "`&s[..idx]` creates a zero-copy fat pointer into the original UTF-8 buffer.",
+      "tr": "`&s[..idx]` yeni bellek ayırmadan sıfır kopyalı dilim döndürür.",
+      "ar": "تُعيد `&s[..idx]` مؤشراً مباشراً دون نسخ للبيانات.",
+      "ru": "`&s[..idx]` возвращает срез без выделения памяти в куче."
+    }
+  },
+  {
+    "id": "ex-3",
+    "difficulty": "intermediate",
+    "type": "exercise",
+    "title": {
+      "az": "3. Iterator Zənciri ilə Söz Tezliyi Sayğacı",
+      "en": "3. Word Frequency Counter with HashMap & Entry API",
+      "tr": "3. HashMap Entry API ile Kelime Frekans Sayacı",
+      "ar": "3. عدّاد تكرار الكلمات عبر HashMap Entry API",
+      "ru": "3. Подсчёт частоты слов через HashMap Entry API"
+    },
+    "prompt": {
+      "az": "Mətn içində hər sözün neçə dəfə təkrarlandığını `HashMap::entry().or_insert(0)` ilə hesablayın.",
+      "en": "Count word occurrences in a string slice using `HashMap::entry().or_insert(0)`.",
+      "tr": "Bir metindeki kelime tekrarlarını `HashMap::entry` ile sayın.",
+      "ar": "احسب تكرار كل كلمة في نص باستخدام `HashMap::entry().or_insert(0)`.",
+      "ru": "Посчитайте частоту слов через `HashMap::entry().or_insert(0)`."
+    },
+    "starterCode": "use std::collections::HashMap;\nfn word_counts(text: &str) -> HashMap<&str, usize> {\n    HashMap::new()\n}",
+    "solutionCode": "use std::collections::HashMap;\n\nfn word_counts(text: &str) -> HashMap<&str, usize> {\n    let mut map = HashMap::new();\n    for word in text.split_whitespace() {\n        *map.entry(word).or_insert(0) += 1;\n    }\n    map\n}\n\nfn main() {\n    let counts = word_counts(\"rust cargo rust clippy rust\");\n    println!(\"rust={}\", counts[\"rust\"]);\n}",
+    "expectedOutput": "rust=3",
+    "explanation": {
+      "az": "`entry()` API-si açarı tək hash axtarışında həm tapır, həm də yoxdursa daxil edir.",
+      "en": "The `entry()` API performs a single hash lookup to either insert or update the mutable reference.",
+      "tr": "`entry()` tek hash aramasında hem ekleme hem güncelleme yapar.",
+      "ar": "تُنفذ `entry()` بحثاً واحداً فقط للإدراج أو التحديث بكفاءة.",
+      "ru": "API `entry()` выполняет один поиск по хешу для вставки или обновления."
+    }
+  },
+  {
+    "id": "ex-4",
+    "difficulty": "intermediate",
+    "type": "exercise",
+    "title": {
+      "az": "4. Xüsusi Xəta Tipi və ? Operatoru",
+      "en": "4. Custom Error Enum & Result Propagation",
+      "tr": "4. Özel Hata Enum'u ve ? ile Yayılım",
+      "ar": "4. نوع خطأ مخصص ونشره بعامل ?",
+      "ru": "4. Пользовательский enum ошибок и оператор ?"
+    },
+    "prompt": {
+      "az": "Boş mətn və yanlış ədəd hallarını fərqləndirən `ParseError` enum-u və `Result<u32, ParseError>` funksiyası yazın.",
+      "en": "Create a `ParseError` enum distinguishing EmptyInput vs InvalidNumber and propagate via `?`.",
+      "tr": "EmptyInput ve InvalidNumber ayıran `ParseError` enum'u yazın.",
+      "ar": "أنشئ تعداد `ParseError` يميز بين الإدخال الفارغ والرقم غير الصالح.",
+      "ru": "Создайте `ParseError` для пустого ввода и ошибки парсинга числа."
+    },
+    "starterCode": "#[derive(Debug)]\nenum ParseError { EmptyInput, InvalidNumber }\nfn parse_positive(s: &str) -> Result<u32, ParseError> { Err(ParseError::EmptyInput) }",
+    "solutionCode": "#[derive(Debug, PartialEq)]\nenum ParseError { EmptyInput, InvalidNumber }\n\nfn parse_positive(s: &str) -> Result<u32, ParseError> {\n    let trimmed = s.trim();\n    if trimmed.is_empty() { return Err(ParseError::EmptyInput); }\n    trimmed.parse::<u32>().map_err(|_| ParseError::InvalidNumber)\n}\n\nfn main() {\n    println!(\"{:?} | {:?}\", parse_positive(\"42\"), parse_positive(\" \"));\n}",
+    "expectedOutput": "Ok(42) | Err(EmptyInput)",
+    "explanation": {
+      "az": "`.map_err()` standart kitabxana xətasını təmiz domain xəta tipinə çevirir.",
+      "en": "`.map_err()` converts std errors into clean domain-specific error variants.",
+      "tr": "`.map_err()` standart hataları kendi hata tipinize dönüştürür.",
+      "ar": "تحوّل `.map_err()` أخطاء المكتبة القياسية إلى أخطاء نطاق واضحة.",
+      "ru": "`.map_err()` преобразует стандартную ошибку в доменный тип."
+    }
+  },
+  {
+    "id": "ex-5",
+    "difficulty": "advanced",
+    "type": "exercise",
+    "title": {
+      "az": "5. Çox-Thread-li Paralel Cəmləmə (std::thread::scope)",
+      "en": "5. Zero-Copy Parallel Sum with std::thread::scope",
+      "tr": "5. std::thread::scope ile Kopyasız Paralel Toplama",
+      "ar": "5. الجمع المتوازي دون نسخ عبر std::thread::scope",
+      "ru": "5. Параллельное суммирование без копирования (thread::scope)"
+    },
+    "prompt": {
+      "az": "`Arc` istifadə etmədən slice-ı iki yarıya bölüb iki scoped thread-də paralel cəmləyin.",
+      "en": "Split a slice in half and sum both halves concurrently using `std::thread::scope` without `Arc`.",
+      "tr": "`Arc` olmadan bir dilimi ikiye bölüp `std::thread::scope` ile paralel toplayın.",
+      "ar": "قسّم شريحة إلى نصفين واجمعهما بالتوازي عبر `std::thread::scope` دون `Arc`.",
+      "ru": "Разделите срез пополам и просуммируйте в двух потоках через `std::thread::scope`."
+    },
+    "starterCode": "use std::thread;\nfn parallel_sum(data: &[i64]) -> i64 { 0 }",
+    "solutionCode": "use std::thread;\n\nfn parallel_sum(data: &[i64]) -> i64 {\n    let (left, right) = data.split_at(data.len() / 2);\n    thread::scope(|s| {\n        let h1 = s.spawn(|| left.iter().sum::<i64>());\n        let h2 = s.spawn(|| right.iter().sum::<i64>());\n        h1.join().unwrap() + h2.join().unwrap()\n    })\n}\n\nfn main() {\n    let nums: Vec<i64> = (1..=100).collect();\n    println!(\"Sum = {}\", parallel_sum(&nums));\n}",
+    "expectedOutput": "Sum = 5050",
+    "explanation": {
+      "az": "`thread::scope` bütün thread-lərin scope bitmədən join ediləcəyinə zəmanət verir, buna görə Stack istinadlarını birbaşa borc almaq təhlükəsizdir.",
+      "en": "`thread::scope` guarantees all spawned threads join before returning, allowing safe borrowing of non-'static slices.",
+      "tr": "`thread::scope` tüm iş parçacıklarının kapsam sonunda birleşmesini garanti eder.",
+      "ar": "تضمن `thread::scope` انتهاء الخيوط قبل الخروج مما يسمح باستعارة المراجع المحلية بأمان.",
+      "ru": "`thread::scope` гарантирует завершение потоков до выхода, позволяя заимствовать локальные срезы."
+    }
+  },
+  {
+    "id": "ex-6",
+    "difficulty": "advanced",
+    "type": "interview",
+    "title": {
+      "az": "6. Müsahibə Sualı: String vs &str, Box vs Rc vs Arc, Send vs Sync",
+      "en": "6. Interview Q&A: String vs &str, Rc vs Arc, Send vs Sync",
+      "tr": "6. Mülakat Sorusu: String vs &str, Rc vs Arc, Send vs Sync",
+      "ar": "6. سؤال مقابلة: الفرق بين String/&str و Rc/Arc و Send/Sync",
+      "ru": "6. Вопрос с собеседования: String/&str, Rc/Arc, Send/Sync"
+    },
+    "prompt": {
+      "az": "Senior Rust müsahibəsində bu 3 cütün yaddaş və thread fərqlərini dəqiq izah edin.",
+      "en": "Explain the exact memory layout and concurrency differences between these three core Rust pairs.",
+      "tr": "Senior Rust mülakatında bu üç çiftin bellek ve eşzamanlılık farklarını açıklayın.",
+      "ar": "اشرح الفروق الدقيقة في الذاكرة والتزامن بين هذه الأزواج الثلاثة الأساسية.",
+      "ru": "Объясните различия в памяти и многопоточности для этих трёх пар."
+    },
+    "starterCode": "// Think through: ownership, heap layout, atomic refcounts, and thread safety.",
+    "solutionCode": "// 1. String = owned, growable UTF-8 heap buffer (ptr, len, cap)\n//    &str   = borrowed immutable UTF-8 slice (ptr, len) — prefer &str in fn params\n// 2. Rc<T>  = single-threaded refcount (!Send, !Sync)\n//    Arc<T> = atomic thread-safe refcount (Send + Sync when T: Send + Sync)\n// 3. Send   = safe to transfer ownership to another thread\n//    Sync   = safe to share &T across multiple threads simultaneously",
+    "expectedOutput": "Core Rust Systems Mental Model Verified",
+    "explanation": {
+      "az": "Funksiya parametrlərində `&String` əvəzinə `&str` qəbul etmək həm String, həm də statik mətn literallarını kopyasız dəstəkləyir.",
+      "en": "Accepting `&str` instead of `&String` in parameters works seamlessly for both owned Strings (via Deref coercion) and string literals.",
+      "tr": "Parametrelerde `&str` kabul etmek hem String hem de statik metinleri destekler.",
+      "ar": "قبول `&str` في المعاملات يعمل مع كل من String والنصوص الثابتة دون نسخ.",
+      "ru": "Приём `&str` вместо `&String` работает и со String (через Deref), и со строковыми литералами."
+    }
+  },
+  {
+    "id": "ex-7",
+    "difficulty": "beginner",
+    "type": "exercise",
+    "title": {
+      "az": "7. Option<T> Kombinatorları ilə Təhlükəsiz Bölmə",
+      "en": "7. Safe Division with Option<f64> Combinators",
+      "tr": "7. Option<f64> ile Güvenli Bölme",
+      "ar": "7. القسمة الآمنة باستخدام Option<f64>",
+      "ru": "7. Безопасное деление с Option<f64>"
+    },
+    "prompt": {
+      "az": "Sıfıra bölmə zamanı panic əvəzinə `None` qaytaran `safe_div` funksiyası yazın.",
+      "en": "Write `safe_div(a: f64, b: f64) -> Option<f64>` returning `None` when `b == 0.0`.",
+      "tr": "Sıfıra bölmede `None` döndüren `safe_div` fonksiyonunu yazın.",
+      "ar": "اكتب دالة `safe_div` تعيد `None` عند القسمة على صفر.",
+      "ru": "Напишите `safe_div`, возвращающую `None` при делении на ноль."
+    },
+    "starterCode": "fn safe_div(a: f64, b: f64) -> Option<f64> { None }",
+    "solutionCode": "fn safe_div(a: f64, b: f64) -> Option<f64> {\n    if b == 0.0 { None } else { Some(a / b) }\n}\n\nfn main() {\n    println!(\"{:?} | {:.1}\", safe_div(10.0, 0.0), safe_div(10.0, 4.0).unwrap_or(0.0));\n}",
+    "expectedOutput": "None | 2.5",
+    "explanation": {
+      "az": "`Option<T>` mümkün olmayan nəticəni tip sistemində açıq göstərir.",
+      "en": "`Option<T>` makes absence explicit in the type signature with zero runtime nulls.",
+      "tr": "`Option<T>` yokluk durumunu tip sisteminde zorunlu kılar.",
+      "ar": "يجعل `Option<T>` غياب القيمة صريحاً في نظام الأنواع.",
+      "ru": "`Option<T>` делает отсутствие значения явным на уровне типов."
+    }
+  },
+  {
+    "id": "ex-8",
+    "difficulty": "intermediate",
+    "type": "exercise",
+    "title": {
+      "az": "8. Generik Trait Bound: Ən Böyük Elementi Tapmaq",
+      "en": "8. Generic Max Function with PartialOrd Bound",
+      "tr": "8. PartialOrd Kısıtlı Generic En Büyük Eleman",
+      "ar": "8. دالة معممة لإيجاد القيمة العظمى بـ PartialOrd",
+      "ru": "8. Обобщённый поиск максимума с PartialOrd"
+    },
+    "prompt": {
+      "az": "Boş olmayan slice-da ən böyük elementi qaytaran `fn largest<T: PartialOrd>(list: &[T]) -> Option<&T>` yazın.",
+      "en": "Implement `largest<T: PartialOrd>(list: &[T]) -> Option<&T>` without cloning elements.",
+      "tr": "Eleman kopyalamadan en büyük öğeyi bulan generic fonksiyon yazın.",
+      "ar": "نفّذ دالة `largest` تعيد أكبر عنصر بالمرجع دون نسخ.",
+      "ru": "Реализуйте `largest` без клонирования элементов."
+    },
+    "starterCode": "fn largest<T: PartialOrd>(list: &[T]) -> Option<&T> { None }",
+    "solutionCode": "fn largest<T: PartialOrd>(list: &[T]) -> Option<&T> {\n    let mut best = list.first()?;\n    for item in &list[1..] {\n        if item > best { best = item; }\n    }\n    Some(best)\n}\n\nfn main() {\n    println!(\"{:?}\", largest(&[14, 99, 42, 7]));\n}",
+    "expectedOutput": "Some(99)",
+    "explanation": {
+      "az": "`&T` qaytarmaqla `T: Copy` və ya `T: Clone` tələbinə ehtiyac qalmır.",
+      "en": "Returning `Option<&T>` avoids requiring `Copy` or `Clone` bounds.",
+      "tr": "`Option<&T>` döndürerek kopyalama maliyeti sıfırlanır.",
+      "ar": "إرجاع `Option<&T>` يغني عن شرط Copy أو Clone.",
+      "ru": "Возврат `Option<&T>` избавляет от требования `Copy` или `Clone`."
+    }
+  },
+  {
+    "id": "ex-9",
+    "difficulty": "advanced",
+    "type": "interview",
+    "title": {
+      "az": "9. Müsahibə Sualı: Rust-da Memory Leak Mümkündürmü?",
+      "en": "9. Interview Q&A: Can Safe Rust Leak Memory?",
+      "tr": "9. Mülakat Sorusu: Güvenli Rust'ta Bellek Sızıntısı Olabilir mi?",
+      "ar": "9. سؤال مقابلة: هل يمكن حدوث تسرب ذاكرة في Safe Rust؟",
+      "ru": "9. Вопрос с собеседования: возможны ли утечки памяти в Safe Rust?"
+    },
+    "prompt": {
+      "az": "Safe Rust-da yaddaş sızıntısı (memory leak) necə baş verə bilər və necə qarşısı alınır?",
+      "en": "Explain how a memory leak can occur in 100% safe Rust and how `Weak<T>` prevents it.",
+      "tr": "Safe Rust'ta bellek sızıntısı nasıl oluşur ve `Weak<T>` ile nasıl önlenir?",
+      "ar": "اشرح كيف يحدث تسرب الذاكرة في Safe Rust وكيف يمنعه `Weak<T>`.",
+      "ru": "Объясните, как возникает утечка памяти в безопасном Rust и как помогает `Weak<T>`."
+    },
+    "starterCode": "// Consider Rc<RefCell<Node>> reference cycles and std::mem::forget.",
+    "solutionCode": "// Yes! Memory leaks are memory-safe (no UB/dangling pointers).\n// Common cause: Rc<RefCell<Node>> reference cycles where strong_count never hits 0.\n// Fix: Break cycles using std::rc::Weak<T> (or std::sync::Weak<T> for Arc),\n// which holds a non-owning reference upgraded via .upgrade() -> Option<Rc<T>>.",
+    "expectedOutput": "Use Weak<T> to break Rc/Arc reference cycles",
+    "explanation": {
+      "az": "Rust yaddaş təhlükəsizliyinə (UB olmamasına) zəmanət verir; dairəvi istinad zəncirlərini qırmaq üçün `Weak<T>` istifadə olunur.",
+      "en": "Rust guarantees absence of undefined behavior; break ownership cycles with `Weak<T>`.",
+      "tr": "Döngüsel referansları kırmak için `Weak<T>` kullanılır.",
+      "ar": "يُستخدم `Weak<T>` لكسر الحلقات المرجعية في `Rc` و `Arc`.",
+      "ru": "Для разрыва циклических ссылок используется `Weak<T>`."
+    }
+  },
+  {
+    "id": "ex-10",
+    "difficulty": "intermediate",
+    "type": "exercise",
+    "title": {
+      "az": "10. Option/Result Zənciri ilə Təhlükəsiz Konfiqurasiya Oxucusu",
+      "en": "10. Safe Port Parser with Option & Result Combinators",
+      "tr": "10. Option & Result ile Güvenli Port Ayrıştırıcı",
+      "ar": "10. محلل منافذ آمن باستخدام Option و Result",
+      "ru": "10. Безопасный парсер порта с Option и Result"
+    },
+    "prompt": {
+      "az": "`parse_port(raw: Option<&str>) -> Result<u16, String>` funksiyasını yazın: `None` olarsa `8080` qaytarsın, `0` olarsa xəta versin.",
+      "en": "Implement `parse_port(raw: Option<&str>) -> Result<u16, String>`: default to 8080 on None, reject 0 or invalid numbers.",
+      "tr": "`parse_port` fonksiyonunu yazın: None için 8080 döndürsün, 0 veya geçersiz metinde hata versin.",
+      "ar": "اكتب `parse_port`: تُعيد 8080 عند None وترفض الصفر أو النص غير الصالح.",
+      "ru": "Реализуйте `parse_port`: 8080 при None, ошибка для 0 или некорректной строки."
+    },
+    "starterCode": "fn parse_port(raw: Option<&str>) -> Result<u16, String> {\n    // TODO\n    Ok(8080)\n}\nfn main() {\n    println!(\"{:?} {:?}\", parse_port(Some(\"3000\")), parse_port(Some(\"0\")));\n}",
+    "solutionCode": "fn parse_port(raw: Option<&str>) -> Result<u16, String> {\n    let Some(s) = raw else { return Ok(8080); };\n    let port: u16 = s.parse().map_err(|e| format!(\"invalid port: {e}\"))?;\n    if port == 0 { return Err(\"port cannot be 0\".into()); }\n    Ok(port)\n}\nfn main() {\n    println!(\"{:?} {:?}\", parse_port(Some(\"3000\")), parse_port(Some(\"0\")));\n}",
+    "expectedOutput": "Ok(3000) Err(\"port cannot be 0\")",
+    "explanation": {
+      "az": "`let ... else` və `?` operatoru ilə heç bir `.unwrap()` olmadan təmiz xəta axını qurulur.",
+      "en": "Combining `let ... else`, `.map_err()`, and `?` eliminates panics and keeps happy-path code flat.",
+      "tr": "`let ... else` ve `?` ile panic riski olmadan temiz akış sağlanır.",
+      "ar": "يجمع `let ... else` مع `?` لإلغاء مخاطر panic تماماً.",
+      "ru": "`let ... else` и `?` позволяют избежать `.unwrap()` и сохранить плоский код."
+    }
+  },
+  {
+    "id": "ex-11",
+    "difficulty": "intermediate",
+    "type": "exercise",
+    "title": {
+      "az": "11. Xüsusi Xəta Tipi və From Trait Çevirməsi",
+      "en": "11. Custom Error Enum with From<ParseIntError>",
+      "tr": "11. From<ParseIntError> ile Özel Hata Enum'u",
+      "ar": "11. نوع خطأ مخصص مع From<ParseIntError>",
+      "ru": "11. Собственный Error Enum с From<ParseIntError>"
+    },
+    "prompt": {
+      "az": "`AppErr` enum-u hazırlayın (`Parse(std::num::ParseIntError)`, `Negative(i32)`) və `From` tətbiq edin ki `?` işləsin.",
+      "en": "Define `AppErr` (`Parse(ParseIntError)` and `Negative(i32)`) and implement `From<ParseIntError>` so `?` converts automatically.",
+      "tr": "`AppErr` enum'u ve `From<ParseIntError>` uygulayarak `?` operatörünü etkinleştirin.",
+      "ar": "عرّف `AppErr` وطبّق `From<ParseIntError>` ليعمل معامل `?` تلقائياً.",
+      "ru": "Опишите `AppErr` и реализуйте `From<ParseIntError>` для работы оператора `?`."
+    },
+    "starterCode": "use std::num::ParseIntError;\n#[derive(Debug)]\nenum AppErr { Parse(ParseIntError), Negative(i32) }\n\nfn parse_positive(s: &str) -> Result<u32, AppErr> {\n    // implement From and use ?\n    unimplemented!()\n}",
+    "solutionCode": "use std::num::ParseIntError;\n#[derive(Debug)]\nenum AppErr { Parse(ParseIntError), Negative(i32) }\nimpl From<ParseIntError> for AppErr {\n    fn from(e: ParseIntError) -> Self { AppErr::Parse(e) }\n}\nfn parse_positive(s: &str) -> Result<u32, AppErr> {\n    let n: i32 = s.parse()?;\n    if n < 0 { return Err(AppErr::Negative(n)); }\n    Ok(n as u32)\n}\nfn main() { println!(\"{:?} {:?}\", parse_positive(\"42\"), parse_positive(\"-5\")); }",
+    "expectedOutput": "Ok(42) Err(Negative(-5))",
+    "explanation": {
+      "az": "`?` operatoru avtomatik `From::from` çağırır; bu `thiserror`-un arxada gördüyü işin əsasıdır.",
+      "en": "The `?` operator automatically invokes `From::from`, which is the exact mechanism `thiserror`'s `#[from]` generates.",
+      "tr": "`?` operatörü otomatik olarak `From::from` çağırır.",
+      "ar": "يستدعي معامل `?` دالة `From::from` تلقائياً، وهو أساس عمل `thiserror`.",
+      "ru": "Оператор `?` вызывает `From::from` — именно это генерирует макрос `#[from]` в `thiserror`."
+    }
+  },
+  {
+    "id": "ex-12",
+    "difficulty": "advanced",
+    "type": "exercise",
+    "title": {
+      "az": "12. Çox-axınlı Atomik Sayğac (Arc<AtomicUsize>)",
+      "en": "12. Lock-Free Multi-Threaded Counter with Arc<AtomicUsize>",
+      "tr": "12. Arc<AtomicUsize> ile Kilitsiz Çok İş Parçacıklı Sayaç",
+      "ar": "12. عدّاد متعدد الخيوط بدون أقفال عبر Arc<AtomicUsize>",
+      "ru": "12. Потокобезопасный счётчик без блокировок на Arc<AtomicUsize>"
+    },
+    "prompt": {
+      "az": "4 OS axını başladın, hər biri paylaşılan `Arc<AtomicUsize>` sayğacını 1000 dəfə artırsın və yekun 4000 nəticəsini təsdiqləyin.",
+      "en": "Spawn 4 threads each incrementing a shared `Arc<AtomicUsize>` 1,000 times and assert the final count equals 4,000.",
+      "tr": "4 iş parçacığı başlatıp `Arc<AtomicUsize>` sayacını toplam 4000'e çıkarın.",
+      "ar": "أنشئ 4 خيوط يزيد كل منها `Arc<AtomicUsize>` ألف مرة وتحقق أن الناتج 4000.",
+      "ru": "Запустите 4 потока, увеличивающих `Arc<AtomicUsize>` по 1000 раз, и проверьте итог 4000."
+    },
+    "starterCode": "use std::sync::{Arc, atomic::{AtomicUsize, Ordering}};\nuse std::thread;\nfn main() {\n    let counter = Arc::new(AtomicUsize::new(0));\n    // spawn 4 threads\n}",
+    "solutionCode": "use std::sync::{Arc, atomic::{AtomicUsize, Ordering}};\nuse std::thread;\nfn main() {\n    let counter = Arc::new(AtomicUsize::new(0));\n    let handles: Vec<_> = (0..4).map(|_| {\n        let c = Arc::clone(&counter);\n        thread::spawn(move || for _ in 0..1000 { c.fetch_add(1, Ordering::Relaxed); })\n    }).collect();\n    for h in handles { h.join().unwrap(); }\n    assert_eq!(counter.load(Ordering::SeqCst), 4000);\n    println!(\"Final: {}\", counter.load(Ordering::SeqCst));\n}",
+    "expectedOutput": "Final: 4000",
+    "explanation": {
+      "az": "Sadə sayğaclar üçün `AtomicUsize` `Mutex`-dən qat-qat sürətlidir və kilidlənmə (deadlock) riski daşımır.",
+      "en": "For counters and metrics, `AtomicUsize` avoids OS mutex contention and cannot deadlock.",
+      "tr": "Sayaçlar için `AtomicUsize`, `Mutex`'ten çok daha hızlıdır ve kilitlenme riski taşımaz.",
+      "ar": "للعدّادات والمقاييس يتفوق `AtomicUsize` على `Mutex` دون أي خطر للتوقف المتبادل.",
+      "ru": "Для счётчиков `AtomicUsize` быстрее `Mutex` и не подвержен взаимным блокировкам."
+    }
+  },
+  {
+    "id": "ex-13",
+    "difficulty": "intermediate",
+    "type": "interview",
+    "title": {
+      "az": "13. Müsahibə: Ömür (Lifetime) ilə Sıfır-Kopya İlk Söz Tapıcı",
+      "en": "13. Interview: Zero-Copy First Word & Lifetime Elision",
+      "tr": "13. Mülakat: Sıfır Kopya İlk Kelime ve Ömür Kısaltma",
+      "ar": "13. مقابلة: استخراج أول كلمة بدون نسخ وقواعد Lifetime",
+      "ru": "13. Собеседование: Zero-Copy первое слово и элизия лайфтаймов"
+    },
+    "prompt": {
+      "az": "`longest_trimmed<'a>(a: &'a str, b: &'a str) -> &'a str` funksiyasını yazın ki, boşluqları təmizləyib daha uzun dilimi sıfır heap ayırması ilə qaytarsın.",
+      "en": "Write `longest_trimmed<'a>(a: &'a str, b: &'a str) -> &'a str` returning the longer trimmed slice with zero heap allocations.",
+      "tr": "Heap ayırmadan kırpılmış en uzun dilimi döndüren `longest_trimmed<'a>` yazın.",
+      "ar": "اكتب `longest_trimmed<'a>` لإرجاع النص الأطول بعد إزالة الفراغات بدون تخصيص ذاكرة.",
+      "ru": "Напишите `longest_trimmed<'a>`, возвращающую более длинный обрезанный срез без аллокаций."
+    },
+    "starterCode": "fn longest_trimmed<'a>(a: &'a str, b: &'a str) -> &'a str {\n    // return longer trimmed slice\n    a\n}",
+    "solutionCode": "fn longest_trimmed<'a>(a: &'a str, b: &'a str) -> &'a str {\n    let ta = a.trim();\n    let tb = b.trim();\n    if ta.len() >= tb.len() { ta } else { tb }\n}\nfn main() {\n    println!(\"{}\", longest_trimmed(\"   rust   \", \"  systems  \"));\n}",
+    "expectedOutput": "systems",
+    "explanation": {
+      "az": "`str::trim()` yeni `String` ayırmır, eyni `'a` ömürlü alt-dilim qaytarır; iki giriş istinadı olduğu üçün `'a` açıq yazılmalıdır.",
+      "en": "`str::trim()` returns a borrowed subslice with the same lifetime `'a`; explicit `'a` is needed because there are two input references.",
+      "tr": "`str::trim()` aynı `'a` ömrüyle alt dilim döndürür; iki girdi olduğu için `'a` açıkça yazılır.",
+      "ar": "تعيد `str::trim()` شريحة فرعية بنفس العمر `'a` دون تخصيص أي ذاكرة جديدة.",
+      "ru": "`str::trim()` возвращает подсрез с тем же `'a`; явный `'a` нужен из-за двух входных ссылок."
+    }
+  },
+  {
+    "id": "ex-14",
+    "difficulty": "advanced",
+    "type": "interview",
+    "title": {
+      "az": "14. Müsahibə: Cow<'a, str> ilə Lazım Olanda Klonlama",
+      "en": "14. Interview: Clone-on-Write Optimization with Cow<'a, str>",
+      "tr": "14. Mülakat: Cow<'a, str> ile Gerektiğinde Kopyalama",
+      "ar": "14. مقابلة: تحسين الأداء بـ Cow<'a, str>",
+      "ru": "14. Собеседование: Оптимизация с Cow<'a, str>"
+    },
+    "prompt": {
+      "az": "`normalize_spaces(input: &str) -> Cow<'_, str>` yazın: əgər mətndə `\\t` yoxdursa sıfır ayırma ilə `Cow::Borrowed`, varsa `\\t`-ni boşluğa çevirib `Cow::Owned` qaytarsın.",
+      "en": "Write `normalize_spaces(input: &str) -> Cow<'_, str>` returning `Cow::Borrowed` when no tabs exist and `Cow::Owned` only when replacing `\\t`.",
+      "tr": "Sekme (`\\t`) yoksa `Cow::Borrowed`, varsa `Cow::Owned` döndüren `normalize_spaces` yazın.",
+      "ar": "اكتب `normalize_spaces` لإرجاع `Cow::Borrowed` إن لم توجد علامة `\\t` و`Cow::Owned` عند الاستبدال.",
+      "ru": "Напишите `normalize_spaces`: `Cow::Borrowed` если нет `\\t`, иначе `Cow::Owned` с заменой."
+    },
+    "starterCode": "use std::borrow::Cow;\nfn normalize_spaces(input: &str) -> Cow<'_, str> {\n    // avoid allocation when no '\\t'\n    Cow::Borrowed(input)\n}",
+    "solutionCode": "use std::borrow::Cow;\nfn normalize_spaces(input: &str) -> Cow<'_, str> {\n    if input.contains('\\t') {\n        Cow::Owned(input.replace('\\t', \" \"))\n    } else {\n        Cow::Borrowed(input)\n    }\n}\nfn main() {\n    let a = normalize_spaces(\"clean\");\n    let b = normalize_spaces(\"a\\tb\");\n    println!(\"{} ({}) | {} ({})\", a, matches!(a, Cow::Borrowed(_)), b, matches!(b, Cow::Owned(_)));\n}",
+    "expectedOutput": "clean (true) | a b (true)",
+    "explanation": {
+      "az": "`Cow` 95% hallarda təmiz mətn gələn parser və HTML/URL təmizləyicilərdə heap ayırmasını demək olar ki sıfıra endirir.",
+      "en": "`Cow` eliminates heap allocations on the common fast path while still supporting owned mutations when needed.",
+      "tr": "`Cow`, çoğu durumda bellek ayırmasını sıfırlar ve yalnızca değişiklik gerektiğinde `String` üretir.",
+      "ar": "يلغي `Cow` تخصيص الذاكرة في المسار السريع الشائع مع دعم التعديل عند الحاجة.",
+      "ru": "`Cow` полностью убирает аллокации на быстром пути, выделяя `String` только при реальном изменении."
+    }
+  }
+]

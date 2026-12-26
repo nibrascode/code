@@ -1,0 +1,237 @@
+{
+  "channels": [
+    {
+      "channel": "Stable",
+      "cadence": {
+        "az": "Hər 6 həftədən bir",
+        "en": "Every 6 weeks",
+        "tr": "Her 6 haftada bir",
+        "ar": "كل 6 أسابيع",
+        "ru": "Каждые 6 недель"
+      },
+      "use": {
+        "az": "Bütün istehsalat layihələri üçün tövsiyə olunur",
+        "en": "Recommended for all production software",
+        "tr": "Tüm üretim projeleri için önerilir",
+        "ar": "موصى به لجميع مشاريع الإنتاج",
+        "ru": "Рекомендуется для продакшна"
+      }
+    },
+    {
+      "channel": "Beta",
+      "cadence": {
+        "az": "Növbəti stable namizədi",
+        "en": "Next stable release candidate",
+        "tr": "Sonraki stable adayı",
+        "ar": "الإصدار المرشح القادم",
+        "ru": "Кандидат в следующий stable"
+      },
+      "use": {
+        "az": "CI-da reqressiya testləri üçün",
+        "en": "CI regression testing before stable release",
+        "tr": "CI regresyon testleri için",
+        "ar": "لاختبارات التكامل قبل الإصدار",
+        "ru": "Для тестирования регрессий в CI"
+      }
+    },
+    {
+      "channel": "Nightly",
+      "cadence": {
+        "az": "Hər gecə",
+        "en": "Built nightly",
+        "tr": "Her gece",
+        "ar": "يُبنى يومياً",
+        "ru": "Ежедневные сборки"
+      },
+      "use": {
+        "az": "Yalnız #![feature(...)] eksperimental API-lər və daxili #[bench] üçün",
+        "en": "Opt-in unstable #![feature(...)] APIs and built-in #[bench]",
+        "tr": "Yalnızca deneysel #![feature(...)] ve dahili #[bench]",
+        "ar": "للميزات التجريبية فقط و #[bench] المدمج",
+        "ru": "Только для нестабильных #![feature(...)] и #[bench]"
+      }
+    }
+  ],
+  "editions": [
+    {
+      "edition": "2015",
+      "highlights": {
+        "az": "Rust 1.0 stabil buraxılışı, Ownership/Borrowing təməli və ilk Cargo ekosistemi",
+        "en": "Rust 1.0 stability promise, foundational ownership/borrowing, and Cargo",
+        "tr": "Rust 1.0 kararlı sürümü, sahiplik temeli ve Cargo",
+        "ar": "إصدار Rust 1.0 المستقر وأساسيات الملكية وCargo",
+        "ru": "Стабильный релиз Rust 1.0, базовое владение и Cargo"
+      }
+    },
+    {
+      "edition": "2018",
+      "highlights": {
+        "az": "Non-Lexical Lifetimes (NLL), yeni modul sistemi, async/await hazırlığı",
+        "en": "Non-Lexical Lifetimes (NLL), streamlined module paths, ? in main()",
+        "tr": "NLL, basitleştirilmiş modül yolları",
+        "ar": "فترات الحياة NLL وتبسيط مسارات الوحدات",
+        "ru": "NLL, упрощённые пути модулей, ? в main()"
+      }
+    },
+    {
+      "edition": "2021",
+      "highlights": {
+        "az": "Disjoint closure captures, Cargo resolver v2, IntoIterator massivlər üçün",
+        "en": "Disjoint field captures in closures, Cargo resolver v2, array IntoIterator",
+        "tr": "Ayrık closure yakalama, Cargo resolver v2",
+        "ar": "التقاط الحقول المنفصلة في Closures و Cargo resolver v2",
+        "ru": "Раздельный захват полей в замыканиях, Cargo resolver v2"
+      }
+    },
+    {
+      "edition": "2024",
+      "highlights": {
+        "az": "Genişləndirilmiş RPIT lifetime qaydaları, unsafe extern blokları, Cargo resolver v3",
+        "en": "Improved RPIT lifetime capture, unsafe extern blocks, Cargo resolver v3",
+        "tr": "Gelişmiş RPIT kuralları, unsafe extern blokları",
+        "ar": "تحسين قواعد RPIT وكتل unsafe extern",
+        "ru": "Улучшенные правила RPIT, unsafe extern блоки, resolver v3"
+      }
+    }
+  ],
+  "officialLinks": [
+    {
+      "name": "The Rust Programming Language (The Book)",
+      "url": "https://doc.rust-lang.org/book/"
+    },
+    {
+      "name": "Rust Standard Library (std)",
+      "url": "https://doc.rust-lang.org/std/"
+    },
+    {
+      "name": "The Cargo Book",
+      "url": "https://doc.rust-lang.org/cargo/"
+    },
+    {
+      "name": "rustup Toolchain Installer",
+      "url": "https://rustup.rs/"
+    },
+    {
+      "name": "crates.io Package Registry",
+      "url": "https://crates.io/"
+    },
+    {
+      "name": "Rust Compiler Error Index",
+      "url": "https://doc.rust-lang.org/error_codes/error-index.html"
+    },
+    {
+      "name": "Rust Playground (Online Compiler)",
+      "url": "https://play.rust-lang.org/"
+    },
+    {
+      "name": "The Rust Reference",
+      "url": "https://doc.rust-lang.org/reference/"
+    },
+    {
+      "name": "The Rustonomicon (Unsafe Rust)",
+      "url": "https://doc.rust-lang.org/nomicon/"
+    },
+    {
+      "name": "The Rust Edition Guide (2024)",
+      "url": "https://doc.rust-lang.org/edition-guide/"
+    }
+  ],
+  "comparison": [
+    {
+      "lang": "Rust",
+      "memory": {
+        "az": "Ownership (GC yoxdur)",
+        "en": "Ownership (Zero GC)",
+        "tr": "Ownership (GC yok)",
+        "ar": "الملكية (بدون GC)",
+        "ru": "Владение (без GC)"
+      },
+      "safety": {
+        "az": "Kompilyasiya zamanı tam",
+        "en": "Compile-time memory & thread safety",
+        "tr": "Derleme zamanı tam güvenlik",
+        "ar": "أمان كامل وقت الترجمة",
+        "ru": "Полная на этапе компиляции"
+      },
+      "speed": {
+        "az": "C/C++ səviyyəsi (LLVM)",
+        "en": "Native C/C++ class (LLVM)",
+        "tr": "Yerel C/C++ hızı",
+        "ar": "سرعة أصلية بمستوى C/C++",
+        "ru": "Нативная скорость (LLVM)"
+      }
+    },
+    {
+      "lang": "C / C++",
+      "memory": {
+        "az": "Əl ilə / RAII",
+        "en": "Manual / RAII",
+        "tr": "Manuel / RAII",
+        "ar": "يدوية / RAII",
+        "ru": "Ручная / RAII"
+      },
+      "safety": {
+        "az": "UB / buffer overflow riski",
+        "en": "Vulnerable to UB & memory bugs",
+        "tr": "UB ve bellek hatası riski",
+        "ar": "عرضة لأخطاء الذاكرة و UB",
+        "ru": "Риск UB и утечек"
+      },
+      "speed": {
+        "az": "Maksimal doğma sürət",
+        "en": "Peak native speed",
+        "tr": "Maksimum yerel hız",
+        "ar": "أقصى سرعة أصلية",
+        "ru": "Максимальная нативная"
+      }
+    },
+    {
+      "lang": "Go",
+      "memory": {
+        "az": "Garbage Collector",
+        "en": "Garbage Collector",
+        "tr": "Çöp Toplayıcı (GC)",
+        "ar": "جامع قمامة (GC)",
+        "ru": "Сборщик мусора (GC)"
+      },
+      "safety": {
+        "az": "Yaddaş təhlükəsiz, data race ola bilər",
+        "en": "Memory safe; runtime race detector",
+        "tr": "Bellek güvenli, data race olabilir",
+        "ar": "آمنة ذاكرياً مع احتمال data race",
+        "ru": "Безопасна по памяти, возможны гонки"
+      },
+      "speed": {
+        "az": "Yüksək (GC gecikməsi ilə)",
+        "en": "Fast (with GC overhead)",
+        "tr": "Hızlı (GC gecikmeli)",
+        "ar": "سريعة مع كلفة GC",
+        "ru": "Быстрая (с паузами GC)"
+      }
+    },
+    {
+      "lang": "Python",
+      "memory": {
+        "az": "Refcount + GC",
+        "en": "Refcount + GC",
+        "tr": "Sayaç + GC",
+        "ar": "عداد مراجع + GC",
+        "ru": "Подсчёт ссылок + GC"
+      },
+      "safety": {
+        "az": "Yaddaş təhlükəsiz, dinamik tipli",
+        "en": "Memory safe, dynamically typed",
+        "tr": "Bellek güvenli, dinamik tipli",
+        "ar": "آمنة ذاكرياً وديناميكية الأنواع",
+        "ru": "Безопасна, динамическая типизация"
+      },
+      "speed": {
+        "az": "İnterpretasiya (Rust/C uzantıları ilə sürətlənir)",
+        "en": "Interpreted (accelerated via Rust/PyO3)",
+        "tr": "Yorumlanan (PyO3 ile hızlanır)",
+        "ar": "مفسَّرة (تُسرَّع عبر Rust/PyO3)",
+        "ru": "Интерпретируемая (ускоряется через PyO3)"
+      }
+    }
+  ]
+}

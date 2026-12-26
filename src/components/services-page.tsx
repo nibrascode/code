@@ -96,6 +96,7 @@ const CATS: Cat[] = [
     items: (lang) => [
       { href: localeHref(lang, "/ai"), label: "Nibras AI" },
       { href: localeHref(lang, "/calc"), label: BAR.calc[lang] },
+      { href: localeHref(lang, "/rust"), label: BAR.rust[lang] },
       { href: localeHref(lang, "/xray"), label: "Nibras X-Ray" },
       { href: localeHref(lang, "/flow"), label: BAR.flow[lang] },
       { href: localeHref(lang, "/logic"), label: BAR.logic[lang] },

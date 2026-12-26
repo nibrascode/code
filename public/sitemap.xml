@@ -27830,4 +27830,54 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/articles/pdf-ve-veb-mehsuldarliq-aletleri"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/articles/pdf-ve-veb-mehsuldarliq-aletleri"/>
   </url>
+  <url>
+    <loc>https://nibrascode.com/rust</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/rust"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/rust"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/rust"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/rust"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/rust"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/rust"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/en/rust</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/rust"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/rust"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/rust"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/rust"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/rust"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/rust"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/tr/rust</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/rust"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/rust"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/rust"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/rust"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/rust"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/rust"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ar/rust</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/rust"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/rust"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/rust"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/rust"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/rust"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/rust"/>
+  </url>
+  <url>
+    <loc>https://nibrascode.com/ru/rust</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://nibrascode.com/rust"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nibrascode.com/en/rust"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nibrascode.com/tr/rust"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nibrascode.com/ar/rust"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nibrascode.com/ru/rust"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nibrascode.com/rust"/>
+  </url>
 </urlset>

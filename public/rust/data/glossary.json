@@ -1,0 +1,686 @@
+[
+  {
+    "term": "Ownership",
+    "category": "Memory",
+    "loc": {
+      "az": "Sahiblik (Ownership)",
+      "en": "Ownership",
+      "tr": "Sahiplik (Ownership)",
+      "ar": "الملكية (Ownership)",
+      "ru": "Владение (Ownership)"
+    },
+    "def": {
+      "az": "Hər dəyərin tək sahibi olması və scope bitəndə avtomatik azad edilməsi qaydası.",
+      "en": "Compile-time memory model where each value has a single owner and drops automatically on scope exit.",
+      "tr": "Her değerin tek sahibi olması ve kapsam sonunda otomatik serbest kalması kuralı.",
+      "ar": "نموذج إدارة ذاكرة وقت الترجمة يمنح كل قيمة مالكاً واحداً وتُحرر تلقائياً.",
+      "ru": "Модель управления памятью, где у каждого значения один владелец."
+    }
+  },
+  {
+    "term": "Borrowing",
+    "category": "Memory",
+    "loc": {
+      "az": "Borc Alma (Borrowing)",
+      "en": "Borrowing",
+      "tr": "Ödünç Alma (Borrowing)",
+      "ar": "الاستعارة (Borrowing)",
+      "ru": "Заимствование (Borrowing)"
+    },
+    "def": {
+      "az": "Sahibliyi köçürmədən `&T` (oxuma) və ya `&mut T` (yazma) istinadı ilə məlumata müvəqqəti çıxış.",
+      "en": "Temporarily accessing data via `&T` or `&mut T` without taking ownership.",
+      "tr": "Sahipliği devretmeden `&T` veya `&mut T` ile veriye erişim.",
+      "ar": "الوصول المؤقت للبيانات عبر مرجع `&T` أو `&mut T` دون نقل الملكية.",
+      "ru": "Временный доступ к данным по ссылке `&T` или `&mut T` без передачи владения."
+    }
+  },
+  {
+    "term": "Lifetime ('a)",
+    "category": "Memory",
+    "loc": {
+      "az": "Ömür Müddəti ('a)",
+      "en": "Lifetime ('a)",
+      "tr": "Yaşam Süresi ('a)",
+      "ar": "فترة الحياة ('a)",
+      "ru": "Время жизни ('a)"
+    },
+    "def": {
+      "az": "İstinadın etibarlı olduğu əhatə dairəsini kompilyatora sübut edən generik parametr.",
+      "en": "Generic scope parameter proving to rustc that a reference never outlives its referent.",
+      "tr": "Referansın geçerli olduğu kapsamı derleyiciye kanıtlayan parametre.",
+      "ar": "معامل يثبت للمترجم أن المرجع لن يعيش أطول من البيانات التي يشير إليها.",
+      "ru": "Параметр области видимости, гарантирующий отсутствие висячих ссылок."
+    }
+  },
+  {
+    "term": "Trait",
+    "category": "Types",
+    "loc": {
+      "az": "Trait (Davranış İnterfeysi)",
+      "en": "Trait",
+      "tr": "Trait (Davranış Arayüzü)",
+      "ar": "السمة (Trait)",
+      "ru": "Трейт (Trait)"
+    },
+    "def": {
+      "az": "Müxtəlif tiplərin tətbiq edə biləcəyi ortaq metodlar və davranış müqaviləsi.",
+      "en": "Shared behavior contract implemented by types, similar to interfaces/typeclasses.",
+      "tr": "Farklı tiplerin uygulayabileceği ortak metot sözleşmesi.",
+      "ar": "عقد سلوكي مشترك تطبقه الأنواع المختلفة على غرار الواجهات.",
+      "ru": "Контракт поведения, реализуемый типами (аналог интерфейсов/тайпклассов)."
+    }
+  },
+  {
+    "term": "Crate",
+    "category": "Cargo",
+    "loc": {
+      "az": "Crate (Kompilyasiya Vahidi)",
+      "en": "Crate",
+      "tr": "Crate (Derleme Birimi)",
+      "ar": "حزمة Crate",
+      "ru": "Крейт (Crate)"
+    },
+    "def": {
+      "az": "Rust kompilyatorunun tək dəfədə yığdığı binar və ya kitabxana modullar ağacı.",
+      "en": "The smallest unit of compilation in Rust: either a binary or a library.",
+      "tr": "Rust derleyicisinin tek seferde derlediği ikili veya kütüphane birimi.",
+      "ar": "أصغر وحدة ترجمة في Rust، إما مكتبة أو برنامج تنفيذي.",
+      "ru": "Минимальная единица компиляции в Rust (библиотека или бинарник)."
+    }
+  },
+  {
+    "term": "MIR",
+    "category": "Compiler",
+    "loc": {
+      "az": "MIR (Mid-Level IR)",
+      "en": "MIR (Mid-Level IR)",
+      "tr": "MIR (Orta Düzey Ara Temsil)",
+      "ar": "التمثيل الوسيط MIR",
+      "ru": "MIR (Среднеуровневое IR)"
+    },
+    "def": {
+      "az": "Borrow Checker və yaddaş təhlükəsizliyi analizinin icra olunduğu aralıq kompilyator təsviri.",
+      "en": "Control-flow-graph intermediate representation in rustc where borrow checking executes.",
+      "tr": "Borrow Checker analizinin çalıştığı ara derleyici temsili.",
+      "ar": "تمثيل وسيط داخل rustc يعمل عليه مدقق الاستعارة.",
+      "ru": "Промежуточное представление rustc, на котором работает Borrow Checker."
+    }
+  },
+  {
+    "term": "Monomorphization",
+    "category": "Performance",
+    "loc": {
+      "az": "Monomorfizasiya",
+      "en": "Monomorphization",
+      "tr": "Monomorfizasyon",
+      "ar": "التخصيص الأحادي (Monomorphization)",
+      "ru": "Мономорфизация"
+    },
+    "def": {
+      "az": "Generik kodun kompilyasiya zamanı hər konkret tip üçün ayrıca maşın koduna çevrilməsi (sıfır runtime xərci).",
+      "en": "Compile-time specialization of generic code into concrete type implementations with zero dispatch cost.",
+      "tr": "Generic kodun derleme zamanında her somut tip için özel makine koduna dönüştürülmesi.",
+      "ar": "توليد شيفرة مخصصة لكل نوع فعلي وقت الترجمة دون تكلفة إضافية أثناء التشغيل.",
+      "ru": "Специализация дженериков под конкретные типы на этапе компиляции без накладных расходов."
+    }
+  },
+  {
+    "term": "Send & Sync",
+    "category": "Concurrency",
+    "loc": {
+      "az": "Send və Sync",
+      "en": "Send & Sync",
+      "tr": "Send ve Sync",
+      "ar": "سمتا Send و Sync",
+      "ru": "Send и Sync"
+    },
+    "def": {
+      "az": "Thread-lərarası sahiblik köçürməsi (Send) və ortaq istinad paylaşımı (Sync) təhlükəsizliyini bildirən marker trait-lər.",
+      "en": "Auto marker traits guaranteeing safe cross-thread ownership transfer (Send) and shared &T access (Sync).",
+      "tr": "İş parçacıkları arası güvenli transfer (Send) ve paylaşım (Sync) belirteçleri.",
+      "ar": "سمتان تضمنان أمان نقل الملكية (Send) ومشاركة المراجع (Sync) بين الخيوط.",
+      "ru": "Маркерные трейты безопасной передачи (Send) и разделения ссылок (Sync) между потоками."
+    }
+  },
+  {
+    "term": "Interior Mutability",
+    "category": "Memory",
+    "loc": {
+      "az": "Daxili Dəyişkənlik",
+      "en": "Interior Mutability",
+      "tr": "İç Değiştirilebilirlik",
+      "ar": "التعديل الداخلي للبيانات",
+      "ru": "Внутренняя изменяемость"
+    },
+    "def": {
+      "az": "RefCell, Mutex və ya Atomic vasitəsilə dəyişməz `&T` istinadı arxasında təhlükəsiz mutasiya nümunəsi.",
+      "en": "Design pattern allowing safe mutation behind `&T` via runtime checks (RefCell) or locks (Mutex/Atomic).",
+      "tr": "RefCell veya Mutex aracılığıyla `&T` arkasında güvenli değişiklik yapma deseni.",
+      "ar": "نمط يسمح بتعديل آمن خلف مرجع `&T` عبر RefCell أو Mutex.",
+      "ru": "Паттерн безопасной мутации за ссылкой `&T` через RefCell, Mutex или атомики."
+    }
+  },
+  {
+    "term": "Zero-Cost Abstraction",
+    "category": "Performance",
+    "loc": {
+      "az": "Sıfır Xərcli Abstraksiya",
+      "en": "Zero-Cost Abstraction",
+      "tr": "Sıfır Maliyetli Soyutlama",
+      "ar": "التجريد عديم التكلفة",
+      "ru": "Абстракция с нулевой стоимостью"
+    },
+    "def": {
+      "az": "Yüksək səviyyəli iterator və generiklərin əl ilə yazılmış aşağı səviyyəli döngülər qədər sürətli kompilyasiya olunması.",
+      "en": "High-level abstractions (iterators, generics, Option) that compile to the same machine code as hand-written low-level code.",
+      "tr": "Yüksek düzeyli soyutlamaların elle yazılmış düşük düzeyli kod kadar hızlı derlenmesi.",
+      "ar": "تجريدات عالية المستوى تترجم إلى نفس كفاءة الكود منخفض المستوى المكتوب يدوياً.",
+      "ru": "Высокоуровневые конструкции, компилируемые без потерь скорости относительно ручного кода."
+    }
+  },
+  {
+    "term": "Drop",
+    "category": "Memory",
+    "loc": {
+      "az": "Drop Trait",
+      "en": "Drop Trait",
+      "tr": "Drop Trait",
+      "ar": "سمة Drop",
+      "ru": "Трейт Drop"
+    },
+    "def": {
+      "az": "Dəyər əhatə dairəsindən çıxanda resursları avtomatik azad edən destruktor trait-i.",
+      "en": "Destructor trait invoked automatically when an owner leaves scope.",
+      "tr": "Sahip kapsamdan çıkınca kaynakları temizleyen yıkıcı trait.",
+      "ar": "سمة التدمير التلقائي لتحرير الموارد عند خروج المالك من النطاق.",
+      "ru": "Трейт-деструктор, автоматически освобождающий ресурсы при выходе из области видимости."
+    }
+  },
+  {
+    "term": "Borrow Checker",
+    "category": "Compiler",
+    "loc": {
+      "az": "Borrow Checker",
+      "en": "Borrow Checker",
+      "tr": "Borrow Checker",
+      "ar": "مدقق الاستعارة (Borrow Checker)",
+      "ru": "Borrow Checker"
+    },
+    "def": {
+      "az": "MIR mərhələsində bütün istinad və sahiblik qaydalarını kompilyasiya zamanı təsdiqləyən rustc analizatoru.",
+      "en": "Static analyzer in rustc that proves aliasing and lifetime safety on MIR before codegen.",
+      "tr": "Derleme zamanında sahiplik ve referans kurallarını doğrulayan rustc bileşeni.",
+      "ar": "محلل ثابت داخل rustc يتحقق من قواعد الملكية وفترات الحياة وقت الترجمة.",
+      "ru": "Статический анализатор rustc, проверяющий правила владения и ссылок на уровне MIR."
+    }
+  },
+  {
+    "term": "Slice (&[T])",
+    "category": "Types",
+    "loc": {
+      "az": "Slice (&[T] / &str)",
+      "en": "Slice (&[T] / &str)",
+      "tr": "Dilim (Slice)",
+      "ar": "الشريحة (Slice)",
+      "ru": "Срез (Slice)"
+    },
+    "def": {
+      "az": "Ardıcıl yaddaş sahəsinə kopyalamadan baxış hazırlayan dinamik uzunluqlu istinad (ptr + len).",
+      "en": "Zero-copy dynamically sized view (ptr + len) into a contiguous array, Vec, or String.",
+      "tr": "Kopyalamadan ardışık bellek bloğuna bakan (ptr + len) görünüm.",
+      "ar": "عرض مباشر (ptr + len) لجزء من مصفوفة أو نص دون نسخ.",
+      "ru": "Представление (ptr + len) участка непрерывной памяти без копирования."
+    }
+  },
+  {
+    "term": "FFI",
+    "category": "Interop",
+    "loc": {
+      "az": "FFI (Xarici Funksiya İnterfeysi)",
+      "en": "FFI (Foreign Function Interface)",
+      "tr": "FFI (Yabancı Fonksiyon Arayüzü)",
+      "ar": "واجهة الدوال الخارجية (FFI)",
+      "ru": "FFI (интерфейс внешних функций)"
+    },
+    "def": {
+      "az": "extern \"C\" vasitəsilə Rust-dan C/C++ kitabxanalarını çağırmaq və ya Rust-ı digər dillərə açmaq mexanizmi.",
+      "en": "Mechanism using extern \"C\" to call C libraries from Rust or expose Rust ABI functions.",
+      "tr": "extern \"C\" ile C kütüphaneleriyle çift yönlü etkileşim mekanizması.",
+      "ar": "آلية استدعاء مكتبات C أو تصدير دوال Rust للغات أخرى عبر extern \"C\".",
+      "ru": "Механизм взаимодействия Rust с C и другими языками через extern \"C\"."
+    }
+  },
+  {
+    "term": "Future",
+    "category": "Async",
+    "loc": {
+      "az": "Future Trait",
+      "en": "Future Trait",
+      "tr": "Future Trait",
+      "ar": "سمة Future",
+      "ru": "Трейт Future"
+    },
+    "def": {
+      "az": "Gələcəkdə tamamlanacaq asinxron hesablamanı poll() metodu ilə təmsil edən tənbəl dövlət maşını.",
+      "en": "Lazy asynchronous computation polled by an executor until Poll::Ready(Output).",
+      "tr": "Yürütücü tarafından poll() edilerek tamamlanan asenkron durum makinesi.",
+      "ar": "عملية غير متزامنة كسولة تُستطلع عبر poll() حتى تكتمل.",
+      "ru": "Ленивое асинхронное вычисление, опрашиваемое исполнителем через poll()."
+    }
+  },
+  {
+    "term": "Workspace",
+    "category": "Cargo",
+    "loc": {
+      "az": "Cargo Workspace",
+      "en": "Cargo Workspace",
+      "tr": "Cargo Workspace",
+      "ar": "مساحة عمل Cargo",
+      "ru": "Cargo Workspace"
+    },
+    "def": {
+      "az": "Bir neçə əlaqəli crate-in vahid Cargo.lock və target/ qovluğunu paylaşdığı monorepo strukturu.",
+      "en": "Multi-crate repository sharing a single Cargo.lock and target/ build cache.",
+      "tr": "Birden çok crate'in ortak Cargo.lock ve target/ paylaştığı yapı.",
+      "ar": "مشروع متعدد الحزم يتشارك ملف Cargo.lock ومجلد target/ واحد.",
+      "ru": "Многокрейтовый проект с общим Cargo.lock и кешем сборки target/."
+    }
+  },
+  {
+    "term": "Edition",
+    "category": "Language",
+    "loc": {
+      "az": "Rust Edition (2018/2021/2024)",
+      "en": "Rust Edition",
+      "tr": "Rust Edition",
+      "ar": "إصدار Rust (Edition)",
+      "ru": "Редакция Rust (Edition)"
+    },
+    "def": {
+      "az": "Köhnə crate-ləri qırmadan dilə yeni sintaksis gətirən opt-in versiya mexanizmi.",
+      "en": "Opt-in language epoch allowing ergonomic syntax upgrades while keeping cross-edition crate compatibility.",
+      "tr": "Eski paketleri kırmadan dil yenilikleri getiren sürüm mekanizması.",
+      "ar": "آلية لتطوير اللغة دون كسر التوافق مع الحزم القديمة.",
+      "ru": "Механизм эволюции языка с полной совместимостью между редакциями."
+    }
+  },
+  {
+    "term": "Unsafe",
+    "category": "Memory",
+    "loc": {
+      "az": "Unsafe Rust",
+      "en": "Unsafe Rust",
+      "tr": "Unsafe Rust",
+      "ar": "نطاق Unsafe Rust",
+      "ru": "Unsafe Rust"
+    },
+    "def": {
+      "az": "Raw pointer dereference və FFI kimi 5 xüsusi əməliyyat üçün təhlükəsizlik məsuliyyətini proqramçıya verən məhdud blok.",
+      "en": "Explicitly demarcated block granting 5 low-level operations where the programmer upholds memory invariants.",
+      "tr": "Ham işaretçi ve FFI gibi 5 özel işlem için açıkça işaretlenen blok.",
+      "ar": "كتلة محددة تفتح 5 عمليات منخفضة المستوى يتحمل المبرمج مسؤولية أمانها.",
+      "ru": "Явно выделенный блок, открывающий 5 низкоуровневых операций под ответственность разработчика."
+    }
+  },
+  {
+    "term": "Pin<P>",
+    "category": "Async",
+    "loc": {
+      "az": "Pin<P> (Yaddaş Sabitləmə)",
+      "en": "Pin<P>",
+      "tr": "Pin<P>",
+      "ar": "التثبيت في الذاكرة Pin<P>",
+      "ru": "Pin<P> (фиксация в памяти)"
+    },
+    "def": {
+      "az": "Özünə-istinad edən async Future obyektlərinin yaddaşda yerinin dəyişməsinin qarşısını alan sarğı.",
+      "en": "Wrapper preventing self-referential types (like polled Futures) from moving in memory.",
+      "tr": "Kendi kendine referans veren Future'ların bellekte taşınmasını önler.",
+      "ar": "غلاف يمنع تحريك الكائنات ذاتية المرجع (مثل Futures) في الذاكرة.",
+      "ru": "Обёртка, запрещающая перемещение самоссылающихся объектов (Future) в памяти."
+    }
+  },
+  {
+    "term": "RAII",
+    "category": "Memory",
+    "loc": {
+      "az": "RAII (Resurs İdarəetməsi)",
+      "en": "RAII",
+      "tr": "RAII",
+      "ar": "نمط RAII لإدارة الموارد",
+      "ru": "RAII"
+    },
+    "def": {
+      "az": "Resursun (fayl, kilid, tranzaksiya) ömrünü dəyişənin scope-una bağlayaraq Drop ilə avtomatik bağlanması.",
+      "en": "Binding resource lifetimes (files, locks, DB tx) to scope exit via deterministic Drop.",
+      "tr": "Kaynak ömrünü değişken kapsamına bağlayarak Drop ile otomatik temizleme.",
+      "ar": "ربط عمر الموارد بنطاق المتغير لتحريرها تلقائياً عبر Drop.",
+      "ru": "Привязка времени жизни ресурса к области видимости с автоосвобождением через Drop."
+    }
+  },
+  {
+    "term": "NLL",
+    "category": "Compiler",
+    "loc": {
+      "az": "NLL (Non-Lexical Lifetimes)",
+      "en": "NLL (Non-Lexical Lifetimes)",
+      "tr": "NLL (Sözcüksel Olmayan Ömür)",
+      "ar": "فترات الحياة غير اللفظية (NLL)",
+      "ru": "NLL (нелексические времена жизни)"
+    },
+    "def": {
+      "az": "İstinadın ömrünün blokun `}` mötərizəsində yox, son istifadə sətirində bitməsini təmin edən borrow checker qaydası.",
+      "en": "Borrow-checker improvement ending reference lifetimes at their last use rather than closing brace.",
+      "tr": "Referans ömrünü kapanış parantezi yerine son kullanım satırında bitiren kural.",
+      "ar": "تحسين في مدقق الاستعارة ينهي عمر المرجع عند آخر استخدام له.",
+      "ru": "Правило Borrow Checker, завершающее жизнь ссылки в точке последнего использования."
+    }
+  },
+  {
+    "term": "Miri",
+    "category": "Tooling",
+    "loc": {
+      "az": "Miri (UB İnterpretatoru)",
+      "en": "Miri",
+      "tr": "Miri",
+      "ar": "أداة Miri لفحص UB",
+      "ru": "Miri (интерпретатор MIR)"
+    },
+    "def": {
+      "az": "Nightly Rust-da MIR kodunu interpretasiya edərək unsafe bloklarda yaddaş və UB səhvlərini tapan rəsmi alət.",
+      "en": "Official nightly MIR interpreter detecting Undefined Behavior, data races, and leaks in unsafe Rust.",
+      "tr": "Unsafe Rust kodundaki UB ve veri yarışlarını tespit eden resmi MIR yorumlayıcısı.",
+      "ar": "أداة رسمية على nightly لاكتشاف السلوك غير المعرف (UB) في شيفرة unsafe.",
+      "ru": "Официальный интерпретатор MIR на nightly для поиска UB в unsafe-коде."
+    }
+  },
+  {
+    "term": "Turbofish (::<T>)",
+    "category": "Syntax",
+    "loc": {
+      "az": "Turbofish (::<T>)",
+      "en": "Turbofish (::<T>)",
+      "tr": "Turbofish (::<T>)",
+      "ar": "صيغة Turbofish (::<T>)",
+      "ru": "Turbofish (::<T>)"
+    },
+    "def": {
+      "az": "İfadə içində generik tipi kompilyatora açıq göstərmək üçün sintaksis (məs. `.parse::<i32>()`).",
+      "en": "Explicit generic type argument syntax inside expressions (e.g., `.collect::<Vec<_>>()`).",
+      "tr": "İfade içinde generic tipi açıkça belirten sözdizimi.",
+      "ar": "صيغة لتمرير النوع المعمم صراحة داخل التعبيرات.",
+      "ru": "Синтаксис явного указания дженерик-типа в выражениях."
+    }
+  },
+  {
+    "term": "Orphan Rule",
+    "category": "Traits",
+    "loc": {
+      "az": "Orphan Rule (Yetim Qaydası)",
+      "en": "Orphan Rule",
+      "tr": "Orphan Kuralı",
+      "ar": "قاعدة اليتيم (Orphan Rule)",
+      "ru": "Правило сирот (Orphan Rule)"
+    },
+    "def": {
+      "az": "İki fərqli crate-in toqquşmaması üçün trait və ya tipdən ən azı birinin cari crate-də təyin olunması tələbi.",
+      "en": "Coherence rule requiring either the trait or the target type to be local to your crate.",
+      "tr": "Trait veya tipten en az birinin mevcut crate'te tanımlı olma zorunluluğu.",
+      "ar": "قاعدة تشترط أن تكون السمة أو النوع محلياً في الحزمة لمنع التعارض.",
+      "ru": "Правило когерентности: либо трейт, либо тип должен быть объявлен в текущем крейте."
+    }
+  },
+  {
+    "term": "Niche Optimization",
+    "category": "Performance",
+    "loc": {
+      "az": "Niche Optimallaşdırması",
+      "en": "Niche Optimization",
+      "tr": "Niche Optimizasyonu",
+      "ar": "تحسين Niche للذاكرة",
+      "ru": "Niche-оптимизация"
+    },
+    "def": {
+      "az": "Option<&T> və Option<NonZeroUsize> üçün qeyri-mümkün 0 bitindən istifadə edərək əlavə tag baytını sıfırlayan optimallaşdırma.",
+      "en": "Layout optimization using invalid bit patterns (e.g., null for &T) to represent None with zero extra bytes.",
+      "tr": "Geçersiz bit desenini None için kullanarak ekstra bellek harcamayan düzen optimizasyonu.",
+      "ar": "تحسين يستغل القيم غير الصالحة (مثل 0) لتمثيل None دون بايت إضافي.",
+      "ru": "Использование невалидных битовых комбинаций для кодирования None без лишних байт."
+    }
+  },
+  {
+    "term": "HRTB (for<'a>)",
+    "category": "Lifetimes",
+    "loc": {
+      "az": "HRTB (for<'a>)",
+      "en": "HRTB (Higher-Ranked Trait Bound)",
+      "tr": "HRTB (for<'a>)",
+      "ar": "قيود HRTB (for<'a>)",
+      "ru": "HRTB (for<'a>)"
+    },
+    "def": {
+      "az": "Closure və ya trait-in çağırıcının seçdiyi istənilən ömür müddəti ilə işləməsini tələb edən məhdudiyyət.",
+      "en": "Lifetime bound requiring a type/closure to work for every possible lifetime `'a`.",
+      "tr": "Herhangi bir yaşam süresi `'a` için geçerli olmayı zorunlu kılan kısıt.",
+      "ar": "قيد يفرض عمل الدالة مع أي فترة حياة `'a` يختارها المستدعي.",
+      "ru": "Ограничение, требующее работы с любым временем жизни `'a`."
+    }
+  },
+  {
+    "term": "Deref Coercion",
+    "category": "Types",
+    "loc": {
+      "az": "Deref Coercion",
+      "en": "Deref Coercion",
+      "tr": "Deref Coercion",
+      "ar": "تحويل Deref التلقائي",
+      "ru": "Deref Coercion"
+    },
+    "def": {
+      "az": "Deref trait-i vasitəsilə `&String`-in `&str`-ə, `&Vec<T>`-nin `&[T]`-yə avtomatik çevrilməsi.",
+      "en": "Implicit conversion via `Deref` turning `&String` into `&str` and `&Vec<T>` into `&[T]`.",
+      "tr": "Deref aracılığıyla `&String`'in `&str`'ye otomatik dönüşümü.",
+      "ar": "التحويل التلقائي لـ `&String` إلى `&str` عبر سمة Deref.",
+      "ru": "Автоматическое приведение `&String` к `&str` через трейт Deref."
+    }
+  },
+  {
+    "term": "Cow<'a, T>",
+    "category": "Performance",
+    "loc": {
+      "az": "Cow<'a, T> (Copy-on-Write)",
+      "en": "Cow<'a, T> (Clone-on-Write)",
+      "tr": "Cow<'a, T> (Yazarken Kopyala)",
+      "ar": "نوع Cow<'a, T> (النسخ عند التعديل)",
+      "ru": "Cow<'a, T> (Clone-on-Write)"
+    },
+    "def": {
+      "az": "Dəyişmədikdə borc (`Borrowed`), dəyişdikdə sahiblikli (`Owned`) saxlayaraq artıq Heap ayırmasını önləyən smart enum.",
+      "en": "Smart enum holding either borrowed or owned data, allocating only when mutation is needed.",
+      "tr": "Değişmedikçe ödünç alan, gerektiğinde tahsis eden akıllı enum.",
+      "ar": "تعداد ذكي يستعير البيانات ولا يخصص ذاكرة إلا عند الحاجة للتعديل.",
+      "ru": "Умный enum, заимствующий данные и выделяющий память только при изменении."
+    }
+  },
+  {
+    "term": "Zero-Copy",
+    "category": "Performance",
+    "loc": {
+      "az": "Sıfır-Kopya (Zero-Copy)",
+      "en": "Zero-Copy",
+      "tr": "Sıfır Kopya (Zero-Copy)",
+      "ar": "النسخ الصفري (Zero-Copy)",
+      "ru": "Zero-Copy (без копирования)"
+    },
+    "def": {
+      "az": "Məlumatı yeni heap yaddaşına köçürmədən birbaşa giriş buferindən dilim (`&[u8]`, `&str`) kimi oxuma texnikası.",
+      "en": "Parsing or forwarding data directly via borrowed slices (`&[u8]`, `&str`) from an existing buffer without allocating copies.",
+      "tr": "Veriyi yeni belleğe kopyalamadan mevcut tampondan dilim olarak okuma tekniği.",
+      "ar": "قراءة البيانات مباشرة من المخزن المؤقت عبر شرائح مستعارة دون نسخها في الذاكرة.",
+      "ru": "Чтение данных напрямую из входного буфера через срезы без лишних аллокаций."
+    }
+  },
+  {
+    "term": "Newtype Pattern",
+    "category": "Idioms",
+    "loc": {
+      "az": "Newtype Şablonu",
+      "en": "Newtype Pattern",
+      "tr": "Newtype Deseni",
+      "ar": "نمط Newtype",
+      "ru": "Паттерн Newtype"
+    },
+    "def": {
+      "az": "Sıfır icra xərci ilə tip təhlükəsizliyi və Orphan qaydasını aşmaq üçün tək-sahəli tuple struct (`struct UserId(u64);`).",
+      "en": "A single-field tuple struct (`struct UserId(u64);`) adding compile-time type safety and trait impl freedom with zero runtime cost.",
+      "tr": "Sıfır çalışma maliyetiyle tip güvenliği sağlayan tek alanlı tuple struct (`struct UserId(u64);`).",
+      "ar": "بنية ذات حقل واحد (`struct UserId(u64);`) تمنح أمان الأنواع بدون أي تكلفة وقت التشغيل.",
+      "ru": "Кортежная структура с одним полем для типобезопасности с нулевой стоимостью в рантайме."
+    }
+  },
+  {
+    "term": "Typestate Pattern",
+    "category": "Idioms",
+    "loc": {
+      "az": "Typestate Şablonu",
+      "en": "Typestate Pattern",
+      "tr": "Typestate Deseni",
+      "ar": "نمط Typestate",
+      "ru": "Паттерн Typestate"
+    },
+    "def": {
+      "az": "Obyektin vəziyyət keçidlərini (məs. Locked → Unlocked) tip sistemində kodlaşdıraraq səhv ardıcıllığı kompilyasiya zamanı bloklamaq.",
+      "en": "Encoding state-machine transitions in the type system so invalid operations fail to compile instead of failing at runtime.",
+      "tr": "Durum makinesi geçişlerini tip sistemine kodlayarak geçersiz çağrıları derleme zamanında engelleme.",
+      "ar": "ترميز حالات الكائن في نظام الأنواع لمنع الانتقالات الخاطئة وقت الترجمة.",
+      "ru": "Кодирование состояний автомата в типах, чтобы недопустимые переходы не компилировались."
+    }
+  },
+  {
+    "term": "Dynamic Dispatch (dyn)",
+    "category": "Traits",
+    "loc": {
+      "az": "Dinamik Çağırış (`dyn Trait`)",
+      "en": "Dynamic Dispatch (`dyn Trait`)",
+      "tr": "Dinamik Çağrı (`dyn Trait`)",
+      "ar": "الاستدعاء الديناميكي (`dyn Trait`)",
+      "ru": "Динамическая диспетчеризация (`dyn Trait`)"
+    },
+    "def": {
+      "az": "Vtable göstəricisi vasitəsilə icra zamanı konkret metodun seçilməsi; fərqli tipləri eyni `Vec<Box<dyn Trait>>` kolleksiyasında saxlayır.",
+      "en": "Runtime method lookup through a vtable pointer, enabling heterogeneous collections like `Vec<Box<dyn Trait>>`.",
+      "tr": "Vtable üzerinden çalışma zamanında metot çözümü; farklı tipleri aynı koleksiyonda tutar.",
+      "ar": "اختيار الدالة وقت التشغيل عبر جدول vtable لتخزين أنواع مختلفة في مجموعة واحدة.",
+      "ru": "Выбор метода в рантайме через vtable для гетерогенных коллекций."
+    }
+  },
+  {
+    "term": "Fat Pointer",
+    "category": "Memory",
+    "loc": {
+      "az": "Geniş Göstərici (Fat Pointer)",
+      "en": "Fat Pointer",
+      "tr": "Geniş İşaretçi (Fat Pointer)",
+      "ar": "المؤشر الموسّع (Fat Pointer)",
+      "ru": "Толстый указатель (Fat Pointer)"
+    },
+    "def": {
+      "az": "Ünvanla yanaşı uzunluq (`&[T]`, `&str`) və ya vtable ünvanı (`&dyn Trait`) daşıyan 2-sözlük (64-bitdə 16 bayt) göstərici.",
+      "en": "A double-width pointer (16 bytes on 64-bit) storing a data address plus either a length (`&[T]`) or a vtable pointer (`&dyn Trait`).",
+      "tr": "Adresle birlikte uzunluk veya vtable adresi taşıyan çift genişlikli işaretçi.",
+      "ar": "مؤشر مزدوج يحمل عنوان البيانات مع الطول أو مؤشر جدول الدوال vtable.",
+      "ru": "Двойной указатель (16 байт на 64-бит), хранящий адрес и длину или указатель на vtable."
+    }
+  },
+  {
+    "term": "Associated Type",
+    "category": "Traits",
+    "loc": {
+      "az": "Əlaqəli Tip (Associated Type)",
+      "en": "Associated Type",
+      "tr": "İlişkili Tip (Associated Type)",
+      "ar": "النوع المرتبط (Associated Type)",
+      "ru": "Ассоциированный тип"
+    },
+    "def": {
+      "az": "Trait daxilində `type Item;` kimi elan olunan və hər konkret tətbiq üçün tək tip bağlayan yer tutucu.",
+      "en": "A placeholder type inside a trait (`type Item;`) fixed once per implementation, simplifying signatures compared to generic parameters.",
+      "tr": "Trait içinde tanımlanan (`type Item;`) ve her uygulama için tek tipe bağlanan yer tutucu.",
+      "ar": "نوع نائب داخل الـ Trait (`type Item;`) يُحدد مرة واحدة لكل تطبيق.",
+      "ru": "Тип-заполнитель внутри трейта (`type Item;`), фиксируемый один раз на реализацию."
+    }
+  },
+  {
+    "term": "GAT (Generic Associated Types)",
+    "category": "Traits",
+    "loc": {
+      "az": "Ümumi Əlaqəli Tiplər (GAT)",
+      "en": "Generic Associated Types (GAT)",
+      "tr": "Genel İlişkili Tipler (GAT)",
+      "ar": "الأنواع المرتبطة العامة (GAT)",
+      "ru": "Обобщённые ассоциированные типы (GAT)"
+    },
+    "def": {
+      "az": "Trait daxilindəki əlaqəli tiplərə ömür və ya tip parametri (`type Item<'a>`) verməyə imkan verən xüsusiyyət (məs. LendingIterator).",
+      "en": "Allows associated types inside traits to take lifetime or type parameters (`type Item<'a>`), enabling lending iterators.",
+      "tr": "Trait içindeki ilişkili tiplerin ömür veya tip parametresi almasını sağlar.",
+      "ar": "يتيح للأنواع المرتبطة قبول معاملات عمر أو نوع مثل `type Item<'a>`.",
+      "ru": "Позволяет ассоциированным типам принимать параметры лайфтаймов и типов (`type Item<'a>`)."
+    }
+  },
+  {
+    "term": "Cancellation Safety",
+    "category": "Async",
+    "loc": {
+      "az": "Ləğvetmə Təhlükəsizliyi (Cancel Safety)",
+      "en": "Cancellation Safety",
+      "tr": "İptal Güvenliği (Cancel Safety)",
+      "ar": "أمان الإلغاء (Cancellation Safety)",
+      "ru": "Безопасность отмены (Cancel Safety)"
+    },
+    "def": {
+      "az": "`tokio::select!` içində başqa qol qalib gəldikdə yarımçıq qalmış `Future`-un məlumat itirmədən `drop` edilə bilməsi xassəsi.",
+      "en": "Property of an async `Future` guaranteeing no data is lost or corrupted if dropped mid-await inside `tokio::select!`.",
+      "tr": "`tokio::select!` içinde yarıda bırakılan bir Future'ın veri kaybı yaşamadan düşürülebilmesi.",
+      "ar": "ضمان عدم فقدان البيانات عند إلغاء `Future` في منتصف التنفيذ داخل `tokio::select!`.",
+      "ru": "Свойство `Future`, гарантирующее отсутствие потери данных при сбросе в `tokio::select!`."
+    }
+  },
+  {
+    "term": "MSRV",
+    "category": "Ecosystem",
+    "loc": {
+      "az": "Minimum Dəstəklənən Rust Versiyası (MSRV)",
+      "en": "Minimum Supported Rust Version (MSRV)",
+      "tr": "Minimum Desteklenen Rust Sürümü (MSRV)",
+      "ar": "الحد الأدنى لإصدار Rust المدعوم (MSRV)",
+      "ru": "Минимальная поддерживаемая версия Rust (MSRV)"
+    },
+    "def": {
+      "az": "`Cargo.toml`-da `rust-version = \"1.85\"` kimi göstərilən, crate-in derlənməsi üçün tələb olunan ən aşağı Rust versiyası.",
+      "en": "The oldest Rust compiler version guaranteed to compile a crate, declared via `rust-version` in `Cargo.toml`.",
+      "tr": "Bir paketin derlenmesi için gereken en eski Rust sürümü (`rust-version`).",
+      "ar": "أقدم إصدار لمترجم Rust مضمون لترجمة الحزمة، يُحدد عبر `rust-version`.",
+      "ru": "Минимальная версия компилятора Rust, с которой собирается крейт (`rust-version`)."
+    }
+  },
+  {
+    "term": "Cargo Workspace",
+    "category": "Ecosystem",
+    "loc": {
+      "az": "Cargo İş Sahəsi (Workspace)",
+      "en": "Cargo Workspace",
+      "tr": "Cargo Çalışma Alanı (Workspace)",
+      "ar": "مساحة عمل Cargo (Workspace)",
+      "ru": "Рабочее пространство Cargo (Workspace)"
+    },
+    "def": {
+      "az": "Tək `Cargo.lock` və paylaşılan `target/` qovluğunu bölüşən çox-paketli Rust layihə strukturu.",
+      "en": "A collection of related Rust packages sharing one `Cargo.lock`, workspace dependencies, and a single `target/` output directory.",
+      "tr": "Tek `Cargo.lock` ve ortak `target/` klasörünü paylaşan çok paketli Rust projesi.",
+      "ar": "مجموعة حزم Rust مرتبطة تشترك في ملف `Cargo.lock` ومجلد `target/` واحد.",
+      "ru": "Набор связанных крейтов с общим `Cargo.lock` и единым каталогом `target/`."
+    }
+  }
+]

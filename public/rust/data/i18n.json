@@ -1,0 +1,715 @@
+{
+  "languages": {
+    "az": {
+      "code": "az",
+      "name": "Azərbaycan",
+      "short": "AZ",
+      "dir": "ltr"
+    },
+    "en": {
+      "code": "en",
+      "name": "English",
+      "short": "EN",
+      "dir": "ltr"
+    },
+    "tr": {
+      "code": "tr",
+      "name": "Türkçe",
+      "short": "TR",
+      "dir": "ltr"
+    },
+    "ar": {
+      "code": "ar",
+      "name": "العربية",
+      "short": "AR",
+      "dir": "rtl"
+    },
+    "ru": {
+      "code": "ru",
+      "name": "Русский",
+      "short": "RU",
+      "dir": "ltr"
+    }
+  },
+  "seo": {
+    "az": {
+      "title": "Nibras Code — Rust Proqramlaşdırma Bilik Bazası",
+      "description": "Rust proqramlaşdırma dili, Ownership, Borrowing, Cargo əmrləri, xəta bazası, diaqramlar və real layihələr üzrə 5 dildə rəsmi texniki sənədlər."
+    },
+    "en": {
+      "title": "Nibras Code — Rust Ultimate Knowledge Base",
+      "description": "Comprehensive five-language Rust engineering documentation covering ownership, lifetimes, async Tokio, verified Cargo/rustc commands, compiler errors, and SVG diagrams."
+    },
+    "tr": {
+      "title": "Nibras Code — Rust Programlama Bilgi Bankası",
+      "description": "Ownership, borrowing, yaşam süreleri, doğrulanmış Cargo/rustc komutları, derleyici hataları ve teknik diyagramlarla kapsamlı Rust dokümantasyonu."
+    },
+    "ar": {
+      "title": "نبراس كود — قاعدة المعرفة الشاملة للغة Rust",
+      "description": "توثيق تقني شامل للغة Rust بخمس لغات: نظام الملكية والاستعارة، أوامر Cargo و rustc الموثقة، قاعدة أخطاء المترجم، والمخططات الهندسية."
+    },
+    "ru": {
+      "title": "Nibras Code — Полная база знаний по языку Rust",
+      "description": "Профессиональная документация по Rust на пяти языках: владение, заимствование, async/Tokio, проверенные команды Cargo и rustc, ошибки компилятора и SVG-диаграммы."
+    }
+  },
+  "ui": {
+    "brandSub": {
+      "az": "RUST BİLİK BAZASI",
+      "en": "RUST KNOWLEDGE BASE",
+      "tr": "RUST BİLGİ BANKASI",
+      "ar": "قاعدة معرفة RUST",
+      "ru": "БАЗА ЗНАНИЙ RUST"
+    },
+    "searchPlaceholder": {
+      "az": "Məqalə, əmr (cargo, rustc), xəta (E0382) və ya termin axtar...",
+      "en": "Search articles, commands (cargo, rustc), errors (E0382), or terms...",
+      "tr": "Makale, komut (cargo, rustc), hata (E0382) veya terim ara...",
+      "ar": "ابحث عن مقالة، أمر (cargo, rustc)، خطأ (E0382)، أو مصطلح...",
+      "ru": "Поиск статей, команд (cargo, rustc), ошибок (E0382) и терминов..."
+    },
+    "nav": {
+      "home": {
+        "az": "Rust Əsas",
+        "en": "Rust Home",
+        "tr": "Rust Ana Sayfa",
+        "ar": "الرئيسية",
+        "ru": "Главная"
+      },
+      "learn": {
+        "az": "Rust Öyrən",
+        "en": "Learn Rust",
+        "tr": "Rust Öğren",
+        "ar": "تعلم Rust",
+        "ru": "Изучить Rust"
+      },
+      "docs": {
+        "az": "Sənədlər",
+        "en": "Documentation",
+        "tr": "Dokümantasyon",
+        "ar": "التوثيق",
+        "ru": "Документация"
+      },
+      "commands": {
+        "az": "Rust Əmrləri",
+        "en": "Rust Commands",
+        "tr": "Rust Komutları",
+        "ar": "أوامر Rust",
+        "ru": "Команды Rust"
+      },
+      "examples": {
+        "az": "Nümunələr",
+        "en": "Examples",
+        "tr": "Örnekler",
+        "ar": "الأمثلة",
+        "ru": "Примеры"
+      },
+      "projects": {
+        "az": "Layihələr",
+        "en": "Projects",
+        "tr": "Projeler",
+        "ar": "المشاريع",
+        "ru": "Проекты"
+      },
+      "exercises": {
+        "az": "Tapşırıqlar",
+        "en": "Exercises",
+        "tr": "Alıştırmalar",
+        "ar": "التمارين",
+        "ru": "Задачи"
+      },
+      "errors": {
+        "az": "Xəta Bazası",
+        "en": "Error Database",
+        "tr": "Hata Veritabanı",
+        "ar": "قاعدة الأخطاء",
+        "ru": "База ошибок"
+      },
+      "cheatsheets": {
+        "az": "Qısa Cədvəllər",
+        "en": "Cheat Sheets",
+        "tr": "Kopya Kağıtları",
+        "ar": "ملخصات سريعة",
+        "ru": "Шпаргалки"
+      },
+      "reference": {
+        "az": "İstinad",
+        "en": "Reference",
+        "tr": "Referans",
+        "ar": "المرجع",
+        "ru": "Справочник"
+      },
+      "glossary": {
+        "az": "Lüğət",
+        "en": "Glossary",
+        "tr": "Sözlük",
+        "ar": "المصطلحات",
+        "ru": "Глоссарий"
+      },
+      "roadmap": {
+        "az": "Yol Xəritəsi",
+        "en": "Roadmap",
+        "tr": "Yol Haritası",
+        "ar": "خارطة الطريق",
+        "ru": "Дорожная карта"
+      }
+    },
+    "heroBadge": {
+      "az": "5 DİL · RƏSMİ RUST SƏNƏDLƏRİ ƏSASINDA · REKLAMSIZ",
+      "en": "5 LANGUAGES · VERIFIED AGAINST OFFICIAL RUST DOCS · AD-FREE",
+      "tr": "5 DİL · RESMİ RUST DOKÜMANTASYONUNA DAYALI · REKLAMSIZ",
+      "ar": "5 لغات · موثق من مصادر Rust الرسمية · بدون إعلانات",
+      "ru": "5 ЯЗЫКОВ · ПРОВЕРЕНО ПО ОФИЦИАЛЬНОЙ ДОКУМЕНТАЦИИ RUST · БЕЗ РЕКЛАМЫ"
+    },
+    "heroTitle": {
+      "az": "Rust Sistem Proqramlaşdırması üçün Mühəndislik Bilik Bazası",
+      "en": "Production Rust Engineering Knowledge Base",
+      "tr": "Rust Sistem Programlama Mühendislik Bilgi Bankası",
+      "ar": "قاعدة المعرفة الهندسية الشاملة للغة البرمجة Rust",
+      "ru": "Инженерная база знаний по системному программированию на Rust"
+    },
+    "heroSubtitle": {
+      "az": "Yaddaş təhlükəsizliyi, Ownership modeli, Cargo/rustc əmr bazası, kompilyator xətaları, texniki SVG diaqramları və real layihələr — 5 dildə tam sinxron.",
+      "en": "Memory safety without garbage collection, ownership & lifetimes, verified Cargo/rustc command reference, compiler error diagnostics, technical SVG diagrams, and real-world projects across 5 synchronized languages.",
+      "tr": "Çöp toplayıcısız bellek güvenliği, ownership ve yaşam süreleri, doğrulanmış Cargo/rustc komut veritabanı, derleyici hataları ve teknik SVG diyagramları — 5 dilde tam kapsam.",
+      "ar": "أمان الذاكرة دون جامع قمامة، نظام الملكية والاستعارة، مرجع أوامر Cargo و rustc الموثق، قاعدة أخطاء المترجم، والمخططات التقنية بخمس لغات متكاملة.",
+      "ru": "Безопасность памяти без сборщика мусора, система владения, проверенный справочник команд Cargo/rustc, диагностика ошибок компилятора и технические SVG-диаграммы на 5 языках."
+    },
+    "startLearning": {
+      "az": "Öyrənməyə Başla",
+      "en": "Start Learning",
+      "tr": "Öğrenmeye Başla",
+      "ar": "ابدأ التعلم",
+      "ru": "Начать обучение"
+    },
+    "exploreCommands": {
+      "az": "Əmr Bazasına Bax",
+      "en": "Explore Commands",
+      "tr": "Komut Veritabanı",
+      "ar": "تصفح الأوامر",
+      "ru": "База команд"
+    },
+    "statsArticles": {
+      "az": "Texniki Məqalə",
+      "en": "Technical Articles",
+      "tr": "Teknik Makale",
+      "ar": "مقالة تقنية",
+      "ru": "Технических статей"
+    },
+    "statsCommands": {
+      "az": "Təsdiqlənmiş Əmr",
+      "en": "Verified Commands",
+      "tr": "Doğrulanmış Komut",
+      "ar": "أمر موثق",
+      "ru": "Проверенных команд"
+    },
+    "statsDiagrams": {
+      "az": "SVG Diaqram",
+      "en": "SVG Diagrams",
+      "tr": "SVG Diyagram",
+      "ar": "مخطط SVG",
+      "ru": "SVG-диаграмм"
+    },
+    "statsLanguages": {
+      "az": "Tam Dil Dəstəyi",
+      "en": "Full Languages",
+      "tr": "Tam Dil Desteği",
+      "ar": "لغات كاملة",
+      "ru": "Полных языков"
+    },
+    "copyCode": {
+      "az": "Kodu kopyala",
+      "en": "Copy Code",
+      "tr": "Kodu Kopyala",
+      "ar": "نسخ الكود",
+      "ru": "Копировать код"
+    },
+    "copyCmd": {
+      "az": "Əmri kopyala",
+      "en": "Copy Command",
+      "tr": "Komutu Kopyala",
+      "ar": "نسخ الأمر",
+      "ru": "Копировать команду"
+    },
+    "copied": {
+      "az": "Kopyalandı",
+      "en": "Copied",
+      "tr": "Kopyalandı",
+      "ar": "تم النسخ",
+      "ru": "Скопировано"
+    },
+    "expand": {
+      "az": "Genişlət",
+      "en": "Expand",
+      "tr": "Genişlet",
+      "ar": "توسيع",
+      "ru": "Развернуть"
+    },
+    "collapse": {
+      "az": "Yığ",
+      "en": "Collapse",
+      "tr": "Daralt",
+      "ar": "طي",
+      "ru": "Свернуть"
+    },
+    "output": {
+      "az": "Gözlənilən Nəticə",
+      "en": "Expected Output",
+      "tr": "Beklenen Çıktı",
+      "ar": "المخرجات المتوقعة",
+      "ru": "Ожидаемый вывод"
+    },
+    "allCategories": {
+      "az": "Bütün Kateqoriyalar",
+      "en": "All Categories",
+      "tr": "Tüm Kategoriler",
+      "ar": "جميع الفئات",
+      "ru": "Все категории"
+    },
+    "allLevels": {
+      "az": "Bütün Səviyyələr",
+      "en": "All Levels",
+      "tr": "Tüm Seviyeler",
+      "ar": "جميع المستويات",
+      "ru": "Все уровни"
+    },
+    "beginner": {
+      "az": "Başlanğıc",
+      "en": "Beginner",
+      "tr": "Başlangıç",
+      "ar": "مبتدئ",
+      "ru": "Начальный"
+    },
+    "intermediate": {
+      "az": "Orta",
+      "en": "Intermediate",
+      "tr": "Orta",
+      "ar": "متوسط",
+      "ru": "Средний"
+    },
+    "advanced": {
+      "az": "Peşəkar",
+      "en": "Advanced",
+      "tr": "İleri",
+      "ar": "متقدم",
+      "ru": "Продвинутый"
+    },
+    "bookmark": {
+      "az": "Əlfəcinə əlavə et",
+      "en": "Bookmark",
+      "tr": "Yer İmi Ekle",
+      "ar": "حفظ",
+      "ru": "В закладки"
+    },
+    "bookmarked": {
+      "az": "Əlfəcinləndi",
+      "en": "Bookmarked",
+      "tr": "Kaydedildi",
+      "ar": "محفوظ",
+      "ru": "Сохранено"
+    },
+    "bookmarksOnly": {
+      "az": "Yalnız Əlfəcinlər",
+      "en": "Bookmarks Only",
+      "tr": "Sadece Kaydedilenler",
+      "ar": "المحفوظات فقط",
+      "ru": "Только закладки"
+    },
+    "previous": {
+      "az": "Əvvəlki",
+      "en": "Previous",
+      "tr": "Önceki",
+      "ar": "السابق",
+      "ru": "Назад"
+    },
+    "next": {
+      "az": "Növbəti",
+      "en": "Next",
+      "tr": "Sonraki",
+      "ar": "التالي",
+      "ru": "Далее"
+    },
+    "relatedArticles": {
+      "az": "Əlaqəli Məqalələr",
+      "en": "Related Articles",
+      "tr": "İlgili Makaleler",
+      "ar": "مقالات ذات صلة",
+      "ru": "Связанные статьи"
+    },
+    "relatedCommands": {
+      "az": "Əlaqəli Əmrlər",
+      "en": "Related Commands",
+      "tr": "İlgili Komutlar",
+      "ar": "أوامر ذات صلة",
+      "ru": "Связанные команды"
+    },
+    "officialRefs": {
+      "az": "Rəsmi Sənədlər",
+      "en": "Official References",
+      "tr": "Resmi Kaynaklar",
+      "ar": "المصادر الرسمية",
+      "ru": "Официальные источники"
+    },
+    "syntax": {
+      "az": "Sintaksis",
+      "en": "Syntax",
+      "tr": "Sözdizimi",
+      "ar": "الصيغة",
+      "ru": "Синтаксис"
+    },
+    "parameters": {
+      "az": "Parametrlər",
+      "en": "Parameters",
+      "tr": "Parametreler",
+      "ar": "المعاملات",
+      "ru": "Параметры"
+    },
+    "flags": {
+      "az": "Mövcud Bayraqlar (Flags)",
+      "en": "Available Flags",
+      "tr": "Mevcut Bayraklar",
+      "ar": "الخيارات المتاحة (Flags)",
+      "ru": "Доступные флаги"
+    },
+    "commonErrors": {
+      "az": "Tez-tez Baş Verən Xəta",
+      "en": "Common Error",
+      "tr": "Yaygın Hata",
+      "ar": "خطأ شائع",
+      "ru": "Частая ошибка"
+    },
+    "solution": {
+      "az": "Həll Yolu",
+      "en": "Solution",
+      "tr": "Çözüm",
+      "ar": "الحل",
+      "ru": "Решение"
+    },
+    "showSolution": {
+      "az": "Həlli Göstər",
+      "en": "Show Solution",
+      "tr": "Çözümü Göster",
+      "ar": "إظهار الحل",
+      "ru": "Показать решение"
+    },
+    "hideSolution": {
+      "az": "Həlli Gizlət",
+      "en": "Hide Solution",
+      "tr": "Çözümü Gizle",
+      "ar": "إخفاء الحل",
+      "ru": "Скрыть решение"
+    },
+    "brokenCode": {
+      "az": "Xətalı Kod",
+      "en": "Faulty Code",
+      "tr": "Hatalı Kod",
+      "ar": "الكود المسبب للخطأ",
+      "ru": "Код с ошибкой"
+    },
+    "compilerError": {
+      "az": "Kompilyator Çıxışı",
+      "en": "Compiler Output",
+      "tr": "Derleyici Çıktısı",
+      "ar": "رسالة المترجم",
+      "ru": "Вывод компилятора"
+    },
+    "fixedCode": {
+      "az": "Düzəldilmiş Kod",
+      "en": "Fixed Code",
+      "tr": "Düzeltilmiş Kod",
+      "ar": "الكود المصحح",
+      "ru": "Исправленный код"
+    },
+    "verified": {
+      "az": "Təsdiqlənib",
+      "en": "Verified",
+      "tr": "Doğrulandı",
+      "ar": "تم التحقق",
+      "ru": "Проверено"
+    },
+    "noResults": {
+      "az": "Uyğun nəticə tapılmadı.",
+      "en": "No matching results found.",
+      "tr": "Eşleşen sonuç bulunamadı.",
+      "ar": "لم يتم العثور على نتائج مطابقة.",
+      "ru": "Совпадений не найдено."
+    },
+    "backToDocs": {
+      "az": "Sənədlərə qayıt",
+      "en": "Back to Documentation",
+      "tr": "Dokümantasyona Dön",
+      "ar": "العودة للتوثيق",
+      "ru": "Назад к документации"
+    },
+    "roadmapProgress": {
+      "az": "Yol Xəritəsi İrəliləyişi",
+      "en": "Roadmap Progress",
+      "tr": "Yol Haritası İlerlemesi",
+      "ar": "تقدم خارطة الطريق",
+      "ru": "Прогресс по плану"
+    },
+    "tabExercises": {
+      "az": "Kod Tapşırıqları",
+      "en": "Coding Exercises",
+      "tr": "Kod Alıştırmaları",
+      "ar": "تمارين برمجية",
+      "ru": "Задачи по коду"
+    },
+    "tabQuiz": {
+      "az": "İnteraktiv Rust Testi",
+      "en": "Interactive Rust Quiz",
+      "tr": "Etkileşimli Rust Testi",
+      "ar": "اختبار Rust التفاعلي",
+      "ru": "Интерактивный тест"
+    },
+    "quizScore": {
+      "az": "Nəticə",
+      "en": "Score",
+      "tr": "Puan",
+      "ar": "النتيجة",
+      "ru": "Счёт"
+    },
+    "quizReset": {
+      "az": "Testi Sıfırla",
+      "en": "Reset Quiz",
+      "tr": "Testi Sıfırla",
+      "ar": "إعادة الاختبار",
+      "ru": "Сбросить тест"
+    },
+    "runPlayground": {
+      "az": "Playground",
+      "en": "Playground",
+      "tr": "Playground",
+      "ar": "Playground",
+      "ru": "Playground"
+    },
+    "runPlaygroundTitle": {
+      "az": "Rust Playground-da işlət",
+      "en": "Run in Rust Playground",
+      "tr": "Rust Playground'da Çalıştır",
+      "ar": "تشغيل في Rust Playground",
+      "ru": "Запустить в Rust Playground"
+    },
+    "markDone": {
+      "az": "Tamamlandı kimi işarələ",
+      "en": "Mark completed",
+      "tr": "Tamamlandı olarak işaretle",
+      "ar": "تحديد كمكتمل",
+      "ru": "Отметить пройденным"
+    },
+    "completed": {
+      "az": "Tamamlandı ✓",
+      "en": "Completed ✓",
+      "tr": "Tamamlandı ✓",
+      "ar": "مكتمل ✓",
+      "ru": "Пройдено ✓"
+    },
+    "masteryProgress": {
+      "az": "Rust Mənimsəmə İrəliləyişi",
+      "en": "Rust Mastery Progress",
+      "tr": "Rust Uzmanlık İlerlemesi",
+      "ar": "تقدّم إتقان Rust",
+      "ru": "Прогресс освоения Rust"
+    },
+    "quizBest": {
+      "az": "Ən yaxşı test nəticəsi",
+      "en": "Best quiz score",
+      "tr": "En iyi test skoru",
+      "ar": "أفضل نتيجة اختبار",
+      "ru": "Лучший результат теста"
+    },
+    "backToSite": {
+      "az": "← NibrasCode.com",
+      "en": "← NibrasCode.com",
+      "tr": "← NibrasCode.com",
+      "ar": "← NibrasCode.com",
+      "ru": "← NibrasCode.com"
+    },
+    "themeToggle": {
+      "az": "Mövzunu dəyiş",
+      "en": "Toggle theme",
+      "tr": "Temayı değiştir",
+      "ar": "تبديل المظهر",
+      "ru": "Сменить тему"
+    },
+    "articlesDone": {
+      "az": "Məqalə",
+      "en": "Articles",
+      "tr": "Makale",
+      "ar": "مقالات",
+      "ru": "Статьи"
+    },
+    "exercisesDone": {
+      "az": "Tapşırıq",
+      "en": "Exercises",
+      "tr": "Alıştırma",
+      "ar": "تمارين",
+      "ru": "Задачи"
+    },
+    "roadmapDoneLabel": {
+      "az": "Yol xəritəsi",
+      "en": "Roadmap",
+      "tr": "Yol haritası",
+      "ar": "خارطة الطريق",
+      "ru": "Карта пути"
+    }
+  },
+  "categories": {
+    "A": {
+      "az": "A. Rust Əsasları",
+      "en": "A. Rust Fundamentals",
+      "tr": "A. Rust Temelleri",
+      "ar": "أ. أساسيات Rust",
+      "ru": "A. Основы Rust"
+    },
+    "B": {
+      "az": "B. Quraşdırma və Mühit",
+      "en": "B. Installation & Environment",
+      "tr": "B. Kurulum ve Ortam",
+      "ar": "ب. التثبيت والبيئة",
+      "ru": "B. Установка и среда"
+    },
+    "C": {
+      "az": "C. Tam Rust Sintaksisi",
+      "en": "C. Complete Rust Syntax",
+      "tr": "C. Tam Rust Sözdizimi",
+      "ar": "ج. بناء الجملة الكامل",
+      "ru": "C. Полный синтаксис Rust"
+    },
+    "D": {
+      "az": "D. Ownership Sistemi",
+      "en": "D. Ownership System",
+      "tr": "D. Sahiplik (Ownership) Sistemi",
+      "ar": "د. نظام الملكية (Ownership)",
+      "ru": "D. Система владения"
+    },
+    "E": {
+      "az": "E. İrəli Səviyyə Rust",
+      "en": "E. Advanced Rust",
+      "tr": "E. İleri Düzey Rust",
+      "ar": "هـ. Rust المتقدمة",
+      "ru": "E. Продвинутый Rust"
+    },
+    "F": {
+      "az": "F. Paralellik və Async",
+      "en": "F. Concurrency & Async",
+      "tr": "F. Eşzamanlılık ve Async",
+      "ar": "و. التزامن و Async",
+      "ru": "F. Конкурентность и Async"
+    },
+    "G": {
+      "az": "G. Cargo və Layihə İdarəetməsi",
+      "en": "G. Cargo & Project Management",
+      "tr": "G. Cargo ve Proje Yönetimi",
+      "ar": "ز. Cargo وإدارة المشاريع",
+      "ru": "G. Cargo и управление проектами"
+    },
+    "H": {
+      "az": "H. Rust Alətləri və İş Axını",
+      "en": "H. Rust Tooling & Workflows",
+      "tr": "H. Rust Araçları ve İş Akışı",
+      "ar": "ح. أدوات Rust وسير العمل",
+      "ru": "H. Инструменты Rust"
+    },
+    "I": {
+      "az": "I. Real Dünya Rust İnkişafı",
+      "en": "I. Real-World Rust Development",
+      "tr": "I. Gerçek Dünya Rust Geliştirme",
+      "ar": "ط. تطوير Rust الواقعي",
+      "ru": "I. Практическая разработка"
+    },
+    "J": {
+      "az": "J. Təhlükəsizlik və Performans",
+      "en": "J. Security & Performance",
+      "tr": "J. Güvenlik ve Performans",
+      "ar": "ي. الأمان والأداء",
+      "ru": "J. Безопасность и производительность"
+    },
+    "K": {
+      "az": "K. Arxitektura və Praktika",
+      "en": "K. Patterns & Practice",
+      "tr": "K. Desenler ve Pratik",
+      "ar": "ك. الأنماط والممارسة",
+      "ru": "K. Паттерны и практика"
+    }
+  },
+  "cmdCategories": {
+    "all": {
+      "az": "Hamısı",
+      "en": "All",
+      "tr": "Tümü",
+      "ar": "الكل",
+      "ru": "Все"
+    },
+    "cargo": {
+      "az": "Cargo",
+      "en": "Cargo",
+      "tr": "Cargo",
+      "ar": "Cargo",
+      "ru": "Cargo"
+    },
+    "rustc": {
+      "az": "rustc",
+      "en": "rustc",
+      "tr": "rustc",
+      "ar": "rustc",
+      "ru": "rustc"
+    },
+    "rustup": {
+      "az": "rustup",
+      "en": "rustup",
+      "tr": "rustup",
+      "ar": "rustup",
+      "ru": "rustup"
+    },
+    "rustfmt": {
+      "az": "rustfmt",
+      "en": "rustfmt",
+      "tr": "rustfmt",
+      "ar": "rustfmt",
+      "ru": "rustfmt"
+    },
+    "clippy": {
+      "az": "Clippy",
+      "en": "Clippy",
+      "tr": "Clippy",
+      "ar": "Clippy",
+      "ru": "Clippy"
+    },
+    "rustdoc": {
+      "az": "rustdoc",
+      "en": "rustdoc",
+      "tr": "rustdoc",
+      "ar": "rustdoc",
+      "ru": "rustdoc"
+    },
+    "testing": {
+      "az": "Test",
+      "en": "Testing",
+      "tr": "Test",
+      "ar": "الاختبار",
+      "ru": "Тестирование"
+    },
+    "debugging": {
+      "az": "Xəta Axtarışı",
+      "en": "Debugging",
+      "tr": "Hata Ayıklama",
+      "ar": "التصحيح",
+      "ru": "Отладка"
+    },
+    "project": {
+      "az": "Layihə",
+      "en": "Project Mgmt",
+      "tr": "Proje Yönetimi",
+      "ar": "إدارة المشاريع",
+      "ru": "Управление"
+    },
+    "tooling": {
+      "az": "Əlavə Alətlər",
+      "en": "Advanced Tooling",
+      "tr": "İleri Araçlar",
+      "ar": "أدوات متقدمة",
+      "ru": "Инструменты"
+    }
+  }
+}

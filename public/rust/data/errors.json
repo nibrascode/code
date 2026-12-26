@@ -1,0 +1,814 @@
+[
+  {
+    "code": "E0382",
+    "category": "Ownership",
+    "title": {
+      "az": "Köçürülmüş dəyərin istifadəsi (Borrow of moved value)",
+      "en": "Borrow or use of moved value",
+      "tr": "Taşınmış değerin kullanımı",
+      "ar": "استخدام قيمة تم نقل ملكيتها (Moved)",
+      "ru": "Использование перемещённого значения"
+    },
+    "explanation": {
+      "az": "Heap məlumatına sahib dəyişən (String, Vec) başqa dəyişənə və ya funksiyaya köçürüldükdən sonra yenidən oxunub.",
+      "en": "A non-Copy value (like String or Vec) was moved into another binding or function and then accessed again.",
+      "tr": "Copy olmayan bir değer (String/Vec) taşındıktan sonra tekrar kullanıldı.",
+      "ar": "تم نقل ملكية قيمة غير قابلة للنسخ (مثل String) ثم محاولة قراءتها مجدداً.",
+      "ru": "Значение без трейта Copy было перемещено, а затем использовано повторно."
+    },
+    "fix": {
+      "az": "Dəyəri köçürmək əvəzinə istinadla (`&s`) ötürün və ya zəruridirsə `.clone()` çağırın.",
+      "en": "Borrow by reference (`&s`) instead of moving, or explicitly call `.clone()` when a deep copy is needed.",
+      "tr": "Değeri taşımak yerine referansla (`&s`) geçirin veya `.clone()` çağırın.",
+      "ar": "مرّر المرجع (`&s`) بدلاً من النقل أو استخدم `.clone()` عند الحاجة.",
+      "ru": "Передавайте ссылку (`&s`) вместо перемещения либо вызовите `.clone()`."
+    },
+    "brokenCode": "fn main() {\n    let s1 = String::from(\"rust\");\n    let s2 = s1;\n    println!(\"{}\", s1);\n}",
+    "compilerOutput": "error[E0382]: borrow of moved value: `s1`\n --> src/main.rs:4:20\n  |\n3 |     let s2 = s1;\n  |              -- value moved here\n4 |     println!(\"{}\", s1);\n  |                    ^^ value borrowed here after move",
+    "fixedCode": "fn main() {\n    let s1 = String::from(\"rust\");\n    let s2 = &s1; // borrow instead of move\n    println!(\"{} / {}\", s1, s2);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0382.html"
+  },
+  {
+    "code": "E0502",
+    "category": "Borrowing",
+    "title": {
+      "az": "Eyni anda həm &T, həm &mut T borc almaq olmaz",
+      "en": "Cannot borrow as mutable because also borrowed as immutable",
+      "tr": "Değişmez ödünç varken değiştirilebilir ödünç alınamaz",
+      "ar": "لا يمكن الاستعارة للتعديل أثناء وجود استعارة للقراءة",
+      "ru": "Конфликт изменяемого и неизменяемого заимствования"
+    },
+    "explanation": {
+      "az": "Bir dəyərə aktiv `&T` istinadı mövcud ikən `&mut T` hazırlamaq yaddaşın (məs. Vec yenidən ayrılması) dəyişməsinə səbəb ola bilər.",
+      "en": "Creating a `&mut T` while an immutable `&T` is still in use could invalidate pointers (e.g., if a Vec reallocates).",
+      "tr": "Aktif bir `&T` referansı sürerken `&mut T` oluşturmak veri yarışına yol açabilir.",
+      "ar": "إنشاء مرجع `&mut T` مع بقاء `&T` نشطاً قد يفسد المؤشر عند إعادة حجز الذاكرة.",
+      "ru": "Создание `&mut T` при живой ссылке `&T` нарушает правило исключительной мутабельности."
+    },
+    "fix": {
+      "az": "Dəyişməz istinadın son istifadəsini `&mut` əməliyyatından əvvəl bitirin.",
+      "en": "Finish using the immutable borrow before taking the mutable borrow.",
+      "tr": "Değişmez referansın son kullanımını mutasyondan önce tamamlayın.",
+      "ar": "أنهِ استخدام المرجع غير القابل للتعديل قبل طلب الاستعارة القابلة للتعديل.",
+      "ru": "Завершите использование неизменяемой ссылки до вызова мутирующего метода."
+    },
+    "brokenCode": "fn main() {\n    let mut v = vec![1, 2, 3];\n    let first = &v[0];\n    v.push(4);\n    println!(\"{}\", first);\n}",
+    "compilerOutput": "error[E0502]: cannot borrow `v` as mutable because it is also borrowed as immutable\n --> src/main.rs:4:5\n  |\n3 |     let first = &v[0];\n  |                  - immutable borrow occurs here\n4 |     v.push(4);\n  |     ^^^^^^^^^ mutable borrow occurs here",
+    "fixedCode": "fn main() {\n    let mut v = vec![1, 2, 3];\n    let first = v[0]; // copy i32 value\n    v.push(4);\n    println!(\"{} | {:?}\", first, v);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0502.html"
+  },
+  {
+    "code": "E0597",
+    "category": "Lifetimes",
+    "title": {
+      "az": "Dəyər kifayət qədər uzun yaşamır (does not live long enough)",
+      "en": "Borrowed value does not live long enough",
+      "tr": "Ödünç alınan değer yeterince uzun yaşamıyor",
+      "ar": "القيمة المستعارة لا تعيش لفترة كافية",
+      "ru": "Заимствованное значение живёт недостаточно долго"
+    },
+    "explanation": {
+      "az": "Daxili blokda hazırlayılmış dəyərə xarici blokdan istinad saxlanılıb; daxili blok bitəndə yaddaş azad edilir.",
+      "en": "A reference outlives the scope of the value it points to, which would create a dangling pointer.",
+      "tr": "İç blokta tanımlanan değerin referansı dış blokta kullanılmaya çalışıldı.",
+      "ar": "تم الاحتفاظ بمرجع لقيمة محلية خارج نطاقها مما ينشئ مؤشراً معلقاً.",
+      "ru": "Ссылка переживает область видимости значения, на которое указывает."
+    },
+    "fix": {
+      "az": "Sahib dəyişəni daha geniş əhatə dairəsində elan edin və ya sahiblikli (`String`) qaytarın.",
+      "en": "Declare the owner in an outer scope or return an owned value (`String`) instead of `&str`.",
+      "tr": "Sahip değişkeni dış kapsamda tanımlayın veya sahipli değer döndürün.",
+      "ar": "عرّف المالك في النطاق الخارجي أو أرجع قيمة مملوكة مثل `String`.",
+      "ru": "Объявите владельца во внешней области видимости или верните владеемое значение."
+    },
+    "brokenCode": "fn main() {\n    let r;\n    {\n        let x = 5;\n        r = &x;\n    }\n    println!(\"{}\", r);\n}",
+    "compilerOutput": "error[E0597]: `x` does not live long enough\n --> src/main.rs:5:13\n  |\n5 |         r = &x;\n  |             ^^ borrowed value does not live long enough\n6 |     }\n  |     - `x` dropped here while still borrowed",
+    "fixedCode": "fn main() {\n    let x = 5;\n    let r = &x;\n    println!(\"{}\", r);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0597.html"
+  },
+  {
+    "code": "E0106",
+    "category": "Lifetimes",
+    "title": {
+      "az": "Çatışmayan lifetime annotasiyası (missing lifetime specifier)",
+      "en": "Missing lifetime specifier",
+      "tr": "Eksik yaşam süresi belirteci",
+      "ar": "مُحدد فترة الحياة مفقود",
+      "ru": "Отсутствует спецификатор времени жизни"
+    },
+    "explanation": {
+      "az": "Funksiya birdən çox istinad qəbul edib istinad qaytardıqda kompilyator çıxışın hansı girişə bağlı olduğunu bilmir.",
+      "en": "When a function takes multiple references and returns a reference, rustc cannot infer which input lifetime governs the output.",
+      "tr": "Birden çok referans alıp referans döndüren fonksiyonda yaşam süresi belirsizdir.",
+      "ar": "عند أخذ عدة مراجع وإرجاع مرجع لا يستطيع المترجم استنتاج فترة الحياة تلقائياً.",
+      "ru": "Компилятор не может вывести время жизни возвращаемой ссылки из нескольких входных."
+    },
+    "fix": {
+      "az": "İmza hissəsinə `<'a>` ömür parametri əlavə edin.",
+      "en": "Add an explicit `<'a>` lifetime parameter connecting inputs to the return type.",
+      "tr": "İmzaya açık `<'a>` yaşam süresi parametresi ekleyin.",
+      "ar": "أضف معامل فترة حياة صريح `<'a>` في توقيع الدالة.",
+      "ru": "Добавьте явный параметр времени жизни `<'a>` в сигнатуру."
+    },
+    "brokenCode": "fn pick(a: &str, b: &str) -> &str {\n    if a.len() > b.len() { a } else { b }\n}",
+    "compilerOutput": "error[E0106]: missing lifetime specifier\n --> src/main.rs:1:30\n  |\n1 | fn pick(a: &str, b: &str) -> &str {\n  |            ----     ----     ^ expected named lifetime parameter",
+    "fixedCode": "fn pick<'a>(a: &'a str, b: &'a str) -> &'a str {\n    if a.len() > b.len() { a } else { b }\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0106.html"
+  },
+  {
+    "code": "E0308",
+    "category": "Types",
+    "title": {
+      "az": "Uyğunsuz tiplər (mismatched types)",
+      "en": "Mismatched types",
+      "tr": "Uyumsuz tipler",
+      "ar": "عدم تطابق الأنواع",
+      "ru": "Несовпадение типов"
+    },
+    "explanation": {
+      "az": "Rust avtomatik gizli tip çevirməsi etmir; həmçinin son ifadəyə nöqtəli-vergül (`;`) qoyulduqda tip `()` olur.",
+      "en": "Rust performs no implicit coercions; also, a trailing semicolon turns an expression into unit type `()`.",
+      "tr": "Rust örtülü tip dönüşümü yapmaz; son satırdaki `;` dönüş tipini `()` yapar.",
+      "ar": "لا تجري Rust تحويلات ضمنية للأنواع، كما أن الفاصلة المنقوطة `;` تحوّل الإرجاع إلى `()`.",
+      "ru": "Rust не делает неявных приведений типов, а `;` в конце блока превращает результат в `()`."
+    },
+    "fix": {
+      "az": "Son ifadədən `;` simvolunu silin və ya `as` / `.into()` / `TryFrom` ilə açıq çevirmə edin.",
+      "en": "Remove the trailing semicolon on the return expression, or convert explicitly via `From`/`TryFrom`.",
+      "tr": "Dönüş ifadesindeki `;` işaretini kaldırın veya açık tip dönüşümü yapın.",
+      "ar": "احذف `;` من جملة الإرجاع أو استخدم تحويلاً صريحاً عبر `From`/`TryFrom`.",
+      "ru": "Уберите `;` у возвращаемого выражения или выполните явное преобразование."
+    },
+    "brokenCode": "fn double(x: i32) -> i32 {\n    x * 2;\n}",
+    "compilerOutput": "error[E0308]: mismatched types\n --> src/main.rs:1:22\n  |\n1 | fn double(x: i32) -> i32 {\n  |                      ^^^ expected `i32`, found `()`",
+    "fixedCode": "fn double(x: i32) -> i32 {\n    x * 2\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0308.html"
+  },
+  {
+    "code": "E0277",
+    "category": "Traits",
+    "title": {
+      "az": "Trait tələbi ödənilmir (trait bound not satisfied)",
+      "en": "The trait bound is not satisfied",
+      "tr": "Trait kısıtı karşılanmıyor",
+      "ar": "قيد السمة (Trait bound) غير متحقق",
+      "ru": "Ограничение трейта не выполнено"
+    },
+    "explanation": {
+      "az": "Məsələn, `{:?}` ilə çap edilən struct üzərində `#[derive(Debug)]` yoxdur və ya generik funksiyada tələb olunan trait əskikdir.",
+      "en": "A type does not implement a required trait such as `Debug`, `Clone`, `Display`, or `Send`.",
+      "tr": "Tip, beklenen `Debug`, `Clone` veya `Send` trait'ini uygulamıyor.",
+      "ar": "النوع لا يطبق السمة المطلوبة مثل `Debug` أو `Clone` أو `Send`.",
+      "ru": "Тип не реализует требуемый трейт (`Debug`, `Clone`, `Send` и т.д.)."
+    },
+    "fix": {
+      "az": "Strukturun üzərinə `#[derive(Debug)]` əlavə edin və ya trait-i əl ilə `impl` edin.",
+      "en": "Add `#[derive(Debug)]` (or implement the required trait manually).",
+      "tr": "Yapıya `#[derive(Debug)]` ekleyin veya trait'i manuel uygulayın.",
+      "ar": "أضف `#[derive(Debug)]` أو نفّذ السمة يدوياً عبر `impl`.",
+      "ru": "Добавьте `#[derive(Debug)]` или реализуйте нужный трейт вручную."
+    },
+    "brokenCode": "struct Point { x: i32, y: i32 }\nfn main() {\n    let p = Point { x: 1, y: 2 };\n    println!(\"{:?}\", p);\n}",
+    "compilerOutput": "error[E0277]: `Point` doesn't implement `Debug`\n --> src/main.rs:4:21\n  |\n4 |     println!(\"{:?}\", p);\n  |                     ^ `Point` cannot be formatted using `{:?}`",
+    "fixedCode": "#[derive(Debug)]\nstruct Point { x: i32, y: i32 }\nfn main() {\n    let p = Point { x: 1, y: 2 };\n    println!(\"{:?}\", p);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0277.html"
+  },
+  {
+    "code": "E0499",
+    "category": "Borrowing",
+    "title": {
+      "az": "Eyni anda birdən çox `&mut` istinad olmaz",
+      "en": "Cannot borrow as mutable more than once at a time",
+      "tr": "Aynı anda birden fazla `&mut` ödünç alınamaz",
+      "ar": "لا يمكن إنشاء أكثر من مرجع `&mut` في نفس الوقت",
+      "ru": "Нельзя заимствовать изменяемо более одного раза одновременно"
+    },
+    "explanation": {
+      "az": "İki fərqli `&mut` istinadın eyni anda aktiv qalması aliasing və data race hazırlaya bilər.",
+      "en": "Holding two simultaneous mutable references to the same value violates exclusive mutability.",
+      "tr": "Aynı değere aynı anda iki değiştirilebilir referans tutmak yasaktır.",
+      "ar": "وجود مرجعين `&mut` متزامنين لنفس البيانات ينتهك قاعدة الحصرية.",
+      "ru": "Две одновременно активные `&mut` ссылки на одно значение запрещены."
+    },
+    "fix": {
+      "az": "Birinci `&mut` istinadının istifadəsini blokda bitirin və ya slice üçün `.split_at_mut()` istifadə edin.",
+      "en": "End the first mutable borrow's scope before creating the second, or use `.split_at_mut()` for disjoint slices.",
+      "tr": "İlk `&mut` kullanımını ikinci başlamadan bitirin veya `.split_at_mut()` kullanın.",
+      "ar": "أنهِ نطاق المرجع الأول قبل الثاني أو استخدم `.split_at_mut()` للشرائح.",
+      "ru": "Завершите первую `&mut` ссылку до создания второй или используйте `.split_at_mut()`."
+    },
+    "brokenCode": "fn main() {\n    let mut s = String::from(\"hi\");\n    let r1 = &mut s;\n    let r2 = &mut s;\n    println!(\"{} {}\", r1, r2);\n}",
+    "compilerOutput": "error[E0499]: cannot borrow `s` as mutable more than once at a time\n --> src/main.rs:4:14\n  |\n3 |     let r1 = &mut s;\n  |              ------ first mutable borrow occurs here\n4 |     let r2 = &mut s;\n  |              ^^^^^^ second mutable borrow occurs here",
+    "fixedCode": "fn main() {\n    let mut s = String::from(\"hi\");\n    { let r1 = &mut s; r1.push('!'); }\n    let r2 = &mut s;\n    r2.push('?');\n    println!(\"{}\", r2);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0499.html"
+  },
+  {
+    "code": "E0596",
+    "category": "Mutability",
+    "title": {
+      "az": "Dəyişməz dəyişəni `&mut` kimi borc almaq olmaz",
+      "en": "Cannot borrow immutable variable as mutable",
+      "tr": "Değişmez değişken `&mut` olarak ödünç alınamaz",
+      "ar": "لا يمكن استعارة متغير ثابت كمرجع قابل للتعديل",
+      "ru": "Нельзя заимствовать неизменяемую переменную как `&mut`"
+    },
+    "explanation": {
+      "az": "Dəyişən `let` (susmaya görə dəyişməz) kimi elan edildiyi üçün ondan `&mut` almaq və ya mutasiya metodu çağırmaq qadağandır.",
+      "en": "The binding was declared with `let` instead of `let mut`, so mutating methods or `&mut` borrows are rejected.",
+      "tr": "Değişken `let mut` yerine `let` ile tanımlandığı için değiştirilemez.",
+      "ar": "تم تعريف المتغير باستخدام `let` دون `mut` فلا يمكن تعديله.",
+      "ru": "Переменная объявлена через `let` без `mut`, поэтому мутация запрещена."
+    },
+    "fix": {
+      "az": "Elanı `let mut` edin.",
+      "en": "Change the declaration to `let mut`.",
+      "tr": "Tanımı `let mut` olarak güncelleyin.",
+      "ar": "غيّر التعريف إلى `let mut`.",
+      "ru": "Измените объявление на `let mut`."
+    },
+    "brokenCode": "fn main() {\n    let nums = vec![1, 2];\n    nums.push(3);\n}",
+    "compilerOutput": "error[E0596]: cannot borrow `nums` as mutable, as it is not declared as mutable\n --> src/main.rs:3:5\n  |\n3 |     nums.push(3);\n  |     ^^^^ cannot borrow as mutable",
+    "fixedCode": "fn main() {\n    let mut nums = vec![1, 2];\n    nums.push(3);\n    println!(\"{:?}\", nums);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0596.html"
+  },
+  {
+    "code": "E0507",
+    "category": "Ownership",
+    "title": {
+      "az": "Borc alınmış istinadın içindən dəyər köçürmək olmaz",
+      "en": "Cannot move out of borrowed content",
+      "tr": "Ödünç alınan içerikten değer taşınamaz",
+      "ar": "لا يمكن نقل قيمة من داخل مرجع مستعار",
+      "ru": "Нельзя переместить значение из-под ссылки"
+    },
+    "explanation": {
+      "az": "`&T` və ya `&mut T` istinadının arxasındakı sahibliyi köçürsəniz, orijinal sahib etibarsız yaddaşla qalar.",
+      "en": "Moving an owned field out of `&T` or `&mut T` would leave the original owner partially uninitialized.",
+      "tr": "`&T` içinden sahipli alanı taşımak orijinal veriyi bozar.",
+      "ar": "نقل حقل مملوك من داخل مرجع يترك المالك الأصلي في حالة غير صالحة.",
+      "ru": "Перемещение поля из-под ссылки оставит владельца в невалидном состоянии."
+    },
+    "fix": {
+      "az": "Dəyərə istinadla baxın (`&s.field`), `.clone()` edin və ya `Option::take()` istifadə edin.",
+      "en": "Borrow the field (`&s.field`), call `.clone()`, or replace it via `Option::take()` / `std::mem::take()`.",
+      "tr": "Alanı referansla okuyun, `.clone()` edin veya `Option::take()` kullanın.",
+      "ar": "استعر الحقل بالمرجع أو استخدم `.clone()` أو `Option::take()`.",
+      "ru": "Заимствуйте поле по ссылке, клонируйте или примените `Option::take()`."
+    },
+    "brokenCode": "struct User { name: String }\nfn get_name(u: &User) -> String {\n    u.name\n}",
+    "compilerOutput": "error[E0507]: cannot move out of `u.name` which is behind a shared reference",
+    "fixedCode": "struct User { name: String }\nfn get_name(u: &User) -> &str {\n    &u.name\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0507.html"
+  },
+  {
+    "code": "E0515",
+    "category": "Lifetimes",
+    "title": {
+      "az": "Lokal dəyişənə istinad qaytarmaq olmaz",
+      "en": "Cannot return reference to local variable",
+      "tr": "Yerel değişkene referans döndürülemez",
+      "ar": "لا يمكن إرجاع مرجع لمتغير محلي",
+      "ru": "Нельзя вернуть ссылку на локальную переменную"
+    },
+    "explanation": {
+      "az": "Funksiya bitəndə lokal dəyişən Stack/Heap-dən silinir; ona qaytarılan istinad asılı (dangling) qalardı.",
+      "en": "Local variables are dropped when the function exits, so returning a reference to them would dangle.",
+      "tr": "Fonksiyon bitince yerel değişken silinir; referans geçersiz olur.",
+      "ar": "تُحرر المتغيرات المحلية عند خروج الدالة مما يجعل المرجع معلقاً.",
+      "ru": "Локальная переменная уничтожается при выходе из функции."
+    },
+    "fix": {
+      "az": "İstinad (`&String`) yerinə sahiblikli tip (`String`) qaytarın.",
+      "en": "Return the owned value (`String`) instead of a borrowed reference.",
+      "tr": "Referans yerine sahipli `String` döndürün.",
+      "ar": "أرجع القيمة المملوكة (`String`) بدلاً من المرجع.",
+      "ru": "Возвращайте владеемый тип (`String`) вместо ссылки."
+    },
+    "brokenCode": "fn make_greeting() -> &str {\n    let s = String::from(\"Salam\");\n    &s\n}",
+    "compilerOutput": "error[E0515]: cannot return reference to local variable `s`",
+    "fixedCode": "fn make_greeting() -> String {\n    String::from(\"Salam\")\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0515.html"
+  },
+  {
+    "code": "E0716",
+    "category": "Lifetimes",
+    "title": {
+      "az": "Müvəqqəti dəyər borc alınarkən silindi",
+      "en": "Temporary value dropped while borrowed",
+      "tr": "Geçici değer ödünç alınırken silindi",
+      "ar": "تم تحرير القيمة المؤقتة أثناء استعارتها",
+      "ru": "Временное значение уничтожено во время заимствования"
+    },
+    "explanation": {
+      "az": "İfadə daxilində hazırlanan adsız müvəqqəti obyekt (məs. `String::from(\"a\").as_str()`) sətir bitən kimi Drop olunur.",
+      "en": "A temporary value created inside a statement is dropped at the semicolon while a reference still points to it.",
+      "tr": "Satır içi geçici değer noktalı virgülde silinir.",
+      "ar": "القيمة المؤقتة تُحرر فور انتهاء السطر رغم بقاء المرجع.",
+      "ru": "Временный объект уничтожается в конце выражения, пока ссылка ещё жива."
+    },
+    "fix": {
+      "az": "Müvəqqəti dəyəri əvvəlcə `let` dəyişəninə bağlayın.",
+      "en": "Bind the temporary value to a `let` variable first so it lives long enough.",
+      "tr": "Geçici değeri önce bir `let` değişkenine atayın.",
+      "ar": "أسند القيمة المؤقتة إلى متغير `let` أولاً.",
+      "ru": "Сохраните временное значение в переменную `let`."
+    },
+    "brokenCode": "fn main() {\n    let s = String::from(\"rust\").as_str();\n    println!(\"{}\", s);\n}",
+    "compilerOutput": "error[E0716]: temporary value dropped while borrowed",
+    "fixedCode": "fn main() {\n    let owned = String::from(\"rust\");\n    let s = owned.as_str();\n    println!(\"{}\", s);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0716.html"
+  },
+  {
+    "code": "E0373",
+    "category": "Concurrency",
+    "title": {
+      "az": "Closure cari funksiyadan uzun yaşaya bilər (move tələb olunur)",
+      "en": "Closure may outlive the current function",
+      "tr": "Closure mevcut fonksiyondan uzun yaşayabilir",
+      "ar": "قد تعيش دالة الإغلاق أطول من الدالة الحالية",
+      "ru": "Замыкание может пережить текущую функцию"
+    },
+    "explanation": {
+      "az": "`thread::spawn` yeni thread-də icra olunduğu üçün lokal dəyişəni borc ala bilməz; sahibliyi `move ||` ilə köçürməlidir.",
+      "en": "`thread::spawn` requires `'static` closures, so captured local variables must be moved in with `move ||`.",
+      "tr": "`thread::spawn` için yerel değişkenler `move ||` ile taşınmalıdır.",
+      "ar": "تتطلب `thread::spawn` نقل ملكية المتغيرات باستخدام `move ||`.",
+      "ru": "`thread::spawn` требует `'static`, поэтому переменные нужно передать через `move ||`."
+    },
+    "fix": {
+      "az": "Closure qarşısına `move` açar sözü əlavə edin.",
+      "en": "Add the `move` keyword before the closure parameters.",
+      "tr": "Closure başına `move` ekleyin.",
+      "ar": "أضف كلمة `move` قبل معاملات الإغلاق.",
+      "ru": "Добавьте ключевое слово `move` перед замыканием."
+    },
+    "brokenCode": "use std::thread;\nfn main() {\n    let v = vec![1, 2, 3];\n    thread::spawn(|| println!(\"{:?}\", v)).join().unwrap();\n}",
+    "compilerOutput": "error[E0373]: closure may outlive the current function, but it borrows `v`",
+    "fixedCode": "use std::thread;\nfn main() {\n    let v = vec![1, 2, 3];\n    thread::spawn(move || println!(\"{:?}\", v)).join().unwrap();\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0373.html"
+  },
+  {
+    "code": "E0505",
+    "category": "Ownership",
+    "title": {
+      "az": "Borc alınmış dəyəri köçürmək olmaz (cannot move out because it is borrowed)",
+      "en": "Cannot move out of value because it is borrowed",
+      "tr": "Ödünç alınmış değer taşınamaz",
+      "ar": "لا يمكن نقل ملكية قيمة وهي مستعارة حالياً",
+      "ru": "Нельзя переместить значение, пока оно заимствовано"
+    },
+    "explanation": {
+      "az": "Aktiv `&x` istinadı hələ istifadə olunarkən `x`-i başqa funksiyaya və ya `drop(x)`-ə köçürmək istinadı asılı qoyardı.",
+      "en": "Moving `x` while a live reference `&x` is still used later would dangle that reference.",
+      "tr": "Aktif bir `&x` referansı sürerken `x` taşınamaz.",
+      "ar": "نقل `x` مع بقاء مرجع `&x` نشطاً يفسد المرجع.",
+      "ru": "Перемещение `x` при живой ссылке `&x` оставило бы висячий указатель."
+    },
+    "fix": {
+      "az": "İstinadın son istifadəsini move əməliyyatından əvvələ çəkin.",
+      "en": "Finish using the reference before moving the owned value.",
+      "tr": "Referansın kullanımını taşıma işleminden önce bitirin.",
+      "ar": "أنهِ استخدام المرجع قبل نقل الملكية.",
+      "ru": "Завершите работу со ссылкой до перемещения значения."
+    },
+    "brokenCode": "fn main() {\n    let s = String::from(\"rust\");\n    let r = &s;\n    drop(s);\n    println!(\"{}\", r);\n}",
+    "compilerOutput": "error[E0505]: cannot move out of `s` because it is borrowed",
+    "fixedCode": "fn main() {\n    let s = String::from(\"rust\");\n    let r = &s;\n    println!(\"{}\", r);\n    drop(s);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0505.html"
+  },
+  {
+    "code": "E0282",
+    "category": "Types",
+    "title": {
+      "az": "Tip annotasiyası tələb olunur (type annotations needed)",
+      "en": "Type annotations needed",
+      "tr": "Tip belirtimi gerekiyor",
+      "ar": "مطلوب تحديد النوع صراحةً",
+      "ru": "Требуются аннотации типов"
+    },
+    "explanation": {
+      "az": "`.collect()` və ya `.parse()` kimi generik metodlar bir neçə tip qaytara bildiyi üçün kompilyator hansı tipi seçəcəyini bilmir.",
+      "en": "Generic methods like `.collect()` or `.parse()` can produce multiple target types, so rustc needs a hint.",
+      "tr": "`.collect()` veya `.parse()` gibi generic çağrılarda hedef tip belirsizdir.",
+      "ar": "الدوال المعممة مثل `.collect()` تحتاج تلميحاً للنوع المستهدف.",
+      "ru": "Обобщённым методам вроде `.collect()` нужна подсказка целевого типа."
+    },
+    "fix": {
+      "az": "Dəyişənə tip verin (`let v: Vec<_>`) və ya turbofish (`collect::<Vec<_>>()`) yazın.",
+      "en": "Add a binding type (`let v: Vec<_>`) or turbofish syntax (`.collect::<Vec<_>>()`).",
+      "tr": "Değişkene tip ekleyin veya turbofish (`::<Vec<_>>`) kullanın.",
+      "ar": "حدد نوع المتغير أو استخدم صيغة turbofish (`::<Vec<_>>`).",
+      "ru": "Укажите тип переменной или turbofish (`::<Vec<_>>`)."
+    },
+    "brokenCode": "fn main() {\n    let nums = (1..5).collect();\n    println!(\"{:?}\", nums);\n}",
+    "compilerOutput": "error[E0282]: type annotations needed\n  | let nums = (1..5).collect();\n  |     ^^^^ consider giving `nums` an explicit type",
+    "fixedCode": "fn main() {\n    let nums: Vec<i32> = (1..5).collect();\n    println!(\"{:?}\", nums);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0282.html"
+  },
+  {
+    "code": "E0599",
+    "category": "Traits",
+    "title": {
+      "az": "Bu tipdə belə metod tapılmadı (no method named X found)",
+      "en": "No method found for type (trait not in scope)",
+      "tr": "Tip üzerinde belirtilen metot bulunamadı",
+      "ar": "لم يتم العثور على الدالة لهذا النوع (السمة غير مستوردة)",
+      "ru": "Метод не найден (трейт не импортирован)"
+    },
+    "explanation": {
+      "az": "Rust-da trait metodlarını çağırmaq üçün həmin trait mütləq `use` ilə cari əhatə dairəsinə gətirilməlidir (məs. `use std::io::Write;`).",
+      "en": "Trait methods are only callable when the trait itself is brought into scope with `use`.",
+      "tr": "Trait metotları yalnızca ilgili trait `use` ile içe aktarıldığında çağrılabilir.",
+      "ar": "استدعاء دوال أي Trait يتطلب استيرادها أولاً عبر `use`.",
+      "ru": "Методы трейта доступны только после импорта самого трейта через `use`."
+    },
+    "fix": {
+      "az": "Kompilyatorun kömək sətrində göstərdiyi `use ...;` sətirini faylın başına əlavə edin.",
+      "en": "Import the trait suggested in rustc's help line (e.g., `use std::io::Write;`).",
+      "tr": "Derleyicinin önerdiği `use` satırını ekleyin.",
+      "ar": "أضف سطر `use` الذي يقترحه المترجم.",
+      "ru": "Добавьте предложенный компилятором `use`."
+    },
+    "brokenCode": "fn main() {\n    let mut buf = Vec::new();\n    buf.write_all(b\"hi\").unwrap();\n}",
+    "compilerOutput": "error[E0599]: no method named `write_all` found for struct `Vec<_>`\nhelp: items from traits can only be used if the trait is in scope: `use std::io::Write;`",
+    "fixedCode": "use std::io::Write;\nfn main() {\n    let mut buf = Vec::new();\n    buf.write_all(b\"hi\").unwrap();\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0599.html"
+  },
+  {
+    "code": "E0369",
+    "category": "Traits",
+    "title": {
+      "az": "İkili operator bu tipə tətbiq oluna bilməz (missing PartialEq/Add)",
+      "en": "Binary operation cannot be applied to type",
+      "tr": "İkili işlem bu tipe uygulanamaz",
+      "ar": "لا يمكن تطبيق العملية الثنائية على هذا النوع",
+      "ru": "Бинарная операция неприменима к типу"
+    },
+    "explanation": {
+      "az": "Öz hazırladığınız struct-ları `==` ilə müqayisə etmək üçün `#[derive(PartialEq)]`, `+` üçün isə `std::ops::Add` lazımdır.",
+      "en": "Comparing custom structs with `==` requires `PartialEq`, and arithmetic operators require `std::ops::*`.",
+      "tr": "Özel struct'ları `==` ile karşılaştırmak için `#[derive(PartialEq)]` gerekir.",
+      "ar": "مقارنة الهياكل بـ `==` تتطلب `#[derive(PartialEq)]`.",
+      "ru": "Для сравнения структур через `==` нужен `#[derive(PartialEq)]`."
+    },
+    "fix": {
+      "az": "Strukturun üzərinə `#[derive(PartialEq, Eq)]` əlavə edin.",
+      "en": "Derive `#[derive(PartialEq, Eq)]` on your struct or enum.",
+      "tr": "Yapıya `#[derive(PartialEq, Eq)]` ekleyin.",
+      "ar": "أضف `#[derive(PartialEq, Eq)]` فوق الهيكل.",
+      "ru": "Добавьте `#[derive(PartialEq, Eq)]`."
+    },
+    "brokenCode": "struct Id(u32);\nfn main() { assert!(Id(1) == Id(1)); }",
+    "compilerOutput": "error[E0369]: binary operation `==` cannot be applied to type `Id`",
+    "fixedCode": "#[derive(PartialEq, Eq)]\nstruct Id(u32);\nfn main() { assert!(Id(1) == Id(1)); }",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0369.html"
+  },
+  {
+    "code": "E0425",
+    "category": "Resolution",
+    "title": {
+      "az": "Bu əhatə dairəsində belə dəyişən/funksiya tapılmadı",
+      "en": "Cannot find value or function in this scope",
+      "tr": "Bu kapsamda değer veya fonksiyon bulunamadı",
+      "ar": "تعذر العثور على المتغير أو الدالة في هذا النطاق",
+      "ru": "Значение или функция не найдены в области видимости"
+    },
+    "explanation": {
+      "az": "Ad səhv yazılıb, başqa blokda elan olunub və ya moduldan `use` ilə idxal edilməyib.",
+      "en": "The identifier is misspelled, declared in an inner scope, or missing a `use` import.",
+      "tr": "Ad hatalı yazılmış, iç blokta kalmış veya `use` ile içe aktarılmamış.",
+      "ar": "الاسم مكتوب بشكل خاطئ أو معرف في نطاق داخلي أو ينقصه `use`.",
+      "ru": "Опечатка в имени, другая область видимости или отсутствует `use`."
+    },
+    "fix": {
+      "az": "Yazılışı düzəldin və ya uyğun `use` yolunu əlavə edin.",
+      "en": "Fix the spelling or import the item with `use`.",
+      "tr": "Yazımı düzeltin veya `use` ekleyin.",
+      "ar": "صحّح الاسم أو أضف استيراد `use`.",
+      "ru": "Исправьте имя или добавьте `use`."
+    },
+    "brokenCode": "fn main() {\n    println!(\"{}\", count);\n}",
+    "compilerOutput": "error[E0425]: cannot find value `count` in this scope",
+    "fixedCode": "fn main() {\n    let count = 10;\n    println!(\"{}\", count);\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0425.html"
+  },
+  {
+    "code": "E0433",
+    "category": "Resolution",
+    "title": {
+      "az": "Elan olunmamış crate və ya modul (failed to resolve)",
+      "en": "Failed to resolve: use of undeclared crate or module",
+      "tr": "Tanımlanmamış crate veya modül",
+      "ar": "فشل الحل: حزمة أو وحدة غير معلنة",
+      "ru": "Необъявленный крейт или модуль"
+    },
+    "explanation": {
+      "az": "İstifadə olunan crate `Cargo.toml`-a əlavə edilməyib və ya lokal modul `mod name;` ilə bəyan olunmayıb.",
+      "en": "The referenced crate is missing from `Cargo.toml`, or a local module lacks `mod name;`.",
+      "tr": "Crate Cargo.toml'da yok veya yerel modül `mod` ile bildirilmemiş.",
+      "ar": "الحزمة غير مضافة في Cargo.toml أو الوحدة غير معلنة بـ `mod`.",
+      "ru": "Крейт не добавлен в `Cargo.toml` или отсутствует объявление `mod`."
+    },
+    "fix": {
+      "az": "`cargo add <crate>` icra edin və ya `mod my_mod;` əlavə edin.",
+      "en": "Add the dependency via `cargo add <crate>` or declare `mod my_mod;`.",
+      "tr": "`cargo add` çalıştırın veya `mod` ekleyin.",
+      "ar": "أضف الحزمة بـ `cargo add` أو عرّف `mod`.",
+      "ru": "Выполните `cargo add` или объявите `mod`."
+    },
+    "brokenCode": "fn main() {\n    let m = HashMap::new();\n}",
+    "compilerOutput": "error[E0433]: failed to resolve: use of undeclared type `HashMap`",
+    "fixedCode": "use std::collections::HashMap;\nfn main() {\n    let _m: HashMap<&str, i32> = HashMap::new();\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0433.html"
+  },
+  {
+    "code": "E0038",
+    "category": "Traits",
+    "title": {
+      "az": "Trait dyn obyekti kimi istifadə oluna bilməz (not dyn-compatible)",
+      "en": "The trait cannot be made into a trait object (dyn)",
+      "tr": "Trait, dyn nesnesine dönüştürülemez",
+      "ar": "لا يمكن تحويل السمة إلى كائن dyn",
+      "ru": "Трейт несовместим с dyn (не объектно-безопасен)"
+    },
+    "explanation": {
+      "az": "`Self` qaytaran və ya generik metodları olan trait-lər dinamik vtable (`dyn Trait`) qura bilmir.",
+      "en": "Traits with generic methods or methods returning bare `Self` cannot build a dynamic vtable.",
+      "tr": "Generic metot veya çıplak `Self` döndüren trait'ler `dyn` olamaz.",
+      "ar": "السمات التي تحتوي دوال معممة أو تعيد `Self` لا تدعم `dyn`.",
+      "ru": "Трейты с дженерик-методами или возвратом `Self` не могут стать `dyn Trait`."
+    },
+    "fix": {
+      "az": "Statik generik (`<T: MyTrait>`) istifadə edin və ya metodu `where Self: Sized` ilə məhdudlaşdırın.",
+      "en": "Use static dispatch (`<T: MyTrait>`) or bound non-dyn methods with `where Self: Sized`.",
+      "tr": "Statik generic kullanın veya `where Self: Sized` ekleyin.",
+      "ar": "استخدم التعميم الثابت `<T: MyTrait>` أو قيد `where Self: Sized`.",
+      "ru": "Используйте статическую диспетчеризацию `<T: MyTrait>` или `where Self: Sized`."
+    },
+    "brokenCode": "trait Cloner { fn dup(&self) -> Self; }\nfn use_it(_x: &dyn Cloner) {}",
+    "compilerOutput": "error[E0038]: the trait `Cloner` is not dyn compatible",
+    "fixedCode": "trait Cloner { fn dup(&self) -> Box<dyn Cloner>; }\nfn use_it(_x: &dyn Cloner) {}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0038.html"
+  },
+  {
+    "code": "E0204",
+    "category": "Ownership",
+    "title": {
+      "az": "Copy olmayan sahəsi olan struct `Copy` ola bilməz",
+      "en": "The trait `Copy` cannot be implemented for type with non-Copy fields",
+      "tr": "Copy olmayan alanı olan struct `Copy` olamaz",
+      "ar": "لا يمكن تطبيق `Copy` على هيكل يحتوي حقولاً غير قابلة للنسخ",
+      "ru": "Трейт `Copy` нельзя реализовать при полях без `Copy`"
+    },
+    "explanation": {
+      "az": "`String` və `Vec<T>` Heap sahibliyi daşıdığı üçün `#[derive(Copy)]` onların olduğu struct-da qadağandır.",
+      "en": "Types holding heap owners (`String`, `Vec`) cannot be bitwise copied, so `Copy` is rejected.",
+      "tr": "`String` veya `Vec` içeren yapılar bit düzeyinde kopyalanamaz.",
+      "ar": "الهياكل التي تحتوي `String` أو `Vec` لا تقبل `Copy`.",
+      "ru": "Типы с `String` или `Vec` нельзя копировать побитово."
+    },
+    "fix": {
+      "az": "`Copy`-ni çıxarıb yalnız `#[derive(Clone)]` saxlayın.",
+      "en": "Remove `Copy` and keep `#[derive(Clone)]`.",
+      "tr": "`Copy`'yi kaldırıp `#[derive(Clone)]` bırakın.",
+      "ar": "احذف `Copy` واحتفظ بـ `#[derive(Clone)]`.",
+      "ru": "Уберите `Copy`, оставив `#[derive(Clone)]`."
+    },
+    "brokenCode": "#[derive(Copy, Clone)]\nstruct User { name: String }",
+    "compilerOutput": "error[E0204]: the trait `Copy` cannot be implemented for this type; field `name` does not implement `Copy`",
+    "fixedCode": "#[derive(Clone)]\nstruct User { name: String }",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0204.html"
+  },
+  {
+    "code": "E0117",
+    "category": "Traits",
+    "title": {
+      "az": "Orphan Rule: Xarici tipə xarici trait tətbiq etmək olmaz",
+      "en": "Orphan Rule: Only local traits can be implemented for external types",
+      "tr": "Orphan Kuralı: Dış tipe dış trait uygulanamaz",
+      "ar": "قاعدة اليتيم: لا يمكن تطبيق سمة خارجية على نوع خارجي",
+      "ru": "Правило сирот: нельзя реализовать внешний трейт для внешнего типа"
+    },
+    "explanation": {
+      "az": "Məsələn `Display` (std) trait-ini `Vec<T>` (std) üzərində tətbiq etmək ekosistemdə ziddiyyət hazırlayardı.",
+      "en": "Implementing an external trait (e.g., `Display`) on an external type (e.g., `Vec`) breaks crate coherence.",
+      "tr": "Dış bir trait'i dış bir tipe doğrudan uygulamak çakışmaya yol açar.",
+      "ar": "تطبيق سمة خارجية على نوع خارجي يسبب تعارضاً بين الحزم.",
+      "ru": "Реализация чужого трейта для чужого типа нарушает когерентность."
+    },
+    "fix": {
+      "az": "Newtype sarğısı hazırlayın: `struct MyVec(Vec<i32>);` və trait-i onun üzərində yazın.",
+      "en": "Wrap the external type in a local Newtype: `struct Wrapper(Vec<i32>);`.",
+      "tr": "Newtype sarmalayıcısı (`struct Wrapper(Vec<i32>);`) kullanın.",
+      "ar": "غلف النوع الخارجي بنمط Newtype محلي.",
+      "ru": "Оберните внешний тип в локальный Newtype: `struct Wrapper(Vec<i32>);`."
+    },
+    "brokenCode": "use std::fmt;\nimpl fmt::Display for Vec<i32> { /* ... */ }",
+    "compilerOutput": "error[E0117]: only traits defined in the current crate can be implemented for types defined outside of the crate",
+    "fixedCode": "use std::fmt;\nstruct IntList(Vec<i32>);\nimpl fmt::Display for IntList {\n    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result { write!(f, \"{:?}\", self.0) }\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0117.html"
+  },
+  {
+    "code": "E0621",
+    "category": "Lifetimes",
+    "title": {
+      "az": "Parametrdə açıq lifetime tələb olunur",
+      "en": "Explicit lifetime required in parameter type",
+      "tr": "Parametrede açık yaşam süresi gerekli",
+      "ar": "مطلوب تحديد فترة حياة صريحة في المعامل",
+      "ru": "Требуется явное время жизни в параметре"
+    },
+    "explanation": {
+      "az": "İki istinaddan birini qaytaran funksiyada ikinci parametrin ömrü çıxış `'a` ömrü ilə əlaqələndirilməyib.",
+      "en": "A borrowed parameter returned by the function lacks the `'a` lifetime annotation matching the return type.",
+      "tr": "Döndürülen ikinci referans parametresi `'a` ile eşleştirilmemiş.",
+      "ar": "المعامل المرجعي المعاد يفتقر لتوصيف فترة الحياة `'a`.",
+      "ru": "Возвращаемый ссылочный параметр не связан с `'a`."
+    },
+    "fix": {
+      "az": "Hər iki giriş istinadına `&'a` əlavə edin.",
+      "en": "Annotate the parameter with `&'a` to tie it to the return lifetime.",
+      "tr": "Her iki parametreye de `&'a` ekleyin.",
+      "ar": "أضف `&'a` لكلا المعاملين.",
+      "ru": "Добавьте `&'a` обоим параметрам."
+    },
+    "brokenCode": "fn choose<'a>(a: &'a str, b: &str) -> &'a str {\n    if a.is_empty() { b } else { a }\n}",
+    "compilerOutput": "error[E0621]: explicit lifetime required in the type of `b`",
+    "fixedCode": "fn choose<'a>(a: &'a str, b: &'a str) -> &'a str {\n    if a.is_empty() { b } else { a }\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0621.html"
+  },
+  {
+    "code": "E0521",
+    "category": "Lifetimes",
+    "title": {
+      "az": "Borc götürülmüş məlumat funksiya/task sərhədindən kənara çıxır",
+      "en": "Borrowed data escapes outside of function / closure",
+      "tr": "Ödünç alınan veri fonksiyon/closure dışına çıkıyor",
+      "ar": "البيانات المستعارة تتسرب خارج نطاق الدالة أو المهمة",
+      "ru": "Заимствованные данные выходят за пределы функции / замыкания"
+    },
+    "explanation": {
+      "az": "`tokio::spawn` və ya `thread::spawn` `'static` ömür tələb etdiyi halda lokal `&str` və ya `&T` istinadı ötürülüb.",
+      "en": "A local reference (`&T`) was captured by a `'static` boundary such as `tokio::spawn` or `std::thread::spawn`.",
+      "tr": "`tokio::spawn` veya `thread::spawn` `'static` isterken yerel `&T` referansı yakalandı.",
+      "ar": "تم تمرير مرجع محلي `&T` إلى مهمة تتطلب `'static` مثل `tokio::spawn`.",
+      "ru": "Локальная ссылка `&T` попала в `'static`-задачу (`tokio::spawn` или `thread::spawn`)."
+    },
+    "fix": {
+      "az": "Sahibliyi `String` / `Arc<T>` kimi klonlayıb `move` blokuna verin və ya `std::thread::scope` istifadə edin.",
+      "en": "Clone owned data (`String` or `Arc<T>`) into a `move` closure, or use `std::thread::scope` for scoped borrows.",
+      "tr": "`String` veya `Arc<T>` klonlayıp `move` ile aktarın ya da `thread::scope` kullanın.",
+      "ar": "انسخ ملكية البيانات (`String` أو `Arc<T>`) داخل `move` أو استخدم `thread::scope`.",
+      "ru": "Передайте владеемые данные (`String` / `Arc<T>`) через `move` или используйте `std::thread::scope`."
+    },
+    "brokenCode": "fn spawn_log(msg: &str) {\n    std::thread::spawn(move || println!(\"{msg}\"));\n}",
+    "compilerOutput": "error[E0521]: borrowed data escapes outside of function\n  --> src/main.rs:2:5\n   | argument requires that `msg` is borrowed for `'static`",
+    "fixedCode": "fn spawn_log(msg: &str) {\n    let owned = msg.to_owned();\n    std::thread::spawn(move || println!(\"{owned}\"));\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0521.html"
+  },
+  {
+    "code": "E0271",
+    "category": "Traits",
+    "title": {
+      "az": "Əlaqəli tip uyğunsuzluğu (Associated type mismatch)",
+      "en": "Type mismatch resolving associated type",
+      "tr": "İlişkili tip (associated type) uyuşmazlığı",
+      "ar": "عدم تطابق النوع المرتبط (Associated Type)",
+      "ru": "Несоответствие ассоциированного типа"
+    },
+    "explanation": {
+      "az": "`Iterator<Item = i32>` gözləyən funksiyaya `&i32` qaytaran iterator (məs. `slice.iter()`) ötürülüb.",
+      "en": "A trait bound expected an associated type like `Iterator<Item = i32>`, but received `Iterator<Item = &i32>`.",
+      "tr": "`Iterator<Item = i32>` beklenirken `&i32` üreten iterator verildi.",
+      "ar": "تتوقع الدالة `Iterator<Item = i32>` لكن تم تمرير iterator يعيد `&i32`.",
+      "ru": "Ожидался `Iterator<Item = i32>`, но передан итератор с `Item = &i32`."
+    },
+    "fix": {
+      "az": "`.copied()` və ya `.cloned()` çağıraraq `&T`-ni `T`-yə çevirin.",
+      "en": "Call `.copied()` (for `Copy` types) or `.cloned()` to turn `Item = &T` into `Item = T`.",
+      "tr": "`.copied()` veya `.cloned()` çağırarak `&T` öğelerini `T` yapın.",
+      "ar": "استدعِ `.copied()` أو `.cloned()` لتحويل `&T` إلى `T`.",
+      "ru": "Вызовите `.copied()` или `.cloned()`, чтобы преобразовать `&T` в `T`."
+    },
+    "brokenCode": "fn sum_all(it: impl Iterator<Item = i32>) -> i32 { it.sum() }\nfn main() { let v = [1, 2, 3]; sum_all(v.iter()); }",
+    "compilerOutput": "error[E0271]: type mismatch resolving `<Iter<'_, i32> as Iterator>::Item == i32`\n  expected `i32`, found `&i32`",
+    "fixedCode": "fn sum_all(it: impl Iterator<Item = i32>) -> i32 { it.sum() }\nfn main() { let v = [1, 2, 3]; println!(\"{}\", sum_all(v.iter().copied())); }",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0271.html"
+  },
+  {
+    "code": "E0594",
+    "category": "Mutability",
+    "title": {
+      "az": "`Arc<T>` və ya dəyişməz istinad içindəki sahəyə yazmaq olmaz",
+      "en": "Cannot assign to data in an `Arc` or immutable borrow",
+      "tr": "`Arc` veya değişmez referans içindeki veriye atama yapılamaz",
+      "ar": "لا يمكن التعديل على البيانات داخل `Arc` أو مرجع ثابت",
+      "ru": "Невозможно изменить данные внутри `Arc` или неизменяемой ссылки"
+    },
+    "explanation": {
+      "az": "`Arc<T>` və `Rc<T>` yalnız `Deref` (dəyişməz `&T`) verir, çünki eyni anda bir neçə sahibi ola bilər.",
+      "en": "`Arc<T>` and `Rc<T>` only hand out shared `&T` references because multiple owners may exist simultaneously.",
+      "tr": "`Arc<T>` birden fazla sahibi olabileceği için yalnızca `&T` verir.",
+      "ar": "تمنح `Arc<T>` مراجع مشتركة `&T` فقط لأنها قد تملك عدة مالكين.",
+      "ru": "`Arc<T>` выдаёт только `&T`, так как у значения может быть несколько владельцев."
+    },
+    "fix": {
+      "az": "Daxili dəyişkənlik üçün `Arc<Mutex<T>>`, `Arc<RwLock<T>>` və ya `Arc<AtomicUsize>` istifadə edin.",
+      "en": "Wrap the inner value in `Mutex<T>`, `RwLock<T>`, or an atomic type (`Arc<AtomicUsize>`).",
+      "tr": "İç değeri `Mutex<T>` veya atomik tip (`Arc<AtomicUsize>`) ile sarın.",
+      "ar": "غلف القيمة الداخلية بـ `Mutex<T>` أو نوع ذري `AtomicUsize`.",
+      "ru": "Оберните значение в `Mutex<T>`, `RwLock<T>` или атомик (`Arc<AtomicUsize>`)."
+    },
+    "brokenCode": "use std::sync::Arc;\nfn main() { let n = Arc::new(0u32); *n += 1; }",
+    "compilerOutput": "error[E0594]: cannot assign to data in an `Arc`\n  trait `DerefMut` is required to modify through a dereference",
+    "fixedCode": "use std::sync::{Arc, atomic::{AtomicU32, Ordering}};\nfn main() { let n = Arc::new(AtomicU32::new(0)); n.fetch_add(1, Ordering::Relaxed); }",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0594.html"
+  },
+  {
+    "code": "E0119",
+    "category": "Traits",
+    "title": {
+      "az": "Ziddiyyətli trait tətbiqi (Conflicting implementations)",
+      "en": "Conflicting implementations of trait",
+      "tr": "Çakışan trait uygulamaları",
+      "ar": "تعارض في تطبيقات الـ Trait",
+      "ru": "Конфликтующие реализации трейта"
+    },
+    "explanation": {
+      "az": "Eyni tip üçün bir trait iki dəfə (çox vaxt blanket `impl<T: ...>` ilə) tətbiq olunub.",
+      "en": "Two `impl` blocks overlap for the same type — commonly colliding with `core`'s blanket `impl<T> From<T> for T`.",
+      "tr": "Aynı tip için iki `impl` bloğu çakışıyor (genellikle blanket impl ile).",
+      "ar": "تداخل تطبيقان للـ Trait على نفس النوع.",
+      "ru": "Два блока `impl` перекрываются для одного типа (часто конфликт с blanket impl)."
+    },
+    "fix": {
+      "az": "Newtype sarğısı (`struct Wrapper(T);`) istifadə edin və ya ümumi `impl<T>` əvəzinə konkret tiplər üçün tətbiq edin.",
+      "en": "Use a newtype wrapper (`struct MyWrap(T);`) or implement the trait for concrete types instead of an overlapping generic.",
+      "tr": "Newtype sarıcı (`struct MyWrap(T);`) kullanın veya somut tipler için uygulayın.",
+      "ar": "استخدم نمط Newtype (`struct MyWrap(T);`) أو طبّقه على أنواع محددة.",
+      "ru": "Используйте newtype-обёртку (`struct MyWrap(T);`) или реализуйте трейт для конкретных типов."
+    },
+    "brokenCode": "trait Tag {}\nimpl<T> Tag for T {}\nimpl Tag for i32 {}",
+    "compilerOutput": "error[E0119]: conflicting implementations of trait `Tag` for type `i32`",
+    "fixedCode": "trait Tag {}\nstruct CustomInt(i32);\nimpl Tag for CustomInt {}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0119.html"
+  },
+  {
+    "code": "E0275",
+    "category": "Traits",
+    "title": {
+      "az": "Rekursiv trait yoxlamasında daşma (Overflow evaluating requirement)",
+      "en": "Overflow evaluating the trait requirement",
+      "tr": "Trait gereksinimi değerlendirilirken taşma",
+      "ar": "تجاوز حد التعمق عند تقييم شروط الـ Trait",
+      "ru": "Переполнение рекурсии при проверке ограничений трейта"
+    },
+    "explanation": {
+      "az": "Özünü sonsuz rekursiya ilə çağıran generic struct və ya trait bound kompilyatorun dərinlik limitini aşıb.",
+      "en": "A self-referential generic trait bound caused infinite recursion during trait resolution.",
+      "tr": "Kendine referans veren generic trait koşulu sonsuz özyinelemeye yol açtı.",
+      "ar": "شرط Trait عام يستدعي نفسه بشكل لا نهائي وقت الترجمة.",
+      "ru": "Рекурсивное ограничение трейта вызвало бесконечную рекурсию при разрешении типов."
+    },
+    "fix": {
+      "az": "Rekursiv halı `Box<dyn Trait>` və ya konkret baza tipi ilə qırın.",
+      "en": "Break the recursive type expansion with `Box<dyn Trait>` or concrete indirection.",
+      "tr": "Özyinelemeyi `Box<dyn Trait>` veya somut tip ile kırın.",
+      "ar": "اكسر التداخل اللانهائي باستخدام `Box<dyn Trait>`.",
+      "ru": "Разорвите рекурсию типов с помощью `Box<dyn Trait>`."
+    },
+    "brokenCode": "trait Check {}\nstruct Wrap<T>(T);\nimpl<T> Check for T where Wrap<T>: Check {}",
+    "compilerOutput": "error[E0275]: overflow evaluating the requirement `Wrap<Wrap<...>>: Check`",
+    "fixedCode": "trait Check {}\nstruct Wrap<T>(T);\nimpl Check for i32 {}\nimpl<T: Check> Check for Wrap<T> {}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0275.html"
+  },
+  {
+    "code": "E0503",
+    "category": "Borrowing",
+    "title": {
+      "az": "Dəyişən aktiv `&mut` borcunda ikən oxuna bilməz",
+      "en": "Cannot use value because it was mutably borrowed",
+      "tr": "Değiştirilebilir olarak ödünç alınan değer kullanılamaz",
+      "ar": "لا يمكن قراءة قيمة أثناء استعارتها للتعديل",
+      "ru": "Нельзя использовать значение, пока оно заимствовано изменяемо"
+    },
+    "explanation": {
+      "az": "`&mut x` istinadı hələ sonrakı sətirdə istifadə olunduğu üçün `x`-i birbaşa oxumaq qadağandır.",
+      "en": "Reading `x` directly while a mutable reference `&mut x` is still live violates Rust's aliasing XOR mutability rule.",
+      "tr": "`&mut x` referansı hâlâ aktifken `x` doğrudan okunamaz.",
+      "ar": "قراءة `x` مباشرة بينما المرجع `&mut x` ما زال حياً تخالف قواعد الاستعارة.",
+      "ru": "Чтение `x` при живой изменяемой ссылке `&mut x` нарушает правило aliasing XOR mutability."
+    },
+    "fix": {
+      "az": "`&mut` istinadı vasitəsilə oxuyun (`*r`) və ya `&mut` istifadəsini `x`-i oxumazdan əvvəl bitirin.",
+      "en": "Read through the mutable reference (`*r`), or finish using `r` before reading `x`.",
+      "tr": "Değeri `*r` üzerinden okuyun veya `r` kullanımını önce bitirin.",
+      "ar": "اقرأ عبر `*r` أو أنهِ استخدام المرجع المتغير أولاً.",
+      "ru": "Читайте через `*r` или завершите использование `r` до обращения к `x`."
+    },
+    "brokenCode": "fn main() {\n    let mut x = 5;\n    let r = &mut x;\n    println!(\"{x}\");\n    *r += 1;\n}",
+    "compilerOutput": "error[E0503]: cannot use `x` because it was mutably borrowed",
+    "fixedCode": "fn main() {\n    let mut x = 5;\n    let r = &mut x;\n    *r += 1;\n    println!(\"{x}\");\n}",
+    "officialUrl": "https://doc.rust-lang.org/error_codes/E0503.html"
+  }
+]

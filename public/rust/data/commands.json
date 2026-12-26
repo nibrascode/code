@@ -1,0 +1,4121 @@
+[
+  {
+    "id": "cargo-new",
+    "command": "cargo new",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo new [OPTIONS] <PATH>",
+    "parameters": {
+      "az": "<PATH>: Yeni layihə qovluğunun adı",
+      "en": "<PATH>: Directory path for the new package",
+      "tr": "<PATH>: Yeni paket klasör yolu",
+      "ar": "<PATH>: مسار مجلد المشروع الجديد",
+      "ru": "<PATH>: Путь к директории нового пакета"
+    },
+    "summary": {
+      "az": "Yeni Cargo layihəsi (binar və ya kitabxana) hazırlayır.",
+      "en": "Creates a new Cargo package directory with Cargo.toml and src/.",
+      "tr": "Yeni bir Cargo paketi (ikili veya kütüphane) oluşturur.",
+      "ar": "ينشئ مشروع Cargo جديداً مع ملف Cargo.toml ومجلد src/.",
+      "ru": "Создаёт новый пакет Cargo с Cargo.toml и src/."
+    },
+    "explanation": {
+      "az": "Standart Rust layihə strukturunu, Git repozitoriyasını və giriş faylını (main.rs və ya lib.rs) avtomatik qurur.",
+      "en": "Scaffolds a standard Cargo package including Cargo.toml, src/main.rs (or src/lib.rs), and initializes a Git repository by default.",
+      "tr": "Cargo.toml, src/main.rs (veya lib.rs) ve varsayılan Git deposunu otomatik oluşturur.",
+      "ar": "يجهّز هيكل مشروع Rust القياسي ومستودع Git تلقائياً.",
+      "ru": "Автоматически формирует структуру проекта, Cargo.toml и Git-репозиторий."
+    },
+    "flags": [
+      {
+        "flag": "--bin",
+        "desc": {
+          "az": "Binar tətbiq hazırlayır (susmaya görə)",
+          "en": "Create a binary application (default)",
+          "tr": "Çalıştırılabilir uygulama oluşturur (varsayılan)",
+          "ar": "إنشاء تطبيق تنفيذي (افتراضي)",
+          "ru": "Создать бинарное приложение (по умолчанию)"
+        }
+      },
+      {
+        "flag": "--lib",
+        "desc": {
+          "az": "Kitabxana (src/lib.rs) hazırlayır",
+          "en": "Create a library crate (src/lib.rs)",
+          "tr": "Kütüphane paketi (src/lib.rs) oluşturur",
+          "ar": "إنشاء مكتبة (src/lib.rs)",
+          "ru": "Создать библиотечный крейт (src/lib.rs)"
+        }
+      },
+      {
+        "flag": "--edition <YEAR>",
+        "desc": {
+          "az": "Rust edition (2015, 2018, 2021, 2024)",
+          "en": "Set Rust edition (2015, 2018, 2021, 2024)",
+          "tr": "Rust sürümünü (edition) belirler",
+          "ar": "تحديد إصدار لغة Rust",
+          "ru": "Задать редакцию Rust"
+        }
+      },
+      {
+        "flag": "--vcs <none|git>",
+        "desc": {
+          "az": "Versiya nəzarət sistemini seçir",
+          "en": "Initialize VCS or pass none",
+          "tr": "Sürüm kontrol sistemini seçer",
+          "ar": "تحديد نظام التحكم بالإصدارات",
+          "ru": "Выбрать систему контроля версий"
+        }
+      }
+    ],
+    "examples": [
+      "cargo new nibras_api",
+      "cargo new --lib core_utils --edition 2021"
+    ],
+    "expectedOutput": "    Creating binary (application) `nibras_api` package",
+    "commonError": {
+      "az": "destination `/path` already exists",
+      "en": "destination `/path` already exists",
+      "tr": "destination `/path` already exists",
+      "ar": "destination `/path` already exists",
+      "ru": "destination `/path` already exists"
+    },
+    "solution": {
+      "az": "Mövcud qovluqda layihə başlatmaq üçün `cargo init` istifadə edin.",
+      "en": "Use `cargo init` inside an existing directory instead of `cargo new`.",
+      "tr": "Mevcut klasör için `cargo init` kullanın.",
+      "ar": "استخدم `cargo init` داخل المجلد الموجود بدلاً من `cargo new`.",
+      "ru": "Для существующей директории используйте `cargo init`."
+    },
+    "related": [
+      "cargo-init",
+      "cargo-build",
+      "cargo-run"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-new.html"
+  },
+  {
+    "id": "cargo-init",
+    "command": "cargo init",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo init [OPTIONS] [PATH]",
+    "parameters": {
+      "az": "[PATH]: İstəyə bağlı hədəf qovluq (susmaya görə cari qovluq)",
+      "en": "[PATH]: Optional target directory (defaults to current directory)",
+      "tr": "[PATH]: İsteğe bağlı hedef klasör",
+      "ar": "[PATH]: المجلد المستهدف (المجلد الحالي افتراضياً)",
+      "ru": "[PATH]: Целевая директория (по умолчанию текущая)"
+    },
+    "summary": {
+      "az": "Mövcud qovluqda yeni Cargo paketi başladır.",
+      "en": "Initializes a new Cargo package in an existing directory.",
+      "tr": "Mevcut klasörde yeni Cargo paketi başlatır.",
+      "ar": "يهيئ مشروع Cargo جديداً داخل مجلد موجود مسبقاً.",
+      "ru": "Инициализирует пакет Cargo в существующей директории."
+    },
+    "explanation": {
+      "az": "Artıq mövcud olan layihə və ya Git qovluğunun içində yeni alt-qovluq açmadan Cargo.toml və src/ hazırlayır.",
+      "en": "Adds Cargo.toml and src/ directly inside an existing folder without creating a nested directory.",
+      "tr": "Mevcut klasörün içine yeni alt klasör açmadan Cargo.toml ve src/ ekler.",
+      "ar": "يضيف Cargo.toml و src/ مباشرة داخل المجلد الحالي دون إنشاء مجلد فرعي.",
+      "ru": "Создаёт Cargo.toml и src/ прямо в текущей папке без создания вложенной."
+    },
+    "flags": [
+      {
+        "flag": "--lib",
+        "desc": {
+          "az": "Kitabxana paketi başladır",
+          "en": "Initialize a library package",
+          "tr": "Kütüphane paketi başlatır",
+          "ar": "تهيئة مكتبة",
+          "ru": "Инициализировать библиотеку"
+        }
+      },
+      {
+        "flag": "--name <NAME>",
+        "desc": {
+          "az": "Paket adını qovluq adından fərqli təyin edir",
+          "en": "Set package name explicitly",
+          "tr": "Paket adını açıkça belirler",
+          "ar": "تحديد اسم الحزمة صراحةً",
+          "ru": "Явно задать имя пакета"
+        }
+      }
+    ],
+    "examples": [
+      "cargo init",
+      "cargo init --lib --name my_parser"
+    ],
+    "expectedOutput": "    Creating binary (application) package",
+    "commonError": {
+      "az": "`cargo init` cannot be run on existing Cargo packages",
+      "en": "`cargo init` cannot be run on existing Cargo packages",
+      "tr": "`cargo init` mevcut Cargo paketinde çalıştırılamaz",
+      "ar": "لا يمكن تشغيل cargo init على حزمة Cargo موجودة بالفعل",
+      "ru": "Нельзя запустить cargo init в уже существующем пакете"
+    },
+    "solution": {
+      "az": "Cari qovluqda artıq Cargo.toml var; redaktə edin və ya başqa qovluq seçin.",
+      "en": "Cargo.toml already exists in this folder; edit it directly or pick another folder.",
+      "tr": "Klasörde zaten Cargo.toml var; doğrudan düzenleyin.",
+      "ar": "ملف Cargo.toml موجود مسبقاً؛ عدّله مباشرة أو اختر مجلداً آخر.",
+      "ru": "В папке уже есть Cargo.toml; отредактируйте его напрямую."
+    },
+    "related": [
+      "cargo-new",
+      "cargo-build"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-init.html"
+  },
+  {
+    "id": "cargo-build",
+    "command": "cargo build",
+    "category": "cargo",
+    "stability": "stable",
+    "syntax": "cargo build [OPTIONS]",
+    "parameters": {
+      "az": "Parametr tələb etmir; cari Cargo.toml manifestindən oxuyur",
+      "en": "No positional args; reads current Cargo.toml manifest",
+      "tr": "Konumsal parametre gerektirmez",
+      "ar": "لا يتطلب معاملات موضعية؛ يقرأ من Cargo.toml",
+      "ru": "Позиционные аргументы не требуются"
+    },
+    "summary": {
+      "az": "Layihəni və bütün asılılıqlarını kompilyasiya edir.",
+      "en": "Compiles the current package and all of its dependencies.",
+      "tr": "Projeyi ve tüm bağımlılıklarını derler.",
+      "ar": "يترجم المشروع الحالي وجميع اعتمادياته.",
+      "ru": "Компилирует текущий пакет и все его зависимости."
+    },
+    "explanation": {
+      "az": "Susmaya görə sürətli dev profili ilə target/debug/ qovluğuna yığır. İstehsalat performansı üçün --release bayrağı ilə target/release/ binarı hazırlanır.",
+      "en": "Builds with the fast unoptimized dev profile by default into target/debug/. Pass --release for full LLVM optimizations into target/release/.",
+      "tr": "Varsayılan olarak target/debug/ içine hızlı derleme yapar. Üretim performansı için --release kullanılır.",
+      "ar": "يبني بوضع debug السريع افتراضياً؛ استخدم --release للحصول على أعلى أداء للإنتاج.",
+      "ru": "По умолчанию собирает в target/debug/. Для релизной оптимизации передавайте --release."
+    },
+    "flags": [
+      {
+        "flag": "--release",
+        "desc": {
+          "az": "Tam optimallaşdırılmış release profili ilə yığır",
+          "en": "Build optimized artifacts with the release profile",
+          "tr": "Optimize edilmiş release profiliyle derler",
+          "ar": "البناء بملف release المحسّن",
+          "ru": "Сборка с оптимизациями release"
+        }
+      },
+      {
+        "flag": "--target <TRIPLE>",
+        "desc": {
+          "az": "Cross-compilation hədəfi (məs. wasm32-unknown-unknown)",
+          "en": "Build for a specific target triple",
+          "tr": "Belirli bir hedef mimari için derler",
+          "ar": "البناء لمنصة مستهدفة محددة",
+          "ru": "Кросс-компиляция под целевую платформу"
+        }
+      },
+      {
+        "flag": "--all-targets",
+        "desc": {
+          "az": "Bütün binar, kitabxana, test və nümunələri yığır",
+          "en": "Build all binaries, libs, tests, benches, and examples",
+          "tr": "Tüm hedefleri (bin, lib, test) derler",
+          "ar": "بناء جميع الأهداف والاختبارات",
+          "ru": "Собрать все цели пакета"
+        }
+      },
+      {
+        "flag": "--locked",
+        "desc": {
+          "az": "Cargo.lock faylının dəyişməməsini tələb edir (CI üçün)",
+          "en": "Assert Cargo.lock remains up to date (ideal for CI)",
+          "tr": "Cargo.lock dosyasının güncel olmasını zorunlu kılar",
+          "ar": "التحقق من ثبات Cargo.lock دون تعديل",
+          "ru": "Требовать актуальный Cargo.lock (для CI)"
+        }
+      }
+    ],
+    "examples": [
+      "cargo build",
+      "cargo build --release --locked"
+    ],
+    "expectedOutput": "   Compiling nibras_api v0.1.0\n    Finished `release` profile [optimized] target(s) in 1.82s",
+    "commonError": {
+      "az": "error: linker `cc` not found",
+      "en": "error: linker `cc` not found",
+      "tr": "error: linker `cc` not found",
+      "ar": "error: linker `cc` not found",
+      "ru": "error: linker `cc` not found"
+    },
+    "solution": {
+      "az": "Sistem C kompilyatoru/linker quraşdırın (Linux: build-essential, macOS: xcode-select --install, Windows: MSVC Build Tools).",
+      "en": "Install the OS C linker (Linux: build-essential, macOS: xcode-select --install, Windows: MSVC Build Tools).",
+      "tr": "İşletim sistemi C bağlayıcısını kurun (build-essential / Xcode / MSVC).",
+      "ar": "ثبّت رابط C الخاص بالنظام (build-essential أو Xcode أو MSVC).",
+      "ru": "Установите системный линковщик C (build-essential / Xcode / MSVC)."
+    },
+    "related": [
+      "cargo-check",
+      "cargo-run",
+      "cargo-clean"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-build.html"
+  },
+  {
+    "id": "cargo-check",
+    "command": "cargo check",
+    "category": "cargo",
+    "stability": "stable",
+    "syntax": "cargo check [OPTIONS]",
+    "parameters": {
+      "az": "Parametr tələb etmir",
+      "en": "No positional arguments",
+      "tr": "Konumsal parametre yok",
+      "ar": "لا يتطلب معاملات",
+      "ru": "Без позиционных аргументов"
+    },
+    "summary": {
+      "az": "Binar hazırlamadan sintaksis, tip və borrow yoxlamasını sürətlə edir.",
+      "en": "Fast compile check (types & borrow checker) without codegen.",
+      "tr": "İkili üretmeden hızlı tip ve borrow denetimi yapar.",
+      "ar": "يفحص الأنواع والاستعارة بسرعة دون توليد ملف تنفيذي.",
+      "ru": "Быстрая проверка типов и заимствований без генерации бинарника."
+    },
+    "explanation": {
+      "az": "LLVM maşın kodu generasiyası mərhələsini ötürdüyü üçün cargo build-dən 2–4 dəfə sürətlidir; gündəlik kodlaşdırmada əsas yoxlama əmridir.",
+      "en": "Skips LLVM code generation and linking, making it 2–4x faster than cargo build during iterative development.",
+      "tr": "LLVM kod üretimini atladığı için geliştirme sırasında cargo build'den çok daha hızlıdır.",
+      "ar": "يتخطى مرحلة توليد كود الآلة في LLVM مما يجعله أسرع بكثير أثناء التطوير اليومي.",
+      "ru": "Пропускает кодогенерацию LLVM, поэтому работает в разы быстрее cargo build."
+    },
+    "flags": [
+      {
+        "flag": "--workspace",
+        "desc": {
+          "az": "Bütün workspace paketlərini yoxlayır",
+          "en": "Check all packages in the workspace",
+          "tr": "Workspace içindeki tüm paketleri denetler",
+          "ar": "فحص جميع الحزم في مساحة العمل",
+          "ru": "Проверить все пакеты workspace"
+        }
+      },
+      {
+        "flag": "--all-targets",
+        "desc": {
+          "az": "Testlər və nümunələr daxil bütün hədəfləri yoxlayır",
+          "en": "Check libs, bins, tests, and examples",
+          "tr": "Test ve örnekler dahil tüm hedefleri denetler",
+          "ar": "فحص المكتبات والاختبارات والأمثلة",
+          "ru": "Проверить все цели включая тесты"
+        }
+      }
+    ],
+    "examples": [
+      "cargo check",
+      "cargo check --workspace --all-targets"
+    ],
+    "expectedOutput": "    Checking nibras_api v0.1.0\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.21s",
+    "commonError": {
+      "az": "type annotations needed / borrow checker errors",
+      "en": "Type inference or borrow checker errors",
+      "tr": "Tip çıkarımı veya borrow checker hataları",
+      "ar": "أخطاء استنتاج الأنواع أو مدقق الاستعارة",
+      "ru": "Ошибки вывода типов или borrow checker"
+    },
+    "solution": {
+      "az": "Xəta kodunu `rustc --explain EXXXX` ilə oxuyub uyğun tip və ya istinad düzəlişi edin.",
+      "en": "Inspect diagnostics with `rustc --explain EXXXX` and fix the reported type or borrow.",
+      "tr": "Hata kodunu `rustc --explain EXXXX` ile inceleyin.",
+      "ar": "استخدم `rustc --explain EXXXX` لفهم رسالة الخطأ وإصلاحها.",
+      "ru": "Изучите ошибку через `rustc --explain EXXXX`."
+    },
+    "related": [
+      "cargo-build",
+      "cargo-clippy",
+      "rustc-explain"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-check.html"
+  },
+  {
+    "id": "cargo-run",
+    "command": "cargo run",
+    "category": "cargo",
+    "stability": "stable",
+    "syntax": "cargo run [OPTIONS] [-- <ARGS>...]",
+    "parameters": {
+      "az": "-- <ARGS>: Proqramın özünə ötürülən CLI arqumentləri",
+      "en": "-- <ARGS>: Arguments forwarded directly to the compiled binary",
+      "tr": "-- <ARGS>: Çalıştırılan programa iletilen argümanlar",
+      "ar": "-- <ARGS>: المعاملات الممررة مباشرة للبرنامج",
+      "ru": "-- <ARGS>: Аргументы, передаваемые самому приложению"
+    },
+    "summary": {
+      "az": "Layihəni kompilyasiya edir və dərhal işə salır.",
+      "en": "Compiles and executes the package's binary target.",
+      "tr": "Projeyi derler ve hemen çalıştırır.",
+      "ar": "يترجم المشروع ويشغّله فوراً.",
+      "ru": "Компилирует и сразу запускает бинарник."
+    },
+    "explanation": {
+      "az": "Dəyişiklik varsa yalnız dəyişmiş modulları yenidən yığır və binarı işə salır. -- separatorundan sonrakı bütün arqumentlər proqrama ötürülür.",
+      "en": "Incrementally rebuilds modified sources and runs the resulting binary. Arguments after `--` are passed to your program rather than Cargo.",
+      "tr": "Değişen dosyaları artımlı derler ve çalıştırır. `--` sonrası argümanlar uygulamaya gider.",
+      "ar": "يعيد بناء الملفات المعدّلة فقط ثم يشغّل البرنامج؛ كل ما بعد `--` يذهب للبرنامج.",
+      "ru": "Инкрементально пересобирает проект и запускает бинарный файл."
+    },
+    "flags": [
+      {
+        "flag": "--release",
+        "desc": {
+          "az": "Release optimallaşdırması ilə işə salır",
+          "en": "Run with release optimizations",
+          "tr": "Release optimizasyonuyla çalıştırır",
+          "ar": "التشغيل بوضع release",
+          "ru": "Запуск в режиме release"
+        }
+      },
+      {
+        "flag": "--bin <NAME>",
+        "desc": {
+          "az": "Konkret binar hədəfi işə salır",
+          "en": "Run a specific named binary target",
+          "tr": "Belirli bir ikili hedefi çalıştırır",
+          "ar": "تشغيل ملف تنفيذي محدد بالاسم",
+          "ru": "Запустить конкретный бинарник"
+        }
+      },
+      {
+        "flag": "--example <NAME>",
+        "desc": {
+          "az": "examples/ qovluğundakı nümunəni işə salır",
+          "en": "Run a specific example from examples/",
+          "tr": "examples/ altındaki örneği çalıştırır",
+          "ar": "تشغيل مثال من مجلد examples/",
+          "ru": "Запустить пример из examples/"
+        }
+      }
+    ],
+    "examples": [
+      "cargo run",
+      "cargo run --release -- --port 8080"
+    ],
+    "expectedOutput": "    Finished `dev` profile in 0.08s\n     Running `target/debug/nibras_api`\nServer listening on :8080",
+    "commonError": {
+      "az": "`cargo run` could not determine which binary to run",
+      "en": "`cargo run` could not determine which binary to run",
+      "tr": "Hangi ikilinin çalıştırılacağı belirlenemedi",
+      "ar": "تعذر تحديد الملف التنفيذي المطلوب تشغيله",
+      "ru": "Не удалось определить, какой бинарник запускать"
+    },
+    "solution": {
+      "az": "`cargo run --bin <ad>` yazın və ya Cargo.toml-da `default-run` təyin edin.",
+      "en": "Pass `--bin <name>` or set `default-run` in Cargo.toml.",
+      "tr": "`--bin <ad>` ekleyin veya Cargo.toml'da `default-run` tanımlayın.",
+      "ar": "أضف `--bin <name>` أو حدد `default-run` في Cargo.toml.",
+      "ru": "Укажите `--bin <name>` или задайте `default-run` в Cargo.toml."
+    },
+    "related": [
+      "cargo-build",
+      "cargo-test"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-run.html"
+  },
+  {
+    "id": "cargo-test",
+    "command": "cargo test",
+    "category": "testing",
+    "stability": "stable",
+    "syntax": "cargo test [OPTIONS] [TESTNAME] [-- <TEST-ARGS>...]",
+    "parameters": {
+      "az": "[TESTNAME]: Yalnız adına uyğun testləri filtr edir",
+      "en": "[TESTNAME]: Filter string matching test names",
+      "tr": "[TESTNAME]: Test adlarını filtreler",
+      "ar": "[TESTNAME]: تصفية الاختبارات حسب الاسم",
+      "ru": "[TESTNAME]: Фильтр по имени теста"
+    },
+    "summary": {
+      "az": "Unit, inteqrasiya və doc-testləri paralel icra edir.",
+      "en": "Executes unit tests, integration tests, and documentation tests.",
+      "tr": "Birim, entegrasyon ve doküman testlerini çalıştırır.",
+      "ar": "ينفذ اختبارات الوحدة والتكامل واختبارات التوثيق.",
+      "ru": "Запускает модульные, интеграционные и doc-тесты."
+    },
+    "explanation": {
+      "az": "Bütün #[test] funksiyalarını, tests/ qovluğunu və /// sənəd nümunələrini paralel icra edir. stdout çıxışını görmək üçün `-- --nocapture` əlavə olunur.",
+      "en": "Runs all #[test] functions, tests/*.rs files, and rustdoc code blocks in parallel. Pass `-- --nocapture` to view println! output during passing tests.",
+      "tr": "Tüm #[test] fonksiyonlarını ve /// doküman örneklerini paralel koşturur.",
+      "ar": "يشغّل جميع دوال #[test] واختبارات التوثيق بالتوازي؛ استخدم `-- --nocapture` لعرض المخرجات.",
+      "ru": "Запускает #[test] и doc-тесты параллельно; `-- --nocapture` выводит stdout."
+    },
+    "flags": [
+      {
+        "flag": "--lib",
+        "desc": {
+          "az": "Yalnız kitabxana unit testlərini işlədir",
+          "en": "Test only the package library",
+          "tr": "Yalnızca kütüphane testlerini çalıştırır",
+          "ar": "تشغيل اختبارات المكتبة فقط",
+          "ru": "Только тесты библиотеки"
+        }
+      },
+      {
+        "flag": "--doc",
+        "desc": {
+          "az": "Yalnız sənəd (doc) testlərini işlədir",
+          "en": "Test only documentation examples",
+          "tr": "Yalnızca doküman testlerini çalıştırır",
+          "ar": "تشغيل اختبارات التوثيق فقط",
+          "ru": "Только doc-тесты"
+        }
+      },
+      {
+        "flag": "-- --nocapture",
+        "desc": {
+          "az": "Test daxilindəki println! çıxışını göstərir",
+          "en": "Show println! stdout from passing tests",
+          "tr": "Başarılı testlerdeki println! çıktısını gösterir",
+          "ar": "إظهار مخرجات println! أثناء الاختبار",
+          "ru": "Показывать вывод println! в тестах"
+        }
+      },
+      {
+        "flag": "-- --test-threads=1",
+        "desc": {
+          "az": "Testləri ardıcıl (tək thread) icra edir",
+          "en": "Run tests sequentially on a single thread",
+          "tr": "Testleri tek iş parçacığında sırayla çalıştırır",
+          "ar": "تشغيل الاختبارات بالتسلسل على خيط واحد",
+          "ru": "Запускать тесты последовательно"
+        }
+      }
+    ],
+    "examples": [
+      "cargo test",
+      "cargo test auth_flow -- --nocapture"
+    ],
+    "expectedOutput": "running 4 tests\ntest auth::tests::valid_token ... ok\ntest result: ok. 4 passed; 0 failed",
+    "commonError": {
+      "az": "test panicked / assertion `left == right` failed",
+      "en": "Test assertion failed or panicked",
+      "tr": "Test doğrulaması başarısız oldu",
+      "ar": "فشل أحد تأكيدات الاختبار",
+      "ru": "Провал проверки assert_eq! в тесте"
+    },
+    "solution": {
+      "az": "`RUST_BACKTRACE=1 cargo test <ad> -- --nocapture` ilə tam izi yoxlayın.",
+      "en": "Re-run the failing test with `RUST_BACKTRACE=1 cargo test <name> -- --nocapture`.",
+      "tr": "`RUST_BACKTRACE=1` ile hatalı testi tek başına çalıştırın.",
+      "ar": "أعد تشغيل الاختبار مع `RUST_BACKTRACE=1` لمعرفة سبب الفشل.",
+      "ru": "Запустите тест с `RUST_BACKTRACE=1` и `-- --nocapture`."
+    },
+    "related": [
+      "cargo-bench",
+      "cargo-check"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-test.html"
+  },
+  {
+    "id": "cargo-bench",
+    "command": "cargo bench",
+    "category": "testing",
+    "stability": "stable",
+    "syntax": "cargo bench [OPTIONS] [BENCHNAME]",
+    "parameters": {
+      "az": "[BENCHNAME]: Yalnız seçilmiş benchmark-ı icra edir",
+      "en": "[BENCHNAME]: Optional filter for benchmark names",
+      "tr": "[BENCHNAME]: Benchmark adı filtresi",
+      "ar": "[BENCHNAME]: تصفية اختبارات الأداء بالاسم",
+      "ru": "[BENCHNAME]: Фильтр имени бенчмарка"
+    },
+    "summary": {
+      "az": "Release optimallaşdırması ilə performans benchmark-larını işlədir.",
+      "en": "Compiles and executes benchmarks with release optimizations.",
+      "tr": "Release optimizasyonuyla performans kıyaslamalarını çalıştırır.",
+      "ar": "ينفذ اختبارات قياس الأداء بوضع release المحسّن.",
+      "ru": "Запускает бенчмарки с релизными оптимизациями."
+    },
+    "explanation": {
+      "az": "benches/ qovluğundakı Criterion və ya (nightly kanalında) #[bench] testlərini ölçür. Həmişə release optimallaşdırması ilə işləyir.",
+      "en": "Runs benchmarks under benches/ (using Criterion on Stable Rust, or built-in #[bench] on Nightly).",
+      "tr": "benches/ altındaki Criterion (Stable) veya #[bench] (Nightly) testlerini çalıştırır.",
+      "ar": "يشغّل اختبارات الأداء في benches/ عبر Criterion على Stable أو #[bench] على Nightly.",
+      "ru": "Выполняет бенчмарки из benches/ (Criterion на Stable или #[bench] на Nightly)."
+    },
+    "flags": [
+      {
+        "flag": "--bench <NAME>",
+        "desc": {
+          "az": "Konkret benchmark hədəfini işlədir",
+          "en": "Run only the specified bench target",
+          "tr": "Belirli benchmark hedefini çalıştırır",
+          "ar": "تشغيل هدف قياس محدد",
+          "ru": "Запустить конкретный бенчмарк"
+        }
+      },
+      {
+        "flag": "--no-run",
+        "desc": {
+          "az": "İcra etmədən yalnız kompilyasiya edir",
+          "en": "Compile benchmarks without running them",
+          "tr": "Çalıştırmadan yalnızca derler",
+          "ar": "الترجمة دون التنفيذ",
+          "ru": "Скомпилировать без запуска"
+        }
+      }
+    ],
+    "examples": [
+      "cargo bench",
+      "cargo bench --bench parser_bench"
+    ],
+    "expectedOutput": "parse_json/1kb          time:   [4.12 µs 4.15 µs 4.19 µs]",
+    "commonError": {
+      "az": "use of unstable library feature `test` (Stable kanalda #[bench])",
+      "en": "use of unstable library feature `test` on Stable",
+      "tr": "Stable sürümde #[bench] kararsız özellik hatası",
+      "ar": "خطأ ميزة غير مستقرة عند استخدام #[bench] على Stable",
+      "ru": "Ошибка нестабильной фичи test при #[bench] на Stable"
+    },
+    "solution": {
+      "az": "Stable Rust-da `criterion` crate-i istifadə edin (`harness = false` Cargo.toml-da).",
+      "en": "Use the `criterion` crate with `harness = false` in Cargo.toml on Stable Rust.",
+      "tr": "Stable Rust için `criterion` kullanın.",
+      "ar": "استخدم مكتبة `criterion` مع `harness = false` على Stable Rust.",
+      "ru": "На Stable используйте крейт `criterion` с `harness = false`."
+    },
+    "related": [
+      "cargo-test",
+      "cargo-build"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-bench.html"
+  },
+  {
+    "id": "cargo-doc",
+    "command": "cargo doc",
+    "category": "rustdoc",
+    "stability": "stable",
+    "syntax": "cargo doc [OPTIONS]",
+    "parameters": {
+      "az": "Parametr tələb etmir",
+      "en": "No positional arguments",
+      "tr": "Konumsal parametre yok",
+      "ar": "لا يتطلب معاملات",
+      "ru": "Без позиционных аргументов"
+    },
+    "summary": {
+      "az": "Layihə və asılılıqlar üçün lokal HTML sənədlər hazırlayır.",
+      "en": "Builds local HTML API documentation from /// doc comments.",
+      "tr": "Proje ve bağımlılıklar için yerel HTML dokümantasyon üretir.",
+      "ar": "يولّد توثيق HTML محلياً من تعليقات ///.",
+      "ru": "Генерирует локальную HTML-документацию из комментариев ///."
+    },
+    "explanation": {
+      "az": "rustdoc mühərrikini çağıraraq target/doc/ qovluğunda axtarışlı veb sənəd qurur. `--open` bayrağı nəticəni dərhal brauzerdə açır.",
+      "en": "Invokes rustdoc to generate searchable static HTML docs under target/doc/. Pass `--open` to launch in your browser.",
+      "tr": "rustdoc aracılığıyla target/doc/ dizininde aranabilir HTML dokümantasyon üretir.",
+      "ar": "يستدعي rustdoc لتوليد صفحات HTML قابلة للبحث داخل target/doc/.",
+      "ru": "Вызывает rustdoc и сохраняет документацию с поиском в target/doc/."
+    },
+    "flags": [
+      {
+        "flag": "--open",
+        "desc": {
+          "az": "Hazırlanan sənədi brauzerdə açır",
+          "en": "Open generated docs in the default browser",
+          "tr": "Oluşturulan dokümanı tarayıcıda açar",
+          "ar": "فتح التوثيق مباشرة في المتصفح",
+          "ru": "Открыть документацию в браузере"
+        }
+      },
+      {
+        "flag": "--no-deps",
+        "desc": {
+          "az": "Asılılıqları yox, yalnız cari layihəni sənədləşdirir",
+          "en": "Document only this package, skipping dependencies",
+          "tr": "Bağımlılıkları atlayıp yalnızca projeyi üretir",
+          "ar": "توثيق المشروع الحالي فقط دون الاعتماديات",
+          "ru": "Документировать только текущий пакет"
+        }
+      },
+      {
+        "flag": "--document-private-items",
+        "desc": {
+          "az": "Private elementləri də sənədə daxil edir",
+          "en": "Include non-public items in docs",
+          "tr": "Özel (private) öğeleri de dahil eder",
+          "ar": "تضمين العناصر الخاصة في التوثيق",
+          "ru": "Включить приватные элементы"
+        }
+      }
+    ],
+    "examples": [
+      "cargo doc --no-deps --open"
+    ],
+    "expectedOutput": " Documenting nibras_api v0.1.0\n    Finished `dev` profile in 0.45s\n     Opening target/doc/nibras_api/index.html",
+    "commonError": {
+      "az": "warning: unresolved link to `Foo`",
+      "en": "warning: unresolved intra-doc link",
+      "tr": "Çözümlenemeyen doküman bağlantısı uyarısı",
+      "ar": "تحذير رابط داخلي غير محلول في التوثيق",
+      "ru": "Предупреждение о битой ссылке в документации"
+    },
+    "solution": {
+      "az": "`RUSTDOCFLAGS=\"-D warnings\" cargo doc --no-deps` ilə qırıq sənəd linklərini CI-da tutun.",
+      "en": "Fix the Rust item path in `[...]` and enforce with `RUSTDOCFLAGS=\"-D warnings\"`.",
+      "tr": "Yolu düzeltin ve CI'da `RUSTDOCFLAGS=\"-D warnings\"` kullanın.",
+      "ar": "صحّح المسار داخل التعليق وفعّل `RUSTDOCFLAGS=\"-D warnings\"`.",
+      "ru": "Исправьте путь и проверяйте через `RUSTDOCFLAGS=\"-D warnings\"`."
+    },
+    "related": [
+      "rustdoc",
+      "cargo-test"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-doc.html"
+  },
+  {
+    "id": "cargo-clean",
+    "command": "cargo clean",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo clean [OPTIONS]",
+    "parameters": {
+      "az": "Parametr tələb etmir",
+      "en": "No positional arguments",
+      "tr": "Konumsal parametre yok",
+      "ar": "لا يتطلب معاملات",
+      "ru": "Без позиционных аргументов"
+    },
+    "summary": {
+      "az": "target/ qovluğundakı kompilyasiya artefaktlarını silir.",
+      "en": "Removes generated build artifacts in the target/ directory.",
+      "tr": "target/ klasöründeki derleme çıktılarını temizler.",
+      "ar": "يحذف ملفات البناء المؤقتة داخل مجلد target/.",
+      "ru": "Удаляет артефакты сборки из директории target/."
+    },
+    "explanation": {
+      "az": "Disk sahəsini boşaltmaq və ya təmiz sıfırdan build aparmaq üçün target/ qovluğunu təmizləyir.",
+      "en": "Reclaims disk space or forces a clean rebuild from scratch by deleting target/.",
+      "tr": "Disk alanı açmak veya sıfırdan derleme yapmak için target/ dizinini siler.",
+      "ar": "يحرر مساحة القرص أو يفرض إعادة بناء نظيفة بحذف target/.",
+      "ru": "Освобождает место на диске и позволяет выполнить чистую пересборку."
+    },
+    "flags": [
+      {
+        "flag": "--release",
+        "desc": {
+          "az": "Yalnız release artefaktlarını silir",
+          "en": "Remove only release profile artifacts",
+          "tr": "Yalnızca release çıktılarını siler",
+          "ar": "حذف ملفات release فقط",
+          "ru": "Удалить только артефакты release"
+        }
+      },
+      {
+        "flag": "--doc",
+        "desc": {
+          "az": "Yalnız hazırlayılmış sənədləri silir",
+          "en": "Remove only generated rustdoc files",
+          "tr": "Yalnızca doküman çıktılarını siler",
+          "ar": "حذف ملفات التوثيق فقط",
+          "ru": "Удалить только документацию"
+        }
+      }
+    ],
+    "examples": [
+      "cargo clean",
+      "cargo clean --release"
+    ],
+    "expectedOutput": "     Removed 412 files, 184.6MiB total",
+    "commonError": {
+      "az": "Permission denied (fayl başqa prosesdə açıqdır)",
+      "en": "Permission denied while removing locked binary",
+      "tr": "Dosya başka süreçte açık olduğundan silinemedi",
+      "ar": "رفض الإذن لأن الملف قيد الاستخدام",
+      "ru": "Отказано в доступе: бинарник запущен"
+    },
+    "solution": {
+      "az": "İşləyən binar prosesi dayandırıb yenidən `cargo clean` icra edin.",
+      "en": "Stop any running process using target/ and re-run `cargo clean`.",
+      "tr": "Çalışan uygulamayı durdurup tekrar deneyin.",
+      "ar": "أوقف البرنامج قيد التشغيل ثم أعد تنفيذ الأمر.",
+      "ru": "Остановите запущенный процесс и повторите команду."
+    },
+    "related": [
+      "cargo-build",
+      "cargo-update"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-clean.html"
+  },
+  {
+    "id": "cargo-update",
+    "command": "cargo update",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo update [OPTIONS] [SPEC]...",
+    "parameters": {
+      "az": "[SPEC]: Yalnız konkret paketi yeniləmək üçün ad",
+      "en": "[SPEC]: Optional package spec to update selectively",
+      "tr": "[SPEC]: Yalnızca belirli paketi güncellemek için ad",
+      "ar": "[SPEC]: اسم حزمة محددة لتحديثها",
+      "ru": "[SPEC]: Имя конкретного пакета для обновления"
+    },
+    "summary": {
+      "az": "Cargo.lock faylındakı asılılıqları SemVer daxilində yeniləyir.",
+      "en": "Updates dependencies recorded in Cargo.lock within SemVer bounds.",
+      "tr": "Cargo.lock içindeki bağımlılıkları SemVer kurallarına göre günceller.",
+      "ar": "يحدّث إصدارات الاعتماديات في Cargo.lock ضمن قيود SemVer.",
+      "ru": "Обновляет версии зависимостей в Cargo.lock в рамках SemVer."
+    },
+    "explanation": {
+      "az": "Cargo.toml faylını dəyişmədən uyğun olan ən yeni patch/minor versiyaları Cargo.lock-a yazır.",
+      "en": "Refreshes Cargo.lock to the newest SemVer-compatible versions allowed by Cargo.toml.",
+      "tr": "Cargo.toml'u değiştirmeden uyumlu en yeni sürümleri Cargo.lock'a yazar.",
+      "ar": "يحدّث Cargo.lock لأحدث الإصدارات المتوافقة مع Cargo.toml.",
+      "ru": "Подтягивает новейшие совместимые версии в Cargo.lock."
+    },
+    "flags": [
+      {
+        "flag": "--dry-run",
+        "desc": {
+          "az": "Dəyişiklik etmədən hansı paketlərin yenilənəcəyini göstərir",
+          "en": "Display what would be updated without modifying Cargo.lock",
+          "tr": "Değişiklik yapmadan güncellenecekleri listeler",
+          "ar": "عرض التحديثات المتوقعة دون تعديل الملف",
+          "ru": "Показать обновления без записи в Cargo.lock"
+        }
+      },
+      {
+        "flag": "--precise <VER>",
+        "desc": {
+          "az": "Konkret bir paketi dəqiq versiyaya təyin edir",
+          "en": "Update a single package to an exact version",
+          "tr": "Tek bir paketi tam sürüme sabitler",
+          "ar": "تحديد إصدار دقيق لحزمة واحدة",
+          "ru": "Обновить пакет до точной версии"
+        }
+      }
+    ],
+    "examples": [
+      "cargo update --dry-run",
+      "cargo update -p serde"
+    ],
+    "expectedOutput": "    Updating crates.io index\n    Updating serde v1.0.210 -> v1.0.215",
+    "commonError": {
+      "az": "failed to select a version for requirement",
+      "en": "Version resolution conflict between crates",
+      "tr": "Paketler arasında sürüm çakışması",
+      "ar": "تعارض إصدارات بين الاعتماديات",
+      "ru": "Конфликт версий зависимостей"
+    },
+    "solution": {
+      "az": "`cargo tree -d` ilə təkrar/toqquşan versiyaları görüb Cargo.toml tələblərini uyğunlaşdırın.",
+      "en": "Run `cargo tree -d` to inspect duplicate/conflicting versions.",
+      "tr": "`cargo tree -d` ile çakışan sürümleri inceleyin.",
+      "ar": "استخدم `cargo tree -d` لتحديد الحزم المتعارضة.",
+      "ru": "Проверьте конфликты командой `cargo tree -d`."
+    },
+    "related": [
+      "cargo-add",
+      "cargo-tree",
+      "cargo-audit"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-update.html"
+  },
+  {
+    "id": "cargo-install",
+    "command": "cargo install",
+    "category": "tooling",
+    "stability": "stable",
+    "syntax": "cargo install [OPTIONS] <CRATE>...",
+    "parameters": {
+      "az": "<CRATE>: crates.io-dan quraşdırılacaq CLI paketi",
+      "en": "<CRATE>: Binary crate name to install globally",
+      "tr": "<CRATE>: Kurulacak CLI paket adı",
+      "ar": "<CRATE>: اسم أداة سطر الأوامر المراد تثبيتها",
+      "ru": "<CRATE>: Имя бинарного крейта для установки"
+    },
+    "summary": {
+      "az": "Rust CLI alətlərini qlobal olaraq ~/.cargo/bin-ə quraşdırır.",
+      "en": "Compiles and installs a Rust binary crate into ~/.cargo/bin.",
+      "tr": "Rust CLI araçlarını global olarak ~/.cargo/bin içine kurar.",
+      "ar": "يثبّت أدوات CLI المكتوبة بـ Rust في ~/.cargo/bin.",
+      "ru": "Компилирует и устанавливает CLI-утилиты в ~/.cargo/bin."
+    },
+    "explanation": {
+      "az": "ripgrep, cargo-audit, cargo-watch kimi binar alətləri mənbədən release rejimində yığıb sistemə əlavə edir.",
+      "en": "Builds binary crates like ripgrep, cargo-audit, or flamegraph in release mode and places them on your PATH.",
+      "tr": "ripgrep veya cargo-audit gibi CLI araçlarını release modunda derleyip PATH'e ekler.",
+      "ar": "يبني الأدوات بوضع release ويضعها في مسار النظام PATH.",
+      "ru": "Собирает бинарные крейты в release-режиме и добавляет в PATH."
+    },
+    "flags": [
+      {
+        "flag": "--locked",
+        "desc": {
+          "az": "Müəllifin Cargo.lock faylını qoruyur (tövsiyə olunur)",
+          "en": "Use the crate's published Cargo.lock (recommended)",
+          "tr": "Paketin kendi Cargo.lock dosyasını kullanır",
+          "ar": "الالتزام بملف Cargo.lock الرسمي للأداة",
+          "ru": "Использовать Cargo.lock автора (рекомендуется)"
+        }
+      },
+      {
+        "flag": "--list",
+        "desc": {
+          "az": "Quraşdırılmış bütün cargo alətlərini göstərir",
+          "en": "List all installed binaries and versions",
+          "tr": "Kurulu tüm araçları listeler",
+          "ar": "عرض جميع الأدوات المثبتة",
+          "ru": "Показать установленные бинарники"
+        }
+      }
+    ],
+    "examples": [
+      "cargo install --locked ripgrep",
+      "cargo install --list"
+    ],
+    "expectedOutput": "  Installing ripgrep v14.1.1\n   Installed package `ripgrep v14.1.1` (executable `rg`)",
+    "commonError": {
+      "az": "could not find binary targets in crate",
+      "en": "Specified crate is a library with no binary target",
+      "tr": "Seçilen paket yalnızca kütüphane, çalıştırılabilir değil",
+      "ar": "الحزمة مكتبة ولا تحتوي على ملف تنفيذي",
+      "ru": "Указанный крейт является библиотекой"
+    },
+    "solution": {
+      "az": "Kitabxananı layihəyə əlavə etmək üçün `cargo add <crate>` istifadə edin.",
+      "en": "To add a library dependency to a project, use `cargo add <crate>` instead.",
+      "tr": "Projeye bağımlılık eklemek için `cargo add` kullanın.",
+      "ar": "لإضافة مكتبة للمشروع استخدم `cargo add`.",
+      "ru": "Для добавления библиотеки в проект используйте `cargo add`."
+    },
+    "related": [
+      "cargo-add",
+      "cargo-audit"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-install.html"
+  },
+  {
+    "id": "cargo-add",
+    "command": "cargo add",
+    "category": "cargo",
+    "stability": "stable",
+    "syntax": "cargo add [OPTIONS] <DEP>...",
+    "parameters": {
+      "az": "<DEP>: Əlavə ediləcək kitabxana (məs. serde@1.0)",
+      "en": "<DEP>: Crate name (optionally with @version)",
+      "tr": "<DEP>: Eklenecek kütüphane adı",
+      "ar": "<DEP>: اسم المكتبة المراد إضافتها",
+      "ru": "<DEP>: Имя добавляемого крейта"
+    },
+    "summary": {
+      "az": "Cargo.toml faylına asılılıq və feature-lar əlavə edir.",
+      "en": "Adds dependencies and feature flags directly to Cargo.toml.",
+      "tr": "Cargo.toml dosyasına bağımlılık ve feature ekler.",
+      "ar": "يضيف الاعتماديات والميزات مباشرة إلى Cargo.toml.",
+      "ru": "Добавляет зависимости и фичи напрямую в Cargo.toml."
+    },
+    "explanation": {
+      "az": "Rust 1.62-dən bəri Cargo-ya daxildir: əl ilə Cargo.toml yazmadan ən son stabil versiyanı və seçilmiş feature-ları əlavə edir.",
+      "en": "Built into Cargo since Rust 1.62; automatically resolves the latest compatible version and updates Cargo.toml.",
+      "tr": "Rust 1.62'den beri dahili olarak Cargo.toml'a en güncel uyumlu sürümü ekler.",
+      "ar": "مدمج في Cargo منذ 1.62؛ يضيف أحدث إصدار متوافق مع الميزات المحددة.",
+      "ru": "Встроен в Cargo с 1.62; автоматически записывает актуальную версию и фичи."
+    },
+    "flags": [
+      {
+        "flag": "-F, --features <FEAT>",
+        "desc": {
+          "az": "Vergüllə ayrılmış feature-ları aktiv edir",
+          "en": "Enable comma-separated crate features",
+          "tr": "Belirtilen feature bayraklarını etkinleştirir",
+          "ar": "تفعيل ميزات محددة للمكتبة",
+          "ru": "Включить указанные фичи"
+        }
+      },
+      {
+        "flag": "--dev",
+        "desc": {
+          "az": "[dev-dependencies] bölməsinə əlavə edir",
+          "en": "Add under [dev-dependencies] for tests/benches",
+          "tr": "[dev-dependencies] altına ekler",
+          "ar": "الإضافة ضمن [dev-dependencies]",
+          "ru": "Добавить в [dev-dependencies]"
+        }
+      },
+      {
+        "flag": "--no-default-features",
+        "desc": {
+          "az": "Susmaya görə feature-ları söndürür",
+          "en": "Disable the crate's default features",
+          "tr": "Varsayılan özellikleri devre dışı bırakır",
+          "ar": "تعطيل الميزات الافتراضية",
+          "ru": "Отключить фичи по умолчанию"
+        }
+      }
+    ],
+    "examples": [
+      "cargo add serde -F derive",
+      "cargo add tokio -F full"
+    ],
+    "expectedOutput": "      Adding serde v1.0.215 to dependencies\n             Features:\n             + derive",
+    "commonError": {
+      "az": "the crate `xyz` could not be found in registry",
+      "en": "Crate name not found on crates.io",
+      "tr": "Paket crates.io üzerinde bulunamadı",
+      "ar": "الحزمة غير موجودة في crates.io",
+      "ru": "Крейт не найден на crates.io"
+    },
+    "solution": {
+      "az": "Paket adını `cargo search <ad>` və ya crates.io üzərindən dəqiqləşdirin.",
+      "en": "Verify the exact crate name via `cargo search <name>` or crates.io.",
+      "tr": "`cargo search` ile paket adını doğrulayın.",
+      "ar": "تحقق من الاسم الدقيق عبر `cargo search`.",
+      "ru": "Проверьте точное имя через `cargo search`."
+    },
+    "related": [
+      "cargo-remove",
+      "cargo-update",
+      "cargo-tree"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-add.html"
+  },
+  {
+    "id": "cargo-remove",
+    "command": "cargo remove",
+    "category": "cargo",
+    "stability": "stable",
+    "syntax": "cargo remove [OPTIONS] <DEP>...",
+    "parameters": {
+      "az": "<DEP>: Silinəcək asılılığın adı",
+      "en": "<DEP>: Dependency name to remove",
+      "tr": "<DEP>: Kaldırılacak bağımlılık adı",
+      "ar": "<DEP>: اسم الاعتمادية المراد إزالتها",
+      "ru": "<DEP>: Имя удаляемой зависимости"
+    },
+    "summary": {
+      "az": "Cargo.toml faylından asılılığı təmiz şəkildə silir.",
+      "en": "Removes a dependency cleanly from Cargo.toml.",
+      "tr": "Cargo.toml dosyasından bağımlılığı temiz biçimde kaldırır.",
+      "ar": "يزيل الاعتمادية بشكل نظيف من Cargo.toml.",
+      "ru": "Аккуратно удаляет зависимость из Cargo.toml."
+    },
+    "explanation": {
+      "az": "İstifadə olunmayan kitabxanaları [dependencies], [dev-dependencies] və ya [build-dependencies] bölməsindən silir.",
+      "en": "Removes unused crates from dependencies, dev-dependencies, or build-dependencies without manual TOML editing.",
+      "tr": "Kullanılmayan paketleri elle düzenleme yapmadan Cargo.toml'dan çıkarır.",
+      "ar": "يحذف المكتبات غير المستخدمة من Cargo.toml دون تعديل يدوي.",
+      "ru": "Удаляет неиспользуемые крейты без ручного редактирования TOML."
+    },
+    "flags": [
+      {
+        "flag": "--dev",
+        "desc": {
+          "az": "[dev-dependencies] bölməsindən silir",
+          "en": "Remove from [dev-dependencies]",
+          "tr": "[dev-dependencies] bölümünden siler",
+          "ar": "الإزالة من [dev-dependencies]",
+          "ru": "Удалить из [dev-dependencies]"
+        }
+      }
+    ],
+    "examples": [
+      "cargo remove serde",
+      "cargo remove --dev criterion"
+    ],
+    "expectedOutput": "    Removing serde from dependencies",
+    "commonError": {
+      "az": "the dependency `foo` could not be found",
+      "en": "Dependency not present in the target section",
+      "tr": "Bağımlılık ilgili bölümde bulunamadı",
+      "ar": "الاعتمادية غير موجودة في القسم المحدد",
+      "ru": "Зависимость не найдена в указанной секции"
+    },
+    "solution": {
+      "az": "Əgər dev-asılılıqdırsa `--dev` bayrağı ilə yenidən icra edin.",
+      "en": "Add `--dev` or `--build` if it lives in those sections.",
+      "tr": "Dev bağımlılığı ise `--dev` bayrağını ekleyin.",
+      "ar": "أضف `--dev` إذا كانت ضمن اعتماديات التطوير.",
+      "ru": "Добавьте `--dev`, если крейт в dev-dependencies."
+    },
+    "related": [
+      "cargo-add",
+      "cargo-tree"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-remove.html"
+  },
+  {
+    "id": "cargo-fmt",
+    "command": "cargo fmt",
+    "category": "rustfmt",
+    "stability": "stable",
+    "syntax": "cargo fmt [OPTIONS] [-- <RUSTFMT-ARGS>...]",
+    "parameters": {
+      "az": "-- <RUSTFMT-ARGS>: rustfmt üçün əlavə bayraqlar",
+      "en": "-- <RUSTFMT-ARGS>: Arguments forwarded to rustfmt",
+      "tr": "-- <RUSTFMT-ARGS>: rustfmt'ye iletilen bayraklar",
+      "ar": "-- <RUSTFMT-ARGS>: خيارات ممررة إلى rustfmt",
+      "ru": "-- <RUSTFMT-ARGS>: Аргументы для rustfmt"
+    },
+    "summary": {
+      "az": "Bütün Rust mənbə fayllarını rəsmi üslubda formatlayır.",
+      "en": "Formats all Rust source files in the package using rustfmt.",
+      "tr": "Tüm Rust kaynak dosyalarını resmi stile göre biçimlendirir.",
+      "ar": "ينسّق جميع ملفات Rust وفق الأسلوب الرسمي.",
+      "ru": "Форматирует все файлы Rust по официальному стилю."
+    },
+    "explanation": {
+      "az": "Komanda daxilində kod üslubu mübahisələrini aradan qaldırır. CI-da `--check` rejimi faylları dəyişmədən yalnız fərq olduqda xəta qaytarır.",
+      "en": "Enforces consistent Rust style across every crate in a workspace. Use `--check` in CI to fail builds on unformatted code.",
+      "tr": "Takım içi stil farklarını ortadan kaldırır; CI'da `--check` ile doğrulama yapılır.",
+      "ar": "يوحّد تنسيق الشيفرة في المشروع ويُستخدم مع `--check` في أنظمة CI.",
+      "ru": "Поддерживает единый стиль кода; в CI используется с флагом `--check`."
+    },
+    "flags": [
+      {
+        "flag": "--all",
+        "desc": {
+          "az": "Bütün workspace üzvlərini formatlayır",
+          "en": "Format all packages in the workspace",
+          "tr": "Tüm workspace paketlerini biçimlendirir",
+          "ar": "تنسيق جميع حزم مساحة العمل",
+          "ru": "Отформатировать весь workspace"
+        }
+      },
+      {
+        "flag": "--check",
+        "desc": {
+          "az": "Faylları dəyişmədən formatı yoxlayır (CI)",
+          "en": "Check formatting without modifying files (CI mode)",
+          "tr": "Dosyaları değiştirmeden biçimi denetler",
+          "ar": "التحقق من التنسيق دون تعديل الملفات",
+          "ru": "Проверить формат без изменения файлов"
+        }
+      }
+    ],
+    "examples": [
+      "cargo fmt --all",
+      "cargo fmt --all -- --check"
+    ],
+    "expectedOutput": "(exit code 0 when formatting matches Rust style)",
+    "commonError": {
+      "az": "error: 'cargo-fmt' is not installed for the toolchain",
+      "en": "rustfmt component is not installed",
+      "tr": "rustfmt bileşeni kurulu değil",
+      "ar": "مكون rustfmt غير مثبت",
+      "ru": "Компонент rustfmt не установлен"
+    },
+    "solution": {
+      "az": "`rustup component add rustfmt` əmri ilə komponenti quraşdırın.",
+      "en": "Run `rustup component add rustfmt`.",
+      "tr": "`rustup component add rustfmt` komutunu çalıştırın.",
+      "ar": "نفّذ `rustup component add rustfmt`.",
+      "ru": "Установите командой `rustup component add rustfmt`."
+    },
+    "related": [
+      "rustfmt",
+      "cargo-clippy",
+      "rustup-component-add"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-fmt.html"
+  },
+  {
+    "id": "cargo-clippy",
+    "command": "cargo clippy",
+    "category": "clippy",
+    "stability": "stable",
+    "syntax": "cargo clippy [OPTIONS] [-- <CLIPPY-ARGS>...]",
+    "parameters": {
+      "az": "-- -D warnings: Bütün xəbərdarlıqları xətaya çevirir",
+      "en": "-- -D warnings: Treat all lint warnings as errors",
+      "tr": "-- -D warnings: Tüm uyarıları hata olarak değerlendirir",
+      "ar": "-- -D warnings: تحويل جميع التحذيرات إلى أخطاء",
+      "ru": "-- -D warnings: Считать все предупреждения ошибками"
+    },
+    "summary": {
+      "az": "700+ lint qaydası ilə kod keyfiyyəti və idiomatik analiz aparır.",
+      "en": "Runs 700+ static analysis lints to catch bugs and non-idiomatic Rust.",
+      "tr": "700+ statik analiz kuralı ile hata ve performans sorunlarını yakalar.",
+      "ar": "يفحص الشيفرة بأكثر من 700 قاعدة لاكتشاف الأخطاء وتحسين الأداء.",
+      "ru": "Запускает более 700 линтеров для поиска ошибок и неидиоматичного кода."
+    },
+    "explanation": {
+      "az": "Lazımsız .clone(), performans itkiləri, təhlükəli cast-lar və məntiq xətalarını aşkar edir. `--fix` avtomatik təhlükəsiz düzəlişlər tətbiq edə bilir.",
+      "en": "Detects redundant clones, performance pitfalls, correctness bugs, and style issues. Supports `--fix` for safe machine-applicable edits.",
+      "tr": "Gereksiz kopyalamaları ve mantık hatalarını bulur; `--fix` otomatik düzeltme uygular.",
+      "ar": "يكتشف النسخ غير الضروري وأخطاء المنطق ويدعم الإصلاح التلقائي عبر `--fix`.",
+      "ru": "Находит лишние клоны и логические ошибки, поддерживает автоисправление `--fix`."
+    },
+    "flags": [
+      {
+        "flag": "--all-targets",
+        "desc": {
+          "az": "Testlər və nümunələr daxil bütün hədəfləri yoxlayır",
+          "en": "Lint binaries, libs, tests, and benches",
+          "tr": "Testler dahil tüm hedefleri tarar",
+          "ar": "فحص جميع الأهداف والاختبارات",
+          "ru": "Проверить все цели включая тесты"
+        }
+      },
+      {
+        "flag": "--fix",
+        "desc": {
+          "az": "Avtomatik təhlükəsiz düzəlişləri tətbiq edir",
+          "en": "Automatically apply machine-applicable suggestions",
+          "tr": "Otomatik düzeltmeleri uygular",
+          "ar": "تطبيق الإصلاحات الآمنة تلقائياً",
+          "ru": "Автоматически применить исправления"
+        }
+      },
+      {
+        "flag": "-- -D warnings",
+        "desc": {
+          "az": "Xəbərdarlıq varsa exit code 1 qaytarır (CI)",
+          "en": "Deny all warnings (fail CI on any warning)",
+          "tr": "Uyarı varsa derlemeyi başarısız sayar",
+          "ar": "رفض أي تحذير في CI",
+          "ru": "Запретить любые предупреждения в CI"
+        }
+      }
+    ],
+    "examples": [
+      "cargo clippy --all-targets",
+      "cargo clippy --all-targets -- -D warnings"
+    ],
+    "expectedOutput": "    Checking nibras_api v0.1.0\n    Finished `dev` profile in 0.34s",
+    "commonError": {
+      "az": "warning: redundant clone (clippy::redundant_clone)",
+      "en": "Lint warning emitted under -D warnings",
+      "tr": "-D warnings altında Clippy uyarısı",
+      "ar": "تحذير Clippy تسبب في فشل البناء",
+      "ru": "Предупреждение Clippy при -D warnings"
+    },
+    "solution": {
+      "az": "Clippy-nin təklif etdiyi idiomatik kodu tətbiq edin (məs. artıq .clone() çağırışını silin).",
+      "en": "Apply the suggested idiomatic fix shown in Clippy's help line.",
+      "tr": "Clippy yardım satırındaki öneriyi uygulayın.",
+      "ar": "طبّق الاقتراح الموضح في رسالة Clippy.",
+      "ru": "Примените идиоматичное исправление из подсказки Clippy."
+    },
+    "related": [
+      "cargo-fmt",
+      "cargo-check",
+      "rustup-component-add"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/clippy/"
+  },
+  {
+    "id": "cargo-tree",
+    "command": "cargo tree",
+    "category": "debugging",
+    "stability": "stable",
+    "syntax": "cargo tree [OPTIONS]",
+    "parameters": {
+      "az": "Parametr tələb etmir",
+      "en": "No positional arguments",
+      "tr": "Konumsal parametre yok",
+      "ar": "لا يتطلب معاملات",
+      "ru": "Без позиционных аргументов"
+    },
+    "summary": {
+      "az": "Asılılıq qrafını ağac şəklində göstərir və dublikatları tapır.",
+      "en": "Displays the resolved dependency graph and finds duplicate crate versions.",
+      "tr": "Bağımlılık ağacını gösterir ve yinelenen sürümleri bulur.",
+      "ar": "يعرض شجرة الاعتماديات ويكشف الإصدارات المكررة.",
+      "ru": "Отображает граф зависимостей и ищет дубликаты версий."
+    },
+    "explanation": {
+      "az": "Hansı paketin niyə daxil edildiyini (`-i`), dublikat versiyaları (`-d`) və aktiv feature-ları (`-e features`) diaqnostika etmək üçün əvəzsizdir.",
+      "en": "Essential for debugging bloated binaries, tracing why a crate was pulled in (`-i`), or spotting duplicate versions (`-d`).",
+      "tr": "Bir paketin neden eklendiğini (`-i`) ve yinelenen sürümleri (`-d`) tespit etmek için kullanılır.",
+      "ar": "ضروري لتتبع سبب تضمين حزمة معينة (`-i`) أو اكتشاف النسخ المكررة (`-d`).",
+      "ru": "Незаменим для поиска причин включения крейта (`-i`) и дубликатов (`-d`)."
+    },
+    "flags": [
+      {
+        "flag": "-d, --duplicates",
+        "desc": {
+          "az": "Yalnız birdən çox versiyası olan paketləri göstərir",
+          "en": "Show only dependencies with multiple versions in graph",
+          "tr": "Yalnızca birden fazla sürümü olanları gösterir",
+          "ar": "عرض الحزم ذات الإصدارات المكررة فقط",
+          "ru": "Показать только дублирующиеся версии"
+        }
+      },
+      {
+        "flag": "-i, --invert <SPEC>",
+        "desc": {
+          "az": "Verilən paketdən kökə doğru asılılıq yolunu göstərir",
+          "en": "Invert tree to see what depends on <SPEC>",
+          "tr": "Belirli pakete kimin bağımlı olduğunu gösterir",
+          "ar": "عكس الشجرة لمعرفة من يعتمد على الحزمة",
+          "ru": "Показать, кто зависит от указанного крейта"
+        }
+      }
+    ],
+    "examples": [
+      "cargo tree -d",
+      "cargo tree -i tokio"
+    ],
+    "expectedOutput": "nibras_api v0.1.0\n├── axum v0.7.9\n└── tokio v1.42.0",
+    "commonError": {
+      "az": "package ID specification did not match any packages",
+      "en": "Package name not in dependency tree",
+      "tr": "Paket bağımlılık ağacında bulunamadı",
+      "ar": "الحزمة غير موجودة في شجرة الاعتماديات",
+      "ru": "Пакет отсутствует в графе зависимостей"
+    },
+    "solution": {
+      "az": "Əvvəlcə `cargo tree --depth 1` ilə birbaşa asılılıqların dəqiq adını yoxlayın.",
+      "en": "Run `cargo tree --depth 1` to list direct dependency names.",
+      "tr": "`cargo tree --depth 1` ile doğrudan bağımlılıkları görün.",
+      "ar": "نفّذ `cargo tree --depth 1` لمعرفة الأسماء الدقيقة.",
+      "ru": "Проверьте имена через `cargo tree --depth 1`."
+    },
+    "related": [
+      "cargo-metadata",
+      "cargo-audit",
+      "cargo-update"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-tree.html"
+  },
+  {
+    "id": "cargo-metadata",
+    "command": "cargo metadata",
+    "category": "tooling",
+    "stability": "stable",
+    "syntax": "cargo metadata --format-version 1 [OPTIONS]",
+    "parameters": {
+      "az": "--format-version 1: Sabit JSON çıxış formatı",
+      "en": "--format-version 1: Stable machine-readable JSON schema",
+      "tr": "--format-version 1: Kararlı JSON şema sürümü",
+      "ar": "--format-version 1: نسخة مخطط JSON المستقرة",
+      "ru": "--format-version 1: Стабильная версия JSON-схемы"
+    },
+    "summary": {
+      "az": "Workspace və asılılıqlar haqqında tam JSON metadata çıxarır.",
+      "en": "Outputs machine-readable JSON describing workspace packages and dependencies.",
+      "tr": "Workspace ve bağımlılıklar hakkında JSON metadata üretir.",
+      "ar": "يصدر بيانات وصفية بصيغة JSON للمشروع والاعتماديات.",
+      "ru": "Выводит полные метаданные проекта и зависимостей в JSON."
+    },
+    "explanation": {
+      "az": "IDE-lər (rust-analyzer), CI skriptləri və fərdi build alətləri tərəfindən layihə qrafını proqramla oxumaq üçün istifadə olunur.",
+      "en": "Used by rust-analyzer, CI pipelines, and custom tooling to inspect packages, targets, features, and target directories.",
+      "tr": "rust-analyzer ve CI araçlarının proje yapısını okuması için kullanılır.",
+      "ar": "تستخدمه أدوات التحليل و rust-analyzer لقراءة بنية المشروع برمجياً.",
+      "ru": "Используется rust-analyzer и CI-скриптами для анализа графа пакетов."
+    },
+    "flags": [
+      {
+        "flag": "--format-version 1",
+        "desc": {
+          "az": "JSON çıxış versiyasını sabitləyir",
+          "en": "Pin JSON output schema version 1",
+          "tr": "JSON çıktı şemasını 1 olarak sabitler",
+          "ar": "تثبيت إصدار مخرجات JSON",
+          "ru": "Зафиксировать версию схемы JSON"
+        }
+      },
+      {
+        "flag": "--no-deps",
+        "desc": {
+          "az": "Yalnız lokal workspace üzvlərini qaytarır",
+          "en": "Output metadata only for workspace members",
+          "tr": "Yalnızca yerel workspace üyelerini döndürür",
+          "ar": "إخراج بيانات أعضاء مساحة العمل فقط",
+          "ru": "Только локальные пакеты workspace"
+        }
+      }
+    ],
+    "examples": [
+      "cargo metadata --format-version 1 --no-deps"
+    ],
+    "expectedOutput": "{\"packages\":[{\"name\":\"nibras_api\",\"version\":\"0.1.0\",...}],\"version\":1}",
+    "commonError": {
+      "az": "warning: please specify `--format-version` flag explicitly",
+      "en": "Missing explicit --format-version flag",
+      "tr": "--format-version bayrağı belirtilmedi",
+      "ar": "لم يتم تحديد خيار --format-version صراحةً",
+      "ru": "Не указан флаг --format-version"
+    },
+    "solution": {
+      "az": "Həmişə `--format-version 1` əlavə edin.",
+      "en": "Always pass `--format-version 1`.",
+      "tr": "Her zaman `--format-version 1` ekleyin.",
+      "ar": "مرّر دائماً `--format-version 1`.",
+      "ru": "Всегда передавайте `--format-version 1`."
+    },
+    "related": [
+      "cargo-tree",
+      "cargo-build"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-metadata.html"
+  },
+  {
+    "id": "cargo-publish",
+    "command": "cargo publish",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo publish [OPTIONS]",
+    "parameters": {
+      "az": "Parametr tələb etmir (crates.io API tokeni tələb olunur)",
+      "en": "No positional args (requires cargo login token)",
+      "tr": "Konumsal parametre yok (cargo login gerekir)",
+      "ar": "لا يتطلب معاملات (يتطلب تسجيل الدخول عبر cargo login)",
+      "ru": "Без аргументов (нужен токен cargo login)"
+    },
+    "summary": {
+      "az": "Paketi yoxlayıb crates.io reyestrinə nəşr edir.",
+      "en": "Packages, verifies, and uploads a crate to crates.io.",
+      "tr": "Paketi doğrulayıp crates.io kayıt defterine yayınlar.",
+      "ar": "يحزم المكتبة ويتحقق منها ثم ينشرها على crates.io.",
+      "ru": "Упаковывает, проверяет и публикует крейт на crates.io."
+    },
+    "explanation": {
+      "az": "Əvvəlcə paketi izolyasiya olunmuş şəkildə kompilyasiya edib yoxlayır, sonra crates.io-ya yükləyir. Nəşr edilmiş versiyalar silinə bilməz (yalnız `cargo yank` edilə bilər).",
+      "en": "Verifies the packaged crate builds cleanly before uploading to crates.io. Published versions are permanent and immutable.",
+      "tr": "Paketi izole biçimde derleyip doğrular ve yayınlar; yayınlanan sürümler kalıcıdır.",
+      "ar": "يتحقق من نظافة البناء قبل الرفع؛ الإصدارات المنشورة دائمة ولا يمكن حذفها.",
+      "ru": "Проверяет сборку пакета и загружает его на crates.io. Версии неизменяемы."
+    },
+    "flags": [
+      {
+        "flag": "--dry-run",
+        "desc": {
+          "az": "Yükləmədən tam paketləmə və build yoxlaması edir",
+          "en": "Perform all checks without uploading",
+          "tr": "Yüklemeden tüm doğrulamaları çalıştırır",
+          "ar": "إجراء كافة الفحوصات دون الرفع الفعلي",
+          "ru": "Проверить всё без загрузки на сервер"
+        }
+      },
+      {
+        "flag": "--allow-dirty",
+        "desc": {
+          "az": "Commit edilməmiş Git dəyişiklikləri ilə testə icazə verir",
+          "en": "Allow packaging with uncommitted Git changes",
+          "tr": "Commit edilmemiş değişikliklerle izin verir",
+          "ar": "السماح مع وجود تعديلات Git غير محفوظة",
+          "ru": "Разрешить при незакоммиченных правках"
+        }
+      }
+    ],
+    "examples": [
+      "cargo publish --dry-run",
+      "cargo publish"
+    ],
+    "expectedOutput": "   Packaging my_crate v0.1.0\n   Verifying my_crate v0.1.0\n   Uploading my_crate v0.1.0",
+    "commonError": {
+      "az": "error: 1 files in the working directory contain changes that were not yet committed",
+      "en": "Dirty Git working tree blocks publish",
+      "tr": "Commit edilmemiş Git değişiklikleri yayını engeller",
+      "ar": "تعديلات Git غير المحفوظة تمنع النشر",
+      "ru": "Незакоммиченные изменения в Git блокируют публикацию"
+    },
+    "solution": {
+      "az": "Dəyişiklikləri Git-ə commit edin və ya sınaq üçün `--dry-run --allow-dirty` istifadə edin.",
+      "en": "Commit changes to Git first, or test with `--dry-run --allow-dirty`.",
+      "tr": "Değişiklikleri commit edin veya `--dry-run --allow-dirty` kullanın.",
+      "ar": "احفظ التعديلات في Git أولاً أو اختبر بـ `--dry-run --allow-dirty`.",
+      "ru": "Закоммитьте изменения или используйте `--dry-run --allow-dirty`."
+    },
+    "related": [
+      "cargo-build",
+      "cargo-doc"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-publish.html"
+  },
+  {
+    "id": "rustc",
+    "command": "rustc",
+    "category": "rustc",
+    "stability": "stable",
+    "syntax": "rustc [OPTIONS] <INPUT.rs>",
+    "parameters": {
+      "az": "<INPUT.rs>: Kompilyasiya olunacaq tək Rust mənbə faylı",
+      "en": "<INPUT.rs>: Standalone Rust source file to compile",
+      "tr": "<INPUT.rs>: Derlenecek tekil Rust kaynak dosyası",
+      "ar": "<INPUT.rs>: ملف Rust المصدري المراد ترجمته",
+      "ru": "<INPUT.rs>: Отдельный исходный файл Rust"
+    },
+    "summary": {
+      "az": "Rust dilinin əsas kompilyatoru (tək fayl və aşağı səviyyəli bayraqlar).",
+      "en": "The Rust compiler itself for standalone files and low-level emission.",
+      "tr": "Rust dilinin temel derleyicisi.",
+      "ar": "المترجم الأساسي للغة Rust لترجمة الملفات المستقلة.",
+      "ru": "Основной компилятор Rust для отдельных файлов и низкоуровневых флагов."
+    },
+    "explanation": {
+      "az": "Cargo adətən rustc-ni arxa planda çağırır, lakin sürətli tək-fayl sınaqları, LLVM IR və ya assembly çıxışı üçün birbaşa rustc istifadə olunur.",
+      "en": "Cargo invokes rustc under the hood, but direct rustc calls are useful for single-file experiments and inspecting MIR/LLVM IR/assembly.",
+      "tr": "Cargo arka planda rustc çağırır; tek dosya testleri ve LLVM IR incelemesi için doğrudan kullanılır.",
+      "ar": "يستدعيه Cargo في الخلفية، ويُستخدم مباشرة للاختبارات السريعة وفحص LLVM IR أو لغة التجميع.",
+      "ru": "Обычно вызывается через Cargo, но напрямую полезен для инспекции MIR/LLVM IR/ассемблера."
+    },
+    "flags": [
+      {
+        "flag": "-O",
+        "desc": {
+          "az": "Optimallaşdırmanı aktiv edir (opt-level=2)",
+          "en": "Enable optimizations (equivalent to -C opt-level=2)",
+          "tr": "Optimizasyonu etkinleştirir",
+          "ar": "تفعيل تحسينات الأداء",
+          "ru": "Включить оптимизации (-C opt-level=2)"
+        }
+      },
+      {
+        "flag": "--edition <YEAR>",
+        "desc": {
+          "az": "Edition seçir (2021, 2024)",
+          "en": "Specify Rust language edition",
+          "tr": "Rust edition sürümünü seçer",
+          "ar": "تحديد إصدار اللغة",
+          "ru": "Указать редакцию языка"
+        }
+      },
+      {
+        "flag": "--emit <KIND>",
+        "desc": {
+          "az": "asm, llvm-ir, mir və ya metadata çıxarır",
+          "en": "Emit asm, llvm-ir, mir, or metadata",
+          "tr": "asm, llvm-ir veya mir çıktısı üretir",
+          "ar": "إخراج asm أو llvm-ir أو mir",
+          "ru": "Сгенерировать asm, llvm-ir или mir"
+        }
+      },
+      {
+        "flag": "-o <FILE>",
+        "desc": {
+          "az": "Çıxış binar faylının adını təyin edir",
+          "en": "Write output binary to <FILE>",
+          "tr": "Çıktı dosya adını belirler",
+          "ar": "تحديد اسم الملف الناتج",
+          "ru": "Задать имя выходного файла"
+        }
+      }
+    ],
+    "examples": [
+      "rustc -O --edition 2021 main.rs -o app",
+      "rustc --emit=asm -O main.rs"
+    ],
+    "expectedOutput": "(produces native executable ./app with zero warnings)",
+    "commonError": {
+      "az": "error[E0601]: `main` function not found in crate",
+      "en": "Missing fn main() when compiling a binary",
+      "tr": "Binar derlemede main fonksiyonu eksik",
+      "ar": "الدالة main غير موجودة في الملف",
+      "ru": "Функция main не найдена"
+    },
+    "solution": {
+      "az": "`fn main()` əlavə edin və ya kitabxana üçün `--crate-type=lib` verin.",
+      "en": "Add `fn main()` or pass `--crate-type=lib` for a library.",
+      "tr": "`fn main()` ekleyin veya `--crate-type=lib` kullanın.",
+      "ar": "أضف `fn main()` أو مرّر `--crate-type=lib` للمكتبات.",
+      "ru": "Добавьте `fn main()` или передайте `--crate-type=lib`."
+    },
+    "related": [
+      "rustc-explain",
+      "cargo-build"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/rustc/command-line-arguments.html"
+  },
+  {
+    "id": "rustc-explain",
+    "command": "rustc --explain",
+    "category": "debugging",
+    "stability": "stable",
+    "syntax": "rustc --explain <ERROR_CODE>",
+    "parameters": {
+      "az": "<ERROR_CODE>: Məsələn E0382, E0502, E0597",
+      "en": "<ERROR_CODE>: Compiler error code such as E0382 or E0502",
+      "tr": "<ERROR_CODE>: E0382 veya E0502 gibi hata kodu",
+      "ar": "<ERROR_CODE>: رمز خطأ المترجم مثل E0382 أو E0502",
+      "ru": "<ERROR_CODE>: Код ошибки компилятора, например E0382"
+    },
+    "summary": {
+      "az": "İstənilən Rust kompilyator xəta kodunun oflayn izahını göstərir.",
+      "en": "Displays built-in offline explanation and fix examples for an error code.",
+      "tr": "Derleyici hata kodlarının çevrimdışı ayrıntılı açıklamasını gösterir.",
+      "ar": "يعرض شرحاً تفصيلياً محلياً لرموز أخطاء المترجم مع أمثلة للحل.",
+      "ru": "Показывает встроенную оффлайн-справку по коду ошибки компилятора."
+    },
+    "explanation": {
+      "az": "İnternet olmadan belə birbaşa terminalda xətanın səbəbini, səhv kod nümunəsini və düzgün həll yolunu çap edir.",
+      "en": "Prints a thorough explanation, erroneous snippet, and corrected Rust code directly in your terminal offline.",
+      "tr": "İnternet olmadan doğrudan terminalde hata sebebini ve doğru çözümü gösterir.",
+      "ar": "يطبع شرح الخطأ والمثال المصحح مباشرة في الطرفية دون الحاجة للإنترنت.",
+      "ru": "Выводит подробный разбор ошибки и исправленный код прямо в терминале без интернета."
+    },
+    "flags": [
+      {
+        "flag": "--explain <CODE>",
+        "desc": {
+          "az": "Xəta kodunun rəsmi məqaləsini göstərir",
+          "en": "Show detailed documentation for <CODE>",
+          "tr": "Hata kodunun resmi açıklamasını açar",
+          "ar": "عرض التوثيق المفصل للرمز",
+          "ru": "Показать справку по коду"
+        }
+      }
+    ],
+    "examples": [
+      "rustc --explain E0382",
+      "rustc --explain E0597"
+    ],
+    "expectedOutput": "A variable was used after its contents have been moved elsewhere...",
+    "commonError": {
+      "az": "E9999 is not a valid error",
+      "en": "Unknown error code supplied",
+      "tr": "Geçersiz hata kodu girildi",
+      "ar": "رمز خطأ غير صالح",
+      "ru": "Неизвестный код ошибки"
+    },
+    "solution": {
+      "az": "Kompilyatorun çıxışındakı dəqiq `E0xxx` kodunu kopyalayın.",
+      "en": "Copy the exact `E0xxx` code printed in the rustc error header.",
+      "tr": "Derleyici başlığındaki tam `E0xxx` kodunu kopyalayın.",
+      "ar": "انسخ رمز `E0xxx` الدقيق من رسالة المترجم.",
+      "ru": "Скопируйте точный код `E0xxx` из заголовка ошибки."
+    },
+    "related": [
+      "rustc",
+      "cargo-check"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/error_codes/error-index.html"
+  },
+  {
+    "id": "rustup-update",
+    "command": "rustup update",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup update [TOOLCHAIN]...",
+    "parameters": {
+      "az": "[TOOLCHAIN]: Yalnız bir kanalı yeniləmək üçün (məs. stable)",
+      "en": "[TOOLCHAIN]: Optional specific channel to update",
+      "tr": "[TOOLCHAIN]: İsteğe bağlı kanal adı",
+      "ar": "[TOOLCHAIN]: قناة محددة اختيارياً مثل stable",
+      "ru": "[TOOLCHAIN]: Необязательный канал для обновления"
+    },
+    "summary": {
+      "az": "Quraşdırılmış Rust toolchain-lərini və rustup-ı yeniləyir.",
+      "en": "Updates all installed Rust toolchains and rustup itself.",
+      "tr": "Kurulu tüm Rust toolchain'lerini ve rustup'ı günceller.",
+      "ar": "يحدّث جميع سلاسل أدوات Rust المثبتة وأداة rustup نفسها.",
+      "ru": "Обновляет все установленные тулчейны Rust и сам rustup."
+    },
+    "explanation": {
+      "az": "Hər 6 həftədən bir çıxan yeni stable buraxılışları, təhlükəsizlik yamalarını və Clippy/rustfmt yeniləmələrini endirir.",
+      "en": "Downloads the latest 6-week stable releases, security patches, and updated components like Clippy and rustfmt.",
+      "tr": "6 haftada bir çıkan stable sürümleri ve bileşen güncellemelerini indirir.",
+      "ar": "يحمل أحدث الإصدارات المستقرة وتحديثات Clippy و rustfmt.",
+      "ru": "Скачивает свежие релизы Rust и обновлённые компоненты."
+    },
+    "flags": [
+      {
+        "flag": "--no-self-update",
+        "desc": {
+          "az": "rustup-ın özünü yeniləmədən yalnız toolchain-ləri yeniləyir",
+          "en": "Update toolchains without updating rustup itself",
+          "tr": "rustup'ı atlayıp yalnızca toolchain günceller",
+          "ar": "تحديث الأدوات دون تحديث rustup نفسه",
+          "ru": "Обновить тулчейны без обновления rustup"
+        }
+      }
+    ],
+    "examples": [
+      "rustup update",
+      "rustup update stable"
+    ],
+    "expectedOutput": "  stable-x86_64-unknown-linux-gnu unchanged - rustc 1.84.0",
+    "commonError": {
+      "az": "could not download file (şəbəkə/proxy xətası)",
+      "en": "Network or TLS error contacting static.rust-lang.org",
+      "tr": "static.rust-lang.org bağlantı hatası",
+      "ar": "خطأ اتصال بالشبكة أثناء التحميل",
+      "ru": "Ошибка сети при обращении к static.rust-lang.org"
+    },
+    "solution": {
+      "az": "İnternet/proxy ayarlarını (HTTPS_PROXY) yoxlayıb əmri təkrarlayın.",
+      "en": "Check network/HTTPS_PROXY settings and retry.",
+      "tr": "Ağ veya HTTPS_PROXY ayarlarını kontrol edin.",
+      "ar": "تحقق من اتصال الإنترنت وإعدادات الوكيل ثم أعد المحاولة.",
+      "ru": "Проверьте сеть и переменную HTTPS_PROXY."
+    },
+    "related": [
+      "rustup-toolchain-install",
+      "rustup-component-add"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/basics.html"
+  },
+  {
+    "id": "rustup-toolchain-install",
+    "command": "rustup toolchain install",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup toolchain install <TOOLCHAIN>...",
+    "parameters": {
+      "az": "<TOOLCHAIN>: stable, beta, nightly və ya dəqiq versiya (1.84.0)",
+      "en": "<TOOLCHAIN>: stable, beta, nightly, or exact version (e.g. 1.84.0)",
+      "tr": "<TOOLCHAIN>: stable, beta, nightly veya tam sürüm",
+      "ar": "<TOOLCHAIN>: stable أو beta أو nightly أو رقم إصدار محدد",
+      "ru": "<TOOLCHAIN>: stable, beta, nightly или точная версия"
+    },
+    "summary": {
+      "az": "Əlavə Rust versiyası və ya nightly kanalı quraşdırır.",
+      "en": "Installs an additional Rust channel or pinned compiler version.",
+      "tr": "Ek bir Rust kanalı veya sabit sürüm kurar.",
+      "ar": "يثبّت قناة Rust إضافية أو إصداراً محدداً للمترجم.",
+      "ru": "Устанавливает дополнительный канал или конкретную версию Rust."
+    },
+    "explanation": {
+      "az": "Məsələn, nightly quraşdırdıqdan sonra `cargo +nightly test` ilə yalnız bir əmr üçün nightly istifadə edə bilərsiniz.",
+      "en": "Lets you keep stable as default while invoking nightly on demand with `cargo +nightly ...`.",
+      "tr": "Stable varsayılan kalırken gerektiğinde `cargo +nightly` çalıştırmanızı sağlar.",
+      "ar": "يتيح الاحتفاظ بـ stable كافتراضي واستدعاء nightly عند الحاجة بـ `cargo +nightly`.",
+      "ru": "Позволяет вызывать конкретную версию через `cargo +nightly`."
+    },
+    "flags": [
+      {
+        "flag": "--profile <minimal|default|complete>",
+        "desc": {
+          "az": "Quraşdırılacaq komponent dəstini seçir (CI üçün minimal)",
+          "en": "Select component set (minimal is fast for CI)",
+          "tr": "Bileşen profilini seçer (CI için minimal)",
+          "ar": "اختيار حزمة المكونات (minimal سريعة لـ CI)",
+          "ru": "Выбрать профиль компонентов (minimal для CI)"
+        }
+      }
+    ],
+    "examples": [
+      "rustup toolchain install nightly",
+      "rustup toolchain install 1.84.0 --profile minimal"
+    ],
+    "expectedOutput": "  nightly-x86_64-unknown-linux-gnu installed - rustc 1.86.0-nightly",
+    "commonError": {
+      "az": "some components unavailable for nightly",
+      "en": "A component is temporarily missing on today's nightly",
+      "tr": "Bugünkü nightly sürümde bazı bileşenler eksik",
+      "ar": "بعض المكونات غير متوفرة في نسخة nightly اليوم",
+      "ru": "Некоторые компоненты недоступны в сегодняшней сборке nightly"
+    },
+    "solution": {
+      "az": "`--profile minimal` istifadə edin və ya stabil tarixli nightly (məs. nightly-2026-12-01) seçin.",
+      "en": "Use `--profile minimal` or pin a known-good dated nightly.",
+      "tr": "`--profile minimal` veya tarihli bir nightly kullanın.",
+      "ar": "استخدم `--profile minimal` أو نسخة nightly مؤرخة.",
+      "ru": "Используйте `--profile minimal` или датированный nightly."
+    },
+    "related": [
+      "rustup-update",
+      "rustup-override-set"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/concepts/toolchains.html"
+  },
+  {
+    "id": "rustup-target-add",
+    "command": "rustup target add",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup target add <TARGET>...",
+    "parameters": {
+      "az": "<TARGET>: Hədəf arxitektura (məs. wasm32-unknown-unknown)",
+      "en": "<TARGET>: Target triple (e.g., wasm32-unknown-unknown)",
+      "tr": "<TARGET>: Hedef mimari üçlüsü",
+      "ar": "<TARGET>: المنصة المستهدفة مثل wasm32-unknown-unknown",
+      "ru": "<TARGET>: Целевой триплет (например, wasm32-unknown-unknown)"
+    },
+    "summary": {
+      "az": "Cross-compilation (WASM, ARM, musl) üçün standart kitabxana əlavə edir.",
+      "en": "Installs precompiled std library for cross-compilation targets.",
+      "tr": "Çapraz derleme (WASM, ARM, musl) için standart kütüphane ekler.",
+      "ar": "يثبّت المكتبة القياسية للترجمة المتقاطعة مثل WebAssembly و ARM.",
+      "ru": "Добавляет стандартную библиотеку для кросс-компиляции."
+    },
+    "explanation": {
+      "az": "WebAssembly, statik Linux musl binarı və ya embedded Cortex-M üçün `cargo build --target` əmrindən əvvəl hədəfi quraşdırır.",
+      "en": "Required before running `cargo build --target <TRIPLE>` for WebAssembly, static musl Linux builds, or embedded targets.",
+      "tr": "WebAssembly veya gömülü sistem derlemesinden önce hedef kütüphaneyi indirir.",
+      "ar": "مطلوب قبل تنفيذ `cargo build --target` لـ WebAssembly أو الأنظمة المدمجة.",
+      "ru": "Необходимо выполнить перед `cargo build --target` для WASM, musl или ARM."
+    },
+    "flags": [
+      {
+        "flag": "--toolchain <NAME>",
+        "desc": {
+          "az": "Hədəfi konkret toolchain-ə əlavə edir",
+          "en": "Add target to a specific toolchain",
+          "tr": "Hedefi belirli toolchain'e ekler",
+          "ar": "إضافة الهدف لقناة محددة",
+          "ru": "Добавить цель в указанный тулчейн"
+        }
+      }
+    ],
+    "examples": [
+      "rustup target add wasm32-unknown-unknown",
+      "rustup target add x86_64-unknown-linux-musl"
+    ],
+    "expectedOutput": "info: downloading component 'rust-std' for 'wasm32-unknown-unknown'\ninfo: installing component 'rust-std'",
+    "commonError": {
+      "az": "error[E0463]: can't find crate for `core` / `std`",
+      "en": "Target std library not installed yet",
+      "tr": "Hedef için std kütüphanesi kurulu değil",
+      "ar": "مكتبة std غير مثبتة لهذا الهدف",
+      "ru": "Не установлена библиотека std для цели"
+    },
+    "solution": {
+      "az": "Xətada göstərilən hədəf üçün `rustup target add <target>` icra edin.",
+      "en": "Run `rustup target add <target>` for the target triple in the error.",
+      "tr": "Hata mesajındaki hedef için `rustup target add` çalıştırın.",
+      "ar": "نفّذ `rustup target add <target>` للمنصة المذكورة.",
+      "ru": "Установите цель командой `rustup target add <target>`."
+    },
+    "related": [
+      "cargo-build",
+      "rustup-toolchain-install"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/cross-compilation.html"
+  },
+  {
+    "id": "rustup-component-add",
+    "command": "rustup component add",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup component add <COMPONENT>...",
+    "parameters": {
+      "az": "<COMPONENT>: rustfmt, clippy, rust-src, rust-analyzer, llvm-tools",
+      "en": "<COMPONENT>: rustfmt, clippy, rust-src, rust-analyzer, etc.",
+      "tr": "<COMPONENT>: rustfmt, clippy, rust-src, rust-analyzer",
+      "ar": "<COMPONENT>: rustfmt أو clippy أو rust-src أو rust-analyzer",
+      "ru": "<COMPONENT>: rustfmt, clippy, rust-src, rust-analyzer"
+    },
+    "summary": {
+      "az": "Mövcud toolchain-ə rəsmi Rust komponentləri əlavə edir.",
+      "en": "Installs official Rust components into the active toolchain.",
+      "tr": "Aktif toolchain'e resmi Rust bileşenleri ekler.",
+      "ar": "يضيف المكونات الرسمية مثل clippy و rustfmt إلى سلسلة الأدوات.",
+      "ru": "Устанавливает официальные компоненты в активный тулчейн."
+    },
+    "explanation": {
+      "az": "rustfmt, clippy, rust-src (IDE və embedded üçün) və rust-analyzer komponentlərini rəsmi mənbədən quraşdırır.",
+      "en": "Adds essential developer tools like clippy, rustfmt, rust-src, and rust-analyzer directly from official Rust releases.",
+      "tr": "clippy, rustfmt, rust-src ve rust-analyzer araçlarını resmi dağıtımdan kurar.",
+      "ar": "يثبّت أدوات التطوير الأساسية مباشرة من الإصدارات الرسمية.",
+      "ru": "Устанавливает clippy, rustfmt, rust-src и rust-analyzer из официальных сборок."
+    },
+    "flags": [
+      {
+        "flag": "--toolchain <NAME>",
+        "desc": {
+          "az": "Komponenti seçilmiş toolchain-ə əlavə edir",
+          "en": "Install component for a specific toolchain",
+          "tr": "Belirli toolchain için kurar",
+          "ar": "التثبيت لقناة محددة",
+          "ru": "Установить для указанного тулчейна"
+        }
+      }
+    ],
+    "examples": [
+      "rustup component add rustfmt clippy rust-src"
+    ],
+    "expectedOutput": "info: installing component 'clippy'\ninfo: installing component 'rust-src'",
+    "commonError": {
+      "az": "component not found in toolchain",
+      "en": "Component name misspelled or unavailable on channel",
+      "tr": "Bileşen adı hatalı veya bu kanalda yok",
+      "ar": "اسم المكون غير صحيح أو غير متاح",
+      "ru": "Компонент не найден"
+    },
+    "solution": {
+      "az": "`rustup component list` ilə mövcud komponent adlarını yoxlayın.",
+      "en": "List valid component names with `rustup component list`.",
+      "tr": "`rustup component list` ile geçerli adları görün.",
+      "ar": "اعرض الأسماء الصحيحة عبر `rustup component list`.",
+      "ru": "Проверьте список командой `rustup component list`."
+    },
+    "related": [
+      "cargo-fmt",
+      "cargo-clippy",
+      "rustup-update"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/concepts/components.html"
+  },
+  {
+    "id": "rustup-override-set",
+    "command": "rustup override set",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup override set <TOOLCHAIN>",
+    "parameters": {
+      "az": "<TOOLCHAIN>: Cari qovluq üçün seçiləcək kanal/versiya",
+      "en": "<TOOLCHAIN>: Toolchain to bind to the current directory",
+      "tr": "<TOOLCHAIN>: Mevcut klasöre atanacak sürüm",
+      "ar": "<TOOLCHAIN>: الإصدار المرتبط بالمجلد الحالي",
+      "ru": "<TOOLCHAIN>: Тулчейн для текущей директории"
+    },
+    "summary": {
+      "az": "Cari layihə qovluğu üçün lokal Rust versiyası təyin edir.",
+      "en": "Pins a specific Rust toolchain for the current directory.",
+      "tr": "Mevcut klasör için yerel Rust sürümü atar.",
+      "ar": "يحدد نسخة Rust خاصة بالمجلد الحالي فقط.",
+      "ru": "Закрепляет версию Rust за текущей директорией."
+    },
+    "explanation": {
+      "az": "Qlobal default versiyanı dəyişmədən yalnız müəyyən layihə qovluğunda başqa Rust versiyası işlətməyə imkan verir (komanda paylaşımı üçün rust-toolchain.toml üstündür).",
+      "en": "Overrides the active toolchain inside one directory without altering your global default. For team repos, prefer committing a rust-toolchain.toml file.",
+      "tr": "Global varsayılanı bozmadan tek klasörde farklı sürüm kullanır.",
+      "ar": "يخصص نسخة للمجلد الحالي دون تغيير الإعداد العام؛ وللفرق يُفضَّل rust-toolchain.toml.",
+      "ru": "Переопределяет тулчейн локально для папки; для команд лучше использовать rust-toolchain.toml."
+    },
+    "flags": [
+      {
+        "flag": "--path <DIR>",
+        "desc": {
+          "az": "Override tətbiq ediləcək qovluq yolu",
+          "en": "Directory path to attach override",
+          "tr": "Override uygulanacak klasör yolu",
+          "ar": "مسار المجلد المستهدف",
+          "ru": "Путь к директории"
+        }
+      }
+    ],
+    "examples": [
+      "rustup override set nightly",
+      "rustup override unset"
+    ],
+    "expectedOutput": "info: override toolchain for '/workspace/app' set to 'nightly'",
+    "commonError": {
+      "az": "toolchain is not installed",
+      "en": "Specified toolchain has not been downloaded yet",
+      "tr": "Belirtilen toolchain henüz kurulu değil",
+      "ar": "سلسلة الأدوات المحددة غير مثبتة بعد",
+      "ru": "Указанный тулчейн ещё не установлен"
+    },
+    "solution": {
+      "az": "Əvvəlcə `rustup toolchain install <name>` icra edin.",
+      "en": "Install it first via `rustup toolchain install <name>`.",
+      "tr": "Önce `rustup toolchain install` çalıştırın.",
+      "ar": "ثبّتها أولاً عبر `rustup toolchain install`.",
+      "ru": "Сначала установите её через `rustup toolchain install`."
+    },
+    "related": [
+      "rustup-toolchain-install",
+      "rustup-update"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/overrides.html"
+  },
+  {
+    "id": "rustfmt",
+    "command": "rustfmt",
+    "category": "rustfmt",
+    "stability": "stable",
+    "syntax": "rustfmt [OPTIONS] <FILE.rs>...",
+    "parameters": {
+      "az": "<FILE.rs>: Formatlanacaq tək və ya bir neçə .rs faylı",
+      "en": "<FILE.rs>: One or more standalone .rs files",
+      "tr": "<FILE.rs>: Biçimlendirilecek .rs dosyaları",
+      "ar": "<FILE.rs>: ملف أو أكثر بامتداد .rs",
+      "ru": "<FILE.rs>: Один или несколько .rs файлов"
+    },
+    "summary": {
+      "az": "Cargo olmadan tək Rust fayllarını birbaşa formatlayır.",
+      "en": "Formats standalone .rs files directly without Cargo.",
+      "tr": "Cargo olmadan tekil .rs dosyalarını doğrudan biçimlendirir.",
+      "ar": "ينسّق ملفات .rs المستقلة مباشرة دون Cargo.",
+      "ru": "Форматирует отдельные .rs файлы напрямую без Cargo."
+    },
+    "explanation": {
+      "az": "Skriptlərdə, redaktor inteqrasiyalarında və Cargo layihəsi olmayan tək fayllarda istifadə olunur.",
+      "en": "Useful for standalone scripts, editor hooks, or piping stdin/stdout formatting.",
+      "tr": "Bağımsız dosyalar ve editör kancaları için kullanılır.",
+      "ar": "مفيد للملفات المستقلة أو التكامل مع المحررات.",
+      "ru": "Удобен для одиночных скриптов и интеграции с редакторами."
+    },
+    "flags": [
+      {
+        "flag": "--check",
+        "desc": {
+          "az": "Faylı dəyişmədən diff göstərir",
+          "en": "Print diff and exit non-zero if unformatted",
+          "tr": "Değişiklik yapmadan farkı gösterir",
+          "ar": "عرض الفروقات دون تعديل الملف",
+          "ru": "Показать diff без записи"
+        }
+      },
+      {
+        "flag": "--edition <YEAR>",
+        "desc": {
+          "az": "Faylın Rust edition-ını göstərir",
+          "en": "Specify Rust edition (2021, 2024)",
+          "tr": "Rust edition sürümünü belirtir",
+          "ar": "تحديد إصدار اللغة",
+          "ru": "Указать редакцию Rust"
+        }
+      }
+    ],
+    "examples": [
+      "rustfmt --edition 2021 main.rs",
+      "rustfmt --check main.rs"
+    ],
+    "expectedOutput": "(formats file in place with exit code 0)",
+    "commonError": {
+      "az": "error: expected one of ... (sintaksis xətası)",
+      "en": "Syntax error prevents formatting",
+      "tr": "Sözdizimi hatası biçimlendirmeyi engeller",
+      "ar": "خطأ نحوي يمنع التنسيق",
+      "ru": "Синтаксическая ошибка мешает форматированию"
+    },
+    "solution": {
+      "az": "Əvvəlcə fayldakı sintaksis xətasını düzəldib yenidən rustfmt icra edin.",
+      "en": "Fix the syntax error first, then re-run rustfmt.",
+      "tr": "Önce sözdizimi hatasını düzeltin.",
+      "ar": "أصلح الخطأ النحوي أولاً ثم أعد تشغيل rustfmt.",
+      "ru": "Сначала исправьте синтаксическую ошибку."
+    },
+    "related": [
+      "cargo-fmt",
+      "rustc"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustfmt/"
+  },
+  {
+    "id": "rustdoc",
+    "command": "rustdoc",
+    "category": "rustdoc",
+    "stability": "stable",
+    "syntax": "rustdoc [OPTIONS] <INPUT.rs>",
+    "parameters": {
+      "az": "<INPUT.rs>: Sənədləşdiriləcək və ya doc-test ediləcək .rs faylı",
+      "en": "<INPUT.rs>: Rust source file to document or doctest",
+      "tr": "<INPUT.rs>: Dokümante edilecek .rs dosyası",
+      "ar": "<INPUT.rs>: ملف .rs المراد توثيقه أو اختباره",
+      "ru": "<INPUT.rs>: Файл .rs для генерации документации или doc-тестов"
+    },
+    "summary": {
+      "az": "Tək Rust faylından HTML sənəd hazırlayır və ya doc-testləri işlədir.",
+      "en": "Generates HTML docs or executes doctests directly on a .rs file.",
+      "tr": "Tekil Rust dosyasından HTML doküman üretir veya doc-test çalıştırır.",
+      "ar": "يولّد توثيق HTML أو يشغّل اختبارات التوثيق لملف مستقل.",
+      "ru": "Генерирует HTML-документацию или запускает doc-тесты для файла."
+    },
+    "explanation": {
+      "az": "Cargo-nun `cargo doc` əmrinin alt mühərrikidir. `--test` bayrağı ilə sənəd şərhlərindəki Rust kod bloklarını birbaşa test edə bilər.",
+      "en": "The underlying documentation generator behind `cargo doc`. Passing `--test` compiles and executes fenced code blocks inside doc comments.",
+      "tr": "`cargo doc` arkasındaki temel araçtır; `--test` ile doküman içi kod örneklerini doğrular.",
+      "ar": "المحرك الأساسي خلف `cargo doc`، ويختبر الأمثلة البرمجية داخل التعليقات عند تمرير `--test`.",
+      "ru": "Базовый инструмент за `cargo doc`; с флагом `--test` проверяет примеры кода в комментариях."
+    },
+    "flags": [
+      {
+        "flag": "--test",
+        "desc": {
+          "az": "Sənəd şərhlərindəki kod nümunələrini test edir",
+          "en": "Run code examples in doc comments as tests",
+          "tr": "Doküman içi kod örneklerini test eder",
+          "ar": "تشغيل أمثلة التوثيق كاختبارات",
+          "ru": "Запустить примеры в комментариях как тесты"
+        }
+      },
+      {
+        "flag": "-o <DIR>",
+        "desc": {
+          "az": "HTML çıxış qovluğunu təyin edir",
+          "en": "Output directory for generated HTML",
+          "tr": "HTML çıktı klasörünü belirler",
+          "ar": "مجلد إخراج ملفات HTML",
+          "ru": "Директория для HTML"
+        }
+      }
+    ],
+    "examples": [
+      "rustdoc --test src/lib.rs",
+      "rustdoc src/lib.rs -o ./docs"
+    ],
+    "expectedOutput": "running 2 tests\ntest src/lib.rs - add (line 4) ... ok",
+    "commonError": {
+      "az": "unresolved import inside doctest",
+      "en": "Doctest snippet missing `use` or crate import",
+      "tr": "Doc-test kodunda eksik import",
+      "ar": "استيراد ناقص داخل مثال التوثيق",
+      "ru": "Не хватает импорта в doc-тесте"
+    },
+    "solution": {
+      "az": "Doc-test blokunda tam `use` yolunu əlavə edin (gizli sətirlər üçün `# ` prefiksi).",
+      "en": "Add the missing `use` line (prefix with `# ` to hide boilerplate in rendered HTML).",
+      "tr": "Eksik `use` satırını ekleyin (gizlemek için `# ` kullanın).",
+      "ar": "أضف سطر `use` المطلوب (يمكن إخفاؤه بـ `# `).",
+      "ru": "Добавьте нужный `use` (префикс `# ` скрывает строку в HTML)."
+    },
+    "related": [
+      "cargo-doc",
+      "cargo-test"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/rustdoc/what-is-rustdoc.html"
+  },
+  {
+    "id": "cargo-audit",
+    "command": "cargo audit",
+    "category": "tooling",
+    "stability": "third-party",
+    "syntax": "cargo audit [OPTIONS]",
+    "parameters": {
+      "az": "Cargo.lock faylını RustSec bazasına qarşı yoxlayır (quraşdırma: cargo install cargo-audit)",
+      "en": "Audits Cargo.lock against RustSec (install via: cargo install cargo-audit)",
+      "tr": "Cargo.lock dosyasını RustSec'e karşı tarar (kurulum: cargo install cargo-audit)",
+      "ar": "يفحص Cargo.lock ضد قاعدة RustSec (يتطلب: cargo install cargo-audit)",
+      "ru": "Проверяет Cargo.lock по базе RustSec (установка: cargo install cargo-audit)"
+    },
+    "summary": {
+      "az": "Asılılıqlarda məlum təhlükəsizlik zəifliklərini (CVE) aşkar edir.",
+      "en": "Scans Cargo.lock for known security vulnerabilities in RustSec.",
+      "tr": "Cargo.lock içindeki bilinen güvenlik açıklarını (CVE) tarar.",
+      "ar": "يكشف الثغرات الأمنية المعروفة (CVE) في اعتماديات المشروع.",
+      "ru": "Ищет известные уязвимости (CVE) в зависимостях по базе RustSec."
+    },
+    "explanation": {
+      "az": "RustSec Advisory Database üzərindən həm zəiflikləri, həm də yanked/unmaintained paketləri tapır. İstehsalat CI boru xətləri üçün tövsiyə olunur.",
+      "en": "Checks every locked dependency against the RustSec Advisory Database for CVEs, unsound crates, and yanked versions.",
+      "tr": "Kilitli tüm bağımlılıkları RustSec veritabanına karşı tarar; CI için önerilir.",
+      "ar": "يتحقق من جميع الاعتماديات المثبتة مقابل قاعدة RustSec لاكتشاف الثغرات.",
+      "ru": "Проверяет каждую зависимость из Cargo.lock на уязвимости и отозванные версии."
+    },
+    "flags": [
+      {
+        "flag": "--deny warnings",
+        "desc": {
+          "az": "Unmaintained/yanked xəbərdarlıqlarında da CI-ı dayandırır",
+          "en": "Exit non-zero on warnings as well as vulnerabilities",
+          "tr": "Uyarılarda da sıfırdan farklı çıkış kodu döndürür",
+          "ar": "إيقاف البناء عند التحذيرات أيضاً",
+          "ru": "Завершать с ошибкой также на предупреждениях"
+        }
+      },
+      {
+        "flag": "--json",
+        "desc": {
+          "az": "Hesabatı JSON formatında çıxarır",
+          "en": "Output audit report as JSON",
+          "tr": "Raporu JSON formatında verir",
+          "ar": "إخراج التقرير بصيغة JSON",
+          "ru": "Вывести отчёт в JSON"
+        }
+      }
+    ],
+    "examples": [
+      "cargo install cargo-audit",
+      "cargo audit --deny warnings"
+    ],
+    "expectedOutput": "    Scanning Cargo.lock for vulnerabilities (142 crate dependencies)\n     Success No vulnerable packages found",
+    "commonError": {
+      "az": "error: no such command: `audit`",
+      "en": "cargo-audit subcommand is not installed yet",
+      "tr": "cargo-audit henüz kurulu değil",
+      "ar": "الأمر cargo-audit غير مثبت بعد",
+      "ru": "Плагин cargo-audit не установлен"
+    },
+    "solution": {
+      "az": "`cargo install --locked cargo-audit` əmri ilə quraşdırın.",
+      "en": "Install it once with `cargo install --locked cargo-audit`.",
+      "tr": "`cargo install --locked cargo-audit` ile kurun.",
+      "ar": "ثبّته عبر `cargo install --locked cargo-audit`.",
+      "ru": "Установите командой `cargo install --locked cargo-audit`."
+    },
+    "related": [
+      "cargo-install",
+      "cargo-tree",
+      "cargo-update"
+    ],
+    "officialUrl": "https://rustsec.org/"
+  },
+  {
+    "id": "cargo-search",
+    "command": "cargo search",
+    "category": "cargo",
+    "stability": "stable",
+    "syntax": "cargo search [OPTIONS] <QUERY>",
+    "parameters": {
+      "az": "<QUERY>: crates.io reyestrində axtarılacaq açar söz",
+      "en": "<QUERY>: Keyword to search on crates.io",
+      "tr": "<QUERY>: crates.io üzerinde aranacak kelime",
+      "ar": "<QUERY>: كلمة البحث في سجل crates.io",
+      "ru": "<QUERY>: Поисковый запрос на crates.io"
+    },
+    "summary": {
+      "az": "Terminaldan birbaşa crates.io paketlərini axtarır.",
+      "en": "Searches crates.io packages directly from the terminal.",
+      "tr": "Terminalden doğrudan crates.io paketlerini arar.",
+      "ar": "يبحث في حزم crates.io مباشرة من الطرفية.",
+      "ru": "Ищет крейты на crates.io прямо из терминала."
+    },
+    "explanation": {
+      "az": "Brauzer açmadan paket adlarını, son stabil versiyaları və qısa təsvirləri siyahılayır.",
+      "en": "Lists matching crate names, latest versions, and descriptions without leaving the terminal.",
+      "tr": "Tarayıcı açmadan paket adlarını ve sürümlerini listeler.",
+      "ar": "يعرض أسماء الحزم وأحدث إصداراتها دون مغادرة الطرفية.",
+      "ru": "Выводит имена крейтов, последние версии и описания."
+    },
+    "flags": [
+      {
+        "flag": "--limit <N>",
+        "desc": {
+          "az": "Göstəriləcək nəticə sayı (maks 100)",
+          "en": "Maximum number of results (default 10, max 100)",
+          "tr": "Gösterilecek sonuç sayısı",
+          "ar": "الحد الأقصى للنتائج",
+          "ru": "Максимум результатов"
+        }
+      }
+    ],
+    "examples": [
+      "cargo search axum --limit 5"
+    ],
+    "expectedOutput": "axum = \"0.7.9\"    # Ergonomic and modular web framework built with Tokio",
+    "commonError": {
+      "az": "error: failed to get a 200 OK response (şəbəkə xətası)",
+      "en": "Network error reaching crates.io API",
+      "tr": "crates.io API bağlantı hatası",
+      "ar": "خطأ اتصال بواجهة crates.io",
+      "ru": "Сетевая ошибка доступа к crates.io"
+    },
+    "solution": {
+      "az": "İnternet bağlantısını və proxy ayarlarını yoxlayın.",
+      "en": "Verify internet connectivity and HTTPS_PROXY settings.",
+      "tr": "İnternet ve proxy ayarlarını kontrol edin.",
+      "ar": "تحقق من اتصال الشبكة والوكيل.",
+      "ru": "Проверьте интернет и настройки прокси."
+    },
+    "related": [
+      "cargo-add",
+      "cargo-install"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-search.html"
+  },
+  {
+    "id": "cargo-vendor",
+    "command": "cargo vendor",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo vendor [OPTIONS] [PATH]",
+    "parameters": {
+      "az": "[PATH]: Asılılıqların kopyalanacağı qovluq (susmaya görə vendor/)",
+      "en": "[PATH]: Destination folder for vendored crates (default vendor/)",
+      "tr": "[PATH]: Bağımlılıkların kopyalanacağı klasör",
+      "ar": "[PATH]: المجلد المستهدف لحفظ الاعتماديات محلياً",
+      "ru": "[PATH]: Папка для локального сохранения зависимостей"
+    },
+    "summary": {
+      "az": "Bütün asılılıqları oflayn build üçün lokal vendor/ qovluğuna endirir.",
+      "en": "Vendors all dependencies locally for air-gapped or offline builds.",
+      "tr": "Çevrimdışı derleme için tüm bağımlılıkları vendor/ içine indirir.",
+      "ar": "يحفظ جميع الاعتماديات محلياً للبناء دون إنترنت.",
+      "ru": "Скачивает все зависимости локально для оффлайн-сборки."
+    },
+    "explanation": {
+      "az": "İnternetsiz korporativ CI və ya təhlükəsizlik tələbli mühitlərdə `cargo build --offline` işlətmək üçün bütün mənbə kodları toplayır.",
+      "en": "Copies every crate in Cargo.lock into a local directory so `cargo build --offline` works with zero network access.",
+      "tr": "İnternetsiz CI ortamlarında `cargo build --offline` için kullanılır.",
+      "ar": "يتيح تشغيل `cargo build --offline` في البيئات المعزولة.",
+      "ru": "Позволяет собирать проект через `cargo build --offline` без сети."
+    },
+    "flags": [
+      {
+        "flag": "--locked",
+        "desc": {
+          "az": "Cargo.lock faylına tam uyğunluq tələb edir",
+          "en": "Require Cargo.lock to remain unchanged",
+          "tr": "Cargo.lock değişmeden çalışır",
+          "ar": "الالتزام التام بـ Cargo.lock",
+          "ru": "Требовать неизменность Cargo.lock"
+        }
+      }
+    ],
+    "examples": [
+      "cargo vendor --locked vendor"
+    ],
+    "expectedOutput": "To use vendored sources, add this to your .cargo/config.toml...",
+    "commonError": {
+      "az": "failed to load source for dependency",
+      "en": "Missing lockfile or unreachable registry",
+      "tr": "Eksik Cargo.lock veya erişilemeyen kaynak",
+      "ar": "ملف Cargo.lock مفقود أو تعذر الوصول للمصدر",
+      "ru": "Отсутствует Cargo.lock или недоступен реестр"
+    },
+    "solution": {
+      "az": "Əvvəlcə internetli mühitdə `cargo generate-lockfile` icra edin.",
+      "en": "Generate Cargo.lock online first, then run `cargo vendor`.",
+      "tr": "Önce Cargo.lock oluşturup tekrar deneyin.",
+      "ar": "أنشئ Cargo.lock أولاً ثم أعد تشغيل الأمر.",
+      "ru": "Сначала сгенерируйте Cargo.lock онлайн."
+    },
+    "related": [
+      "cargo-build",
+      "cargo-audit"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-vendor.html"
+  },
+  {
+    "id": "rustup-show",
+    "command": "rustup show",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup show",
+    "parameters": {
+      "az": "Parametr tələb etmir",
+      "en": "No arguments required",
+      "tr": "Parametre gerektirmez",
+      "ar": "لا يتطلب معاملات",
+      "ru": "Аргументы не требуются"
+    },
+    "summary": {
+      "az": "Aktiv Rust toolchain, quraşdırılmış hədəflər və rustc versiyasını göstərir.",
+      "en": "Displays active toolchain, installed targets, and rustc version.",
+      "tr": "Aktif toolchain, kurulu hedefler ve rustc sürümünü gösterir.",
+      "ar": "يعرض سلسلة الأدوات النشطة والمنصات المثبتة وإصدار rustc.",
+      "ru": "Показывает активный тулчейн, цели и версию rustc."
+    },
+    "explanation": {
+      "az": "Hansı qovluqda hansı Rust versiyasının (default, override və ya rust-toolchain.toml) aktiv olduğunu anında diaqnostika edir.",
+      "en": "Diagnoses which toolchain is active in the current directory and why (default, override, or rust-toolchain.toml).",
+      "tr": "Mevcut klasörde hangi sürümün neden aktif olduğunu gösterir.",
+      "ar": "يوضح أي إصدار نشط حالياً وسبب اختياره.",
+      "ru": "Показывает, какой тулчейн активен в текущей папке и почему."
+    },
+    "flags": [
+      {
+        "flag": "active-toolchain",
+        "desc": {
+          "az": "Yalnız aktiv toolchain adını qaytarır",
+          "en": "Show only the active toolchain name",
+          "tr": "Yalnızca aktif toolchain adını yazar",
+          "ar": "عرض اسم السلسلة النشطة فقط",
+          "ru": "Вывести только активный тулчейн"
+        }
+      }
+    ],
+    "examples": [
+      "rustup show",
+      "rustup show active-toolchain"
+    ],
+    "expectedOutput": "active toolchain\n----------------\nstable-x86_64-unknown-linux-gnu (default)\nrustc 1.84.0",
+    "commonError": {
+      "az": "no default toolchain configured",
+      "en": "No default toolchain set yet",
+      "tr": "Varsayılan toolchain ayarlanmamış",
+      "ar": "لم يتم تعيين سلسلة أدوات افتراضية",
+      "ru": "Не задан тулчейн по умолчанию"
+    },
+    "solution": {
+      "az": "`rustup default stable` əmri ilə əsas kanalı təyin edin.",
+      "en": "Set one with `rustup default stable`.",
+      "tr": "`rustup default stable` ile ayarlayın.",
+      "ar": "اضبطه عبر `rustup default stable`.",
+      "ru": "Задайте его командой `rustup default stable`."
+    },
+    "related": [
+      "rustup-default",
+      "rustup-update"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/basics.html"
+  },
+  {
+    "id": "rustup-default",
+    "command": "rustup default",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup default <TOOLCHAIN>",
+    "parameters": {
+      "az": "<TOOLCHAIN>: stable, beta, nightly və ya konkret versiya",
+      "en": "<TOOLCHAIN>: stable, beta, nightly, or pinned version",
+      "tr": "<TOOLCHAIN>: stable, beta, nightly veya sürüm",
+      "ar": "<TOOLCHAIN>: stable أو beta أو nightly",
+      "ru": "<TOOLCHAIN>: stable, beta, nightly или версия"
+    },
+    "summary": {
+      "az": "Sistem üzrə qlobal susmaya görə Rust versiyasını dəyişir.",
+      "en": "Sets the global default Rust toolchain.",
+      "tr": "Sistem genelinde varsayılan Rust sürümünü değiştirir.",
+      "ar": "يحدد نسخة Rust الافتراضية على مستوى النظام.",
+      "ru": "Задаёт глобальный тулчейн Rust по умолчанию."
+    },
+    "explanation": {
+      "az": "Bütün yeni terminallarda istifadə olunacaq əsas `rustc`/`cargo` versiyasını seçir.",
+      "en": "Switches the default `rustc` and `cargo` binaries globally across directories without local overrides.",
+      "tr": "Yerel override olmayan tüm klasörler için ana sürümü seçer.",
+      "ar": "يبدّل إصدار `rustc` و `cargo` الافتراضي في جميع المجلدات.",
+      "ru": "Переключает глобальную версию `rustc` и `cargo`."
+    },
+    "flags": [
+      {
+        "flag": "stable / nightly",
+        "desc": {
+          "az": "Əsas kanalı stable və ya nightly təyin edir",
+          "en": "Switch global default to stable or nightly",
+          "tr": "Global varsayılanı stable veya nightly yapar",
+          "ar": "التبديل إلى stable أو nightly",
+          "ru": "Переключить на stable или nightly"
+        }
+      }
+    ],
+    "examples": [
+      "rustup default stable"
+    ],
+    "expectedOutput": "info: default toolchain set to 'stable-x86_64-unknown-linux-gnu'",
+    "commonError": {
+      "az": "toolchain is not installed",
+      "en": "Target channel not yet downloaded",
+      "tr": "Hedef kanal kurulu değil",
+      "ar": "القناة غير مثبتة بعد",
+      "ru": "Канал ещё не установлен"
+    },
+    "solution": {
+      "az": "`rustup default` adətən avtomatik endirir; alınmasa `rustup toolchain install stable` icra edin.",
+      "en": "Run `rustup toolchain install stable` then `rustup default stable`.",
+      "tr": "Önce `rustup toolchain install` çalıştırın.",
+      "ar": "نفّذ `rustup toolchain install stable` أولاً.",
+      "ru": "Сначала выполните `rustup toolchain install stable`."
+    },
+    "related": [
+      "rustup-show",
+      "rustup-override-set"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/overrides.html"
+  },
+  {
+    "id": "cargo-fix",
+    "command": "cargo fix",
+    "category": "tooling",
+    "stability": "stable",
+    "syntax": "cargo fix [OPTIONS]",
+    "parameters": {
+      "az": "Kompilyatorun avtomatik düzəlişlərini (məs. edition miqrasiyası) tətbiq edir",
+      "en": "Applies compiler-suggested fixes and edition migrations automatically",
+      "tr": "Derleyici önerilerini ve edition geçişlerini otomatik uygular",
+      "ar": "يطبق إصلاحات المترجم وترقيات Edition تلقائياً",
+      "ru": "Автоматически применяет исправления компилятора и миграции edition"
+    },
+    "summary": {
+      "az": "Xəbərdarlıqları və Rust Edition miqrasiyalarını avtomatik düzəldir.",
+      "en": "Automatically applies rustc suggestions and edition upgrades.",
+      "tr": "Uyarıları ve Rust Edition yükseltmelerini otomatik düzeltir.",
+      "ar": "يصلح التحذيرات وترقيات إصدارات Rust تلقائياً.",
+      "ru": "Автоматически исправляет предупреждения и переходы между редакциями."
+    },
+    "explanation": {
+      "az": "2018 -> 2021 -> 2024 edition keçidlərində `cargo fix --edition` köhnə sintaksisi təhlükəsiz şəkildə yeniləyir.",
+      "en": "Safely migrates code across editions (`cargo fix --edition`) and fixes unused imports or warnings.",
+      "tr": "Edition geçişlerinde kodu güvenle günceller.",
+      "ar": "يرقّي الشيفرة بأمان بين إصدارات Rust المختلفة.",
+      "ru": "Безопасно мигрирует код между редакциями через `cargo fix --edition`."
+    },
+    "flags": [
+      {
+        "flag": "--edition",
+        "desc": {
+          "az": "Növbəti Rust edition üçün avtomatik miqrasiya edir",
+          "en": "Migrate code to prepare for the next Rust edition",
+          "tr": "Sonraki Rust edition için geçiş yapar",
+          "ar": "الترقية للإصدار التالي من Rust",
+          "ru": "Мигрировать код на следующую редакцию"
+        }
+      }
+    ],
+    "examples": [
+      "cargo fix --edition",
+      "cargo fix --allow-dirty"
+    ],
+    "expectedOutput": "      Fixing src/main.rs (3 fixes)",
+    "commonError": {
+      "az": "cannot apply fixes on dirty working directory",
+      "en": "Uncommitted Git changes block cargo fix",
+      "tr": "Commit edilmemiş değişiklikler engelliyor",
+      "ar": "التعديلات غير المحفوظة تمنع التشغيل",
+      "ru": "Незакоммиченные правки блокируют cargo fix"
+    },
+    "solution": {
+      "az": "Git commit edin və ya `--allow-dirty` əlavə edin.",
+      "en": "Commit your Git tree first or pass `--allow-dirty`.",
+      "tr": "Git commit yapın veya `--allow-dirty` ekleyin.",
+      "ar": "احفظ تعديلات Git أولاً أو أضف `--allow-dirty`.",
+      "ru": "Закоммитьте изменения или передайте `--allow-dirty`."
+    },
+    "related": [
+      "cargo-clippy",
+      "cargo-fmt"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-fix.html"
+  },
+  {
+    "id": "cargo-package",
+    "command": "cargo package",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo package [OPTIONS]",
+    "parameters": {
+      "az": "Parametr tələb etmir",
+      "en": "No positional arguments",
+      "tr": "Parametre gerektirmez",
+      "ar": "لا يتطلب معاملات",
+      "ru": "Без позиционных аргументов"
+    },
+    "summary": {
+      "az": "Yükləmədən lokal `.crate` arxivi hazırlayır və təmiz build-i yoxlayır.",
+      "en": "Assembles a local `.crate` archive and verifies clean compilation.",
+      "tr": "Yüklemeden yerel `.crate` arşivi oluşturur ve doğrular.",
+      "ar": "ينشئ حزمة `.crate` محلياً ويتحقق من نظافة بنائها.",
+      "ru": "Собирает локальный архив `.crate` и проверяет сборку."
+    },
+    "explanation": {
+      "az": "`cargo publish` etməzdən əvvəl arxivə hansı faylların düşdüyünü (`--list`) yoxlamaq üçün istifadə olunur.",
+      "en": "Use `cargo package --list` to audit every file that will be uploaded to crates.io.",
+      "tr": "Yayınlamadan önce arşive girecek dosyaları `--list` ile denetler.",
+      "ar": "استخدم `--list` لمراجعة جميع الملفات المضمنة قبل النشر.",
+      "ru": "С флагом `--list` показывает все файлы, попадающие в публикацию."
+    },
+    "flags": [
+      {
+        "flag": "--list",
+        "desc": {
+          "az": "Paketə daxil ediləcək bütün faylları siyahılayır",
+          "en": "Print files included in the packaged crate",
+          "tr": "Pakete dahil edilecek dosyaları listeler",
+          "ar": "عرض قائمة الملفات المضمنة في الحزمة",
+          "ru": "Вывести список файлов в пакете"
+        }
+      }
+    ],
+    "examples": [
+      "cargo package --list"
+    ],
+    "expectedOutput": "Cargo.toml\nLICENSE\nREADME.md\nsrc/lib.rs",
+    "commonError": {
+      "az": "crate missing required metadata (license / description)",
+      "en": "Missing required crates.io metadata fields",
+      "tr": "Eksik Cargo.toml metadata alanları",
+      "ar": "بيانات وصفية ناقصة في Cargo.toml",
+      "ru": "Отсутствуют обязательные поля метаданных"
+    },
+    "solution": {
+      "az": "Cargo.toml-a `license` və `description` əlavə edin.",
+      "en": "Add `license` and `description` under `[package]` in Cargo.toml.",
+      "tr": "Cargo.toml içine `license` ve `description` ekleyin.",
+      "ar": "أضف `license` و `description` في Cargo.toml.",
+      "ru": "Добавьте `license` и `description` в Cargo.toml."
+    },
+    "related": [
+      "cargo-publish",
+      "cargo-build"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-package.html"
+  },
+  {
+    "id": "cargo-yank",
+    "command": "cargo yank",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo yank --version <VER> [CRATE]",
+    "parameters": {
+      "az": "--version <VER>: Yeni layihələrin seçməməsi üçün bloklanan versiya",
+      "en": "--version <VER>: Published version to yank from new resolutions",
+      "tr": "--version <VER>: Yeni kurulumlardan gizlenecek sürüm",
+      "ar": "--version <VER>: الإصدار المراد سحبه من التثبيتات الجديدة",
+      "ru": "--version <VER>: Отзываемая версия крейта"
+    },
+    "summary": {
+      "az": "Xətalı versiyanı yeni layihələr üçün gizlədir (mövcud Cargo.lock-ları qırmır).",
+      "en": "Prevents new projects from resolving a broken version without breaking existing locks.",
+      "tr": "Hatalı sürümü yeni projelerden gizler; mevcut Cargo.lock'ları bozmaz.",
+      "ar": "يمنع المشاريع الجديدة من اختيار إصدار معيب دون كسر المشاريع القائمة.",
+      "ru": "Скрывает ошибочную версию для новых проектов, не ломая существующие Cargo.lock."
+    },
+    "explanation": {
+      "az": "Kritik bug və ya təhlükəsizlik boşluğu tapıldıqda köhnə versiyanı yank edib yeni patch buraxın. `--undo` ilə geri qaytarıla bilər.",
+      "en": "Marks a version as yanked on crates.io when a severe bug/CVE is discovered; reversible via `--undo`.",
+      "tr": "Ciddi hata bulunduğunda sürümü geri çeker; `--undo` ile iptal edilebilir.",
+      "ar": "يُسحب الإصدار عند اكتشاف ثغرة ويمكن التراجع عبر `--undo`.",
+      "ru": "Помечает версию отозванной; отменяется флагом `--undo`."
+    },
+    "flags": [
+      {
+        "flag": "--undo",
+        "desc": {
+          "az": "Yank edilmiş versiyanı bərpa edir",
+          "en": "Un-yank a previously yanked version",
+          "tr": "Geri çekilen sürümü tekrar açar",
+          "ar": "التراجع عن سحب الإصدار",
+          "ru": "Отменить отзыв версии"
+        }
+      }
+    ],
+    "examples": [
+      "cargo yank --version 0.1.0",
+      "cargo yank --version 0.1.0 --undo"
+    ],
+    "expectedOutput": "    Updating crates.io index\n        Yank my_crate@0.1.0",
+    "commonError": {
+      "az": "unauthorized: missing crates.io token",
+      "en": "Not logged in to crates.io",
+      "tr": "crates.io oturumu açık değil",
+      "ar": "لم يتم تسجيل الدخول في crates.io",
+      "ru": "Требуется авторизация на crates.io"
+    },
+    "solution": {
+      "az": "Əvvəlcə `cargo login` ilə API tokenini əlavə edin.",
+      "en": "Authenticate first with `cargo login`.",
+      "tr": "Önce `cargo login` çalıştırın.",
+      "ar": "سجّل الدخول أولاً عبر `cargo login`.",
+      "ru": "Выполните `cargo login`."
+    },
+    "related": [
+      "cargo-publish",
+      "cargo-login"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-yank.html"
+  },
+  {
+    "id": "cargo-login",
+    "command": "cargo login",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo login [OPTIONS]",
+    "parameters": {
+      "az": "crates.io API tokenini təhlükəsiz şəkildə yerli credentials faylına yazır",
+      "en": "Saves your crates.io API token to ~/.cargo/credentials.toml",
+      "tr": "crates.io API jetonunu yerel kimlik dosyasına kaydeder",
+      "ar": "يحفظ رمز API الخاص بـ crates.io محلياً بأمان",
+      "ru": "Сохраняет токен crates.io в ~/.cargo/credentials.toml"
+    },
+    "summary": {
+      "az": "crates.io nəşri üçün yerli autentifikasiya qurur.",
+      "en": "Authenticates Cargo with your crates.io publishing token.",
+      "tr": "crates.io yayını için kimlik doğrulaması yapar.",
+      "ar": "يهيئ المصادقة للنشر على crates.io.",
+      "ru": "Настраивает аутентификацию Cargo для crates.io."
+    },
+    "explanation": {
+      "az": "Tokeni əmr sətrində deyil, interaktiv sorğudan daxil etmək shell tarixçəsinə düşməsinin qarşısını alır.",
+      "en": "Prompts interactively for your token so secrets stay out of shell history.",
+      "tr": "Jetonu etkileşimli olarak alarak kabuk geçmişinde saklanmasını önler.",
+      "ar": "يطلب الرمز تفاعلياً لتجنب حفظه في سجل الطرفية.",
+      "ru": "Запрашивает токен интерактивно, не сохраняя его в истории команд."
+    },
+    "flags": [
+      {
+        "flag": "--registry <NAME>",
+        "desc": {
+          "az": "Özəl/alternativ crate reyestri seçir",
+          "en": "Authenticate against an alternative registry",
+          "tr": "Özel kayıt defteri seçer",
+          "ar": "تحديد سجل حزم بديل",
+          "ru": "Указать альтернативный реестр"
+        }
+      }
+    ],
+    "examples": [
+      "cargo login"
+    ],
+    "expectedOutput": "       Login token for `crates-io` saved",
+    "commonError": {
+      "az": "invalid token format",
+      "en": "Malformed or revoked crates.io token",
+      "tr": "Geçersiz veya iptal edilmiş jeton",
+      "ar": "رمز API غير صالح أو ملغى",
+      "ru": "Недействительный токен"
+    },
+    "solution": {
+      "az": "crates.io/settings/tokens bölməsindən yeni scope-lu token hazırlayın.",
+      "en": "Generate a fresh scoped token at crates.io/settings/tokens.",
+      "tr": "crates.io üzerinden yeni jeton oluşturun.",
+      "ar": "أنشئ رمزاً جديداً من إعدادات crates.io.",
+      "ru": "Создайте новый токен в настройках crates.io."
+    },
+    "related": [
+      "cargo-publish",
+      "cargo-yank"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-login.html"
+  },
+  {
+    "id": "rustup-doc",
+    "command": "rustup doc",
+    "category": "rustdoc",
+    "stability": "stable",
+    "syntax": "rustup doc [OPTIONS]",
+    "parameters": {
+      "az": "İnternetsiz (oflayn) rəsmi Rust Book və std sənədlərini brauzerdə açır",
+      "en": "Opens local offline official Rust docs (The Book, std, Cargo Book)",
+      "tr": "Çevrimdışı resmi Rust dokümantasyonunu tarayıcıda açar",
+      "ar": "يفتح التوثيق الرسمي لـ Rust محلياً دون إنترنت",
+      "ru": "Открывает локальную оффлайн-документацию Rust в браузере"
+    },
+    "summary": {
+      "az": "Kompüterdəki oflayn rəsmi Rust sənədlərini brauzerdə açır.",
+      "en": "Opens locally installed offline Rust documentation in your browser.",
+      "tr": "Yerel çevrimdışı resmi Rust dokümanlarını açar.",
+      "ar": "يفتح وثائق Rust الرسمية المثبتة محلياً دون اتصال.",
+      "ru": "Открывает установленную оффлайн-документацию Rust."
+    },
+    "flags": [
+      {
+        "flag": "--std",
+        "desc": {
+          "az": "Birbaşa std kitabxana sənədini açır",
+          "en": "Open the standard library API reference directly",
+          "tr": "Doğrudan std referansını açar",
+          "ar": "فتح مرجع المكتبة القياسية مباشرة",
+          "ru": "Открыть справочник std"
+        }
+      },
+      {
+        "flag": "--book",
+        "desc": {
+          "az": "Birbaşa The Rust Programming Language kitabını açır",
+          "en": "Open The Rust Programming Language book",
+          "tr": "Doğrudan Rust Kitabını açar",
+          "ar": "فتح كتاب Rust الرسمي مباشرة",
+          "ru": "Открыть книгу The Rust Book"
+        }
+      }
+    ],
+    "examples": [
+      "rustup doc --std",
+      "rustup doc --book"
+    ],
+    "expectedOutput": "(opens local file:///.../.rustup/toolchains/.../share/doc/rust/html/std/index.html)",
+    "commonError": {
+      "az": "rust-docs component not installed",
+      "en": "Offline docs component missing (minimal profile)",
+      "tr": "rust-docs bileşeni kurulu değil",
+      "ar": "مكون rust-docs غير مثبت",
+      "ru": "Компонент rust-docs не установлен"
+    },
+    "solution": {
+      "az": "`rustup component add rust-docs` ilə oflayn sənədləri əlavə edin.",
+      "en": "Install with `rustup component add rust-docs`.",
+      "tr": "`rustup component add rust-docs` ile kurun.",
+      "ar": "ثبّته عبر `rustup component add rust-docs`.",
+      "ru": "Установите командой `rustup component add rust-docs`."
+    },
+    "related": [
+      "cargo-doc",
+      "rustup-component-add"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/basics.html",
+    "explanation": {
+      "az": "Kompüterdəki oflayn rəsmi Rust sənədlərini brauzerdə açır.",
+      "en": "Opens locally installed offline Rust documentation in your browser.",
+      "tr": "Yerel çevrimdışı resmi Rust dokümanlarını açar.",
+      "ar": "يفتح وثائق Rust الرسمية المثبتة محلياً دون اتصال.",
+      "ru": "Открывает установленную оффлайн-документацию Rust."
+    }
+  },
+  {
+    "id": "rustup-target-list",
+    "command": "rustup target list",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup target list [OPTIONS]",
+    "parameters": {
+      "az": "Dəstəklənən bütün cross-compilation hədəflərini göstərir",
+      "en": "Lists all supported compilation targets",
+      "tr": "Desteklenen tüm derleme hedeflerini listeler",
+      "ar": "يعرض جميع المنصات المدعومة للترجمة",
+      "ru": "Выводит список всех поддерживаемых платформ"
+    },
+    "summary": {
+      "az": "Mövcud və quraşdırılmış bütün CPU/OS hədəflərini siyahılayır.",
+      "en": "Lists available and installed cross-compilation target triples.",
+      "tr": "Mevcut ve kurulu tüm hedef mimarileri listeler.",
+      "ar": "يعرض المعماريات المتاحة والمثبتة للترجمة المتقاطعة.",
+      "ru": "Показывает доступные и установленные целевые триплеты."
+    },
+    "flags": [
+      {
+        "flag": "--installed",
+        "desc": {
+          "az": "Yalnız quraşdırılmış hədəfləri göstərir",
+          "en": "Show only currently installed targets",
+          "tr": "Yalnızca kurulu hedefleri gösterir",
+          "ar": "عرض المنصات المثبتة فقط",
+          "ru": "Показать только установленные цели"
+        }
+      }
+    ],
+    "examples": [
+      "rustup target list --installed"
+    ],
+    "expectedOutput": "wasm32-unknown-unknown\nx86_64-unknown-linux-gnu",
+    "commonError": {
+      "az": "no default toolchain configured",
+      "en": "Active toolchain not set",
+      "tr": "Aktif toolchain ayarlı değil",
+      "ar": "لا توجد سلسلة أدوات نشطة",
+      "ru": "Не задан активный тулчейн"
+    },
+    "solution": {
+      "az": "`rustup default stable` icra edin.",
+      "en": "Run `rustup default stable`.",
+      "tr": "`rustup default stable` çalıştırın.",
+      "ar": "نفّذ `rustup default stable`.",
+      "ru": "Выполните `rustup default stable`."
+    },
+    "related": [
+      "rustup-target-add",
+      "rustup-show"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/cross-compilation.html",
+    "explanation": {
+      "az": "Mövcud və quraşdırılmış bütün CPU/OS hədəflərini siyahılayır.",
+      "en": "Lists available and installed cross-compilation target triples.",
+      "tr": "Mevcut ve kurulu tüm hedef mimarileri listeler.",
+      "ar": "يعرض المعماريات المتاحة والمثبتة للترجمة المتقاطعة.",
+      "ru": "Показывает доступные и установленные целевые триплеты."
+    }
+  },
+  {
+    "id": "cargo-locate-project",
+    "command": "cargo locate-project",
+    "category": "debugging",
+    "stability": "stable",
+    "syntax": "cargo locate-project [OPTIONS]",
+    "parameters": {
+      "az": "Aktiv Cargo.toml manifestinin dəqiq yolunu JSON olaraq qaytarır",
+      "en": "Prints the exact path of the enclosing Cargo.toml as JSON",
+      "tr": "En yakın Cargo.toml yolunu JSON olarak döndürür",
+      "ar": "يطبع المسار الدقيق لملف Cargo.toml بصيغة JSON",
+      "ru": "Выводит точный путь к Cargo.toml в JSON"
+    },
+    "summary": {
+      "az": "Workspace və ya cari paketin kök Cargo.toml yolunu tapır.",
+      "en": "Locates the root Cargo.toml of the current package or workspace.",
+      "tr": "Paket veya workspace kök Cargo.toml yolunu bulur.",
+      "ar": "يحدد موقع ملف Cargo.toml الجذري للمشروع أو مساحة العمل.",
+      "ru": "Находит корневой Cargo.toml пакета или workspace."
+    },
+    "flags": [
+      {
+        "flag": "--workspace",
+        "desc": {
+          "az": "Paket yox, workspace kök manifestini qaytarır",
+          "en": "Locate the workspace root Cargo.toml",
+          "tr": "Workspace kök manifestini döndürür",
+          "ar": "إيجاد ملف الجذر لمساحة العمل",
+          "ru": "Найти корневой Cargo.toml всего workspace"
+        }
+      }
+    ],
+    "examples": [
+      "cargo locate-project --workspace"
+    ],
+    "expectedOutput": "{\"root\":\"/workspace/nibras_api/Cargo.toml\"}",
+    "commonError": {
+      "az": "could not find `Cargo.toml` in directory or any parent",
+      "en": "Not inside a Cargo project",
+      "tr": "Cargo projesi içinde değilsiniz",
+      "ar": "أنت لست داخل مجلد مشروع Cargo",
+      "ru": "Вы находитесь вне проекта Cargo"
+    },
+    "solution": {
+      "az": "Layihə qovluğuna `cd` edin və ya `cargo init` ilə yeni layihə başladın.",
+      "en": "Change into a Cargo project folder or run `cargo init`.",
+      "tr": "Proje klasörüne geçin veya `cargo init` çalıştırın.",
+      "ar": "انتقل إلى مجلد المشروع أو نفّذ `cargo init`.",
+      "ru": "Перейдите в папку проекта или выполните `cargo init`."
+    },
+    "related": [
+      "cargo-metadata",
+      "cargo-tree"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-locate-project.html",
+    "explanation": {
+      "az": "Workspace və ya cari paketin kök Cargo.toml yolunu tapır.",
+      "en": "Locates the root Cargo.toml of the current package or workspace.",
+      "tr": "Paket veya workspace kök Cargo.toml yolunu bulur.",
+      "ar": "يحدد موقع ملف Cargo.toml الجذري للمشروع أو مساحة العمل.",
+      "ru": "Находит корневой Cargo.toml пакета или workspace."
+    }
+  },
+  {
+    "id": "cargo-verify-project",
+    "command": "cargo verify-project",
+    "category": "debugging",
+    "stability": "stable",
+    "syntax": "cargo verify-project [OPTIONS]",
+    "parameters": {
+      "az": "Cargo.toml manifestinin sintaksis və struktur etibarlılığını yoxlayır",
+      "en": "Validates Cargo.toml syntax and manifest schema",
+      "tr": "Cargo.toml sözdizimi ve şema geçerliliğini doğrular",
+      "ar": "يتحقق من صحة بنية ملف Cargo.toml",
+      "ru": "Проверяет корректность манифеста Cargo.toml"
+    },
+    "summary": {
+      "az": "Cargo.toml faylının etibarlı olduğunu CI skriptləri üçün yoxlayır.",
+      "en": "Checks that Cargo.toml is valid and returns JSON status.",
+      "tr": "Cargo.toml dosyasının geçerli olduğunu JSON ile doğrular.",
+      "ar": "يتحقق من سلامة Cargo.toml ويعيد النتيجة بصيغة JSON.",
+      "ru": "Проверяет валидность Cargo.toml и возвращает JSON."
+    },
+    "flags": [
+      {
+        "flag": "--manifest-path <PATH>",
+        "desc": {
+          "az": "Konkret Cargo.toml yolunu yoxlayır",
+          "en": "Path to a specific Cargo.toml file",
+          "tr": "Belirli Cargo.toml yolunu denetler",
+          "ar": "فحص مسار Cargo.toml محدد",
+          "ru": "Путь к конкретному Cargo.toml"
+        }
+      }
+    ],
+    "examples": [
+      "cargo verify-project"
+    ],
+    "expectedOutput": "{\"success\":\"true\"}",
+    "commonError": {
+      "az": "{\"invalid\":\"failed to parse manifest...\"}",
+      "en": "TOML syntax or invalid key in Cargo.toml",
+      "tr": "Cargo.toml içinde sözdizimi hatası",
+      "ar": "خطأ صياغة في ملف Cargo.toml",
+      "ru": "Синтаксическая ошибка в Cargo.toml"
+    },
+    "solution": {
+      "az": "Xətada göstərilən sətirdə TOML sintaksisini düzəldin.",
+      "en": "Fix the TOML syntax error reported in the JSON message.",
+      "tr": "Belirtilen satırdaki TOML hatasını düzeltin.",
+      "ar": "أصلح الخطأ الموضح في رسالة JSON.",
+      "ru": "Исправьте ошибку TOML на указанной строке."
+    },
+    "related": [
+      "cargo-locate-project",
+      "cargo-metadata"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-verify-project.html",
+    "explanation": {
+      "az": "Cargo.toml faylının etibarlı olduğunu CI skriptləri üçün yoxlayır.",
+      "en": "Checks that Cargo.toml is valid and returns JSON status.",
+      "tr": "Cargo.toml dosyasının geçerli olduğunu JSON ile doğrular.",
+      "ar": "يتحقق من سلامة Cargo.toml ويعيد النتيجة بصيغة JSON.",
+      "ru": "Проверяет валидность Cargo.toml и возвращает JSON."
+    }
+  },
+  {
+    "id": "cargo-rustc",
+    "command": "cargo rustc",
+    "category": "rustc",
+    "stability": "stable",
+    "syntax": "cargo rustc [OPTIONS] [-- <RUSTC-ARGS>...]",
+    "parameters": {
+      "az": "-- <RUSTC-ARGS>: Yalnız əsas paket üçün rustc bayraqları",
+      "en": "-- <RUSTC-ARGS>: Extra rustc flags for the root crate only",
+      "tr": "-- <RUSTC-ARGS>: Kök paket için rustc bayrakları",
+      "ar": "-- <RUSTC-ARGS>: خيارات rustc للحزمة الجذرية فقط",
+      "ru": "-- <RUSTC-ARGS>: Флаги rustc только для корневого крейта"
+    },
+    "summary": {
+      "az": "Asılılıqlara toxunmadan yalnız cari paketə xüsusi rustc bayraqları ötürür.",
+      "en": "Compiles a package while passing extra rustc flags only to the final crate.",
+      "tr": "Yalnızca ana pakete özel rustc bayrakları geçirerek derler.",
+      "ar": "يترجم الحزمة مع تمرير خيارات rustc إضافية للحزمة الرئيسية فقط.",
+      "ru": "Собирает пакет, передавая дополнительные флаги rustc только корневому крейту."
+    },
+    "explanation": {
+      "az": "Asılılıqlara toxunmadan yalnız cari paketə xüsusi rustc bayraqları ötürür.",
+      "en": "Compiles a package while passing extra rustc flags only to the final crate.",
+      "tr": "Yalnızca ana pakete özel rustc bayrakları geçirerek derler.",
+      "ar": "يترجم الحزمة مع تمرير خيارات rustc إضافية للحزمة الرئيسية فقط.",
+      "ru": "Собирает пакет, передавая дополнительные флаги rustc только корневому крейту."
+    },
+    "flags": [
+      {
+        "flag": "-- --emit=asm",
+        "desc": {
+          "az": "Yalnız əsas crate üçün assembly çıxarır",
+          "en": "Emit assembly for the root crate",
+          "tr": "Kök paket için assembly üretir",
+          "ar": "توليد لغة التجميع للحزمة الرئيسية",
+          "ru": "Сгенерировать ассемблер для корневого крейта"
+        }
+      }
+    ],
+    "examples": [
+      "cargo rustc --release -- --emit=asm"
+    ],
+    "expectedOutput": "Finished `release` profile [optimized] target(s)",
+    "commonError": {
+      "az": "unrecognized option passed to rustc",
+      "en": "Invalid rustc flag after --",
+      "tr": "-- sonrası geçersiz rustc bayrağı",
+      "ar": "خيار rustc غير صالح بعد --",
+      "ru": "Неверный флаг rustc после --"
+    },
+    "solution": {
+      "az": "`rustc -C help` ilə keçərli codegen bayraqlarını yoxlayın.",
+      "en": "Check valid flags via `rustc -C help`.",
+      "tr": "`rustc -C help` ile geçerli bayrakları görün.",
+      "ar": "راجع الخيارات الصحيحة عبر `rustc -C help`.",
+      "ru": "Проверьте флаги через `rustc -C help`."
+    },
+    "related": [
+      "rustc",
+      "cargo-build"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-rustc.html"
+  },
+  {
+    "id": "cargo-rustdoc",
+    "command": "cargo rustdoc",
+    "category": "rustdoc",
+    "stability": "stable",
+    "syntax": "cargo rustdoc [OPTIONS] [-- <RUSTDOC-ARGS>...]",
+    "parameters": {
+      "az": "-- <RUSTDOC-ARGS>: rustdoc mühərrikinə xüsusi bayraqlar",
+      "en": "-- <RUSTDOC-ARGS>: Extra flags forwarded to rustdoc",
+      "tr": "-- <RUSTDOC-ARGS>: rustdoc'a iletilen bayraklar",
+      "ar": "-- <RUSTDOC-ARGS>: خيارات إضافية لـ rustdoc",
+      "ru": "-- <RUSTDOC-ARGS>: Дополнительные флаги для rustdoc"
+    },
+    "summary": {
+      "az": "Xüsusi rustdoc bayraqları (HTML başlığı, private elementlər) ilə sənəd hazırlayır.",
+      "en": "Builds package documentation with custom rustdoc arguments.",
+      "tr": "Özel rustdoc argümanlarıyla dokümantasyon üretir.",
+      "ar": "يبني التوثيق مع تمرير خيارات rustdoc مخصصة.",
+      "ru": "Собирает документацию с пользовательскими флагами rustdoc."
+    },
+    "explanation": {
+      "az": "Xüsusi rustdoc bayraqları (HTML başlığı, private elementlər) ilə sənəd hazırlayır.",
+      "en": "Builds package documentation with custom rustdoc arguments.",
+      "tr": "Özel rustdoc argümanlarıyla dokümantasyon üretir.",
+      "ar": "يبني التوثيق مع تمرير خيارات rustdoc مخصصة.",
+      "ru": "Собирает документацию с пользовательскими флагами rustdoc."
+    },
+    "flags": [
+      {
+        "flag": "--open",
+        "desc": {
+          "az": "Nəticəni brauzerdə açır",
+          "en": "Open generated docs in browser",
+          "tr": "Üretilen dokümanı tarayıcıda açar",
+          "ar": "فتح التوثيق في المتصفح",
+          "ru": "Открыть в браузере"
+        }
+      }
+    ],
+    "examples": [
+      "cargo rustdoc --open -- --document-private-items"
+    ],
+    "expectedOutput": "Documenting nibras_api v0.1.0",
+    "commonError": {
+      "az": "error: extra arguments to rustdoc failed",
+      "en": "Invalid rustdoc flag",
+      "tr": "Geçersiz rustdoc bayrağı",
+      "ar": "خيار rustdoc غير صالح",
+      "ru": "Неверный флаг rustdoc"
+    },
+    "solution": {
+      "az": "`rustdoc --help` ilə mövcud bayraqları yoxlayın.",
+      "en": "Inspect supported options with `rustdoc --help`.",
+      "tr": "`rustdoc --help` ile seçenekleri kontrol edin.",
+      "ar": "راجع `rustdoc --help`.",
+      "ru": "Проверьте `rustdoc --help`."
+    },
+    "related": [
+      "cargo-doc",
+      "rustdoc"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-rustdoc.html"
+  },
+  {
+    "id": "cargo-info",
+    "command": "cargo info",
+    "category": "cargo",
+    "stability": "stable",
+    "syntax": "cargo info <SPEC>",
+    "parameters": {
+      "az": "<SPEC>: crates.io paketinin adı",
+      "en": "<SPEC>: Crate name to inspect on crates.io",
+      "tr": "<SPEC>: İncelenecek paket adı",
+      "ar": "<SPEC>: اسم الحزمة المراد فحصها",
+      "ru": "<SPEC>: Имя крейта на crates.io"
+    },
+    "summary": {
+      "az": "Paket haqqında versiya, lisenziya, MSRV, feature və repository məlumatlarını göstərir.",
+      "en": "Displays crate metadata, license, MSRV, features, and links from crates.io.",
+      "tr": "Paket sürümü, lisans, MSRV ve feature bilgilerini gösterir.",
+      "ar": "يعرض معلومات الحزمة والترخيص والميزات و MSRV من crates.io.",
+      "ru": "Показывает метаданные, лицензию, MSRV и фичи крейта с crates.io."
+    },
+    "explanation": {
+      "az": "Paket haqqında versiya, lisenziya, MSRV, feature və repository məlumatlarını göstərir.",
+      "en": "Displays crate metadata, license, MSRV, features, and links from crates.io.",
+      "tr": "Paket sürümü, lisans, MSRV ve feature bilgilerini gösterir.",
+      "ar": "يعرض معلومات الحزمة والترخيص والميزات و MSRV من crates.io.",
+      "ru": "Показывает метаданные, лицензию, MSRV и фичи крейта с crates.io."
+    },
+    "flags": [
+      {
+        "flag": "--registry <NAME>",
+        "desc": {
+          "az": "Alternativ reyestrdən sorğulayır",
+          "en": "Query an alternative registry",
+          "tr": "Alternatif kayıt defterini sorgular",
+          "ar": "الاستعلام من سجل بديل",
+          "ru": "Запросить альтернативный реестр"
+        }
+      }
+    ],
+    "examples": [
+      "cargo info serde"
+    ],
+    "expectedOutput": "serde #1.0.215\nlicense: MIT OR Apache-2.0\nfeatures: default, derive, std",
+    "commonError": {
+      "az": "error: no such command: `info` (köhnə Cargo)",
+      "en": "Requires Cargo 1.82+",
+      "tr": "Cargo 1.82+ gerektirir",
+      "ar": "يتطلب Cargo 1.82+",
+      "ru": "Требуется Cargo 1.82+"
+    },
+    "solution": {
+      "az": "`rustup update` ilə Cargo-nu yeniləyin.",
+      "en": "Update your toolchain with `rustup update`.",
+      "tr": "`rustup update` ile güncelleyin.",
+      "ar": "حدّث أدواتك عبر `rustup update`.",
+      "ru": "Обновите тулчейн командой `rustup update`."
+    },
+    "related": [
+      "cargo-search",
+      "cargo-add"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-info.html"
+  },
+  {
+    "id": "cargo-owner",
+    "command": "cargo owner",
+    "category": "project",
+    "stability": "stable",
+    "syntax": "cargo owner [OPTIONS] [CRATE]",
+    "parameters": {
+      "az": "[CRATE]: crates.io paketinin sahibi idarəetməsi",
+      "en": "[CRATE]: Crate name to manage publishing owners",
+      "tr": "[CRATE]: Paket sahiplerini yönetme",
+      "ar": "[CRATE]: إدارة ملاك النشر للحزمة",
+      "ru": "[CRATE]: Управление владельцами крейта"
+    },
+    "summary": {
+      "az": "crates.io paketində nəşr hüququ olan istifadəçi və komandaları idarə edir.",
+      "en": "Lists, adds, or removes publishing owners of a crate on crates.io.",
+      "tr": "crates.io paketinin yayınlama sahiplerini listeler, ekler veya çıkarır.",
+      "ar": "يدير قائمة المالكين المخولين بنشر الحزمة على crates.io.",
+      "ru": "Управляет списком владельцев крейта на crates.io."
+    },
+    "explanation": {
+      "az": "crates.io paketində nəşr hüququ olan istifadəçi və komandaları idarə edir.",
+      "en": "Lists, adds, or removes publishing owners of a crate on crates.io.",
+      "tr": "crates.io paketinin yayınlama sahiplerini listeler, ekler veya çıkarır.",
+      "ar": "يدير قائمة المالكين المخولين بنشر الحزمة على crates.io.",
+      "ru": "Управляет списком владельцев крейта на crates.io."
+    },
+    "flags": [
+      {
+        "flag": "-l, --list",
+        "desc": {
+          "az": "Cari sahibləri göstərir",
+          "en": "List current crate owners",
+          "tr": "Mevcut sahipleri listeler",
+          "ar": "عرض المالكين الحاليين",
+          "ru": "Показать текущих владельцев"
+        }
+      }
+    ],
+    "examples": [
+      "cargo owner --list my_crate"
+    ],
+    "expectedOutput": "github:nibrascode",
+    "commonError": {
+      "az": "unauthorized: missing token",
+      "en": "Requires cargo login",
+      "tr": "cargo login gerektirir",
+      "ar": "يتطلب تسجيل الدخول",
+      "ru": "Требуется cargo login"
+    },
+    "solution": {
+      "az": "`cargo login` ilə autentifikasiya edin.",
+      "en": "Run `cargo login` first.",
+      "tr": "Önce `cargo login` çalıştırın.",
+      "ar": "نفّذ `cargo login` أولاً.",
+      "ru": "Выполните `cargo login`."
+    },
+    "related": [
+      "cargo-publish",
+      "cargo-login"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-owner.html"
+  },
+  {
+    "id": "cargo-uninstall",
+    "command": "cargo uninstall",
+    "category": "tooling",
+    "stability": "stable",
+    "syntax": "cargo uninstall <SPEC>...",
+    "parameters": {
+      "az": "<SPEC>: ~/.cargo/bin-dən silinəcək CLI paketi",
+      "en": "<SPEC>: Installed binary crate to remove",
+      "tr": "<SPEC>: Kaldırılacak CLI paketi",
+      "ar": "<SPEC>: اسم الأداة المثبتة لإزالتها",
+      "ru": "<SPEC>: Имя удаляемой CLI-утилиты"
+    },
+    "summary": {
+      "az": "`cargo install` ilə quraşdırılmış qlobal Rust CLI alətini silir.",
+      "en": "Uninstalls a previously installed global Rust binary from ~/.cargo/bin.",
+      "tr": "Global olarak kurulmuş Rust CLI aracını kaldırır.",
+      "ar": "يزيل أداة CLI مثبتة سابقاً من ~/.cargo/bin.",
+      "ru": "Удаляет ранее установленный глобальный бинарник из ~/.cargo/bin."
+    },
+    "explanation": {
+      "az": "`cargo install` ilə quraşdırılmış qlobal Rust CLI alətini silir.",
+      "en": "Uninstalls a previously installed global Rust binary from ~/.cargo/bin.",
+      "tr": "Global olarak kurulmuş Rust CLI aracını kaldırır.",
+      "ar": "يزيل أداة CLI مثبتة سابقاً من ~/.cargo/bin.",
+      "ru": "Удаляет ранее установленный глобальный бинарник из ~/.cargo/bin."
+    },
+    "flags": [
+      {
+        "flag": "--bin <NAME>",
+        "desc": {
+          "az": "Yalnız konkret binar faylı silir",
+          "en": "Remove only a specific binary from the package",
+          "tr": "Yalnızca belirli ikiliyi siler",
+          "ar": "إزالة ملف تنفيذي محدد فقط",
+          "ru": "Удалить только указанный бинарник"
+        }
+      }
+    ],
+    "examples": [
+      "cargo uninstall ripgrep"
+    ],
+    "expectedOutput": "Removing ~/.cargo/bin/rg",
+    "commonError": {
+      "az": "error: package ID specification did not match",
+      "en": "Crate is not currently installed",
+      "tr": "Paket kurulu değil",
+      "ar": "الأداة غير مثبتة حالياً",
+      "ru": "Крейт не установлен"
+    },
+    "solution": {
+      "az": "`cargo install --list` ilə quraşdırılmış adları yoxlayın.",
+      "en": "Check exact installed names via `cargo install --list`.",
+      "tr": "`cargo install --list` ile adları kontrol edin.",
+      "ar": "تحقق من الأسماء عبر `cargo install --list`.",
+      "ru": "Проверьте имена командой `cargo install --list`."
+    },
+    "related": [
+      "cargo-install",
+      "cargo-clean"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-uninstall.html"
+  },
+  {
+    "id": "cargo-fetch",
+    "command": "cargo fetch",
+    "category": "cargo",
+    "stability": "stable",
+    "syntax": "cargo fetch [OPTIONS]",
+    "parameters": {
+      "az": "Asılılıqları kompilyasiya etmədən lokal keşə endirir",
+      "en": "Downloads dependencies into local cache without compiling",
+      "tr": "Bağımlılıkları derlemeden yerel önbelleğe indirir",
+      "ar": "يحمل الاعتماديات للذاكرة المحلية دون ترجمة",
+      "ru": "Скачивает зависимости в локальный кеш без компиляции"
+    },
+    "summary": {
+      "az": "Docker build qatları və oflayn iş üçün bütün asılılıqları öncədən endirir.",
+      "en": "Pre-downloads all crates in Cargo.lock for Docker caching or offline builds.",
+      "tr": "Docker önbelleği veya çevrimdışı derleme için paketleri önceden indirir.",
+      "ar": "يحمل الحزم مسبقاً لتسريع بناء Docker أو العمل دون إنترنت.",
+      "ru": "Предзагружает крейты из Cargo.lock для кеша Docker или оффлайн-сборки."
+    },
+    "explanation": {
+      "az": "Docker build qatları və oflayn iş üçün bütün asılılıqları öncədən endirir.",
+      "en": "Pre-downloads all crates in Cargo.lock for Docker caching or offline builds.",
+      "tr": "Docker önbelleği veya çevrimdışı derleme için paketleri önceden indirir.",
+      "ar": "يحمل الحزم مسبقاً لتسريع بناء Docker أو العمل دون إنترنت.",
+      "ru": "Предзагружает крейты из Cargo.lock для кеша Docker или оффлайн-сборки."
+    },
+    "flags": [
+      {
+        "flag": "--locked",
+        "desc": {
+          "az": "Cargo.lock faylını dəyişmədən endirir",
+          "en": "Fetch using exact Cargo.lock versions",
+          "tr": "Tam Cargo.lock sürümlerini indirir",
+          "ar": "التحميل وفق Cargo.lock بدقة",
+          "ru": "Использовать точный Cargo.lock"
+        }
+      }
+    ],
+    "examples": [
+      "cargo fetch --locked"
+    ],
+    "expectedOutput": "(all dependencies cached under ~/.cargo/registry)",
+    "commonError": {
+      "az": "failed to download from crates.io",
+      "en": "Network error while fetching crates",
+      "tr": "İndirme sırasında ağ hatası",
+      "ar": "خطأ شبكة أثناء التحميل",
+      "ru": "Сетевая ошибка при загрузке"
+    },
+    "solution": {
+      "az": "Şəbəkə bağlantısını yoxlayıb təkrarlayın.",
+      "en": "Check connectivity and retry.",
+      "tr": "Bağlantıyı kontrol edip tekrar deneyin.",
+      "ar": "تحقق من الاتصال وأعد المحاولة.",
+      "ru": "Проверьте сеть и повторите."
+    },
+    "related": [
+      "cargo-vendor",
+      "cargo-build"
+    ],
+    "officialUrl": "https://doc.rust-lang.org/cargo/commands/cargo-fetch.html"
+  },
+  {
+    "id": "rustup-toolchain-list",
+    "command": "rustup toolchain list",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup toolchain list [-v]",
+    "parameters": {
+      "az": "-v: Hər quraşdırılmış toolchain-in tam yolunu göstərir",
+      "en": "-v: Show full filesystem paths of installed toolchains",
+      "tr": "-v: Kurulu toolchain yollarını gösterir",
+      "ar": "-v: عرض المسارات الكاملة لسلاسل الأدوات",
+      "ru": "-v: Показать полные пути к тулчейнам"
+    },
+    "summary": {
+      "az": "Kompüterdə quraşdırılmış bütün Rust versiyalarını siyahılayır.",
+      "en": "Lists every Rust toolchain currently installed by rustup.",
+      "tr": "Bilgisayarda kurulu tüm Rust sürümlerini listeler.",
+      "ar": "يعرض جميع إصدارات Rust المثبتة عبر rustup.",
+      "ru": "Показывает все установленные через rustup тулчейны."
+    },
+    "explanation": {
+      "az": "Kompüterdə quraşdırılmış bütün Rust versiyalarını siyahılayır.",
+      "en": "Lists every Rust toolchain currently installed by rustup.",
+      "tr": "Bilgisayarda kurulu tüm Rust sürümlerini listeler.",
+      "ar": "يعرض جميع إصدارات Rust المثبتة عبر rustup.",
+      "ru": "Показывает все установленные через rustup тулчейны."
+    },
+    "flags": [
+      {
+        "flag": "-v, --verbose",
+        "desc": {
+          "az": "Toolchain qovluq yollarını da göstərir",
+          "en": "Include toolchain paths",
+          "tr": "Klasör yollarını dahil eder",
+          "ar": "تضمين مسارات المجلدات",
+          "ru": "Показать пути к папкам"
+        }
+      }
+    ],
+    "examples": [
+      "rustup toolchain list"
+    ],
+    "expectedOutput": "stable-x86_64-unknown-linux-gnu (default)\nnightly-x86_64-unknown-linux-gnu",
+    "commonError": {
+      "az": "no installed toolchains",
+      "en": "No toolchains downloaded yet",
+      "tr": "Kurulu toolchain yok",
+      "ar": "لا توجد أدوات مثبتة",
+      "ru": "Нет установленных тулчейнов"
+    },
+    "solution": {
+      "az": "`rustup toolchain install stable` icra edin.",
+      "en": "Run `rustup toolchain install stable`.",
+      "tr": "`rustup toolchain install stable` çalıştırın.",
+      "ar": "نفّذ `rustup toolchain install stable`.",
+      "ru": "Выполните `rustup toolchain install stable`."
+    },
+    "related": [
+      "rustup-toolchain-install",
+      "rustup-show"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/concepts/toolchains.html"
+  },
+  {
+    "id": "rustup-component-list",
+    "command": "rustup component list",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup component list [--installed]",
+    "parameters": {
+      "az": "--installed: Yalnız quraşdırılmış komponentləri göstərir",
+      "en": "--installed: Show only installed components",
+      "tr": "--installed: Yalnızca kurulu bileşenleri gösterir",
+      "ar": "--installed: عرض المكونات المثبتة فقط",
+      "ru": "--installed: Только установленные компоненты"
+    },
+    "summary": {
+      "az": "Aktiv toolchain üçün mövcud və quraşdırılmış komponentləri (clippy, rustfmt, miri) göstərir.",
+      "en": "Lists available and installed components (clippy, rustfmt, rust-src, miri).",
+      "tr": "Mevcut ve kurulu bileşenleri (clippy, rustfmt, rust-src) listeler.",
+      "ar": "يعرض المكونات المتاحة والمثبتة مثل clippy و rustfmt.",
+      "ru": "Показывает доступные и установленные компоненты (clippy, rustfmt, miri)."
+    },
+    "explanation": {
+      "az": "Aktiv toolchain üçün mövcud və quraşdırılmış komponentləri (clippy, rustfmt, miri) göstərir.",
+      "en": "Lists available and installed components (clippy, rustfmt, rust-src, miri).",
+      "tr": "Mevcut ve kurulu bileşenleri (clippy, rustfmt, rust-src) listeler.",
+      "ar": "يعرض المكونات المتاحة والمثبتة مثل clippy و rustfmt.",
+      "ru": "Показывает доступные и установленные компоненты (clippy, rustfmt, miri)."
+    },
+    "flags": [
+      {
+        "flag": "--installed",
+        "desc": {
+          "az": "Yalnız aktiv quraşdırılmışları göstərir",
+          "en": "Show only installed components",
+          "tr": "Yalnızca kuruluları gösterir",
+          "ar": "عرض المثبت فقط",
+          "ru": "Только установленные"
+        }
+      }
+    ],
+    "examples": [
+      "rustup component list --installed"
+    ],
+    "expectedOutput": "cargo\nclippy\nrust-docs\nrust-std\nrustc\nrustfmt",
+    "commonError": {
+      "az": "no default toolchain",
+      "en": "No active toolchain",
+      "tr": "Aktif toolchain yok",
+      "ar": "لا توجد سلسلة أدوات نشطة",
+      "ru": "Нет активного тулчейна"
+    },
+    "solution": {
+      "az": "`rustup default stable` təyin edin.",
+      "en": "Run `rustup default stable`.",
+      "tr": "`rustup default stable` çalıştırın.",
+      "ar": "نفّذ `rustup default stable`.",
+      "ru": "Выполните `rustup default stable`."
+    },
+    "related": [
+      "rustup-component-add",
+      "rustup-show"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/concepts/components.html"
+  },
+  {
+    "id": "rustup-which",
+    "command": "rustup which",
+    "category": "debugging",
+    "stability": "stable",
+    "syntax": "rustup which <COMMAND>",
+    "parameters": {
+      "az": "<COMMAND>: rustc, cargo, clippy-driver və s.",
+      "en": "<COMMAND>: Binary name (rustc, cargo, rustfmt, etc.)",
+      "tr": "<COMMAND>: İkili dosya adı (rustc, cargo vb.)",
+      "ar": "<COMMAND>: اسم الأداة مثل rustc أو cargo",
+      "ru": "<COMMAND>: Имя бинарника (rustc, cargo и др.)"
+    },
+    "summary": {
+      "az": "rustup proxy-sinin arxa planda hansı dəqiq binar faylı işə saldığını göstərir.",
+      "en": "Displays the exact underlying binary path invoked by rustup for a command.",
+      "tr": "rustup'ın arka planda çalıştırdığı tam ikili yolunu gösterir.",
+      "ar": "يعرض المسار الفعلي الدقيق للملف التنفيذي الذي يشغله rustup.",
+      "ru": "Показывает точный путь к реальному бинарнику, запускаемому rustup."
+    },
+    "explanation": {
+      "az": "rustup proxy-sinin arxa planda hansı dəqiq binar faylı işə saldığını göstərir.",
+      "en": "Displays the exact underlying binary path invoked by rustup for a command.",
+      "tr": "rustup'ın arka planda çalıştırdığı tam ikili yolunu gösterir.",
+      "ar": "يعرض المسار الفعلي الدقيق للملف التنفيذي الذي يشغله rustup.",
+      "ru": "Показывает точный путь к реальному бинарнику, запускаемому rustup."
+    },
+    "flags": [
+      {
+        "flag": "--toolchain <NAME>",
+        "desc": {
+          "az": "Konkret toolchain üçün yolu yoxlayır",
+          "en": "Resolve path for a specific toolchain",
+          "tr": "Belirli toolchain için yolu gösterir",
+          "ar": "فحص المسار لقناة محددة",
+          "ru": "Проверить путь для указанного тулчейна"
+        }
+      }
+    ],
+    "examples": [
+      "rustup which rustc"
+    ],
+    "expectedOutput": "/home/dev/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc",
+    "commonError": {
+      "az": "could not find binary in toolchain",
+      "en": "Component not installed for active toolchain",
+      "tr": "Bileşen kurulu değil",
+      "ar": "المكون غير مثبت لهذه القناة",
+      "ru": "Компонент не установлен"
+    },
+    "solution": {
+      "az": "`rustup component add <name>` ilə quraşdırın.",
+      "en": "Install it via `rustup component add <name>`.",
+      "tr": "`rustup component add` ile kurun.",
+      "ar": "ثبّته عبر `rustup component add`.",
+      "ru": "Установите через `rustup component add`."
+    },
+    "related": [
+      "rustup-show",
+      "rustup-run"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/basics.html"
+  },
+  {
+    "id": "rustup-run",
+    "command": "rustup run",
+    "category": "rustup",
+    "stability": "stable",
+    "syntax": "rustup run <TOOLCHAIN> <COMMAND>...",
+    "parameters": {
+      "az": "<TOOLCHAIN> <COMMAND>: Bir dəfəlik seçilmiş toolchain ilə əmr icrası",
+      "en": "<TOOLCHAIN> <COMMAND>: Run one command under a specific toolchain",
+      "tr": "<TOOLCHAIN> <COMMAND>: Tek komut için özel toolchain kullanımı",
+      "ar": "<TOOLCHAIN> <COMMAND>: تشغيل أمر واحد بقناة محددة",
+      "ru": "<TOOLCHAIN> <COMMAND>: Запустить одну команду с указанным тулчейном"
+    },
+    "summary": {
+      "az": "Default versiyanı dəyişmədən bir əmri konkret Rust versiyası ilə icra edir.",
+      "en": "Executes a single command using a chosen toolchain without changing defaults.",
+      "tr": "Varsayılanı değiştirmeden tek komutu belirli sürümle çalıştırır.",
+      "ar": "ينفذ أمراً واحداً بإصدار محدد دون تغيير الإعداد الافتراضي.",
+      "ru": "Выполняет команду с нужным тулчейном без смены глобального."
+    },
+    "explanation": {
+      "az": "Default versiyanı dəyişmədən bir əmri konkret Rust versiyası ilə icra edir.",
+      "en": "Executes a single command using a chosen toolchain without changing defaults.",
+      "tr": "Varsayılanı değiştirmeden tek komutu belirli sürümle çalıştırır.",
+      "ar": "ينفذ أمراً واحداً بإصدار محدد دون تغيير الإعداد الافتراضي.",
+      "ru": "Выполняет команду с нужным тулчейном без смены глобального."
+    },
+    "flags": [
+      {
+        "flag": "--install",
+        "desc": {
+          "az": "Toolchain yoxdursa avtomatik quraşdırır",
+          "en": "Install toolchain automatically if missing",
+          "tr": "Eksikse toolchain'i otomatik kurar",
+          "ar": "تثبيت القناة تلقائياً إذا كانت مفقودة",
+          "ru": "Автоматически установить тулчейн при отсутствии"
+        }
+      }
+    ],
+    "examples": [
+      "rustup run nightly cargo miri test"
+    ],
+    "expectedOutput": "test result: ok. 12 passed; 0 failed",
+    "commonError": {
+      "az": "toolchain is not installed",
+      "en": "Requested toolchain missing",
+      "tr": "İstenen toolchain kurulu değil",
+      "ar": "السلسلة المطلوبة غير مثبتة",
+      "ru": "Запрошенный тулчейн не установлен"
+    },
+    "solution": {
+      "az": "`--install` bayrağı əlavə edin və ya `rustup toolchain install` icra edin.",
+      "en": "Pass `--install` or run `rustup toolchain install`.",
+      "tr": "`--install` ekleyin.",
+      "ar": "مرّر `--install`.",
+      "ru": "Передайте `--install`."
+    },
+    "related": [
+      "rustup-toolchain-install",
+      "rustup-override-set"
+    ],
+    "officialUrl": "https://rust-lang.github.io/rustup/overrides.html"
+  },
+  {
+    "id": "cargo-nextest",
+    "command": "cargo nextest run",
+    "category": "testing",
+    "stability": "stable",
+    "syntax": "cargo nextest run [OPTIONS] [FILTER]",
+    "parameters": {
+      "az": "[FILTER]: Test adının hissəsi; --retries uğursuz testləri təkrar yoxlayır",
+      "en": "[FILTER]: Substring test filter; --retries re-runs flaky tests",
+      "tr": "[FILTER]: Test adı filtresi; --retries kararsız testleri tekrarlar",
+      "ar": "[FILTER]: مرشح اسم الاختبار؛ --retries يعيد تشغيل الاختبارات غير المستقرة",
+      "ru": "[FILTER]: Фильтр имени теста; --retries перезапускает нестабильные тесты"
+    },
+    "summary": {
+      "az": "Hər testi ayrı prosesdə paralel icra edən 3x daha sürətli müasir test icraçısı.",
+      "en": "Next-generation test runner executing each test in its own process up to 3x faster.",
+      "tr": "Her testi ayrı süreçte paralel çalıştıran 3 kat daha hızlı modern test koşucusu.",
+      "ar": "مشغّل اختبارات حديث ينفذ كل اختبار في عملية مستقلة بسرعة تصل إلى 3 أضعاف.",
+      "ru": "Современный запуск тестов в отдельных процессах до 3x быстрее стандартного."
+    },
+    "explanation": {
+      "az": "cargo test-dən fərqli olaraq hər testi təcrid olunmuş prosesdə işlədir, zəif testləri aşkarlayır və CI üçün JUnit XML çıxışı verir.",
+      "en": "Isolates every test in a dedicated OS process, prevents shared global state leaks, and emits clean JUnit XML for CI pipelines.",
+      "tr": "Her testi izole süreçte çalıştırır, global durum sızıntısını önler ve CI için JUnit XML üretir.",
+      "ar": "يعزل كل اختبار في عملية منفصلة لمنع تداخل الحالة العامة ويوفر تقارير JUnit XML.",
+      "ru": "Изолирует каждый тест в отдельном процессе, устраняя утечки глобального состояния."
+    },
+    "flags": [
+      {
+        "flag": "--retries 2",
+        "desc": {
+          "az": "Uğursuz testi 2 dəfə təkrar işlədir",
+          "en": "Retry failing tests up to 2 times",
+          "tr": "Başarısız testleri 2 kez yineler",
+          "ar": "إعادة الاختبار الفاشل مرتين",
+          "ru": "Повторить упавшие тесты до 2 раз"
+        }
+      },
+      {
+        "flag": "--workspace",
+        "desc": {
+          "az": "Bütün workspace paketlərini test edir",
+          "en": "Run tests across all workspace members",
+          "tr": "Tüm çalışma alanı paketlerini test eder",
+          "ar": "تشغيل الاختبارات لكل حزم مساحة العمل",
+          "ru": "Запустить тесты для всего workspace"
+        }
+      }
+    ],
+    "examples": [
+      "cargo install cargo-nextest --locked",
+      "cargo nextest run --workspace --retries 1"
+    ],
+    "expectedOutput": "    Starting 42 tests across 4 binaries\n        PASS [   0.004s] core::parser::tests::valid_json\n     Summary [   0.182s] 42 tests run: 42 passed, 0 skipped",
+    "commonError": {
+      "az": "cargo-nextest quraşdırılmayıb (no such command: nextest)",
+      "en": "error: no such command: `nextest`",
+      "tr": "hata: `nextest` komutu bulunamadı",
+      "ar": "خطأ: الأمر `nextest` غير مثبّت",
+      "ru": "ошибка: команда `nextest` не найдена"
+    },
+    "solution": {
+      "az": "`cargo install cargo-nextest --locked` ilə qlobal quraşdırın.",
+      "en": "Install once via `cargo install cargo-nextest --locked` or `cargo binstall cargo-nextest`.",
+      "tr": "`cargo install cargo-nextest --locked` komutuyla kurun.",
+      "ar": "قم بتثبيته عبر `cargo install cargo-nextest --locked`.",
+      "ru": "Установите командой `cargo install cargo-nextest --locked`."
+    },
+    "related": [
+      "cargo-test",
+      "cargo-bench",
+      "cargo-miri"
+    ],
+    "officialUrl": "https://nexte.st/"
+  },
+  {
+    "id": "cargo-watch",
+    "command": "cargo watch",
+    "category": "tooling",
+    "stability": "stable",
+    "syntax": "cargo watch -x <COMMAND>",
+    "parameters": {
+      "az": "-x <COMMAND>: Fayl dəyişəndə avtomatik işlədiləcək Cargo əmri",
+      "en": "-x <COMMAND>: Cargo subcommand executed automatically on file save",
+      "tr": "-x <COMMAND>: Dosya kaydedildiğinde otomatik çalışacak Cargo komutu",
+      "ar": "-x <COMMAND>: أمر Cargo يُنفذ تلقائياً عند حفظ الملفات",
+      "ru": "-x <COMMAND>: Команда Cargo, запускаемая автоматически при сохранении файлов"
+    },
+    "summary": {
+      "az": "Mənbə faylları dəyişən kimi check, test və ya run əmrini avtomatik təkrarlayır.",
+      "en": "Watches project source files and automatically re-runs Cargo commands on every save.",
+      "tr": "Kaynak dosyaları izler ve her kayıtta Cargo komutlarını otomatik yineler.",
+      "ar": "يراقب ملفات المشروع ويعيد تشغيل أوامر Cargo تلقائياً عند كل تعديل.",
+      "ru": "Отслеживает изменения исходников и автоматически перезапускает команды Cargo."
+    },
+    "explanation": {
+      "az": "Axum backend və ya kitabxana hazırlayarkən dərhal geri bildirim almaq üçün `-c` (ekranı təmizlə) ilə birlikdə geniş istifadə olunur.",
+      "en": "Provides instant feedback loops during API or library development; combine with `-c` to clear terminal output before each run.",
+      "tr": "API veya kütüphane geliştirirken anında geri bildirim için `-c` ile birlikte kullanılır.",
+      "ar": "يوفر تغذية راجعة فورية أثناء التطوير، خاصة مع الخيار `-c` لمسح الشاشة.",
+      "ru": "Обеспечивает мгновенную обратную связь при разработке; часто используется с `-c`."
+    },
+    "flags": [
+      {
+        "flag": "-c",
+        "desc": {
+          "az": "Hər icradan əvvəl terminalı təmizləyir",
+          "en": "Clear screen before each run",
+          "tr": "Her çalıştırmadan önce ekranı temizler",
+          "ar": "مسح الشاشة قبل كل تشغيل",
+          "ru": "Очищать экран перед каждым запуском"
+        }
+      },
+      {
+        "flag": "-x 'test --lib'",
+        "desc": {
+          "az": "Yalnız vahid testlərini yenidən işlədir",
+          "en": "Re-run unit tests on change",
+          "tr": "Değişiklikte birim testlerini çalıştırır",
+          "ar": "إعادة تشغيل اختبارات الوحدة عند التعديل",
+          "ru": "Перезапускать unit-тесты при изменении"
+        }
+      }
+    ],
+    "examples": [
+      "cargo watch -c -x check -x test",
+      "cargo watch -x 'run --bin server'"
+    ],
+    "expectedOutput": "[Running 'cargo check']\n    Finished `dev` profile in 0.41s\n[Finished running. Exit status: 0]",
+    "commonError": {
+      "az": "target/ qovluğundakı dəyişikliklər sonsuz dövrə salır",
+      "en": "Rebuild loops triggered by generated files in output directories",
+      "tr": "Çıktı klasörlerindeki dosyalar sonsuz derleme döngüsü oluşturur",
+      "ar": "تعديل ملفات الإخراج يسبب حلقة إعادة بناء مستمرة",
+      "ru": "Бесконечный цикл пересборки из-за сгенерированных файлов"
+    },
+    "solution": {
+      "az": "`-i 'dist/**'` və ya `-w src` ilə yalnız `src/` qovluğunu izləyin.",
+      "en": "Pass `-w src` to watch only `src/` or `-i 'dist/**'` to ignore build artifacts.",
+      "tr": "Yalnızca `src/` izlemek için `-w src` kullanın.",
+      "ar": "استخدم `-w src` لمراقبة مجلد `src/` فقط.",
+      "ru": "Передайте `-w src` для отслеживания только `src/`."
+    },
+    "related": [
+      "cargo-check",
+      "cargo-run",
+      "cargo-test"
+    ],
+    "officialUrl": "https://crates.io/crates/cargo-watch"
+  },
+  {
+    "id": "cargo-expand",
+    "command": "cargo expand",
+    "category": "debugging",
+    "stability": "stable",
+    "syntax": "cargo expand [ITEM_PATH]",
+    "parameters": {
+      "az": "[ITEM_PATH]: Genişləndiriləcək modul və ya struct yolu (məs. models::User)",
+      "en": "[ITEM_PATH]: Optional module or item path to inspect expanded macro code",
+      "tr": "[ITEM_PATH]: Makro çıktısı incelenecek modül veya yapı yolu",
+      "ar": "[ITEM_PATH]: مسار الوحدة أو البنية لفحص الكود المولّد من الماكرو",
+      "ru": "[ITEM_PATH]: Путь к модулю или элементу для просмотра раскрытия макросов"
+    },
+    "summary": {
+      "az": "Deklarativ və prosedural makroların (#[derive(...)]) hasil etdiyi əsl Rust kodunu göstərir.",
+      "en": "Prints the exact Rust code generated by declarative and procedural macros like #[derive(Serialize)].",
+      "tr": "#[derive(Serialize)] gibi makroların ürettiği gerçek Rust kodunu gösterir.",
+      "ar": "يعرض كود Rust الفعلي الناتج عن الماكروهات مثل #[derive(Serialize)].",
+      "ru": "Показывает реальный код Rust, сгенерированный макросами вроде #[derive(Serialize)]."
+    },
+    "explanation": {
+      "az": "Serde, Clap, Tokio `#[tokio::main]` və ya öz proc-macro-larınızda gizli kompilyasiya xətalarını anlamaq üçün əvəzsiz diaqnostika alətidir.",
+      "en": "Essential for debugging Serde, Clap, `#[tokio::main]`, or custom proc-macros by revealing the exact expanded AST formatted with rustfmt.",
+      "tr": "Serde, Clap veya özel proc-macro hatalarını rustfmt ile biçimlendirilmiş halde incelemek için idealdir.",
+      "ar": "أداة أساسية لتتبع أخطاء Serde وClap وproc-macro عبر عرض الكود الموسّع منسقاً.",
+      "ru": "Незаменим для отладки Serde, Clap, `#[tokio::main]` и собственных proc-макросов."
+    },
+    "flags": [
+      {
+        "flag": "--lib",
+        "desc": {
+          "az": "Kitabxana hədəfini genişləndirir",
+          "en": "Expand the library target",
+          "tr": "Kütüphane hedefini genişletir",
+          "ar": "توسيع هدف المكتبة",
+          "ru": "Раскрыть библиотечный таргет"
+        }
+      },
+      {
+        "flag": "--tests",
+        "desc": {
+          "az": "Test modullarını genişləndirir",
+          "en": "Expand test targets",
+          "tr": "Test hedeflerini genişletir",
+          "ar": "توسيع أهداف الاختبار",
+          "ru": "Раскрыть тестовые цели"
+        }
+      }
+    ],
+    "examples": [
+      "cargo expand main",
+      "cargo expand models::User"
+    ],
+    "expectedOutput": "fn main() {\n    tokio::runtime::Builder::new_multi_thread()\n        .enable_all().build().unwrap().block_on(async { ... })\n}",
+    "commonError": {
+      "az": "Nightly rustc komponenti tələb olunur (-Z unpretty=expanded)",
+      "en": "error: cargo-expand requires the nightly toolchain to be installed",
+      "tr": "hata: cargo-expand için nightly toolchain kurulu olmalıdır",
+      "ar": "خطأ: يتطلب cargo-expand تثبيت سلسلة أدوات nightly",
+      "ru": "ошибка: для cargo-expand требуется установленный nightly toolchain"
+    },
+    "solution": {
+      "az": "`rustup toolchain install nightly` əmrini bir dəfə icra edin (layihəniz yenə stable qalır).",
+      "en": "Run `rustup toolchain install nightly` once; your project remains on stable.",
+      "tr": "Bir kez `rustup toolchain install nightly` çalıştırın.",
+      "ar": "شغّل `rustup toolchain install nightly` مرة واحدة.",
+      "ru": "Выполните один раз `rustup toolchain install nightly`."
+    },
+    "related": [
+      "rustc",
+      "cargo-check",
+      "rustup-toolchain-install"
+    ],
+    "officialUrl": "https://github.com/dtolnay/cargo-expand"
+  },
+  {
+    "id": "cargo-deny",
+    "command": "cargo deny check",
+    "category": "tooling",
+    "stability": "stable",
+    "syntax": "cargo deny check [advisories|bans|licenses|sources]",
+    "parameters": {
+      "az": "[check]: Təhlükəsizlik xəbərdarlıqları, lisenziyalar və dublikat paketləri yoxlayır",
+      "en": "[check]: Audits security advisories, SPDX licenses, banned crates, and registry sources",
+      "tr": "[check]: Güvenlik açıklarını, lisansları ve yasaklı paketleri denetler",
+      "ar": "[check]: يفحص الثغرات الأمنية والتراخيص والحزم المكررة ومصادر السجلات",
+      "ru": "[check]: Проверяет уязвимости, лицензии, дубликаты крейтов и источники"
+    },
+    "summary": {
+      "az": "CI boru xəttində asılılıqların təhlükəsizliyini, lisenziya uyğunluğunu və dublikat versiyaları yoxlayır.",
+      "en": "Comprehensive supply-chain linter checking RustSec advisories, licenses, duplicate crates, and sources.",
+      "tr": "RustSec açıkları, lisans uyumu ve tekrarlanan paketler için tedarik zinciri denetçisi.",
+      "ar": "أداة شاملة لفحص سلسلة التوريد: ثغرات RustSec، التراخيص، والحزم المكررة.",
+      "ru": "Комплексный линтер цепочки поставок: RustSec, лицензии, дубликаты и источники."
+    },
+    "explanation": {
+      "az": "`deny.toml` faylı vasitəsilə şirkət siyasətinə uyğun olmayan lisenziyaları (məs. GPL) və ya köhnəlmiş təhlükəli paketləri avtomatik bloklayır.",
+      "en": "Configured via `deny.toml` to enforce allowed SPDX licenses (MIT/Apache-2.0), block unmaintained crates, and reject unauthorized Git sources.",
+      "tr": "`deny.toml` üzerinden izin verilen lisansları ve güvenli paket politikalarını otomatik uygular.",
+      "ar": "يُضبط عبر `deny.toml` لفرض التراخيص المسموحة ومنع الحزم غير الآمنة تلقائياً.",
+      "ru": "Настраивается через `deny.toml` для контроля лицензий и блокировки небезопасных зависимостей."
+    },
+    "flags": [
+      {
+        "flag": "advisories",
+        "desc": {
+          "az": "Yalnız RustSec CVE bazasını yoxlayır",
+          "en": "Check RustSec security advisories only",
+          "tr": "Sadece güvenlik açıklarını kontrol eder",
+          "ar": "فحص الثغرات الأمنية فقط",
+          "ru": "Проверить только уязвимости RustSec"
+        }
+      },
+      {
+        "flag": "licenses",
+        "desc": {
+          "az": "Bütün crate lisenziyalarını yoxlayır",
+          "en": "Verify SPDX license compliance",
+          "tr": "SPDX lisans uyumunu doğrular",
+          "ar": "التحقق من توافق تراخيص SPDX",
+          "ru": "Проверить соответствие лицензий SPDX"
+        }
+      }
+    ],
+    "examples": [
+      "cargo deny init",
+      "cargo deny check advisories licenses bans"
+    ],
+    "expectedOutput": "advisories ok\nbans ok\nlicenses ok\nsources ok",
+    "commonError": {
+      "az": "Lisenziya icazə siyahısında deyil (license-not-encountered / rejected)",
+      "en": "error[rejected]: failed to satisfy license requirements",
+      "tr": "hata[rejected]: lisans gereksinimleri karşılanmadı",
+      "ar": "خطأ: ترخيص الحزمة غير مدرج في القائمة المسموحة",
+      "ru": "ошибка: лицензия крейта не входит в разрешённый список"
+    },
+    "solution": {
+      "az": "`deny.toml` içində `[licenses] allow = [\"MIT\", \"Apache-2.0\", \"Unicode-3.0\"]` siyahısını yeniləyin.",
+      "en": "Add approved SPDX identifiers under `[licenses] allow = [...]` in `deny.toml`.",
+      "tr": "`deny.toml` dosyasında izin verilen SPDX lisanslarını ekleyin.",
+      "ar": "أضف التراخيص المعتمدة ضمن `[licenses]` في `deny.toml`.",
+      "ru": "Добавьте нужные SPDX-лицензии в `[licenses] allow` в `deny.toml`."
+    },
+    "related": [
+      "cargo-audit",
+      "cargo-tree",
+      "cargo-update"
+    ],
+    "officialUrl": "https://embarkstudios.github.io/cargo-deny/"
+  },
+  {
+    "id": "cargo-flamegraph",
+    "command": "cargo flamegraph",
+    "category": "debugging",
+    "stability": "stable",
+    "syntax": "cargo flamegraph [--bin <NAME>] [-- <ARGS>]",
+    "parameters": {
+      "az": "--bin <NAME>: Profillənəcək binar adı; -- sonrası proqram arqumentləridir",
+      "en": "--bin <NAME>: Binary target to profile; arguments after -- are passed to the binary",
+      "tr": "--bin <NAME>: Profillenecek ikili hedef; -- sonrası uygulama argümanları",
+      "ar": "--bin <NAME>: الملف التنفيذي المراد تحليله؛ وما بعد -- معاملات البرنامج",
+      "ru": "--bin <NAME>: Профилируемый бинарник; после -- идут аргументы программы"
+    },
+    "summary": {
+      "az": "CPU darboğazlarını vizuallaşdıran interaktiv `flamegraph.svg` qrafiki hazırlayır.",
+      "en": "Profiles CPU execution via perf/DTrace and generates an interactive `flamegraph.svg`.",
+      "tr": "CPU darboğazlarını görselleştiren etkileşimli `flamegraph.svg` üretir.",
+      "ar": "يحلل استهلاك المعالج ويولّد مخطط `flamegraph.svg` تفاعلياً.",
+      "ru": "Профилирует CPU через perf/DTrace и строит интерактивный `flamegraph.svg`."
+    },
+    "explanation": {
+      "az": "Release optimizasiyası + debug simvolları (`debug = true`) ilə hansı funksiyanın CPU vaxtının neçə faizini tutduğunu dəqiq göstərir.",
+      "en": "Combines release optimizations with DWARF debug symbols so you can pinpoint exact hot functions and allocations visually.",
+      "tr": "Release optimizasyonu ve debug sembolleriyle sıcak fonksiyonları net biçimde gösterir.",
+      "ar": "يدمج تحسينات Release مع رموز التصحيح لتحديد الدوال الأكثر استهلاكاً للمعالج.",
+      "ru": "Сочетает release-оптимизации с отладочными символами для точного поиска горячих функций."
+    },
+    "flags": [
+      {
+        "flag": "--bench <NAME>",
+        "desc": {
+          "az": "Criterion bençmarkını profilləyir",
+          "en": "Profile a specific benchmark target",
+          "tr": "Belirli bir benchmark hedefini profiller",
+          "ar": "تحليل أداء اختبار معياري محدد",
+          "ru": "Профилировать указанный бенчмарк"
+        }
+      },
+      {
+        "flag": "-o out.svg",
+        "desc": {
+          "az": "Çıxış SVG faylının adını təyin edir",
+          "en": "Write SVG output to custom file path",
+          "tr": "SVG çıktı dosya yolunu belirler",
+          "ar": "تحديد مسار ملف SVG الناتج",
+          "ru": "Указать путь к выходному SVG"
+        }
+      }
+    ],
+    "examples": [
+      "cargo flamegraph --bin my-cli -- --input big.log",
+      "cargo flamegraph --bench parser_bench"
+    ],
+    "expectedOutput": "writing flamegraph to \"flamegraph.svg\"",
+    "commonError": {
+      "az": "Linux-da `perf_event_paranoid` icazə xətası",
+      "en": "Error: perf_event_paranoid restricts non-root profiling on Linux",
+      "tr": "Hata: Linux'ta perf_event_paranoid yetki kısıtlaması",
+      "ar": "خطأ: قيود perf_event_paranoid تمنع التحليل بدون صلاحيات",
+      "ru": "Ошибка: perf_event_paranoid запрещает профилирование без прав"
+    },
+    "solution": {
+      "az": "`Cargo.toml`-da `[profile.release] debug = true` əlavə edin və Linux-da `sysctl kernel.perf_event_paranoid=-1` təyin edin.",
+      "en": "Enable `debug = true` under `[profile.release]` and adjust `kernel.perf_event_paranoid` or run with `sudo`.",
+      "tr": "`[profile.release]` altına `debug = true` ekleyin ve perf izinlerini ayarlayın.",
+      "ar": "فعّل `debug = true` في `[profile.release]` واضبط صلاحية perf.",
+      "ru": "Включите `debug = true` в `[profile.release]` и настройте `perf_event_paranoid`."
+    },
+    "related": [
+      "cargo-bench",
+      "cargo-build",
+      "cargo-test"
+    ],
+    "officialUrl": "https://github.com/flamegraph-rs/flamegraph"
+  },
+  {
+    "id": "cargo-miri",
+    "command": "cargo +nightly miri test",
+    "category": "testing",
+    "stability": "nightly",
+    "syntax": "cargo +nightly miri test [TEST_FILTER]",
+    "parameters": {
+      "az": "[TEST_FILTER]: Miri interpretatorunda yoxlanacaq test adı",
+      "en": "[TEST_FILTER]: Test name to execute under the Miri Undefined Behavior interpreter",
+      "tr": "[TEST_FILTER]: Miri yorumlayıcısında denetlenecek test adı",
+      "ar": "[TEST_FILTER]: اسم الاختبار لفحصه في مفسّر Miri لاكتشاف السلوك غير المعرّف",
+      "ru": "[TEST_FILTER]: Имя теста для проверки в интерпретаторе Miri на UB"
+    },
+    "summary": {
+      "az": "`unsafe` Rust kodunda Undefined Behavior (UB), data race və yaddaş sızıntılarını aşkarlayır.",
+      "en": "Interprets MIR to detect Undefined Behavior, Stacked Borrows violations, data races, and leaks in unsafe code.",
+      "tr": "`unsafe` Rust kodundaki Tanımsız Davranış (UB), veri yarışı ve bellek sızıntılarını yakalar.",
+      "ar": "يكشف السلوك غير المعرّف (UB) وتعارض البيانات وتسرب الذاكرة في كود `unsafe`.",
+      "ru": "Обнаруживает Undefined Behavior, гонки данных и утечки памяти в `unsafe`-коде."
+    },
+    "explanation": {
+      "az": "Raw pointer (`*mut T`), `transmute` və ya xüsusi allocator yazarkən hər testin UB-siz olduğunu riyazi dəqiqliklə təsdiqləyir.",
+      "en": "Indispensable whenever writing raw pointers, `MaybeUninit`, `Pin`, or custom data structures; catches aliasing bugs standard tests miss.",
+      "tr": "Raw pointer, `MaybeUninit` veya özel veri yapıları yazarken standart testlerin kaçırdığı UB hatalarını yakalar.",
+      "ar": "لا غنى عنه عند كتابة المؤشرات الخام أو هياكل البيانات المخصصة لاكتشاف أخطاء الذاكرة الدقيقة.",
+      "ru": "Обязателен при работе с сырыми указателями, `MaybeUninit` и кастомными структурами данных."
+    },
+    "flags": [
+      {
+        "flag": "MIRIFLAGS='-Zmiri-tree-borrows'",
+        "desc": {
+          "az": "Tree Borrows aliasing modelini aktivləşdirir",
+          "en": "Check aliasing with the Tree Borrows model",
+          "tr": "Tree Borrows aliasing modelini etkinleştirir",
+          "ar": "تفعيل نموذج Tree Borrows لفحص الاستعارة",
+          "ru": "Включить модель Tree Borrows"
+        }
+      }
+    ],
+    "examples": [
+      "rustup +nightly component add miri",
+      "cargo +nightly miri test"
+    ],
+    "expectedOutput": "running 6 tests\ntest raw_ring_buffer::tests::push_pop ... ok\ntest result: ok. 6 passed; 0 failed",
+    "commonError": {
+      "az": "Miri xarici C FFI funksiyalarını birbaşa icra edə bilmir",
+      "en": "error: unsupported operation: can't call foreign function",
+      "tr": "hata: desteklenmeyen işlem: harici C FFI fonksiyonu çağrılamaz",
+      "ar": "خطأ: لا يمكن لـ Miri استدعاء دوال FFI خارجية مباشرة",
+      "ru": "ошибка: Miri не может напрямую вызывать внешние C FFI-функции"
+    },
+    "solution": {
+      "az": "Saf Rust məntiqini ayrıca modulda test edin və FFI testlərini `#[cfg(not(miri))]` ilə ayırın.",
+      "en": "Gate OS/FFI-only tests with `#[cfg(not(miri))]` and run pure Rust unsafe primitives through Miri.",
+      "tr": "FFI testlerini `#[cfg(not(miri))]` ile ayırın.",
+      "ar": "اعزل اختبارات FFI بوسم `#[cfg(not(miri))]`.",
+      "ru": "Изолируйте FFI-тесты атрибутом `#[cfg(not(miri))]`."
+    },
+    "related": [
+      "cargo-test",
+      "cargo-nextest",
+      "rustup-component-add"
+    ],
+    "officialUrl": "https://github.com/rust-lang/miri"
+  },
+  {
+    "id": "cargo-ndk",
+    "command": "cargo ndk",
+    "category": "tooling",
+    "stability": "stable",
+    "syntax": "cargo ndk -t arm64-v8a -t armeabi-v7a -o ./jniLibs build --release",
+    "parameters": {
+      "az": "-t <ABI>: Android arxitekturası; -o <DIR>: `.so` kitabxanalarının çıxış qovluğu",
+      "en": "-t <ABI>: Target Android ABI (arm64-v8a, x86_64); -o <DIR>: jniLibs output folder",
+      "tr": "-t <ABI>: Hedef Android ABI; -o <DIR>: `.so` çıktı klasörü",
+      "ar": "-t <ABI>: معمارية أندرويد المستهدفة؛ -o <DIR>: مجلد إخراج مكتبات `.so`",
+      "ru": "-t <ABI>: Целевая ABI Android; -o <DIR>: каталог вывода `.so`"
+    },
+    "summary": {
+      "az": "Rust kitabxanalarını Android NDK vasitəsilə `.so` dinamik kitabxanalarına çarpaz derləyir.",
+      "en": "Cross-compiles Rust `cdylib` crates into Android `.so` binaries for Gradle `jniLibs`.",
+      "tr": "Rust `cdylib` paketlerini Android Gradle `jniLibs` için `.so` kütüphanelerine derler.",
+      "ar": "يترجم مكتبات Rust إلى ملفات `.so` لتطبيقات أندرويد عبر Android NDK.",
+      "ru": "Кросс-компилирует Rust-крейты `cdylib` в `.so`-библиотеки для Android Gradle."
+    },
+    "explanation": {
+      "az": "Android/Kotlin tətbiqlərində yüksək sürətli Rust nüvəsi (PDF, şifrələmə, audio, axtarış) qoşmaq üçün `ANDROID_NDK_HOME` linker ayarlarını avtomatik idarə edir.",
+      "en": "Automatically configures NDK clang linkers, API level flags, and ABI folders so Android Studio picks up compiled Rust `.so` libraries directly.",
+      "tr": "Android Studio için NDK linker ve ABI klasörlerini otomatik yapılandırır.",
+      "ar": "يضبط رابط NDK تلقائياً وينظم مجلدات ABI لتطبيقات أندرويد.",
+      "ru": "Автоматически настраивает линкер NDK и раскладывает `.so` по папкам ABI."
+    },
+    "flags": [
+      {
+        "flag": "-t arm64-v8a",
+        "desc": {
+          "az": "64-bit ARM Android cihazları üçün",
+          "en": "Build for 64-bit ARM Android devices",
+          "tr": "64-bit ARM Android cihazlar için",
+          "ar": "لأجهزة أندرويد ARM 64-bit",
+          "ru": "Сборка для 64-битных ARM Android"
+        }
+      },
+      {
+        "flag": "-P 24",
+        "desc": {
+          "az": "Minimum Android API səviyyəsi (minSdk 24)",
+          "en": "Set minimum Android platform API level",
+          "tr": "Minimum Android API seviyesini ayarlar",
+          "ar": "تحديد الحد الأدنى لمستوى Android API",
+          "ru": "Задать минимальный Android API level"
+        }
+      }
+    ],
+    "examples": [
+      "rustup target add aarch64-linux-android armv7-linux-androideabi",
+      "cargo ndk -t arm64-v8a -o app/src/main/jniLibs build --release"
+    ],
+    "expectedOutput": "    Building arm64-v8a (aarch64-linux-android)\n    Finished `release` profile in 4.12s\n     Copying libcore_engine.so -> app/src/main/jniLibs/arm64-v8a/",
+    "commonError": {
+      "az": "ANDROID_NDK_HOME tapılmadı və ya Rust Android target əlavə edilməyib",
+      "en": "Error: Could not find Android NDK or missing `aarch64-linux-android` rustup target",
+      "tr": "Hata: Android NDK bulunamadı veya rustup hedefi eksik",
+      "ar": "خطأ: تعذر العثور على Android NDK أو هدف rustup مفقود",
+      "ru": "Ошибка: не найден Android NDK или не установлен таргет rustup"
+    },
+    "solution": {
+      "az": "`rustup target add aarch64-linux-android` icra edin və `ANDROID_NDK_HOME` mühit dəyişənini göstərin.",
+      "en": "Install targets with `rustup target add aarch64-linux-android` and export `ANDROID_NDK_HOME`.",
+      "tr": "`rustup target add aarch64-linux-android` çalıştırıp `ANDROID_NDK_HOME` tanımlayın.",
+      "ar": "ثبّت الهدف عبر `rustup target add aarch64-linux-android` واضبط `ANDROID_NDK_HOME`.",
+      "ru": "Установите таргет через `rustup target add` и задайте `ANDROID_NDK_HOME`."
+    },
+    "related": [
+      "rustup-target-add",
+      "cargo-build",
+      "wasm-pack-build"
+    ],
+    "officialUrl": "https://github.com/bbqsrc/cargo-ndk"
+  },
+  {
+    "id": "wasm-pack-build",
+    "command": "wasm-pack build",
+    "category": "tooling",
+    "stability": "stable",
+    "syntax": "wasm-pack build --target web --release",
+    "parameters": {
+      "az": "--target web|bundler|nodejs: Brauzer ES modulu, Vite/Webpack və ya Node.js çıxışı",
+      "en": "--target web|bundler|nodejs: Output format for native browser ESM, Vite/Webpack, or Node.js",
+      "tr": "--target web|bundler|nodejs: Tarayıcı ESM, paketleyici veya Node.js çıktı biçimi",
+      "ar": "--target web|bundler|nodejs: صيغة الإخراج للمتصفح أو المحزمات أو Node.js",
+      "ru": "--target web|bundler|nodejs: Формат вывода для браузера ESM, бандлера или Node.js"
+    },
+    "summary": {
+      "az": "Rust crate-ini optimallaşdırılmış `.wasm` + TypeScript tip fayllarına çevirir.",
+      "en": "Compiles Rust crates into optimized WebAssembly `.wasm` bundles with generated JS/TS bindings.",
+      "tr": "Rust paketlerini TypeScript tanımlı optimize `.wasm` paketlerine derler.",
+      "ar": "يحول حزم Rust إلى وحدات WebAssembly `.wasm` مع ملفات ربط JS وTypeScript.",
+      "ru": "Собирает Rust-крейты в оптимизированный `.wasm` с JS/TypeScript-обёртками."
+    },
+    "explanation": {
+      "az": "`wasm-bindgen` və `wasm-opt` vasitəsilə brauzerdə sıfır server yükü ilə sürətli şəkil, PDF, kriptoqrafiya və mətn emalı modulları hazırlayır.",
+      "en": "Runs `wasm-bindgen` and `wasm-opt` to generate tiny, fast browser modules for client-side PDF, image, crypto, and parser workloads.",
+      "tr": "İstemci tarafında hızlı PDF, görsel ve kriptografi modülleri için `wasm-bindgen` ve `wasm-opt` çalıştırır.",
+      "ar": "يشغّل `wasm-bindgen` و`wasm-opt` لتوليد وحدات متصفح سريعة وصغيرة الحجم.",
+      "ru": "Запускает `wasm-bindgen` и `wasm-opt` для создания компактных браузерных модулей."
+    },
+    "flags": [
+      {
+        "flag": "--target web",
+        "desc": {
+          "az": "Birbaşa `<script type=module>` ilə yüklənən ES modul",
+          "en": "Native browser ES module without bundler",
+          "tr": "Doğrudan tarayıcı ES modülü çıktısı",
+          "ar": "وحدة ES مباشرة للمتصفح",
+          "ru": "Нативный ES-модуль для браузера"
+        }
+      },
+      {
+        "flag": "--release",
+        "desc": {
+          "az": "wasm-opt ilə ölçü və sürət optimizasiyası",
+          "en": "Optimize binary size and speed with wasm-opt",
+          "tr": "wasm-opt ile boyut ve hız optimizasyonu",
+          "ar": "تحسين الحجم والسرعة عبر wasm-opt",
+          "ru": "Оптимизация размера и скорости через wasm-opt"
+        }
+      }
+    ],
+    "examples": [
+      "wasm-pack build --target web --release",
+      "wasm-pack build --target bundler --out-dir ../web/src/wasm"
+    ],
+    "expectedOutput": "[INFO]: Compiling to Wasm...\n[INFO]: Optimizing wasm binaries with `wasm-opt`...\n[INFO]: :-) Your wasm pkg is ready to publish at ./pkg",
+    "commonError": {
+      "az": "`crate-type = [\"cdylib\"]` Cargo.toml faylında göstərilməyib",
+      "en": "Error: crate-type must include `cdylib` in Cargo.toml",
+      "tr": "Hata: Cargo.toml içinde `crate-type = [\"cdylib\"]` eksik",
+      "ar": "خطأ: يجب إضافة `crate-type = [\"cdylib\"]` في Cargo.toml",
+      "ru": "Ошибка: в Cargo.toml не указан `crate-type = [\"cdylib\"]`"
+    },
+    "solution": {
+      "az": "`Cargo.toml`-da `[lib]` bölməsinə `crate-type = [\"cdylib\", \"rlib\"]` əlavə edin.",
+      "en": "Add `[lib] crate-type = [\"cdylib\", \"rlib\"]` to `Cargo.toml`.",
+      "tr": "`Cargo.toml` dosyasına `[lib] crate-type = [\"cdylib\", \"rlib\"]` ekleyin.",
+      "ar": "أضف `[lib] crate-type = [\"cdylib\", \"rlib\"]` إلى `Cargo.toml`.",
+      "ru": "Добавьте `[lib] crate-type = [\"cdylib\", \"rlib\"]` в `Cargo.toml`."
+    },
+    "related": [
+      "rustup-target-add",
+      "cargo-ndk",
+      "cargo-build"
+    ],
+    "officialUrl": "https://rustwasm.github.io/wasm-pack/"
+  }
+]

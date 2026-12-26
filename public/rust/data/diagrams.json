@@ -1,0 +1,257 @@
+{
+  "ownership-model": {
+    "title": {
+      "az": "Rust Ownership və Move Semantikası",
+      "en": "Rust Ownership & Move Semantics",
+      "tr": "Rust Sahiplik (Ownership) ve Move Semantiği",
+      "ar": "نموذج الملكية ونقل البيانات (Move) في Rust",
+      "ru": "Модель владения и семантика перемещения (Move)"
+    },
+    "caption": {
+      "az": "s2 = s1 təyinatı zamanı Heap buferi kopyalanmır; yalnız Stack göstəricisi köçürülür və s1 kompilyasiya zamanı etibarsız olur (double-free qarşısı alınır).",
+      "en": "Assigning s2 = s1 transfers the stack pointer without copying heap bytes and invalidates s1 at compile time, preventing double-free bugs.",
+      "tr": "s2 = s1 ataması Heap tamponunu kopyalamadan Stack işaretçisini aktarır ve s1'i derleme zamanında geçersiz kılar (double-free önlenir).",
+      "ar": "عند تنفيذ s2 = s1 ينتقل مؤشر المكدس دون نسخ بيانات الكومة ويُبطل المترجم s1 لمنع تحرير الذاكرة مرتين.",
+      "ru": "Присваивание s2 = s1 переносит указатель со стека без копирования кучи и аннулирует s1 на этапе компиляции, исключая double-free."
+    },
+    "svg": "<svg viewBox=\"0 0 760 250\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"250\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <text x=\"24\" y=\"30\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"12\" font-weight=\"600\">STACK FRAME</text>\n  <text x=\"480\" y=\"30\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"12\" font-weight=\"600\">HEAP MEMORY</text>\n  <rect x=\"24\" y=\"46\" width=\"210\" height=\"82\" rx=\"6\" fill=\"#101318\" stroke=\"#F87171\" stroke-dasharray=\"5 4\"/>\n  <text x=\"38\" y=\"68\" fill=\"#F87171\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">s1 (MOVED / INVALID)</text>\n  <text x=\"38\" y=\"90\" fill=\"#64748B\" font-family=\"monospace\" font-size=\"11\">ptr: 0x7f8a10</text>\n  <text x=\"38\" y=\"108\" fill=\"#64748B\" font-family=\"monospace\" font-size=\"11\">len: 4 | cap: 4</text>\n  <rect x=\"24\" y=\"148\" width=\"210\" height=\"82\" rx=\"6\" fill=\"#101318\" stroke=\"#4ADE80\" stroke-width=\"1.5\"/>\n  <text x=\"38\" y=\"170\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">s2 (ACTIVE OWNER)</text>\n  <text x=\"38\" y=\"192\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"11\">ptr: 0x7f8a10</text>\n  <text x=\"38\" y=\"210\" fill=\"#CBD5E1\" font-family=\"monospace\" font-size=\"11\">len: 4 | cap: 4</text>\n  <path d=\"M 244 188 C 340 188, 360 135, 466 135\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"2\" marker-end=\"url(#arrowG)\"/>\n  <text x=\"285\" y=\"122\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"12\">let s2 = s1; // move</text>\n  <rect x=\"476\" y=\"88\" width=\"256\" height=\"94\" rx=\"6\" fill=\"#101318\" stroke=\"#22D3EE\" stroke-width=\"1.5\"/>\n  <text x=\"492\" y=\"112\" fill=\"#22D3EE\" font-family=\"monospace\" font-size=\"12\">0x7f8a10 (UTF-8 Bytes)</text>\n  <g font-family=\"monospace\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">\n    <rect x=\"492\" y=\"126\" width=\"52\" height=\"38\" rx=\"4\" fill=\"#080A0D\" stroke=\"#334155\"/><text x=\"518\" y=\"150\" fill=\"#F8FAFC\">'R'</text>\n    <rect x=\"550\" y=\"126\" width=\"52\" height=\"38\" rx=\"4\" fill=\"#080A0D\" stroke=\"#334155\"/><text x=\"576\" y=\"150\" fill=\"#F8FAFC\">'u'</text>\n    <rect x=\"608\" y=\"126\" width=\"52\" height=\"38\" rx=\"4\" fill=\"#080A0D\" stroke=\"#334155\"/><text x=\"634\" y=\"150\" fill=\"#F8FAFC\">'s'</text>\n    <rect x=\"666\" y=\"126\" width=\"52\" height=\"38\" rx=\"4\" fill=\"#080A0D\" stroke=\"#334155\"/><text x=\"692\" y=\"150\" fill=\"#F8FAFC\">'t'</text>\n  </g>\n  <defs><marker id=\"arrowG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#4ADE80\"/></marker></defs>\n</svg>"
+  },
+  "borrowing-references": {
+    "title": {
+      "az": "Borrowing Qaydası: Çoxlu &T və ya Tək &mut T",
+      "en": "Borrowing Rule: Shared &T XOR Exclusive &mut T",
+      "tr": "Ödünç Alma Kuralı: Çoklu &T veya Tekil &mut T",
+      "ar": "قاعدة الاستعارة: قراءة مشتركة &T أو تعديل حصري &mut T",
+      "ru": "Правило заимствования: много &T ИЛИ одна &mut T"
+    },
+    "caption": {
+      "az": "Eyni anda istənilən sayda dəyişməz istinad (&T) və ya yalnız bir dəyişən istinad (&mut T) mövcud ola bilər — data race kompilyasiya zamanı sıfırlanır.",
+      "en": "At any point in scope, a value may have either many immutable readers (&T) or exactly one mutable writer (&mut T), eliminating data races at compile time.",
+      "tr": "Aynı kapsamda birden fazla değişmez referans (&T) veya yalnızca tek bir değiştirilebilir referans (&mut T) bulunabilir.",
+      "ar": "في أي لحظة يمكن وجود عدة مراجع غير قابلة للتعديل (&T) أو مرجع واحد فقط قابل للتعديل (&mut T) مما يمنع تضارب البيانات.",
+      "ru": "В любой момент допустимо либо множество неизменяемых ссылок (&T), либо ровно одна изменяемая (&mut T), что исключает гонки данных."
+    },
+    "svg": "<svg viewBox=\"0 0 760 220\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"220\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <rect x=\"24\" y=\"24\" width=\"340\" height=\"172\" rx=\"8\" fill=\"#101318\" stroke=\"#4ADE80\" stroke-width=\"1.2\"/>\n  <text x=\"42\" y=\"50\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">ALLOWED: Multiple &amp;T (Read-Only)</text>\n  <rect x=\"42\" y=\"72\" width=\"110\" height=\"34\" rx=\"4\" fill=\"#080A0D\" stroke=\"#60A5FA\"/><text x=\"64\" y=\"94\" fill=\"#60A5FA\" font-family=\"monospace\" font-size=\"12\">r1: &amp;String</text>\n  <rect x=\"42\" y=\"122\" width=\"110\" height=\"34\" rx=\"4\" fill=\"#080A0D\" stroke=\"#60A5FA\"/><text x=\"64\" y=\"144\" fill=\"#60A5FA\" font-family=\"monospace\" font-size=\"12\">r2: &amp;String</text>\n  <rect x=\"220\" y=\"96\" width=\"122\" height=\"44\" rx=\"4\" fill=\"#080A0D\" stroke=\"#22D3EE\"/><text x=\"236\" y=\"123\" fill=\"#22D3EE\" font-family=\"monospace\" font-size=\"12\">owner: String</text>\n  <line x1=\"152\" y1=\"89\" x2=\"218\" y2=\"112\" stroke=\"#60A5FA\" stroke-width=\"1.8\"/>\n  <line x1=\"152\" y1=\"139\" x2=\"218\" y2=\"122\" stroke=\"#60A5FA\" stroke-width=\"1.8\"/>\n  <rect x=\"396\" y=\"24\" width=\"340\" height=\"172\" rx=\"8\" fill=\"#101318\" stroke=\"#FB923C\" stroke-width=\"1.2\"/>\n  <text x=\"414\" y=\"50\" fill=\"#FB923C\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">EXCLUSIVE: Single &amp;mut T (Read/Write)</text>\n  <rect x=\"414\" y=\"96\" width=\"128\" height=\"36\" rx=\"4\" fill=\"#080A0D\" stroke=\"#FB923C\"/><text x=\"424\" y=\"119\" fill=\"#FB923C\" font-family=\"monospace\" font-size=\"12\">w1: &amp;mut Vec</text>\n  <rect x=\"594\" y=\"94\" width=\"122\" height=\"44\" rx=\"4\" fill=\"#080A0D\" stroke=\"#22D3EE\"/><text x=\"610\" y=\"121\" fill=\"#22D3EE\" font-family=\"monospace\" font-size=\"12\">owner: Vec</text>\n  <line x1=\"542\" y1=\"114\" x2=\"592\" y2=\"114\" stroke=\"#FB923C\" stroke-width=\"2.2\"/>\n  <text x=\"414\" y=\"168\" fill=\"#F87171\" font-family=\"monospace\" font-size=\"11\">E0499/E0502 if another &amp;T or &amp;mut T overlaps</text>\n</svg>"
+  },
+  "stack-vs-heap": {
+    "title": {
+      "az": "Stack və Heap Yaddaş Bölgüsü",
+      "en": "Stack vs Heap Memory Layout",
+      "tr": "Stack ve Heap Bellek Yerleşimi",
+      "ar": "توزيع الذاكرة: المكدس (Stack) مقابل الكومة (Heap)",
+      "ru": "Стек (Stack) против Кучи (Heap)"
+    },
+    "caption": {
+      "az": "Sabit ölçülü tiplər (i32, bool, [u8; 4]) birbaşa Stack-də LIFO qaydası ilə saxlanılır; dinamik böyüyən tiplər (String, Vec<T>, Box<T>) Heap-də yer ayırır.",
+      "en": "Fixed-size types live directly on the LIFO stack; dynamically sized collections (String, Vec<T>, Box<T>) allocate buffers on the heap and free them automatically via Drop.",
+      "tr": "Sabit boyutlu tipler doğrudan Stack'te saklanır; dinamik yapılar (String, Vec<T>, Box<T>) Heap'te tahsis edilir ve Drop ile serbest bırakılır.",
+      "ar": "تُخزن الأنواع ثابتة الحجم مباشرة في المكدس، بينما تُحجز الهياكل الديناميكية في الكومة وتُحرر تلقائياً عند خروج المالك من النطاق.",
+      "ru": "Типы фиксированного размера хранятся в стеке; динамические структуры (String, Vec<T>, Box<T>) выделяют буфер в куче и освобождаются через Drop."
+    },
+    "svg": "<svg viewBox=\"0 0 760 220\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"220\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <rect x=\"28\" y=\"24\" width=\"310\" height=\"172\" rx=\"8\" fill=\"#101318\" stroke=\"#334155\"/>\n  <text x=\"46\" y=\"48\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">STACK (LIFO · O(1) Push/Pop)</text>\n  <rect x=\"46\" y=\"64\" width=\"274\" height=\"32\" rx=\"4\" fill=\"#080A0D\" stroke=\"#4ADE80\"/><text x=\"58\" y=\"85\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\">x: i32 = 42 (4 bytes, Copy)</text>\n  <rect x=\"46\" y=\"104\" width=\"274\" height=\"32\" rx=\"4\" fill=\"#080A0D\" stroke=\"#4ADE80\"/><text x=\"58\" y=\"125\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\">flag: bool = true (1 byte, Copy)</text>\n  <rect x=\"46\" y=\"144\" width=\"274\" height=\"36\" rx=\"4\" fill=\"#080A0D\" stroke=\"#22D3EE\"/><text x=\"58\" y=\"167\" fill=\"#22D3EE\" font-family=\"monospace\" font-size=\"12\">v: Vec&lt;i32&gt; { ptr, len:3, cap:4 }</text>\n  <line x1=\"320\" y1=\"162\" x2=\"430\" y2=\"122\" stroke=\"#22D3EE\" stroke-width=\"2\"/>\n  <rect x=\"434\" y=\"24\" width=\"298\" height=\"172\" rx=\"8\" fill=\"#101318\" stroke=\"#334155\"/>\n  <text x=\"452\" y=\"48\" fill=\"#FB923C\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">HEAP (Dynamic Allocator)</text>\n  <rect x=\"452\" y=\"88\" width=\"262\" height=\"68\" rx=\"6\" fill=\"#080A0D\" stroke=\"#22D3EE\"/>\n  <text x=\"466\" y=\"112\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"11\">Contiguous buffer [10, 20, 30, _]</text>\n  <text x=\"466\" y=\"138\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"11\">Auto-freed when v leaves scope (Drop)</text>\n</svg>"
+  },
+  "lifetimes": {
+    "title": {
+      "az": "Ömür Müddəti (Lifetimes) və Borrow Checker",
+      "en": "Lifetimes ('a) & Scope Validation",
+      "tr": "Yaşam Süreleri ('a) ve Kapsam Doğrulama",
+      "ar": "فترات الحياة ('a) والتحقق من النطاق",
+      "ru": "Времена жизни ('a) и проверка областей видимости"
+    },
+    "caption": {
+      "az": "İstinadın ömrü ('a) həmişə işarə etdiyi dəyərin ömründən ('b) qısa və ya bərabər olmalıdır; əks halda kompilyator E0597 xətası verir.",
+      "en": "A reference lifetime 'a must never outlive the owner's lifetime 'b; otherwise rustc rejects the dangling reference with error E0597.",
+      "tr": "Bir referansın ömrü ('a) sahibinin ömrünü ('b) aşamaz; aksi halde rustc E0597 hatası ile derlemeyi durdurur.",
+      "ar": "يجب ألا يتجاوز عمر المرجع 'a عمر المالك 'b وإلا يرفض المترجم الكود بالخطأ E0597.",
+      "ru": "Время жизни ссылки 'a не может превышать время жизни владельца 'b, иначе rustc выдаст ошибку E0597."
+    },
+    "svg": "<svg viewBox=\"0 0 760 210\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"210\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <text x=\"28\" y=\"34\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"12\">fn longest&lt;'a&gt;(x: &amp;'a str, y: &amp;'a str) -&gt; &amp;'a str</text>\n  <rect x=\"28\" y=\"54\" width=\"680\" height=\"36\" rx=\"5\" fill=\"#101318\" stroke=\"#4ADE80\"/>\n  <text x=\"44\" y=\"77\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"12\">'outer: owner s1 lives across entire function scope</text>\n  <rect x=\"120\" y=\"104\" width=\"420\" height=\"36\" rx=\"5\" fill=\"#101318\" stroke=\"#60A5FA\"/>\n  <text x=\"136\" y=\"127\" fill=\"#60A5FA\" font-family=\"monospace\" font-size=\"12\">'inner: owner s2 lives only inside inner block { ... }</text>\n  <rect x=\"120\" y=\"154\" width=\"420\" height=\"32\" rx=\"5\" fill=\"#101318\" stroke=\"#C084FC\" stroke-dasharray=\"4 3\"/>\n  <text x=\"136\" y=\"175\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"12\">Result 'a = min('outer, 'inner)  ✓ Safe inside inner block</text>\n</svg>"
+  },
+  "compilation-workflow": {
+    "title": {
+      "az": "Rust Kompilyasiya Boru Xətti (rustc -> MIR -> LLVM)",
+      "en": "Rust Compilation Pipeline (rustc -> MIR -> LLVM)",
+      "tr": "Rust Derleme Hattı (rustc -> MIR -> LLVM)",
+      "ar": "مسار الترجمة في Rust (rustc -> MIR -> LLVM)",
+      "ru": "Конвейер компиляции Rust (rustc -> MIR -> LLVM)"
+    },
+    "caption": {
+      "az": "Mənbə kodu AST, HIR və MIR mərhələlərindən keçir; Borrow Checker MIR üzərində yaddaş təhlükəsizliyini təsdiqləyir, LLVM isə optimallaşdırılmış maşın kodu hazırlayır.",
+      "en": "Source code lowers through AST, HIR, and MIR (where borrow checking runs), before LLVM optimizes and emits native machine code.",
+      "tr": "Kaynak kod AST, HIR ve MIR (borrow checker burada çalışır) aşamalarından geçer; ardından LLVM yerel makine kodu üretir.",
+      "ar": "يمر الكود عبر AST و HIR و MIR حيث يعمل مدقق الاستعارة، ثم يقوم LLVM بتحسينه وإنتاج كود الآلة الأصلي.",
+      "ru": "Исходный код проходит этапы AST, HIR и MIR (проверка заимствований), после чего LLVM генерирует оптимизированный машинный код."
+    },
+    "svg": "<svg viewBox=\"0 0 760 150\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"150\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <g font-family=\"monospace\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"102\" height=\"58\" rx=\"6\" fill=\"#101318\" stroke=\"#60A5FA\"/><text x=\"71\" y=\"71\" fill=\"#E2E8F0\">src/*.rs</text><text x=\"71\" y=\"90\" fill=\"#64748B\" font-size=\"10\">Lexer/AST</text>\n    <rect x=\"148\" y=\"45\" width=\"102\" height=\"58\" rx=\"6\" fill=\"#101318\" stroke=\"#C084FC\"/><text x=\"199\" y=\"71\" fill=\"#C084FC\">HIR</text><text x=\"199\" y=\"90\" fill=\"#64748B\" font-size=\"10\">Type Check</text>\n    <rect x=\"276\" y=\"45\" width=\"132\" height=\"58\" rx=\"6\" fill=\"#101318\" stroke=\"#F472B6\"/><text x=\"342\" y=\"71\" fill=\"#F472B6\">MIR</text><text x=\"342\" y=\"90\" fill=\"#CBD5E1\" font-size=\"10\">Borrow Checker</text>\n    <rect x=\"434\" y=\"45\" width=\"132\" height=\"58\" rx=\"6\" fill=\"#101318\" stroke=\"#FB923C\"/><text x=\"500\" y=\"71\" fill=\"#FB923C\">LLVM IR</text><text x=\"500\" y=\"90\" fill=\"#64748B\" font-size=\"10\">Optimizations</text>\n    <rect x=\"592\" y=\"45\" width=\"146\" height=\"58\" rx=\"6\" fill=\"#101318\" stroke=\"#4ADE80\"/><text x=\"665\" y=\"71\" fill=\"#4ADE80\">Native Binary</text><text x=\"665\" y=\"90\" fill=\"#64748B\" font-size=\"10\">ELF/Mach-O/PE</text>\n  </g>\n  <g stroke=\"#64748B\" stroke-width=\"1.8\">\n    <line x1=\"122\" y1=\"74\" x2=\"146\" y2=\"74\"/><line x1=\"250\" y1=\"74\" x2=\"274\" y2=\"74\"/><line x1=\"408\" y1=\"74\" x2=\"432\" y2=\"74\"/><line x1=\"566\" y1=\"74\" x2=\"590\" y2=\"74\"/>\n  </g>\n</svg>"
+  },
+  "cargo-structure": {
+    "title": {
+      "az": "Cargo Layihə və Workspace Strukturu",
+      "en": "Cargo Package & Workspace Layout",
+      "tr": "Cargo Proje ve Workspace Yapısı",
+      "ar": "بنية مشروع Cargo ومساحة العمل (Workspace)",
+      "ru": "Структура пакета и Workspace в Cargo"
+    },
+    "caption": {
+      "az": "Standart Cargo paketi Cargo.toml manifestini, deterministik Cargo.lock faylını, src/ mənbə kodunu və tests/ inteqrasiya testlərini ayırır.",
+      "en": "Standard Cargo layout separates manifest metadata (Cargo.toml), deterministic dependency lockfile (Cargo.lock), source modules (src/), and integration tests (tests/).",
+      "tr": "Standart Cargo yapısı manifest (Cargo.toml), kilit dosyası (Cargo.lock), kaynak kodlar (src/) ve entegrasyon testlerini (tests/) düzenler.",
+      "ar": "يفصل هيكل Cargo القياسي ملف التعريف Cargo.toml وقفل الاعتماديات Cargo.lock وملفات المصدر src/ والاختبارات tests/.",
+      "ru": "Стандартная структура Cargo разделяет манифест Cargo.toml, файл блокировки Cargo.lock, исходники src/ и интеграционные тесты tests/."
+    },
+    "svg": "<svg viewBox=\"0 0 760 220\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"220\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <g font-family=\"monospace\" font-size=\"12\">\n    <text x=\"32\" y=\"38\" fill=\"#FB923C\" font-weight=\"700\">my_rust_app/</text>\n    <text x=\"52\" y=\"64\" fill=\"#C084FC\">├── Cargo.toml</text><text x=\"270\" y=\"64\" fill=\"#94A3B8\"># Package metadata, dependencies, features, profiles</text>\n    <text x=\"52\" y=\"90\" fill=\"#64748B\">├── Cargo.lock</text><text x=\"270\" y=\"90\" fill=\"#94A3B8\"># Exact resolved dependency versions (commit for bins)</text>\n    <text x=\"52\" y=\"116\" fill=\"#22D3EE\">├── src/</text>\n    <text x=\"80\" y=\"140\" fill=\"#4ADE80\">├── main.rs</text><text x=\"270\" y=\"140\" fill=\"#94A3B8\"># Binary crate entry point fn main()</text>\n    <text x=\"80\" y=\"164\" fill=\"#60A5FA\">└── lib.rs</text><text x=\"270\" y=\"164\" fill=\"#94A3B8\"># Library crate root &amp; public API</text>\n    <text x=\"52\" y=\"190\" fill=\"#F472B6\">├── tests/ &amp; benches/</text><text x=\"270\" y=\"190\" fill=\"#94A3B8\"># Integration tests and benchmarks (target/ is build output)</text>\n  </g>\n</svg>"
+  },
+  "thread-communication": {
+    "title": {
+      "az": "Thread Əlaqəsi: mpsc Kanalı və Arc<Mutex<T>>",
+      "en": "Thread Communication: mpsc Channel & Arc<Mutex<T>>",
+      "tr": "İş Parçacığı İletişimi: mpsc Kanalı ve Arc<Mutex<T>>",
+      "ar": "تواصل الخيوط: قنوات mpsc و Arc<Mutex<T>>",
+      "ru": "Обмен между потоками: каналы mpsc и Arc<Mutex<T>>"
+    },
+    "caption": {
+      "az": "mpsc::channel çoxlu istehsalçıdan (tx.clone()) tək istehlakçıya (rx) sahibliyi təhlükəsiz şəkildə ötürür; Send və Sync trait-ləri bunu kompilyasiyada yoxlayır.",
+      "en": "mpsc::channel safely transfers ownership from multiple cloned senders (tx) to one receiver (rx), statically enforced by Send and Sync traits.",
+      "tr": "mpsc::channel birden çok göndericiden (tx) tek alıcıya (rx) sahipliği güvenle aktarır; Send ve Sync bunu derleme zamanında doğrular.",
+      "ar": "تنقل قناة mpsc الملكية بأمان من عدة مرسلين (tx) إلى مستقبل واحد (rx) بضمان Send و Sync وقت الترجمة.",
+      "ru": "Канал mpsc::channel безопасно передаёт владение от нескольких отправителей (tx) одному получателю (rx) под контролем Send и Sync."
+    },
+    "svg": "<svg viewBox=\"0 0 760 190\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"190\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <rect x=\"28\" y=\"30\" width=\"160\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#60A5FA\"/><text x=\"52\" y=\"60\" fill=\"#60A5FA\" font-family=\"monospace\" font-size=\"12\">Thread 1 (tx1)</text>\n  <rect x=\"28\" y=\"108\" width=\"160\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#60A5FA\"/><text x=\"52\" y=\"138\" fill=\"#60A5FA\" font-family=\"monospace\" font-size=\"12\">Thread 2 (tx2)</text>\n  <rect x=\"275\" y=\"64\" width=\"210\" height=\"60\" rx=\"6\" fill=\"#101318\" stroke=\"#C084FC\"/><text x=\"305\" y=\"92\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"12\">mpsc::channel FIFO</text><text x=\"315\" y=\"112\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"10\">T: Send (ownership move)</text>\n  <rect x=\"565\" y=\"64\" width=\"165\" height=\"60\" rx=\"6\" fill=\"#101318\" stroke=\"#4ADE80\"/><text x=\"585\" y=\"99\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"12\">Consumer (rx)</text>\n  <line x1=\"188\" y1=\"55\" x2=\"273\" y2=\"85\" stroke=\"#60A5FA\" stroke-width=\"1.8\"/>\n  <line x1=\"188\" y1=\"133\" x2=\"273\" y2=\"105\" stroke=\"#60A5FA\" stroke-width=\"1.8\"/>\n  <line x1=\"485\" y1=\"94\" x2=\"563\" y2=\"94\" stroke=\"#4ADE80\" stroke-width=\"2\"/>\n</svg>"
+  },
+  "async-execution": {
+    "title": {
+      "az": "Async Rust və Tokio İcra Modeli (Future::poll)",
+      "en": "Async Rust & Tokio Execution Model (Future::poll)",
+      "tr": "Async Rust ve Tokio Yürütme Modeli (Future::poll)",
+      "ar": "نموذج التنفيذ غير المتزامن Async Rust و Tokio",
+      "ru": "Асинхронная модель исполнения Rust и Tokio"
+    },
+    "caption": {
+      "az": "Rust Future-ları tənbəldir (lazy): Tokio executor-u onları poll() edir; I/O hazır olmadıqda Poll::Pending qaytarır və Waker hadisə hazır olanda task-ı oyadır.",
+      "en": "Rust Futures are lazy state machines: the Tokio executor polls them, yields on Poll::Pending, and resumes via Waker when I/O readiness fires.",
+      "tr": "Rust Future'ları tembeldir (lazy): Tokio yürütücüsü poll() çağırır; I/O hazır değilse Poll::Pending döner ve Waker ile tekrar uyanır.",
+      "ar": "تعمل Futures في Rust بشكل كسول: يستدعي مشغل Tokio الدالة poll() وعند انتظار الإدخال/الإخراج يعود بـ Poll::Pending حتى يوقظه Waker.",
+      "ru": "Future в Rust ленивы: исполнитель Tokio вызывает poll(), приостанавливает задачу на Poll::Pending и пробуждает её через Waker."
+    },
+    "svg": "<svg viewBox=\"0 0 760 190\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"190\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <rect x=\"24\" y=\"42\" width=\"190\" height=\"104\" rx=\"8\" fill=\"#101318\" stroke=\"#C084FC\"/>\n  <text x=\"44\" y=\"72\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">Tokio Executor</text>\n  <text x=\"44\" y=\"96\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"11\">Work-stealing pool</text>\n  <text x=\"44\" y=\"118\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"11\">calls future.poll(cx)</text>\n  <rect x=\"284\" y=\"42\" width=\"196\" height=\"104\" rx=\"8\" fill=\"#101318\" stroke=\"#22D3EE\"/>\n  <text x=\"304\" y=\"72\" fill=\"#22D3EE\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">Future State Machine</text>\n  <text x=\"304\" y=\"98\" fill=\"#FB923C\" font-family=\"monospace\" font-size=\"11\">→ Poll::Pending (yield)</text>\n  <text x=\"304\" y=\"122\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"11\">→ Poll::Ready(Output)</text>\n  <rect x=\"548\" y=\"42\" width=\"186\" height=\"104\" rx=\"8\" fill=\"#101318\" stroke=\"#F472B6\"/>\n  <text x=\"568\" y=\"72\" fill=\"#F472B6\" font-family=\"monospace\" font-size=\"13\" font-weight=\"700\">OS Reactor (epoll)</text>\n  <text x=\"568\" y=\"96\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"11\">Socket/Timer ready</text>\n  <text x=\"568\" y=\"118\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"11\">waker.wake()</text>\n  <line x1=\"214\" y1=\"84\" x2=\"282\" y2=\"84\" stroke=\"#C084FC\" stroke-width=\"2\"/>\n  <line x1=\"480\" y1=\"84\" x2=\"546\" y2=\"84\" stroke=\"#FB923C\" stroke-width=\"2\"/>\n  <path d=\"M 640 146 L 640 172 L 118 172 L 118 148\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n</svg>"
+  },
+  "smart-pointers": {
+    "title": {
+      "az": "Smart Pointer Seçim Matrisi: Box, Rc, Arc, RefCell",
+      "en": "Smart Pointer Matrix: Box, Rc, Arc, RefCell",
+      "tr": "Akıllı İşaretçi Matrisi: Box, Rc, Arc, RefCell",
+      "ar": "مصفوفة المؤشرات الذكية: Box و Rc و Arc و RefCell",
+      "ru": "Матрица умных указателей: Box, Rc, Arc, RefCell"
+    },
+    "caption": {
+      "az": "Box<T> tək sahibliklə Heap yerləşdirməsi, Rc<T> tək thread-də ortaq sahiblik, Arc<T> çox-thread-li atomik sayğac, RefCell<T> isə runtime borrow yoxlaması təmin edir.",
+      "en": "Box<T> owns heap data uniquely; Rc<T> shares single-threaded ownership; Arc<T> uses atomic refcounting across threads; RefCell<T> enforces borrow rules at runtime.",
+      "tr": "Box<T> tekil Heap sahipliği, Rc<T> tek iş parçacıklı paylaşım, Arc<T> çoklu iş parçacığı, RefCell<T> çalışma zamanı borrow kontrolü sağlar.",
+      "ar": "يوفر Box ملكية فريدة، و Rc ملكية مشتركة لخيط واحد، و Arc عداداً ذرياً لعدة خيوط، و RefCell فحص الاستعارة وقت التشغيل.",
+      "ru": "Box<T> — уникальное владение в куче; Rc<T> — общее владение в одном потоке; Arc<T> — потокобезопасный счётчик; RefCell<T> — проверка заимствований в рантайме."
+    },
+    "svg": "<svg viewBox=\"0 0 760 170\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"170\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <g font-family=\"monospace\" font-size=\"12\">\n    <rect x=\"20\" y=\"28\" width=\"168\" height=\"114\" rx=\"6\" fill=\"#101318\" stroke=\"#22D3EE\"/>\n    <text x=\"34\" y=\"54\" fill=\"#22D3EE\" font-weight=\"700\">Box&lt;T&gt;</text>\n    <text x=\"34\" y=\"80\" fill=\"#CBD5E1\">1 Owner (Heap)</text>\n    <text x=\"34\" y=\"102\" fill=\"#94A3B8\">Compile-time</text>\n    <text x=\"34\" y=\"124\" fill=\"#4ADE80\">Zero overhead</text>\n    <rect x=\"204\" y=\"28\" width=\"168\" height=\"114\" rx=\"6\" fill=\"#101318\" stroke=\"#60A5FA\"/>\n    <text x=\"218\" y=\"54\" fill=\"#60A5FA\" font-weight=\"700\">Rc&lt;T&gt;</text>\n    <text x=\"218\" y=\"80\" fill=\"#CBD5E1\">N Owners</text>\n    <text x=\"218\" y=\"102\" fill=\"#94A3B8\">Single-thread</text>\n    <text x=\"218\" y=\"124\" fill=\"#FB923C\">!Send / !Sync</text>\n    <rect x=\"388\" y=\"28\" width=\"168\" height=\"114\" rx=\"6\" fill=\"#101318\" stroke=\"#4ADE80\"/>\n    <text x=\"402\" y=\"54\" fill=\"#4ADE80\" font-weight=\"700\">Arc&lt;T&gt;</text>\n    <text x=\"402\" y=\"80\" fill=\"#CBD5E1\">N Owners</text>\n    <text x=\"402\" y=\"102\" fill=\"#94A3B8\">Multi-thread</text>\n    <text x=\"402\" y=\"124\" fill=\"#4ADE80\">Atomic count</text>\n    <rect x=\"572\" y=\"28\" width=\"168\" height=\"114\" rx=\"6\" fill=\"#101318\" stroke=\"#C084FC\"/>\n    <text x=\"586\" y=\"54\" fill=\"#C084FC\" font-weight=\"700\">RefCell&lt;T&gt;</text>\n    <text x=\"586\" y=\"80\" fill=\"#CBD5E1\">Interior Mut.</text>\n    <text x=\"586\" y=\"102\" fill=\"#94A3B8\">Runtime check</text>\n    <text x=\"586\" y=\"124\" fill=\"#F87171\">Panics on clash</text>\n  </g>\n</svg>"
+  },
+  "error-handling-flow": {
+    "title": {
+      "az": "Result<T, E> və ? Operatoru ilə Xəta Axını",
+      "en": "Error Handling Flow with Result<T, E> and ?",
+      "tr": "Result<T, E> ve ? Operatörü ile Hata Akışı",
+      "ar": "تدفق معالجة الأخطاء عبر Result<T, E> وعامل ?",
+      "ru": "Поток обработки ошибок с Result<T, E> и ?"
+    },
+    "caption": {
+      "az": "? operatoru Ok(v) dəyərini açaraq davam edir, Err(e) halında isə From::from(e) çevirməsi ilə çağırana dərhal qaytarır — null və gizli exception yoxdur.",
+      "en": "The ? operator unwraps Ok(v) on the happy path and returns Err(From::from(e)) immediately on failure—no hidden exceptions or null pointers.",
+      "tr": "? operatörü Ok(v) durumunda değeri açar, Err(e) durumunda From::from(e) dönüşümü ile çağırana anında döner.",
+      "ar": "يستخرج عامل ? القيمة عند Ok(v)، ويعيد Err(e) فوراً للمستدعي بعد التحويل عبر From::from دون استثناءات خفية.",
+      "ru": "Оператор ? извлекает значение при Ok(v) и мгновенно возвращает Err(From::from(e)) вызывающей стороне без скрытых исключений."
+    },
+    "svg": "<svg viewBox=\"0 0 760 175\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"175\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <rect x=\"24\" y=\"60\" width=\"180\" height=\"54\" rx=\"6\" fill=\"#101318\" stroke=\"#60A5FA\"/>\n  <text x=\"40\" y=\"92\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\">fs::read_to_string()?</text>\n  <rect x=\"285\" y=\"24\" width=\"190\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#4ADE80\"/>\n  <text x=\"308\" y=\"54\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"12\">Ok(content) → unwrap</text>\n  <rect x=\"530\" y=\"24\" width=\"204\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#22D3EE\"/>\n  <text x=\"550\" y=\"54\" fill=\"#22D3EE\" font-family=\"monospace\" font-size=\"12\">Continue execution</text>\n  <rect x=\"285\" y=\"100\" width=\"190\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#F87171\"/>\n  <text x=\"304\" y=\"130\" fill=\"#F87171\" font-family=\"monospace\" font-size=\"12\">Err(e) → From::from</text>\n  <rect x=\"530\" y=\"100\" width=\"204\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#FB923C\"/>\n  <text x=\"546\" y=\"130\" fill=\"#FB923C\" font-family=\"monospace\" font-size=\"12\">Early return Err(E)</text>\n  <line x1=\"204\" y1=\"78\" x2=\"283\" y2=\"49\" stroke=\"#4ADE80\" stroke-width=\"1.8\"/>\n  <line x1=\"475\" y1=\"49\" x2=\"528\" y2=\"49\" stroke=\"#4ADE80\" stroke-width=\"1.8\"/>\n  <line x1=\"204\" y1=\"96\" x2=\"283\" y2=\"125\" stroke=\"#F87171\" stroke-width=\"1.8\"/>\n  <line x1=\"475\" y1=\"125\" x2=\"528\" y2=\"125\" stroke=\"#F87171\" stroke-width=\"1.8\"/>\n</svg>"
+  },
+  "module-architecture": {
+    "title": {
+      "az": "Rust Modul Ağacı və Görünürlük (pub / crate)",
+      "en": "Rust Module Tree & Visibility Boundaries",
+      "tr": "Rust Modül Ağacı ve Görünürlük Sınırları",
+      "ar": "شجرة الوحدات (Modules) وحدود الرؤية في Rust",
+      "ru": "Дерево модулей и границы видимости (pub)"
+    },
+    "caption": {
+      "az": "Bütün elementlər susmaya görə özəldir (private); pub xarici API-ni açır, pub(crate) isə yalnız cari crate daxilində paylaşım hazırlayır.",
+      "en": "Items are private by default; pub exposes public API, while pub(crate) restricts visibility to the current crate.",
+      "tr": "Tüm öğeler varsayılan olarak özeldir; pub dış API'yi açar, pub(crate) yalnızca mevcut crate içinde erişim verir.",
+      "ar": "العناصر خاصة افتراضياً؛ تتيح pub الوصول الخارجي بينما تقصر pub(crate) الرؤية على الحزمة الحالية فقط.",
+      "ru": "По умолчанию все элементы приватны; pub открывает внешний API, а pub(crate) ограничивает видимость текущим крейтом."
+    },
+    "svg": "<svg viewBox=\"0 0 760 175\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"175\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <rect x=\"280\" y=\"18\" width=\"200\" height=\"38\" rx=\"6\" fill=\"#101318\" stroke=\"#C084FC\"/><text x=\"320\" y=\"42\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\">crate (src/lib.rs)</text>\n  <rect x=\"64\" y=\"102\" width=\"190\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#4ADE80\"/><text x=\"82\" y=\"124\" fill=\"#4ADE80\" font-family=\"monospace\" font-size=\"12\">pub mod api</text><text x=\"82\" y=\"142\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"10\">External callers OK</text>\n  <rect x=\"285\" y=\"102\" width=\"190\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#FB923C\"/><text x=\"300\" y=\"124\" fill=\"#FB923C\" font-family=\"monospace\" font-size=\"12\">pub(crate) mod db</text><text x=\"300\" y=\"142\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"10\">Internal crate only</text>\n  <rect x=\"506\" y=\"102\" width=\"190\" height=\"50\" rx=\"6\" fill=\"#101318\" stroke=\"#64748B\"/><text x=\"524\" y=\"124\" fill=\"#CBD5E1\" font-family=\"monospace\" font-size=\"12\">mod crypto_priv</text><text x=\"524\" y=\"142\" fill=\"#64748B\" font-family=\"monospace\" font-size=\"10\">Private (parent only)</text>\n  <line x1=\"340\" y1=\"56\" x2=\"160\" y2=\"100\" stroke=\"#4ADE80\" stroke-width=\"1.6\"/>\n  <line x1=\"380\" y1=\"56\" x2=\"380\" y2=\"100\" stroke=\"#FB923C\" stroke-width=\"1.6\"/>\n  <line x1=\"420\" y1=\"56\" x2=\"600\" y2=\"100\" stroke=\"#64748B\" stroke-width=\"1.6\"/>\n</svg>"
+  },
+  "memory-allocation": {
+    "title": {
+      "az": "Vec<T> və Slice (&[T]) Fat Pointer Quruluşu",
+      "en": "Vec<T> vs Slice (&[T]) Fat Pointer Representation",
+      "tr": "Vec<T> ve Slice (&[T]) Fat Pointer Yapısı",
+      "ar": "بنية المؤشر العريض (Fat Pointer) لـ Vec<T> و &[T]",
+      "ru": "Устройство Vec<T> и среза &[T] (Fat Pointer)"
+    },
+    "caption": {
+      "az": "Slice (&[T]) yaddaş kopyalamadan mövcud Vec<T> buferinin bir hissəsinə (ptr + len) baxış hazırlayır; indeks sərhədi həmişə yoxlanılır.",
+      "en": "A slice (&[T]) is a zero-copy fat pointer (ptr + len) borrowing a contiguous view into a Vec<T> buffer with automatic bounds checking.",
+      "tr": "Slice (&[T]), kopyalama yapmadan Vec<T> tamponunun bir bölümüne bakan (ptr + len) sınır kontrollü bir görünümdür.",
+      "ar": "الشريحة (&[T]) هي مؤشر عريض (ptr + len) يستعير جزءاً من مصفوفة Vec<T> دون نسخ مع فحص تلقائي للحدود.",
+      "ru": "Срез (&[T]) — это толстый указатель (ptr + len) без копирования данных с автоматической проверкой границ."
+    },
+    "svg": "<svg viewBox=\"0 0 760 185\" class=\"w-full h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"760\" height=\"185\" rx=\"10\" fill=\"#080A0D\" stroke=\"#1E2430\"/>\n  <rect x=\"24\" y=\"28\" width=\"220\" height=\"58\" rx=\"6\" fill=\"#101318\" stroke=\"#22D3EE\"/>\n  <text x=\"38\" y=\"52\" fill=\"#22D3EE\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\">vec: Vec&lt;i32&gt; (24B)</text>\n  <text x=\"38\" y=\"72\" fill=\"#CBD5E1\" font-family=\"monospace\" font-size=\"11\">ptr: 0x100 | len: 5 | cap: 8</text>\n  <rect x=\"24\" y=\"106\" width=\"220\" height=\"54\" rx=\"6\" fill=\"#101318\" stroke=\"#C084FC\"/>\n  <text x=\"38\" y=\"130\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\">slice: &amp;[i32] (16B)</text>\n  <text x=\"38\" y=\"149\" fill=\"#CBD5E1\" font-family=\"monospace\" font-size=\"11\">ptr: 0x104 | len: 3</text>\n  <g font-family=\"monospace\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"350\" y=\"68\" width=\"68\" height=\"46\" rx=\"4\" fill=\"#101318\" stroke=\"#334155\"/><text x=\"384\" y=\"96\" fill=\"#94A3B8\">10</text>\n    <rect x=\"424\" y=\"68\" width=\"68\" height=\"46\" rx=\"4\" fill=\"#101318\" stroke=\"#C084FC\" stroke-width=\"1.6\"/><text x=\"458\" y=\"96\" fill=\"#E2E8F0\">20</text>\n    <rect x=\"498\" y=\"68\" width=\"68\" height=\"46\" rx=\"4\" fill=\"#101318\" stroke=\"#C084FC\" stroke-width=\"1.6\"/><text x=\"532\" y=\"96\" fill=\"#E2E8F0\">30</text>\n    <rect x=\"572\" y=\"68\" width=\"68\" height=\"46\" rx=\"4\" fill=\"#101318\" stroke=\"#C084FC\" stroke-width=\"1.6\"/><text x=\"606\" y=\"96\" fill=\"#E2E8F0\">40</text>\n    <rect x=\"646\" y=\"68\" width=\"68\" height=\"46\" rx=\"4\" fill=\"#101318\" stroke=\"#334155\"/><text x=\"680\" y=\"96\" fill=\"#94A3B8\">50</text>\n  </g>\n  <text x=\"498\" y=\"138\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"11\" text-anchor=\"middle\">&amp;vec[1..4] (zero-copy view)</text>\n  <line x1=\"244\" y1=\"57\" x2=\"348\" y2=\"85\" stroke=\"#22D3EE\" stroke-width=\"1.8\"/>\n  <line x1=\"244\" y1=\"133\" x2=\"422\" y2=\"98\" stroke=\"#C084FC\" stroke-width=\"1.8\"/>\n</svg>"
+  },
+  "tokio-select-channels": {
+    "title": {
+      "az": "Tokio Async Select & Kanal Axını",
+      "en": "Tokio Async Select & Channel Fan-In",
+      "tr": "Tokio Async Select ve Kanal Akışı",
+      "ar": "تدفق القنوات و tokio::select! غير المتزامن",
+      "ru": "Асинхронный поток tokio::select! и каналов"
+    },
+    "caption": {
+      "az": "Eyni anda birdən çox kanal və taymeri tək asinxron dövrədə ləğvetmə təhlükəsizliyi ilə dinləmək.",
+      "en": "Multiplexing MPSC channels, timeouts, and shutdown signals in a single cancellation-safe loop.",
+      "tr": "Birden fazla MPSC kanalı, zaman aşımı ve kapatma sinyalini tek async döngüde yönetme.",
+      "ar": "إدارة قنوات MPSC والمؤقتات وإشارة الإيقاف بأمان في حلقة غير متزامنة واحدة.",
+      "ru": "Мультиплексирование MPSC-каналов, таймаутов и сигналов остановки в одном async-цикле."
+    },
+    "svg": "<svg viewBox=\"0 0 680 230\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\"><rect width=\"680\" height=\"230\" rx=\"12\" fill=\"#0B0F17\"/><rect x=\"24\" y=\"26\" width=\"165\" height=\"44\" rx=\"8\" fill=\"#131B2B\" stroke=\"#38BDF8\" stroke-width=\"1.5\"/><text x=\"106\" y=\"53\" text-anchor=\"middle\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\">mpsc::Receiver</text><rect x=\"24\" y=\"93\" width=\"165\" height=\"44\" rx=\"8\" fill=\"#131B2B\" stroke=\"#F97316\" stroke-width=\"1.5\"/><text x=\"106\" y=\"120\" text-anchor=\"middle\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\">tokio::time::interval</text><rect x=\"24\" y=\"160\" width=\"165\" height=\"44\" rx=\"8\" fill=\"#131B2B\" stroke=\"#F43F5E\" stroke-width=\"1.5\"/><text x=\"106\" y=\"187\" text-anchor=\"middle\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\">watch::Receiver (stop)</text><path d=\"M189 48 L268 106 M189 115 L268 115 M189 182 L268 124\" stroke=\"#64748B\" stroke-width=\"2\" fill=\"none\"/><rect x=\"268\" y=\"68\" width=\"168\" height=\"94\" rx=\"10\" fill=\"#1A1526\" stroke=\"#C084FC\" stroke-width=\"2\"/><text x=\"352\" y=\"108\" text-anchor=\"middle\" fill=\"#F8FAFC\" font-family=\"monospace\" font-size=\"13\" font-weight=\"bold\">tokio::select!</text><text x=\"352\" y=\"130\" text-anchor=\"middle\" fill=\"#C084FC\" font-family=\"monospace\" font-size=\"11\">biased; / cancel-safe</text><path d=\"M436 115 L490 115\" stroke=\"#34D399\" stroke-width=\"2.5\"/><rect x=\"490\" y=\"75\" width=\"166\" height=\"80\" rx=\"10\" fill=\"#0F201C\" stroke=\"#34D399\" stroke-width=\"1.5\"/><text x=\"573\" y=\"108\" text-anchor=\"middle\" fill=\"#D1FAE5\" font-family=\"monospace\" font-size=\"12\">Single Task State</text><text x=\"573\" y=\"130\" text-anchor=\"middle\" fill=\"#6EE7B7\" font-family=\"monospace\" font-size=\"11\">No Mutex Needed</text></svg>"
+  },
+  "serde-pipeline": {
+    "title": {
+      "az": "Serde Sıfır-Kopya Serializasiya Boru Xətti",
+      "en": "Serde Zero-Copy Data Model Pipeline",
+      "tr": "Serde Sıfır Kopya Serileştirme Hattı",
+      "ar": "خط أنابيب Serde للتحويل بدون نسخ",
+      "ru": "Конвейер сериализации Serde без лишних копий"
+    },
+    "caption": {
+      "az": "Kompilyasiya zamanı #[derive(Serialize, Deserialize)] kodu birbaşa JSON, TOML, YAML və Bincode formatlarına çevirir.",
+      "en": "Compile-time derive macros map Rust structs directly to JSON, TOML, YAML, or Bincode without runtime reflection.",
+      "tr": "Derleme zamanı derive makroları çalışma zamanı yansıması olmadan Rust yapılarını JSON/TOML/Bincode'a çevirir.",
+      "ar": "تحول ماكروهات derive بنيات Rust وقت الترجمة مباشرة إلى JSON وTOML وBincode بدون انعكاس.",
+      "ru": "Макросы derive на этапе компиляции преобразуют структуры Rust напрямую в JSON, TOML и Bincode без рефлексии."
+    },
+    "svg": "<svg viewBox=\"0 0 680 210\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\"><rect width=\"680\" height=\"210\" rx=\"12\" fill=\"#0B0F17\"/><rect x=\"24\" y=\"60\" width=\"175\" height=\"90\" rx=\"10\" fill=\"#171B26\" stroke=\"#F97316\" stroke-width=\"1.8\"/><text x=\"111\" y=\"96\" text-anchor=\"middle\" fill=\"#FED7AA\" font-family=\"monospace\" font-size=\"12\">#[derive(Deserialize)]</text><text x=\"111\" y=\"120\" text-anchor=\"middle\" fill=\"#F8FAFC\" font-family=\"monospace\" font-size=\"12\">struct Event&lt;'a&gt;</text><path d=\"M199 105 L254 105\" stroke=\"#F97316\" stroke-width=\"2\"/><rect x=\"254\" y=\"55\" width=\"175\" height=\"100\" rx=\"10\" fill=\"#141C2B\" stroke=\"#38BDF8\" stroke-width=\"1.8\"/><text x=\"341\" y=\"94\" text-anchor=\"middle\" fill=\"#E0F2FE\" font-family=\"monospace\" font-size=\"12\" font-weight=\"bold\">Serde Data Model</text><text x=\"341\" y=\"118\" text-anchor=\"middle\" fill=\"#7DD3FC\" font-family=\"monospace\" font-size=\"11\">Zero-Cost Visitor</text><text x=\"341\" y=\"136\" text-anchor=\"middle\" fill=\"#94A3B8\" font-family=\"monospace\" font-size=\"10\">&amp;'de str borrow</text><path d=\"M429 80 L488 45 M429 105 L488 105 M429 130 L488 165\" stroke=\"#34D399\" stroke-width=\"2\"/><rect x=\"488\" y=\"24\" width=\"166\" height=\"42\" rx=\"8\" fill=\"#0F201C\" stroke=\"#34D399\" stroke-width=\"1.5\"/><text x=\"571\" y=\"50\" text-anchor=\"middle\" fill=\"#D1FAE5\" font-family=\"monospace\" font-size=\"12\">serde_json</text><rect x=\"488\" y=\"84\" width=\"166\" height=\"42\" rx=\"8\" fill=\"#0F201C\" stroke=\"#34D399\" stroke-width=\"1.5\"/><text x=\"571\" y=\"110\" text-anchor=\"middle\" fill=\"#D1FAE5\" font-family=\"monospace\" font-size=\"12\">toml / serde_yaml</text><rect x=\"488\" y=\"144\" width=\"166\" height=\"42\" rx=\"8\" fill=\"#0F201C\" stroke=\"#34D399\" stroke-width=\"1.5\"/><text x=\"571\" y=\"170\" text-anchor=\"middle\" fill=\"#D1FAE5\" font-family=\"monospace\" font-size=\"12\">bincode / postcard</text></svg>"
+  },
+  "android-wasm-cross": {
+    "title": {
+      "az": "Tək Rust Nüvəsi → Android, WebAssembly və Native",
+      "en": "Single Rust Core → Android NDK, WebAssembly & Native",
+      "tr": "Tek Rust Çekirdeği → Android NDK, WASM ve Yerel",
+      "ar": "نواة Rust واحدة → أندرويد وWebAssembly والنظام الأصلي",
+      "ru": "Единое ядро Rust → Android NDK, WASM и Native"
+    },
+    "caption": {
+      "az": "Eyni Rust biznes məntiqini cargo-ndk (Kotlin/Android), wasm-pack (Brauzer) və musl Linux serverinə tək mənbədən derləmə.",
+      "en": "Compile one shared Rust crate into Android .so libraries, browser .wasm bundles, and static Linux binaries.",
+      "tr": "Tek bir Rust paketini Android .so kütüphanelerine, tarayıcı .wasm modüllerine ve statik Linux ikililerine derleme.",
+      "ar": "ترجمة مكتبة Rust واحدة إلى مكتبات أندرويد .so ووحدات متصفح .wasm وملفات لينكس الثابتة.",
+      "ru": "Сборка одного Rust-крейта под Android (.so), браузер (.wasm) и статические бинарники Linux."
+    },
+    "svg": "<svg viewBox=\"0 0 680 220\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\"><rect width=\"680\" height=\"220\" rx=\"12\" fill=\"#0B0F17\"/><rect x=\"28\" y=\"65\" width=\"180\" height=\"90\" rx=\"10\" fill=\"#1C1612\" stroke=\"#F97316\" stroke-width=\"2\"/><text x=\"118\" y=\"103\" text-anchor=\"middle\" fill=\"#FFF7ED\" font-family=\"monospace\" font-size=\"13\" font-weight=\"bold\">core-engine (Rust)</text><text x=\"118\" y=\"126\" text-anchor=\"middle\" fill=\"#FDBA74\" font-family=\"monospace\" font-size=\"11\">Cargo Workspace</text><path d=\"M208 90 L282 48 M208 110 L282 110 M208 130 L282 172\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"282\" y=\"24\" width=\"370\" height=\"46\" rx=\"8\" fill=\"#0F201C\" stroke=\"#34D399\" stroke-width=\"1.5\"/><text x=\"467\" y=\"52\" text-anchor=\"middle\" fill=\"#D1FAE5\" font-family=\"monospace\" font-size=\"12\">cargo-ndk + UniFFI → Android (.so / Kotlin)</text><rect x=\"282\" y=\"87\" width=\"370\" height=\"46\" rx=\"8\" fill=\"#16142B\" stroke=\"#A78BFA\" stroke-width=\"1.5\"/><text x=\"467\" y=\"115\" text-anchor=\"middle\" fill=\"#EDE9FE\" font-family=\"monospace\" font-size=\"12\">wasm-pack → Browser WebAssembly (.wasm / TS)</text><rect x=\"282\" y=\"150\" width=\"370\" height=\"46\" rx=\"8\" fill=\"#131B2B\" stroke=\"#38BDF8\" stroke-width=\"1.5\"/><text x=\"467\" y=\"178\" text-anchor=\"middle\" fill=\"#E0F2FE\" font-family=\"monospace\" font-size=\"12\">x86_64-unknown-linux-musl → Static Server CLI</text></svg>"
+  }
+}

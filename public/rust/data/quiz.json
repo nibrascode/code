@@ -1,0 +1,904 @@
+[
+  {
+    "id": "q1",
+    "q": {
+      "az": "`let s1 = String::from(\"hi\"); let s2 = s1;` sətirindən sonra `s1`-i çap etsək nə baş verər?",
+      "en": "What happens if you print `s1` after `let s2 = s1;` for a `String`?",
+      "tr": "`String` için `let s2 = s1;` sonrası `s1` yazdırılırsa ne olur?",
+      "ar": "ماذا يحدث عند طباعة `s1` بعد `let s2 = s1;` لنوع `String`؟",
+      "ru": "Что произойдёт при выводе `s1` после `let s2 = s1;` для `String`?"
+    },
+    "options": [
+      {
+        "az": "Kompilyasiya xətası E0382 (value moved)",
+        "en": "Compile error E0382 (value borrowed after move)",
+        "tr": "Derleme hatası E0382 (taşınmış değer)",
+        "ar": "خطأ ترجمة E0382 (تم نقل الملكية)",
+        "ru": "Ошибка компиляции E0382 (значение перемещено)"
+      },
+      {
+        "az": "Avtomatik dərin kopyalanır (deep copy)",
+        "en": "Automatic deep copy on the heap",
+        "tr": "Otomatik derin kopyalama yapılır",
+        "ar": "نسخ عميق تلقائي في الكومة",
+        "ru": "Автоматическое глубокое копирование"
+      },
+      {
+        "az": "İcra zamanı panic baş verir",
+        "en": "Runtime panic occurs",
+        "tr": "Çalışma zamanı panic oluşur",
+        "ar": "يحدث panic وقت التشغيل",
+        "ru": "Происходит паника в рантайме"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "`String` `Copy` trait-ini daşımır; sahiblik `s2`-yə köçürülür və `s1` kompilyasiya zamanı etibarsız olur.",
+      "en": "`String` does not implement `Copy`; ownership moves to `s2`, invalidating `s1` at compile time.",
+      "tr": "`String` Copy olmadığı için sahiplik `s2`'ye taşınır ve `s1` geçersiz olur.",
+      "ar": "`String` لا يطبق `Copy`، لذا تنتقل الملكية إلى `s2` ويبطل `s1`.",
+      "ru": "`String` не реализует `Copy`; владение переходит к `s2`."
+    }
+  },
+  {
+    "id": "q2",
+    "q": {
+      "az": "Hansı smart pointer çoxlu thread arasında ortaq sahiblik üçün təhlükəsizdir?",
+      "en": "Which smart pointer safely shares ownership across multiple threads?",
+      "tr": "Hangi akıllı işaretçi çoklu iş parçacığı arasında ortak sahiplik için güvenlidir?",
+      "ar": "أي مؤشر ذكي آمن لمشاركة الملكية عبر عدة خيوط؟",
+      "ru": "Какой умный указатель безопасен для общего владения между потоками?"
+    },
+    "options": [
+      {
+        "az": "Rc<T>",
+        "en": "Rc<T>",
+        "tr": "Rc<T>",
+        "ar": "Rc<T>",
+        "ru": "Rc<T>"
+      },
+      {
+        "az": "Arc<T>",
+        "en": "Arc<T>",
+        "tr": "Arc<T>",
+        "ar": "Arc<T>",
+        "ru": "Arc<T>"
+      },
+      {
+        "az": "RefCell<T>",
+        "en": "RefCell<T>",
+        "tr": "RefCell<T>",
+        "ar": "RefCell<T>",
+        "ru": "RefCell<T>"
+      }
+    ],
+    "answer": 1,
+    "explain": {
+      "az": "`Arc<T>` atomik istinad sayğacı istifadə edir və `Send + Sync` tələblərini ödəyir; `Rc<T>` yalnız tək thread üçündür.",
+      "en": "`Arc<T>` uses atomic reference counting for thread safety, whereas `Rc<T>` is `!Send` and `!Sync`.",
+      "tr": "`Arc<T>` atomik sayaç kullanır; `Rc<T>` yalnızca tek iş parçacığı içindir.",
+      "ar": "يستخدم `Arc<T>` عداداً ذرياً آمناً للخيوط بينما `Rc<T>` لخيط واحد فقط.",
+      "ru": "`Arc<T>` использует атомарный счётчик ссылок, а `Rc<T>` — однопоточный."
+    }
+  },
+  {
+    "id": "q3",
+    "q": {
+      "az": "Binar fayl hazırlamadan tip və borrow yoxlamasını ən sürətli hansı əmr edir?",
+      "en": "Which command runs the fastest type and borrow check without generating a binary?",
+      "tr": "İkili üretmeden en hızlı tip ve borrow kontrolünü hangi komut yapar?",
+      "ar": "أي أمر يفحص الأنواع والاستعارة بأسرع وقت دون توليد ملف تنفيذي؟",
+      "ru": "Какая команда быстрее всего проверяет типы и заимствования без сборки бинарника?"
+    },
+    "options": [
+      {
+        "az": "cargo build --release",
+        "en": "cargo build --release",
+        "tr": "cargo build --release",
+        "ar": "cargo build --release",
+        "ru": "cargo build --release"
+      },
+      {
+        "az": "cargo check",
+        "en": "cargo check",
+        "tr": "cargo check",
+        "ar": "cargo check",
+        "ru": "cargo check"
+      },
+      {
+        "az": "cargo clean",
+        "en": "cargo clean",
+        "tr": "cargo clean",
+        "ar": "cargo clean",
+        "ru": "cargo clean"
+      }
+    ],
+    "answer": 1,
+    "explain": {
+      "az": "`cargo check` LLVM kod generasiyasını ötürdüyü üçün `cargo build`-dən xeyli sürətlidir.",
+      "en": "`cargo check` skips LLVM codegen and linking, running 2–4x faster during development.",
+      "tr": "`cargo check` LLVM kod üretimini atladığı için çok daha hızlıdır.",
+      "ar": "يتجاوز `cargo check` مرحلة توليد كود الآلة في LLVM.",
+      "ru": "`cargo check` пропускает кодогенерацию LLVM и линковку."
+    }
+  },
+  {
+    "id": "q4",
+    "q": {
+      "az": "Rust-da `Borrow Checker` kompilyasiya boru xəttinin hansı mərhələsində işləyir?",
+      "en": "At which stage of the rustc pipeline does the Borrow Checker execute?",
+      "tr": "Borrow Checker rustc derleme hattının hangi aşamasında çalışır?",
+      "ar": "في أي مرحلة من مسار rustc يعمل مدقق الاستعارة (Borrow Checker)؟",
+      "ru": "На каком этапе конвейера rustc работает Borrow Checker?"
+    },
+    "options": [
+      {
+        "az": "AST",
+        "en": "AST",
+        "tr": "AST",
+        "ar": "AST",
+        "ru": "AST"
+      },
+      {
+        "az": "MIR (Mid-Level IR)",
+        "en": "MIR (Mid-Level IR)",
+        "tr": "MIR (Orta Düzey IR)",
+        "ar": "MIR (التمثيل الوسيط)",
+        "ru": "MIR (Mid-Level IR)"
+      },
+      {
+        "az": "LLVM IR",
+        "en": "LLVM IR",
+        "tr": "LLVM IR",
+        "ar": "LLVM IR",
+        "ru": "LLVM IR"
+      }
+    ],
+    "answer": 1,
+    "explain": {
+      "az": "Borrow checking və NLL analizi idarəetmə axını qrafı olan MIR üzərində aparılır.",
+      "en": "Borrow checking and Non-Lexical Lifetimes run on MIR's control-flow graph before LLVM IR.",
+      "tr": "Borrow kontrolü MIR kontrol akış grafiği üzerinde çalışır.",
+      "ar": "يعمل مدقق الاستعارة على مستوى MIR قبل الانتقال إلى LLVM.",
+      "ru": "Проверка заимствований и NLL выполняются на графе потока управления MIR."
+    }
+  },
+  {
+    "id": "q5",
+    "q": {
+      "az": "Eyni anda aktiv ola biləcək istinad kombinasiyası hansıdır?",
+      "en": "Which combination of active references to the same value is legal in Safe Rust?",
+      "tr": "Aynı anda aynı değere hangi referans kombinasyonu geçerlidir?",
+      "ar": "أي تركيبة من المراجع النشطة لنفس القيمة مسموحة في Safe Rust؟",
+      "ru": "Какая комбинация одновременных ссылок допустима в Safe Rust?"
+    },
+    "options": [
+      {
+        "az": "İki `&mut T`",
+        "en": "Two `&mut T` references",
+        "tr": "İki adet `&mut T`",
+        "ar": "مرجعان `&mut T`",
+        "ru": "Две ссылки `&mut T`"
+      },
+      {
+        "az": "Bir `&T` və bir `&mut T`",
+        "en": "One `&T` and one `&mut T`",
+        "tr": "Bir `&T` ve bir `&mut T`",
+        "ar": "مرجع `&T` ومعه `&mut T`",
+        "ru": "Одна `&T` и одна `&mut T`"
+      },
+      {
+        "az": "İstənilən sayda `&T` (və ya yalnız tək `&mut T`)",
+        "en": "Any number of `&T` OR exactly one `&mut T`",
+        "tr": "Sınırsız `&T` VEYA tek bir `&mut T`",
+        "ar": "أي عدد من `&T` أو مرجع `&mut T` واحد فقط",
+        "ru": "Любое число `&T` ИЛИ строго одна `&mut T`"
+      }
+    ],
+    "answer": 2,
+    "explain": {
+      "az": "Aliasing XOR Mutability qaydası eyni anda yalnız çoxlu oxuma (`&T`) və ya eksklüziv yazma (`&mut T`) icazəsi verir.",
+      "en": "Aliasing XOR Mutability guarantees either multiple readers or a single exclusive writer.",
+      "tr": "Aliasing XOR Mutability kuralı veri yarışlarını derleme zamanında engeller.",
+      "ar": "قاعدة الحصرية تمنع تداخل القراءة مع التعديل.",
+      "ru": "Правило Aliasing XOR Mutability исключает гонки данных."
+    }
+  },
+  {
+    "id": "q6",
+    "q": {
+      "az": "İstehsalat kitabxanalarında `#[bench]` əvəzinə Stable Rust-da hansı crate istifadə olunur?",
+      "en": "Which crate is standard for statistical benchmarking on Stable Rust?",
+      "tr": "Stable Rust üzerinde benchmark için hangi crate standarttır?",
+      "ar": "ما المكتبة القياسية لقياس الأداء على Stable Rust؟",
+      "ru": "Какой крейт является стандартом бенчмаркинга на Stable Rust?"
+    },
+    "options": [
+      {
+        "az": "criterion",
+        "en": "criterion",
+        "tr": "criterion",
+        "ar": "criterion",
+        "ru": "criterion"
+      },
+      {
+        "az": "serde",
+        "en": "serde",
+        "tr": "serde",
+        "ar": "serde",
+        "ru": "serde"
+      },
+      {
+        "az": "rustfmt",
+        "en": "rustfmt",
+        "tr": "rustfmt",
+        "ar": "rustfmt",
+        "ru": "rustfmt"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "Daxili `#[bench]` yalnız nightly-dədir; Stable Rust-da `criterion` statistik dəqiqliklə benchmark aparır.",
+      "en": "Built-in `#[bench]` is nightly-only; `criterion` runs statistical benchmarks on Stable Rust.",
+      "tr": "Dahili `#[bench]` nightly'dedir; Stable için `criterion` kullanılır.",
+      "ar": "السمة المدمجة `#[bench]` حصرية لـ nightly، بينما `criterion` تعمل على Stable.",
+      "ru": "Встроенный `#[bench]` доступен только в nightly; на Stable используют `criterion`."
+    }
+  },
+  {
+    "id": "q7",
+    "q": {
+      "az": "`Option<&u64>` 64-bit sistemdə neçə bayt yer tutur?",
+      "en": "How many bytes does `Option<&u64>` occupy on a 64-bit platform?",
+      "tr": "64-bit sistemde `Option<&u64>` kaç bayt yer kaplar?",
+      "ar": "كم بايت يشغل `Option<&u64>` على معمارية 64-bit؟",
+      "ru": "Сколько байт занимает `Option<&u64>` на 64-битной платформе?"
+    },
+    "options": [
+      {
+        "az": "8 bayt (niche optimization)",
+        "en": "8 bytes (niche optimization)",
+        "tr": "8 bayt (niche optimizasyonu)",
+        "ar": "8 بايت (تحسين Niche)",
+        "ru": "8 байт (niche-оптимизация)"
+      },
+      {
+        "az": "16 bayt",
+        "en": "16 bytes",
+        "tr": "16 bayt",
+        "ar": "16 بايت",
+        "ru": "16 байт"
+      },
+      {
+        "az": "24 bayt",
+        "en": "24 bytes",
+        "tr": "24 bayt",
+        "ar": "24 بايت",
+        "ru": "24 байта"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "İstinadlar heç vaxt null (0) olmadığı üçün 0 bit nümunəsi `None` kimi kodlanır və əlavə yaddaş ayrılmır.",
+      "en": "Because references are non-null, Rust encodes `None` as 0 with zero extra bytes.",
+      "tr": "Referanslar null olamayacağı için 0 değeri `None` olarak kullanılır.",
+      "ar": "لأن المراجع لا تكون null أبداً، يُشفَّر `None` بالقيمة 0 دون بايت إضافي.",
+      "ru": "Ссылки не бывают null, поэтому `None` кодируется нулём без лишних байт."
+    }
+  },
+  {
+    "id": "q8",
+    "q": {
+      "az": "Async Tokio task daxilində uzun CPU hesablamasını necə icra etmək düzgündür?",
+      "en": "How should you run a heavy blocking CPU task inside an async Tokio app?",
+      "tr": "Async Tokio uygulamasında ağır CPU işi nasıl çalıştırılmalıdır?",
+      "ar": "كيف تنفّذ عملية CPU ثقيلة داخل تطبيق Tokio غير متزامن؟",
+      "ru": "Как правильно запустить тяжёлую блокирующую CPU-задачу в Tokio?"
+    },
+    "options": [
+      {
+        "az": "Birbaşa async fn içində döngü ilə",
+        "en": "Directly inside the async fn",
+        "tr": "Doğrudan async fn içinde",
+        "ar": "مباشرة داخل دالة async",
+        "ru": "Напрямую внутри async fn"
+      },
+      {
+        "az": "tokio::task::spawn_blocking (və ya Rayon)",
+        "en": "tokio::task::spawn_blocking (or Rayon)",
+        "tr": "tokio::task::spawn_blocking (veya Rayon)",
+        "ar": "عبر tokio::task::spawn_blocking أو Rayon",
+        "ru": "Через tokio::task::spawn_blocking (или Rayon)"
+      },
+      {
+        "az": "std::thread::sleep çağıraraq",
+        "en": "By calling std::thread::sleep",
+        "tr": "std::thread::sleep çağırarak",
+        "ar": "باستدعاء std::thread::sleep",
+        "ru": "Вызвав std::thread::sleep"
+      }
+    ],
+    "answer": 1,
+    "explain": {
+      "az": "Worker thread-i bloklamamaq üçün CPU/sinxron işlər `spawn_blocking` hovuzuna və ya Rayon-a ötürülür.",
+      "en": "Offloading blocking work to `spawn_blocking` keeps Tokio worker threads responsive for I/O.",
+      "tr": "`spawn_blocking` Tokio işçi iş parçacıklarının bloke olmasını önler.",
+      "ar": "ينقل `spawn_blocking` العمل المحظور بعيداً عن خيوط الإدخال والإخراج.",
+      "ru": "`spawn_blocking` не блокирует пул воркеров Tokio."
+    }
+  },
+  {
+    "id": "q9",
+    "q": {
+      "az": "Hansı atribut bütün crate daxilində `unsafe` kod yazılmasını kompilyasiya xətasına çevirir?",
+      "en": "Which crate attribute makes any `unsafe` block a hard compile error?",
+      "tr": "Hangi öznitelik tüm crate içinde `unsafe` bloğunu derleme hatasına çevirir?",
+      "ar": "أي سمة تمنع تماماً كتابة أي شيفرة `unsafe` داخل الحزمة؟",
+      "ru": "Какой атрибут полностью запрещает `unsafe`-блоки во всём крейте?"
+    },
+    "options": [
+      {
+        "az": "#![no_std]",
+        "en": "#![no_std]",
+        "tr": "#![no_std]",
+        "ar": "#![no_std]",
+        "ru": "#![no_std]"
+      },
+      {
+        "az": "#![forbid(unsafe_code)]",
+        "en": "#![forbid(unsafe_code)]",
+        "tr": "#![forbid(unsafe_code)]",
+        "ar": "#![forbid(unsafe_code)]",
+        "ru": "#![forbid(unsafe_code)]"
+      },
+      {
+        "az": "#[derive(Safe)]",
+        "en": "#[derive(Safe)]",
+        "tr": "#[derive(Safe)]",
+        "ar": "#[derive(Safe)]",
+        "ru": "#[derive(Safe)]"
+      }
+    ],
+    "answer": 1,
+    "explain": {
+      "az": "`#![forbid(unsafe_code)]` bütün crate üzrə `unsafe` bloklarını qadağan edir və `#[allow]` ilə ləğv oluna bilməz.",
+      "en": "`#![forbid(unsafe_code)]` cannot be overridden by inner `#[allow]` attributes.",
+      "tr": "`#![forbid(unsafe_code)]` alt modüllerde bile geçersiz kılınamaz.",
+      "ar": "تمنع `#![forbid(unsafe_code)]` أي تجاوز داخلي بـ `#[allow]`.",
+      "ru": "`#![forbid(unsafe_code)]` нельзя переопределить через `#[allow]`."
+    }
+  },
+  {
+    "id": "q10",
+    "q": {
+      "az": "C kitabxanasına ötürüləcək Rust strukturunda sahə ardıcıllığını qorumaq üçün hansı atribut lazımdır?",
+      "en": "Which attribute guarantees C-compatible field order for FFI structs?",
+      "tr": "C FFI için struct alan sırasını garanti eden öznitelik hangisidir?",
+      "ar": "أي سمة تضمن ترتيب الحقول المتوافق مع لغة C في FFI؟",
+      "ru": "Какой атрибут гарантирует C-совместимую раскладку полей структуры для FFI?"
+    },
+    "options": [
+      {
+        "az": "#[repr(C)]",
+        "en": "#[repr(C)]",
+        "tr": "#[repr(C)]",
+        "ar": "#[repr(C)]",
+        "ru": "#[repr(C)]"
+      },
+      {
+        "az": "#[derive(Copy)]",
+        "en": "#[derive(Copy)]",
+        "tr": "#[derive(Copy)]",
+        "ar": "#[derive(Copy)]",
+        "ru": "#[derive(Copy)]"
+      },
+      {
+        "az": "#[inline(always)]",
+        "en": "#[inline(always)]",
+        "tr": "#[inline(always)]",
+        "ar": "#[inline(always)]",
+        "ru": "#[inline(always)]"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "`#[repr(C)]` kompilyatorun sahələri yenidən sıralamasının qarşısını alır və C ABI-nə uyğunluq hazırlayır.",
+      "en": "`#[repr(C)]` disables Rust field reordering and matches the platform C ABI.",
+      "tr": "`#[repr(C)]` alan yeniden sıralamasını kapatıp C ABI uyumu sağlar.",
+      "ar": "تُعطّل `#[repr(C)]` إعادة ترتيب الحقول وتطابق معيار C ABI.",
+      "ru": "`#[repr(C)]` отключает перестановку полей и соответствует C ABI."
+    }
+  },
+  {
+    "id": "q11",
+    "q": {
+      "az": "Xarici trait-i (`Display`) xarici tipə (`Vec<i32>`) tətbiq etdikdə hansı qayda pozulur?",
+      "en": "Which Rust rule blocks implementing an external trait (`Display`) on an external type (`Vec<i32>`)?",
+      "tr": "Dış trait'i dış tipe uygularken hangi kural ihlal edilir?",
+      "ar": "ما القاعدة التي تمنع تطبيق سمة خارجية على نوع خارجي؟",
+      "ru": "Какое правило запрещает реализацию внешнего трейта для внешнего типа?"
+    },
+    "options": [
+      {
+        "az": "Orphan Rule (E0117) — həlli Newtype pattern",
+        "en": "Orphan Rule (E0117) — solved with Newtype pattern",
+        "tr": "Orphan Kuralı (E0117) — çözümü Newtype",
+        "ar": "قاعدة اليتيم (E0117) — الحل عبر Newtype",
+        "ru": "Правило сирот (E0117) — решается через Newtype"
+      },
+      {
+        "az": "Borrow Checker (E0502)",
+        "en": "Borrow Checker (E0502)",
+        "tr": "Borrow Checker (E0502)",
+        "ar": "مدقق الاستعارة (E0502)",
+        "ru": "Borrow Checker (E0502)"
+      },
+      {
+        "az": "Drop Order",
+        "en": "Drop Order",
+        "tr": "Drop Sırası",
+        "ar": "ترتيب Drop",
+        "ru": "Порядок Drop"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "Orphan Rule crate-lərarası uyğunluğu qoruyur; xarici tipi lokal `struct MyVec(Vec<i32>);` içinə sarmaqla həll olunur.",
+      "en": "The Orphan Rule preserves coherence across crates; wrap the external type in a local Newtype struct.",
+      "tr": "Orphan kuralı paket tutarlılığını korur; Newtype ile aşılır.",
+      "ar": "تحمي قاعدة اليتيم التوافق بين الحزم وتُحل عبر تغليف النوع بـ Newtype.",
+      "ru": "Правило сирот сохраняет когерентность; обходится локальной обёрткой Newtype."
+    }
+  },
+  {
+    "id": "q12",
+    "q": {
+      "az": "`300_u16 as u8` ifadəsi Rust-da hansı nəticəni verir?",
+      "en": "What does `300_u16 as u8` evaluate to in Rust?",
+      "tr": "`300_u16 as u8` ifadesi Rust'ta ne döndürür?",
+      "ar": "ما ناتج التعبير `300_u16 as u8` في Rust؟",
+      "ru": "Чему равно выражение `300_u16 as u8` в Rust?"
+    },
+    "options": [
+      {
+        "az": "Kompilyasiya xətası",
+        "en": "Compile error",
+        "tr": "Derleme hatası",
+        "ar": "خطأ ترجمة",
+        "ru": "Ошибка компиляции"
+      },
+      {
+        "az": "Səssizcə `44` (bit kəsilməsi; təhlükəsiz yol: `u8::try_from`)",
+        "en": "Silently truncates to `44` (use `u8::try_from` safely)",
+        "tr": "Sessizce `44` olur (güvenli yol: `u8::try_from`)",
+        "ar": "يُقتطع بصمت إلى `44` (استخدم `u8::try_from`)",
+        "ru": "Молча усекается до `44` (безопасно: `u8::try_from`)"
+      },
+      {
+        "az": "İcra zamanı panic",
+        "en": "Runtime panic",
+        "tr": "Çalışma zamanı panic",
+        "ar": "panic وقت التشغيل",
+        "ru": "Паника в рантайме"
+      }
+    ],
+    "answer": 1,
+    "explain": {
+      "az": "`as` operatoru aşağı 8 biti saxlayaraq səssiz kəsilmə edir (`300 % 256 = 44`); yoxlanılmış çevirmə üçün `TryFrom` istifadə olunmalıdır.",
+      "en": "`as` truncates silently (`300 % 256 = 44`); prefer `u8::try_from` for checked conversions.",
+      "tr": "`as` sessiz kesme yapar; kontrollü dönüşüm için `TryFrom` kullanın.",
+      "ar": "يقتطع `as` البتات العليا بصمت؛ استخدم `TryFrom` للتحقق.",
+      "ru": "`as` усекает старшие биты; для проверки используйте `TryFrom`."
+    }
+  },
+  {
+    "id": "q13",
+    "q": {
+      "az": "`T: 'static` məhdudiyyəti (məs. `thread::spawn`-da) nə deməkdir?",
+      "en": "What does a `T: 'static` trait bound (e.g., on `thread::spawn`) actually mean?",
+      "tr": "`T: 'static` kısıtı tam olarak ne anlama gelir?",
+      "ar": "ماذا يعني القيد `T: 'static` فعلياً في Rust؟",
+      "ru": "Что на самом деле означает ограничение `T: 'static`?"
+    },
+    "options": [
+      {
+        "az": "Dəyər proqram bağlanana qədər heç vaxt silinmir",
+        "en": "The value can never be dropped until program exit",
+        "tr": "Değer program bitene kadar asla silinmez",
+        "ar": "القيمة لا تُحرر أبداً حتى إغلاق البرنامج",
+        "ru": "Значение никогда нельзя удалить до конца программы"
+      },
+      {
+        "az": "`T` içində qısa-ömürlü borc istinadı yoxdur (sahiblikli `String` uyğundur)",
+        "en": "`T` contains no non-`'static` references (owned `String` qualifies)",
+        "tr": "`T` içinde kısa ömürlü referans yoktur (`String` uygundur)",
+        "ar": "`T` لا يحتوي مراجع مؤقتة (`String` مقبولة تماماً)",
+        "ru": "`T` не содержит нестатических ссылок (владеемый `String` подходит)"
+      },
+      {
+        "az": "Yalnız `const` dəyişənlər ötürülə bilər",
+        "en": "Only `const` values are allowed",
+        "tr": "Yalnızca `const` değerler geçerlidir",
+        "ar": "يسمح فقط بثوابت `const`",
+        "ru": "Допускаются только константы `const`"
+      }
+    ],
+    "answer": 1,
+    "explain": {
+      "az": "Sahiblikli `String`, `Vec<T>`, `i32` kimi tiplər daxilində müvəqqəti istinad daşımadığı üçün `T: 'static` şərtini ödəyir və istənilən vaxt Drop oluna bilər.",
+      "en": "Owned types like `String` satisfy `T: 'static` and can still be dropped normally at any time.",
+      "tr": "Sahipli tipler `T: 'static` şartını sağlar ve normal şekilde Drop edilir.",
+      "ar": "الأنواع المملوكة مثل `String` تحقق `T: 'static` وتُحرر بشكل طبيعي.",
+      "ru": "Владеемые типы вроде `String` удовлетворяют `T: 'static` и нормально освобождаются."
+    }
+  },
+  {
+    "id": "q14",
+    "q": {
+      "az": "Həm əvvəldən, həm sondan O(1) əlavə/silmə üçün hansı kolleksiya seçilməlidir?",
+      "en": "Which standard collection provides O(1) push/pop at both front and back?",
+      "tr": "Hem baştan hem sondan O(1) ekleme/çıkarma için hangi koleksiyon seçilir?",
+      "ar": "أي مجموعة قياسية توفر إضافة وحذفاً بتعقيد O(1) من الطرفين؟",
+      "ru": "Какая стандартная коллекция даёт O(1) push/pop с обоих концов?"
+    },
+    "options": [
+      {
+        "az": "Vec<T>",
+        "en": "Vec<T>",
+        "tr": "Vec<T>",
+        "ar": "Vec<T>",
+        "ru": "Vec<T>"
+      },
+      {
+        "az": "VecDeque<T>",
+        "en": "VecDeque<T>",
+        "tr": "VecDeque<T>",
+        "ar": "VecDeque<T>",
+        "ru": "VecDeque<T>"
+      },
+      {
+        "az": "BTreeMap<K, V>",
+        "en": "BTreeMap<K, V>",
+        "tr": "BTreeMap<K, V>",
+        "ar": "BTreeMap<K, V>",
+        "ru": "BTreeMap<K, V>"
+      }
+    ],
+    "answer": 1,
+    "explain": {
+      "az": "`VecDeque<T>` halqavari buferdir (ring buffer) və hər iki ucdan amortized O(1) işləyir.",
+      "en": "`VecDeque<T>` is a growable ring buffer offering amortized O(1) push/pop on both ends.",
+      "tr": "`VecDeque<T>` halka tampon yapısı ile her iki uçta O(1) performans sunar.",
+      "ar": "`VecDeque<T>` مخزن حلقي يعمل بتعقيد O(1) من البداية والنهاية.",
+      "ru": "`VecDeque<T>` — кольцевой буфер с амортизированным O(1) с обоих концов."
+    }
+  },
+  {
+    "id": "q15",
+    "q": {
+      "az": "Kitabxana (library) yazarkən strukturlaşdırılmış xəta tipləri üçün hansı crate tövsiyə olunur?",
+      "en": "Which crate is the standard choice for structured, matchable error types in Rust libraries?",
+      "tr": "Rust kütüphanelerinde yapılandırılmış hata tipleri için hangi paket önerilir?",
+      "ar": "ما الحزمة القياسية لأنواع الأخطاء المهيكلة في مكتبات Rust؟",
+      "ru": "Какой крейт является стандартом для типизированных ошибок в библиотеках Rust?"
+    },
+    "options": [
+      {
+        "az": "thiserror",
+        "en": "thiserror",
+        "tr": "thiserror",
+        "ar": "thiserror",
+        "ru": "thiserror"
+      },
+      {
+        "az": "panic! makrosu",
+        "en": "panic! macro",
+        "tr": "panic! makrosu",
+        "ar": "ماكرو panic!",
+        "ru": "макрос panic!"
+      },
+      {
+        "az": "unwrap_unchecked",
+        "en": "unwrap_unchecked",
+        "tr": "unwrap_unchecked",
+        "ar": "unwrap_unchecked",
+        "ru": "unwrap_unchecked"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "`thiserror` kitabxanalar üçün tip-təhlükəsiz `Error` enum-ları, `anyhow` isə tətbiqlər üçün rahat kontekstli xəta axını verir.",
+      "en": "`thiserror` provides typed matchable errors for libraries, while `anyhow` excels at application-level reporting.",
+      "tr": "Kütüphanelerde `thiserror`, uygulamalarda `anyhow` tercih edilir.",
+      "ar": "توفر `thiserror` أخطاء مهيكلة للمكتبات بينما تناسب `anyhow` التطبيقات.",
+      "ru": "`thiserror` идеален для библиотек, а `anyhow` — для верхнего уровня приложений."
+    }
+  },
+  {
+    "id": "q16",
+    "q": {
+      "az": "Rust 2024 Edition-da FFI blokları hansı açar sözlə yazılmalıdır?",
+      "en": "How must FFI `extern` blocks be declared in Rust 2024 Edition?",
+      "tr": "Rust 2024 Edition'da FFI `extern` blokları nasıl yazılmalıdır?",
+      "ar": "كيف يجب كتابة كتل FFI `extern` في إصدار Rust 2024؟",
+      "ru": "Как объявляются FFI-блоки `extern` в Rust 2024 Edition?"
+    },
+    "options": [
+      {
+        "az": "unsafe extern \"C\" { ... }",
+        "en": "unsafe extern \"C\" { ... }",
+        "tr": "unsafe extern \"C\" { ... }",
+        "ar": "unsafe extern \"C\" { ... }",
+        "ru": "unsafe extern \"C\" { ... }"
+      },
+      {
+        "az": "async extern \"C\" { ... }",
+        "en": "async extern \"C\" { ... }",
+        "tr": "async extern \"C\" { ... }",
+        "ar": "async extern \"C\" { ... }",
+        "ru": "async extern \"C\" { ... }"
+      },
+      {
+        "az": "const extern \"C\" { ... }",
+        "en": "const extern \"C\" { ... }",
+        "tr": "const extern \"C\" { ... }",
+        "ar": "const extern \"C\" { ... }",
+        "ru": "const extern \"C\" { ... }"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "Rust 2024 xarici C funksiyalarının imzalarının doğruluğu insan məsuliyyəti olduğu üçün `unsafe extern \"C\"` tələb edir.",
+      "en": "Rust 2024 requires `unsafe extern` because verifying foreign ABI signatures is an unsafe obligation.",
+      "tr": "Harici ABI imzalarının doğruluğu unsafe sorumluluğu olduğu için `unsafe extern` zorunludur.",
+      "ar": "يتطلب Rust 2024 كتابة `unsafe extern` لأن التحقق من تواقيع ABI الخارجية مسؤولية غير آمنة.",
+      "ru": "Rust 2024 требует `unsafe extern`, так как корректность внешних ABI-сигнатур не проверяется компилятором."
+    }
+  },
+  {
+    "id": "q17",
+    "q": {
+      "az": "Tək-axınlı (single-threaded) paylaşılan dəyişkənlik üçün hansı kombinasiya istifadə olunur?",
+      "en": "Which smart pointer pair provides single-threaded shared ownership with interior mutability?",
+      "tr": "Tek iş parçacıklı paylaşımlı sahiplik ve içsel değiştirilebilirlik için hangisi kullanılır?",
+      "ar": "أي زوج يوفر ملكية مشتركة وقابلية تعديل داخلية في خيط واحد؟",
+      "ru": "Какая пара обеспечивает разделяемое владение и мутацию в одном потоке?"
+    },
+    "options": [
+      {
+        "az": "Rc<RefCell<T>>",
+        "en": "Rc<RefCell<T>>",
+        "tr": "Rc<RefCell<T>>",
+        "ar": "Rc<RefCell<T>>",
+        "ru": "Rc<RefCell<T>>"
+      },
+      {
+        "az": "Box<str>",
+        "en": "Box<str>",
+        "tr": "Box<str>",
+        "ar": "Box<str>",
+        "ru": "Box<str>"
+      },
+      {
+        "az": "&mut &[T]",
+        "en": "&mut &[T]",
+        "tr": "&mut &[T]",
+        "ar": "&mut &[T]",
+        "ru": "&mut &[T]"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "`Rc<RefCell<T>>` tək axında (atomik xərcsiz), `Arc<Mutex<T>>` isə çox axında paylaşılan mutasiya verir.",
+      "en": "`Rc<RefCell<T>>` works on one thread without atomic overhead; use `Arc<Mutex<T>>` across threads.",
+      "tr": "Tek iş parçacığında `Rc<RefCell<T>>`, çoklu iş parçacığında `Arc<Mutex<T>>` kullanılır.",
+      "ar": "يُستخدم `Rc<RefCell<T>>` في خيط واحد و`Arc<Mutex<T>>` عبر عدة خيوط.",
+      "ru": "`Rc<RefCell<T>>` — для одного потока, `Arc<Mutex<T>>` — для многопоточности."
+    }
+  },
+  {
+    "id": "q18",
+    "q": {
+      "az": "`unsafe` Rust kodunda Undefined Behavior (UB) və aliasing xətalarını aşkarlayan rəsmi alət hansıdır?",
+      "en": "Which official Rust tool interprets MIR to detect Undefined Behavior in `unsafe` code?",
+      "tr": "`unsafe` Rust kodundaki UB hatalarını tespit eden resmi araç hangisidir?",
+      "ar": "ما الأداة الرسمية لاكتشاف السلوك غير المعرّف (UB) في كود `unsafe`؟",
+      "ru": "Какой официальный инструмент находит Undefined Behavior в `unsafe`-коде?"
+    },
+    "options": [
+      {
+        "az": "Miri (`cargo +nightly miri test`)",
+        "en": "Miri (`cargo +nightly miri test`)",
+        "tr": "Miri (`cargo +nightly miri test`)",
+        "ar": "Miri (`cargo +nightly miri test`)",
+        "ru": "Miri (`cargo +nightly miri test`)"
+      },
+      {
+        "az": "rustfmt",
+        "en": "rustfmt",
+        "tr": "rustfmt",
+        "ar": "rustfmt",
+        "ru": "rustfmt"
+      },
+      {
+        "az": "cargo doc",
+        "en": "cargo doc",
+        "tr": "cargo doc",
+        "ar": "cargo doc",
+        "ru": "cargo doc"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "Miri Rust MIR-i icra edərək Stacked/Tree Borrows pozuntularını, data race-ləri və yaddaş sızıntılarını tutur.",
+      "en": "Miri executes MIR and catches Stacked/Tree Borrows violations, uninitialized reads, data races, and leaks.",
+      "tr": "Miri, MIR üzerinde çalışarak aliasing, veri yarışı ve bellek sızıntılarını yakalar.",
+      "ar": "ينفّذ Miri كود MIR ليكتشف انتهاكات الذاكرة وتعارض البيانات والتسريبات.",
+      "ru": "Miri интерпретирует MIR и ловит нарушения aliasing, гонки данных и утечки."
+    }
+  },
+  {
+    "id": "q19",
+    "q": {
+      "az": "JSON mətnini yeni `String` ayırmadan birbaşa oxumaq üçün Serde-də nədən istifadə olunur?",
+      "en": "How does Serde enable zero-copy string deserialization from an input JSON slice?",
+      "tr": "Serde ile yeni bellek ayırmadan sıfır kopya JSON metni nasıl okunur?",
+      "ar": "كيف تتيح Serde قراءة النصوص من JSON بدون نسخ؟",
+      "ru": "Как в Serde выполнить zero-copy десериализацию строк из JSON?"
+    },
+    "options": [
+      {
+        "az": "`&'a str` sahəsi (və zəruridirsə `#[serde(borrow)]`)",
+        "en": "Borrowed `&'a str` fields (with `#[serde(borrow)]` when needed)",
+        "tr": "`&'a str` alanları (`#[serde(borrow)]`)",
+        "ar": "حقول `&'a str` المستعارة",
+        "ru": "Заимствованные поля `&'a str` (`#[serde(borrow)]`)"
+      },
+      {
+        "az": "Box<String>",
+        "en": "Box<String>",
+        "tr": "Box<String>",
+        "ar": "Box<String>",
+        "ru": "Box<String>"
+      },
+      {
+        "az": "Rc<Vec<char>>",
+        "en": "Rc<Vec<char>>",
+        "tr": "Rc<Vec<char>>",
+        "ar": "Rc<Vec<char>>",
+        "ru": "Rc<Vec<char>>"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "Giriş mətnində escape simvolu yoxdursa Serde birbaşa giriş buferindən `&'a str` dilimi qaytarır.",
+      "en": "When no escape decoding is needed, Serde borrows `&'a str` directly from the input buffer with zero allocations.",
+      "tr": "Kaçış karakteri yoksa Serde doğrudan giriş tamponundan `&'a str` ödünç alır.",
+      "ar": "عند عدم وجود رموز هروب، تستعير Serde شريحة `&'a str` مباشرة من المدخل.",
+      "ru": "Если нет escape-последовательностей, Serde заимствует `&'a str` напрямую из входного буфера."
+    }
+  },
+  {
+    "id": "q20",
+    "q": {
+      "az": "`Cow<'a, str>` tipinin əsas üstünlüyü nədir?",
+      "en": "What is the primary advantage of returning `Cow<'a, str>`?",
+      "tr": "`Cow<'a, str>` tipinin temel avantajı nedir?",
+      "ar": "ما الميزة الرئيسية لنوع `Cow<'a, str>`؟",
+      "ru": "В чём главное преимущество типа `Cow<'a, str>`?"
+    },
+    "options": [
+      {
+        "az": "Dəyişiklik lazım olmadıqda heap ayırmadan `&str` borc verir, lazım olanda `String` ayırır",
+        "en": "Borrows `&str` with zero allocation when unchanged, allocates `String` only when mutation is needed",
+        "tr": "Değişiklik yoksa `&str` ödünç verir, gerekirse `String` ayırır",
+        "ar": "يستعير `&str` بدون تخصيص ذاكرة، ويخصص `String` فقط عند التعديل",
+        "ru": "Заимствует `&str` без аллокаций и выделяет `String` только при изменении"
+      },
+      {
+        "az": "Avtomatik çox-axınlı kilidləmə verir",
+        "en": "Provides automatic multi-threaded locking",
+        "tr": "Otomatik çoklu iş parçacığı kilidi sağlar",
+        "ar": "يوفر قفلاً تلقائياً للخيوط",
+        "ru": "Обеспечивает автоматическую блокировку потоков"
+      },
+      {
+        "az": "JSON serializasiyasını sürətləndirmir",
+        "en": "Forces a deep copy on every call",
+        "tr": "Her çağrıda derin kopya yapar",
+        "ar": "يجبر النسخ العميق في كل استدعاء",
+        "ru": "Принудительно копирует строку при каждом вызове"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "`Cow` (Clone-on-Write) oxuma ağırlıqlı funksiyalarda lazımsız heap ayırmalarının qarşısını alır.",
+      "en": "Clone-on-Write avoids allocating on the fast path while still returning owned data when modifications occur.",
+      "tr": "Clone-on-Write, hızlı yolda gereksiz bellek ayırmalarını önler.",
+      "ar": "يتجنب Clone-on-Write تخصيص الذاكرة في المسار السريع.",
+      "ru": "Clone-on-Write избавляет от лишних аллокаций на быстром пути."
+    }
+  },
+  {
+    "id": "q21",
+    "q": {
+      "az": "Rust kitabxanasını Android `.so` (arm64-v8a) formatında derləmək üçün hansı alət istifadə olunur?",
+      "en": "Which Cargo subcommand simplifies cross-compiling Rust crates to Android `.so` jniLibs?",
+      "tr": "Rust paketlerini Android `.so` formatında derlemek için hangi araç kullanılır?",
+      "ar": "ما الأداة المخصصة لترجمة حزم Rust إلى مكتبات `.so` لأندرويد؟",
+      "ru": "Какая подкоманда Cargo упрощает сборку Rust-крейтов в `.so` для Android?"
+    },
+    "options": [
+      {
+        "az": "cargo ndk",
+        "en": "cargo ndk",
+        "tr": "cargo ndk",
+        "ar": "cargo ndk",
+        "ru": "cargo ndk"
+      },
+      {
+        "az": "cargo fmt",
+        "en": "cargo fmt",
+        "tr": "cargo fmt",
+        "ar": "cargo fmt",
+        "ru": "cargo fmt"
+      },
+      {
+        "az": "cargo yank",
+        "en": "cargo yank",
+        "tr": "cargo yank",
+        "ar": "cargo yank",
+        "ru": "cargo yank"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "`cargo ndk` Android NDK linker ayarlarını və ABI qovluqlarını (`arm64-v8a`, `armeabi-v7a`) avtomatik tənzimləyir.",
+      "en": "`cargo ndk` configures NDK clang linkers and outputs `.so` files directly into Android's `jniLibs/<abi>/` layout.",
+      "tr": "`cargo ndk`, NDK bağlayıcı ayarlarını ve ABI klasörlerini otomatik yönetir.",
+      "ar": "يضبط `cargo ndk` رابط NDK ومجلدات ABI تلقائياً.",
+      "ru": "`cargo ndk` автоматически настраивает линкер NDK и раскладывает `.so` по ABI."
+    }
+  },
+  {
+    "id": "q22",
+    "q": {
+      "az": "Hər testi ayrı prosesdə daha sürətli və təcrid olunmuş şəkildə icra edən alət hansıdır?",
+      "en": "Which tool executes each Rust test in its own isolated OS process for faster parallel CI runs?",
+      "tr": "Her Rust testini ayrı süreçte daha hızlı çalıştıran araç hangisidir?",
+      "ar": "ما الأداة التي تشغّل كل اختبار Rust في عملية مستقلة بسرعة أعلى؟",
+      "ru": "Какой инструмент запускает каждый тест Rust в отдельном процессе быстрее `cargo test`?"
+    },
+    "options": [
+      {
+        "az": "cargo nextest",
+        "en": "cargo nextest",
+        "tr": "cargo nextest",
+        "ar": "cargo nextest",
+        "ru": "cargo nextest"
+      },
+      {
+        "az": "cargo vendor",
+        "en": "cargo vendor",
+        "tr": "cargo vendor",
+        "ar": "cargo vendor",
+        "ru": "cargo vendor"
+      },
+      {
+        "az": "rustdoc",
+        "en": "rustdoc",
+        "tr": "rustdoc",
+        "ar": "rustdoc",
+        "ru": "rustdoc"
+      }
+    ],
+    "answer": 0,
+    "explain": {
+      "az": "`cargo nextest` testləri paralel proseslərdə təcrid edir, uğursuz testləri təkrar sınayır və CI vaxtını ciddi azaldır.",
+      "en": "`cargo nextest` runs tests in parallel isolated processes with retry support and clean JUnit CI reports.",
+      "tr": "`cargo nextest` testleri izole süreçlerde paralel çalıştırarak CI süresini kısaltır.",
+      "ar": "يعزل `cargo nextest` الاختبارات في عمليات متوازية ويقلل زمن CI.",
+      "ru": "`cargo nextest` изолирует тесты по процессам и заметно ускоряет CI."
+    }
+  }
+]

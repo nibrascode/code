@@ -1,0 +1,171 @@
+[
+  {
+    "stage": 1,
+    "id": "rm-1",
+    "title": {
+      "az": "Mərhələ 1: Əsaslar və Mühit",
+      "en": "Stage 1: Fundamentals & Environment",
+      "tr": "Aşama 1: Temeller ve Kurulum",
+      "ar": "المرحلة 1: الأساسيات والبيئة",
+      "ru": "Этап 1: Основы и окружение"
+    },
+    "desc": {
+      "az": "rustup quraşdırılması, VS Code + rust-analyzer, Cargo layihə axını və kompilyasiya boru xətti.",
+      "en": "Install rustup, configure VS Code + rust-analyzer, master Cargo basics and the rustc pipeline.",
+      "tr": "rustup kurulumu, rust-analyzer ve Cargo temelleri.",
+      "ar": "تثبيت rustup وإعداد VS Code وفهم مسار Cargo و rustc.",
+      "ru": "Установка rustup, настройка rust-analyzer и базовые команды Cargo."
+    },
+    "articles": [
+      "what-is-rust",
+      "rust-compilation-ecosystem",
+      "installing-rust-rustup",
+      "ide-vs-code-rust-analyzer"
+    ]
+  },
+  {
+    "stage": 2,
+    "id": "rm-2",
+    "title": {
+      "az": "Mərhələ 2: Sintaksis və Nəzarət Axını",
+      "en": "Stage 2: Syntax & Control Flow",
+      "tr": "Aşama 2: Sözdizimi ve Kontrol Akışı",
+      "ar": "المرحلة 2: بناء الجملة والتحكم",
+      "ru": "Этап 2: Синтаксис и поток управления"
+    },
+    "desc": {
+      "az": "Mutability, skalyar/mürəkkəb tiplər, String vs &str, ifadələr və exhaustive match.",
+      "en": "Master immutability, scalars, collections, expressions vs statements, and exhaustive match.",
+      "tr": "Değişmezlik, veri tipleri, koleksiyonlar ve kapsamlı match.",
+      "ar": "إتقان المتغيرات والأنواع والتعبيرات ومطابقة match الشاملة.",
+      "ru": "Неизменяемость, типы данных, выражения и сопоставление match."
+    },
+    "articles": [
+      "variables-types-mutability",
+      "functions-control-flow"
+    ]
+  },
+  {
+    "stage": 3,
+    "id": "rm-3",
+    "title": {
+      "az": "Mərhələ 3: Ownership, Borrowing və Lifetimes",
+      "en": "Stage 3: Ownership, Borrowing & Lifetimes",
+      "tr": "Aşama 3: Ownership, Borrowing ve Yaşam Süreleri",
+      "ar": "المرحلة 3: الملكية والاستعارة وفترات الحياة",
+      "ru": "Этап 3: Владение, заимствование и времена жизни"
+    },
+    "desc": {
+      "az": "Rust-ın ürəyi: Move/Copy/Clone, &T XOR &mut T və 'a ömür annotasiyaları.",
+      "en": "The core of Rust: move semantics, borrow checker rules, and lifetime annotations.",
+      "tr": "Rust'ın kalbi: Move semantiği, borrow kuralları ve 'a anotasyonları.",
+      "ar": "جوهر Rust: قواعد الملكية والاستعارة وفترات الحياة.",
+      "ru": "Сердце Rust: перемещение, Borrow Checker и времена жизни 'a."
+    },
+    "articles": [
+      "ownership-move-copy-clone",
+      "borrowing-references-lifetimes",
+      "rust-interior-mutability-deep"
+    ]
+  },
+  {
+    "stage": 4,
+    "id": "rm-4",
+    "title": {
+      "az": "Mərhələ 4: İrəli Tip Sistemi və Abstraksiyalar",
+      "en": "Stage 4: Advanced Type System & Abstractions",
+      "tr": "Aşama 4: İleri Tip Sistemi ve Soyutlamalar",
+      "ar": "المرحلة 4: نظام الأنواع المتقدم",
+      "ru": "Этап 4: Продвинутая система типов"
+    },
+    "desc": {
+      "az": "Structs, Enums, Result/?, Traits, Generics, Closures, Iterators, Modullar və Smart Pointers.",
+      "en": "Algebraic enums, Result/?, traits, generics, iterators, modules, macros, and smart pointers.",
+      "tr": "Struct, Enum, Trait, Generic, İteratör, Modül ve Akıllı İşaretçiler.",
+      "ar": "الهياكل والتعدادات والسمات والتعميمات والوحدات والمؤشرات الذكية.",
+      "ru": "Структуры, трейты, дженерики, итераторы, модули и умные указатели."
+    },
+    "articles": [
+      "structs-enums-methods",
+      "traits-generics-closures-iterators",
+      "modules-packages-crates-macros",
+      "smart-pointers-unsafe-ffi",
+      "thiserror-anyhow-error-architecture"
+    ]
+  },
+  {
+    "stage": 5,
+    "id": "rm-5",
+    "title": {
+      "az": "Mərhələ 5: Paralellik, Async Tokio və Cargo Workspaces",
+      "en": "Stage 5: Concurrency, Async Tokio & Workspaces",
+      "tr": "Aşama 5: Eşzamanlılık, Async Tokio ve Workspaces",
+      "ar": "المرحلة 5: التزامن و Async Tokio ومساحات العمل",
+      "ru": "Этап 5: Многопоточность, Async Tokio и Workspaces"
+    },
+    "desc": {
+      "az": "OS thread-ləri, kanallar, Mutex/Atomics, Tokio async runtime və monorepo idarəetməsi.",
+      "en": "OS threads, mpsc channels, Arc<Mutex<T>>, Tokio async I/O, and multi-crate workspaces.",
+      "tr": "İş parçacıkları, kanallar, Tokio ve çoklu crate workspace yönetimi.",
+      "ar": "الخيوط والقنوات ومشغل Tokio وإدارة مساحات العمل.",
+      "ru": "Потоки, каналы, асинхронный Tokio и управление workspace."
+    },
+    "articles": [
+      "threads-channels-mutex-atomics",
+      "async-await-futures-tokio",
+      "cargo-manifest-workspaces-profiles",
+      "rust-tooling-clippy-fmt-doc"
+    ]
+  },
+  {
+    "stage": 6,
+    "id": "rm-6",
+    "title": {
+      "az": "Mərhələ 6: İstehsalat, Təhlükəsizlik və Performans",
+      "en": "Stage 6: Production Systems, Security & Performance",
+      "tr": "Aşama 6: Üretim Sistemleri, Güvenlik ve Performans",
+      "ar": "المرحلة 6: أنظمة الإنتاج والأمان والأداء",
+      "ru": "Этап 6: Продакшн, безопасность и производительность"
+    },
+    "desc": {
+      "az": "CLI, Axum API, SQLx, WebAssembly, cargo-audit, profilinq və idiomatik dizayn nümunələri.",
+      "en": "Ship production CLIs, Axum APIs, WASM modules, security audits, benchmarks, and idiomatic patterns.",
+      "tr": "CLI, Axum API, WASM, güvenlik denetimi, profilleme ve tasarım desenleri.",
+      "ar": "بناء CLI و Axum API و WASM وتدقيق الأمان وتحسين الأداء.",
+      "ru": "CLI, Axum API, WebAssembly, аудит безопасности, бенчмарки и паттерны."
+    },
+    "articles": [
+      "cli-web-apis-databases",
+      "wasm-embedded-systems-networking",
+      "memory-safety-auditing-security",
+      "performance-profiling-benchmarking",
+      "rust-idioms-design-patterns",
+      "serde-serialization-json-toml",
+      "clap-cli-architecture"
+    ]
+  },
+  {
+    "stage": 7,
+    "id": "rm-7",
+    "title": {
+      "az": "Mərhələ 7: İstehsalat, Çarpaz Platforma və Rust 2024",
+      "en": "Stage 7: Production APIs, Cross-Platform & Rust 2024",
+      "tr": "Aşama 7: Üretim API'leri, Çapraz Platform ve Rust 2024",
+      "ar": "المرحلة 7: الإنتاج والمنصات المتعددة و Rust 2024",
+      "ru": "Этап 7: Продакшн, кросс-платформенность и Rust 2024"
+    },
+    "desc": {
+      "az": "Rust 2024 Edition, Axum Web API-ləri, Android NDK/WASM çarpaz derləmə və Criterion/Flamegraph performans mühəndisliyi.",
+      "en": "Master Rust 2024 Edition, Axum production APIs, Android NDK & WebAssembly builds, and scientific profiling.",
+      "tr": "Rust 2024, Axum API'leri, Android NDK/WASM derleme ve Criterion/Flamegraph optimizasyonu.",
+      "ar": "إتقان Rust 2024 وواجهات Axum والترجمة لأندرويد وWASM وقياس الأداء.",
+      "ru": "Rust 2024 Edition, продакшн-API на Axum, сборка под Android/WASM и профилирование."
+    },
+    "articles": [
+      "rust-2024-edition-guide",
+      "axum-production-web-apis",
+      "cross-compilation-android-ndk-wasm",
+      "rust-benchmarking-criterion-flamegraph"
+    ]
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "title": {
+      "az": "Ownership & Borrowing Qısa Cədvəli",
+      "en": "Ownership & Borrowing Quick Reference",
+      "tr": "Ownership & Borrowing Özeti",
+      "ar": "ملخص الملكية والاستعارة",
+      "ru": "Шпаргалка по владению и заимствованию"
+    },
+    "rows": [
+      {
+        "k": "T",
+        "v": {
+          "az": "Tam sahiblik (Move baş verir; Copy deyilsə)",
+          "en": "Owned value (moves unless T: Copy)",
+          "tr": "Tam sahiplik (Copy değilse taşınır)",
+          "ar": "ملكية كاملة (تنتقل ما لم تطبق Copy)",
+          "ru": "Полное владение (перемещение без Copy)"
+        }
+      },
+      {
+        "k": "&T",
+        "v": {
+          "az": "Dəyişməz istinad — eyni anda istənilən sayda",
+          "en": "Shared immutable borrow — unlimited concurrent readers",
+          "tr": "Değişmez referans — sınırsız eşzamanlı okuma",
+          "ar": "مرجع قراءة مشترك — عدد غير محدود",
+          "ru": "Неизменяемая ссылка — сколько угодно одновременно"
+        }
+      },
+      {
+        "k": "&mut T",
+        "v": {
+          "az": "Dəyişən istinad — eyni anda yalnız 1 eksklüziv",
+          "en": "Exclusive mutable borrow — only 1 active at a time",
+          "tr": "Değiştirilebilir referans — aynı anda yalnızca 1",
+          "ar": "مرجع تعديل حصري — واحد فقط في النطاق",
+          "ru": "Изменяемая ссылка — строго одна активная"
+        }
+      },
+      {
+        "k": "'static",
+        "v": {
+          "az": "Proqramın sonuna qədər yaşayan istinad/tip",
+          "en": "Lives for entire program duration (or contains no borrowed refs)",
+          "tr": "Program ömrü boyunca geçerli yaşam süresi",
+          "ar": "تعيش طوال مدة تشغيل البرنامج",
+          "ru": "Живёт до конца работы программы"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Option<T> və Result<T, E> Kombinatorları",
+      "en": "Option<T> & Result<T, E> Combinators",
+      "tr": "Option ve Result Kombinatörleri",
+      "ar": "عوامل Option<T> و Result<T, E>",
+      "ru": "Комбинаторы Option<T> и Result<T, E>"
+    },
+    "rows": [
+      {
+        "k": "expr?",
+        "v": {
+          "az": "Ok/Some açır; Err/None olduqda funksiyadan dərhal qaytarır",
+          "en": "Unwrap Ok/Some or early-return Err/None",
+          "tr": "Ok/Some açar; Err/None ise erken döner",
+          "ar": "يستخرج القيمة أو يرجع الخطأ فوراً",
+          "ru": "Извлекает значение или возвращает ошибку"
+        }
+      },
+      {
+        "k": ".unwrap_or(d)",
+        "v": {
+          "az": "Xəta/None halında ehtiyat dəyər qaytarır (panic yoxdur)",
+          "en": "Return fallback default value without panicking",
+          "tr": "Hata durumunda varsayılan değer döner",
+          "ar": "يعيد قيمة افتراضية دون panic",
+          "ru": "Возвращает значение по умолчанию без паники"
+        }
+      },
+      {
+        "k": ".map(f)",
+        "v": {
+          "az": "İçindəki dəyəri çevirir, Err/None toxunulmaz qalır",
+          "en": "Transform inner Ok/Some value; pass Err/None through",
+          "tr": "İç değeri dönüştürür, hatayı korur",
+          "ar": "يحوّل القيمة الداخلية ويترك الخطأ كما هو",
+          "ru": "Преобразует внутреннее значение"
+        }
+      },
+      {
+        "k": ".and_then(f)",
+        "v": {
+          "az": "Növbəti Option/Result qaytaran əməliyyatı zəncirləyir",
+          "en": "Chain fallible operations returning Option/Result",
+          "tr": "Başarısız olabilen işlemleri zincirler",
+          "ar": "يربط العمليات المتسلسلة التي تعيد Result/Option",
+          "ru": "Связывает цепочку операций с Result/Option"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Gündəlik Cargo & CI Əmrləri",
+      "en": "Daily Cargo & CI Command Sheet",
+      "tr": "Günlük Cargo ve CI Komutları",
+      "ar": "أوامر Cargo و CI اليومية",
+      "ru": "Ежедневные команды Cargo и CI"
+    },
+    "rows": [
+      {
+        "k": "cargo check --all-targets",
+        "v": {
+          "az": "Sürətli tip/borrow yoxlaması",
+          "en": "Fast type & borrow verification",
+          "tr": "Hızlı tip ve borrow kontrolü",
+          "ar": "فحص سريع للأنواع والاستعارة",
+          "ru": "Быстрая проверка типов и заимствований"
+        }
+      },
+      {
+        "k": "cargo clippy -- -D warnings",
+        "v": {
+          "az": "Sıfır xəbərdarlıqlı lint auditi",
+          "en": "Strict zero-warning lint check",
+          "tr": "Sıfır uyarılı lint denetimi",
+          "ar": "تدقيق جودة صارم بدون تحذيرات",
+          "ru": "Строгий линтинг без предупреждений"
+        }
+      },
+      {
+        "k": "cargo fmt -- --check",
+        "v": {
+          "az": "CI üçün format uyğunluğu yoxlaması",
+          "en": "CI formatting compliance check",
+          "tr": "CI biçimlendirme doğrulaması",
+          "ar": "التحقق من تنسيق الكود في CI",
+          "ru": "Проверка форматирования в CI"
+        }
+      },
+      {
+        "k": "cargo build --release --locked",
+        "v": {
+          "az": "Deterministik istehsalat binarı",
+          "en": "Deterministic optimized production binary",
+          "tr": "Deterministik üretim ikilisi",
+          "ar": "بناء إنتاجي محسّن ومثبت الاعتماديات",
+          "ru": "Детерминированная релизная сборка"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Kompilyator Atributları (Attributes)",
+      "en": "Essential Compiler Attributes",
+      "tr": "Temel Derleyici Öznitelikleri",
+      "ar": "أهم سمات المترجم (Attributes)",
+      "ru": "Ключевые атрибуты компилятора"
+    },
+    "rows": [
+      {
+        "k": "#[derive(Debug, Clone, PartialEq)]",
+        "v": {
+          "az": "Standart trait-ləri avtomatik generasiya edir",
+          "en": "Auto-generates common trait implementations",
+          "tr": "Standart trait uygulamalarını otomatik üretir",
+          "ar": "يولّد تطبيقات السمات القياسية تلقائياً",
+          "ru": "Автоматически генерирует реализации трейтов"
+        }
+      },
+      {
+        "k": "#![forbid(unsafe_code)]",
+        "v": {
+          "az": "Bütün crate daxilində unsafe bloklarını qadağan edir",
+          "en": "Forbids any unsafe blocks across the entire crate",
+          "tr": "Tüm crate içinde unsafe kullanımını yasaklar",
+          "ar": "يمنع أي شيفرة unsafe في كامل الحزمة",
+          "ru": "Полностью запрещает unsafe-блоки в крейте"
+        }
+      },
+      {
+        "k": "#[cfg(test)] / #[test]",
+        "v": {
+          "az": "Yalnız cargo test zamanı kompilyasiya olunan test modulu",
+          "en": "Compiles test modules and unit tests only under cargo test",
+          "tr": "Yalnızca cargo test sırasında derlenen testler",
+          "ar": "وحدات اختبار تُترجم فقط عند cargo test",
+          "ru": "Компилируется только при запуске cargo test"
+        }
+      },
+      {
+        "k": "#![no_std]",
+        "v": {
+          "az": "Embedded sistemlər üçün OS asılı std kitabxanasını çıxarır",
+          "en": "Opt out of std for bare-metal embedded targets (core only)",
+          "tr": "Gömülü sistemler için std yerine core kullanır",
+          "ar": "للأنظمة المدمجة دون الاعتماد على نظام تشغيل",
+          "ru": "Отключает std для встраиваемых систем (только core)"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Standart Kitabxana Trait-ləri Cədvəli",
+      "en": "Essential Standard Library Traits Matrix",
+      "tr": "Standart Kütüphane Trait Matrisi",
+      "ar": "مصفوفة السمات الأساسية في std",
+      "ru": "Матрица ключевых трейтов std"
+    },
+    "rows": [
+      {
+        "k": "From<T> / TryFrom<T>",
+        "v": {
+          "az": "Təhlükəsiz (və ya Result-lu) tip çevirməsi — Into/TryInto avtomatik yaranır",
+          "en": "Infallible / fallible conversions (auto-provides Into/TryInto)",
+          "tr": "Güvenli tip dönüşümleri (Into otomatik gelir)",
+          "ar": "تحويلات الأنواع الآمنة (توفر Into تلقائياً)",
+          "ru": "Преобразования типов (Into генерируется сам)"
+        }
+      },
+      {
+        "k": "Debug / Display",
+        "v": {
+          "az": "{:?} proqramçı çıxışı vs {} son istifadəçi mətni",
+          "en": "{:?} developer formatting vs {} user-facing formatting",
+          "tr": "{:?} geliştirici vs {} kullanıcı biçimlendirmesi",
+          "ar": "{:?} للمطور مقابل {} للمستخدم النهائي",
+          "ru": "{:?} для отладки против {} для пользователя"
+        }
+      },
+      {
+        "k": "PartialEq / Eq / Hash",
+        "v": {
+          "az": "== müqayisəsi və HashMap açarı olmaq üçün tələb olunur",
+          "en": "Equality comparisons and HashMap/HashSet key eligibility",
+          "tr": "Eşitlik ve HashMap anahtarı olma gereksinimi",
+          "ar": "المساواة واستخدام النوع كمفتاح في HashMap",
+          "ru": "Сравнение == и использование как ключ HashMap"
+        }
+      },
+      {
+        "k": "Deref / AsRef",
+        "v": {
+          "az": "Smart pointer avtomatik çevirmə (&String -> &str) və ucuz istinad baxışı",
+          "en": "Smart pointer coercion (&String -> &str) and cheap reference views",
+          "tr": "Akıllı işaretçi dönüşümü ve ucuz referans görünümü",
+          "ar": "التحويل التلقائي للمؤشرات الذكية والعرض المرجعي",
+          "ru": "Разыменование умных указателей и дешёвые ссылки"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Daxili Makrolar Qısa Cədvəli",
+      "en": "Built-in Rust Macros Reference",
+      "tr": "Dahili Rust Makroları Özeti",
+      "ar": "مرجع الماكرو المدمجة في Rust",
+      "ru": "Шпаргалка по встроенным макросам"
+    },
+    "rows": [
+      {
+        "k": "dbg!(expr)",
+        "v": {
+          "az": "Fayl:sətir ilə stderr-ə çap edir və dəyərin sahibliyini qaytarır",
+          "en": "Prints [file:line] expr = val to stderr and returns ownership",
+          "tr": "Dosya:satır ile stderr'e yazar ve değeri döndürür",
+          "ar": "يطبع القيمة مع السطر ويعيد ملكيتها",
+          "ru": "Печатает файл:строку и возвращает значение"
+        }
+      },
+      {
+        "k": "matches!(val, Pat)",
+        "v": {
+          "az": "Pattern uyğunluğunu tək sətirdə bool qaytarır",
+          "en": "Evaluates pattern match inline to a bool",
+          "tr": "Desen eşleşmesini tek satırda bool döndürür",
+          "ar": "يفحص مطابقة النمط ويعيد قيمة منطقية",
+          "ru": "Проверяет паттерн в одну строку (bool)"
+        }
+      },
+      {
+        "k": "include_str!(\"f\")",
+        "v": {
+          "az": "Faylı kompilyasiyada &'static str kimi binara daxil edir",
+          "en": "Embeds a UTF-8 file into the binary as &'static str at compile time",
+          "tr": "Dosyayı derleme zamanında ikiliye gömer",
+          "ar": "يضمّن الملف داخل الملف التنفيذي وقت الترجمة",
+          "ru": "Встраивает файл в бинарник на этапе компиляции"
+        }
+      },
+      {
+        "k": "todo!() / unreachable!()",
+        "v": {
+          "az": "Yazılmamış kod yer tutucusu / məntiqi qeyri-mümkün qol",
+          "en": "Typed placeholder for unfinished code / impossible branch assertion",
+          "tr": "Tamamlanmamış kod / ulaşılamaz dal işaretçisi",
+          "ar": "عنصر نائب للكود غير المكتمل أو الفروع المستحيلة",
+          "ru": "Заглушка для недописанного кода / недостижимая ветка"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Kolleksiyalar Big-O Mürəkkəblik Cədvəli",
+      "en": "Collections Big-O Complexity Matrix",
+      "tr": "Koleksiyonlar Big-O Karmaşıklık Tablosu",
+      "ar": "جدول تعقيد المجموعات (Big-O)",
+      "ru": "Таблица сложности коллекций (Big-O)"
+    },
+    "rows": [
+      {
+        "k": "Vec<T>",
+        "v": {
+          "az": "İndeks O(1) · Push/Pop son O(1)* · Ortadan silmə O(n)",
+          "en": "Index O(1) · Push/Pop back O(1)* · Insert/Remove mid O(n)",
+          "tr": "İndeks O(1) · Sona ekle O(1)* · Ortadan sil O(n)",
+          "ar": "الفهرسة O(1) · الإضافة للنهاية O(1)* · الحذف بالوسط O(n)",
+          "ru": "Индекс O(1) · Push/Pop в конец O(1)* · Вставка в середину O(n)"
+        }
+      },
+      {
+        "k": "VecDeque<T>",
+        "v": {
+          "az": "Hər iki ucdan Push/Pop O(1)* · FIFO növbə üçün ideal",
+          "en": "Push/Pop front & back O(1)* · Ideal ring-buffer queue",
+          "tr": "İki uçtan O(1)* · FIFO kuyruk için ideal",
+          "ar": "الإضافة والحذف من الطرفين O(1)*",
+          "ru": "Push/Pop с обоих концов O(1)*"
+        }
+      },
+      {
+        "k": "HashMap<K, V>",
+        "v": {
+          "az": "Axtarış/Əlavə/Silmə orta O(1) · Sırasız · SipHash qorumalı",
+          "en": "Get/Insert/Remove O(1) expected · Unordered · SipHash",
+          "tr": "Erişim/Ekleme/Silme ortalama O(1) · Sırasız",
+          "ar": "البحث والإدراج O(1) بالمتوسط · غير مرتبة",
+          "ru": "Поиск/Вставка/Удаление O(1) в среднем"
+        }
+      },
+      {
+        "k": "BTreeMap<K, V>",
+        "v": {
+          "az": "Axtarış/Əlavə/Silmə O(log n) · Həmişə sıralı · .range() dəstəyi",
+          "en": "Get/Insert/Remove O(log n) · Always sorted · .range() queries",
+          "tr": "Tüm işlemler O(log n) · Daima sıralı · aralık sorgusu",
+          "ar": "العمليات O(log n) · مرتبة دائماً وتدعم النطاقات",
+          "ru": "Операции O(log n) · Всегда отсортирована · .range()"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Async Rust & Tokio Qısa Bələdçisi",
+      "en": "Async Rust & Tokio Cheatsheet",
+      "tr": "Async Rust & Tokio Özeti",
+      "ar": "ملخص Async Rust و Tokio",
+      "ru": "Шпаргалка по Async Rust и Tokio"
+    },
+    "rows": [
+      {
+        "k": "tokio::spawn(async move { ... })",
+        "v": {
+          "az": "Arxa planda paralel task başlat (`'static + Send` tələb edir)",
+          "en": "Spawn concurrent background task (requires `'static + Send`)",
+          "tr": "Arka planda eşzamanlı görev başlatır",
+          "ar": "تشغيل مهمة خلفية متزامنة",
+          "ru": "Запуск фоновой задачи (требует `'static + Send`)"
+        }
+      },
+      {
+        "k": "tokio::join!(f1, f2)",
+        "v": {
+          "az": "İki future-u eyni anda icra edib hər ikisinin nəticəsini gözlə",
+          "en": "Run multiple futures concurrently and await all results",
+          "tr": "Birden fazla future'ı eşzamanlı çalıştırıp hepsini bekler",
+          "ar": "تنفيذ عدة مهام معاً وانتظار جميع النتائج",
+          "ru": "Параллельно выполнить несколько future и дождаться всех"
+        }
+      },
+      {
+        "k": "tokio::select! { ... }",
+        "v": {
+          "az": "İlk tamamlanan qolu götür, qalanları ləğv et",
+          "en": "Race multiple futures; first branch to finish cancels the rest",
+          "tr": "İlk biten dalı alır, diğerlerini iptal eder",
+          "ar": "تنفيذ أول فرع ينتهي وإلغاء البقية",
+          "ru": "Гонка future: первая завершившаяся ветка отменяет остальные"
+        }
+      },
+      {
+        "k": "tokio::task::spawn_blocking",
+        "v": {
+          "az": "Ağır CPU və ya bloklayan I/O işini ayrı thread hovuzuna köçür",
+          "en": "Offload heavy CPU or blocking I/O to dedicated blocking pool",
+          "tr": "Ağır CPU veya bloklayan işi ayrı havuza aktarır",
+          "ar": "نقل المهام الثقيلة إلى مجموعة خيوط مخصصة",
+          "ru": "Вынести тяжёлый CPU/блокирующий I/O в отдельный пул"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Serde Atributları & JSON/TOML Cədvəli",
+      "en": "Serde Attributes & JSON/TOML Reference",
+      "tr": "Serde Öznitelikleri & JSON/TOML Özeti",
+      "ar": "مرجع خصائص Serde و JSON/TOML",
+      "ru": "Шпаргалка по атрибутам Serde"
+    },
+    "rows": [
+      {
+        "k": "#[serde(rename_all = \"camelCase\")]",
+        "v": {
+          "az": "Bütün sahələri avtomatik camelCase JSON açarına çevir",
+          "en": "Rename all struct fields to camelCase automatically",
+          "tr": "Tüm alanları otomatik camelCase yapar",
+          "ar": "تحويل أسماء جميع الحقول تلقائياً إلى camelCase",
+          "ru": "Автоматически переименовать все поля в camelCase"
+        }
+      },
+      {
+        "k": "#[serde(default)]",
+        "v": {
+          "az": "JSON-da sahə yoxdursa Default::default() dəyərini götür",
+          "en": "Fill missing fields using `Default::default()`",
+          "tr": "Eksik alanlarda `Default::default()` kullanır",
+          "ar": "استخدام القيمة الافتراضية عند غياب الحقل",
+          "ru": "Подставлять `Default::default()` для отсутствующих полей"
+        }
+      },
+      {
+        "k": "#[serde(skip_serializing_if = \"Option::is_none\")]",
+        "v": {
+          "az": "`None` olan sahələri JSON çıxışından çıxar",
+          "en": "Omit `None` optional fields from serialized output",
+          "tr": "`None` alanları JSON çıktısından çıkarır",
+          "ar": "تجاهل الحقول الفارغة `None` عند التصدير",
+          "ru": "Не включать `None`-поля в JSON"
+        }
+      },
+      {
+        "k": "#[serde(tag = \"type\")]",
+        "v": {
+          "az": "Enum variantlarını daxili `\"type\"` açarı ilə işarələ",
+          "en": "Internally tag enum variants with a `\"type\"` discriminator",
+          "tr": "Enum varyantlarını dahili `\"type\"` alanıyla etiketler",
+          "ar": "وسم حالات الـ enum بمفتاح `\"type\"` داخلي",
+          "ru": "Внутренний тег `\"type\"` для вариантов enum"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "az": "Rust 2024 & Çarpaz Derləmə Hədəfləri",
+      "en": "Rust 2024 & Cross-Compilation Targets",
+      "tr": "Rust 2024 ve Çapraz Derleme Hedefleri",
+      "ar": "Rust 2024 وأهداف الترجمة العابرة للمنصات",
+      "ru": "Rust 2024 и цели кросс-компиляции"
+    },
+    "rows": [
+      {
+        "k": "aarch64-linux-android",
+        "v": {
+          "az": "64-bit ARM Android (.so kitabxana — cargo-ndk)",
+          "en": "64-bit ARM Android (`arm64-v8a` via `cargo-ndk`)",
+          "tr": "64-bit ARM Android (`arm64-v8a`)",
+          "ar": "أندرويد ARM 64-bit عبر `cargo-ndk`",
+          "ru": "64-битный ARM Android (`arm64-v8a`)"
+        }
+      },
+      {
+        "k": "wasm32-unknown-unknown",
+        "v": {
+          "az": "Brauzer WebAssembly (`wasm-pack build --target web`)",
+          "en": "Browser WebAssembly (`wasm-pack build --target web`)",
+          "tr": "Tarayıcı WebAssembly hedefi",
+          "ar": "هدف WebAssembly للمتصفح",
+          "ru": "WebAssembly для браузера (`wasm-pack`)"
+        }
+      },
+      {
+        "k": "x86_64-unknown-linux-musl",
+        "v": {
+          "az": "Tam statik, sıfır-asılılıqlı Linux server binarı",
+          "en": "Fully static zero-dependency Linux container binary",
+          "tr": "Tam statik bağımsız Linux ikili dosyası",
+          "ar": "ملف تنفيذي ثابت بالكامل لخوادم لينكس",
+          "ru": "Полностью статический бинарник для Linux-контейнеров"
+        }
+      },
+      {
+        "k": "impl Trait + use<'a>",
+        "v": {
+          "az": "Rust 2024 RPIT dəqiq ömür tutma sintaksisi",
+          "en": "Rust 2024 precise lifetime capture syntax for RPIT",
+          "tr": "Rust 2024 RPIT hassas ömür yakalama sözdizimi",
+          "ar": "صيغة الالتقاط الدقيق لـ RPIT في Rust 2024",
+          "ru": "Точный захват лайфтаймов RPIT в Rust 2024"
+        }
+      }
+    ]
+  }
+]

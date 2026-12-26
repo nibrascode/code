@@ -1,0 +1,200 @@
+[
+  {
+    "id": "proj-cli",
+    "difficulty": "beginner",
+    "title": {
+      "az": "Sürətli Log Axtarış CLI (ripgrep üslubunda)",
+      "en": "High-Speed Log Search CLI (mini-ripgrep)",
+      "tr": "Hızlı Log Arama CLI Aracı",
+      "ar": "أداة سطر أوامر سريعة للبحث في السجلات",
+      "ru": "Быстрая CLI-утилита поиска по логам"
+    },
+    "stack": [
+      "clap",
+      "std::fs",
+      "BufReader",
+      "rayon"
+    ],
+    "description": {
+      "az": "Böyük log fayllarını BufReader ilə sətir-sətir oxuyan, rəngli uyğunluq çıxaran və sıfır RAM şişməsi olan CLI aləti.",
+      "en": "Streams multi-gigabyte log files line-by-line via BufReader with zero full-file allocation and structured exit codes.",
+      "tr": "Büyük log dosyalarını BufReader ile düşük bellekle tarayan CLI aracı.",
+      "ar": "تقرأ ملفات السجلات الضخمة سطراً بسطر عبر BufReader باستهلاك ذاكرة ضئيل.",
+      "ru": "Построчно сканирует гигабайтные логи через BufReader без загрузки файла в RAM."
+    },
+    "code": "use std::fs::File;\nuse std::io::{self, BufRead, BufReader};\n\nfn grep_file(path: &str, needle: &str) -> io::Result<usize> {\n    let file = File::open(path)?;\n    let mut hits = 0;\n    for (idx, line) in BufReader::new(file).lines().enumerate() {\n        let line = line?;\n        if line.contains(needle) {\n            println!(\"{}:{}\", idx + 1, line);\n            hits += 1;\n        }\n    }\n    Ok(hits)\n}"
+  },
+  {
+    "id": "proj-api",
+    "difficulty": "intermediate",
+    "title": {
+      "az": "Axum + SQLx İstehsalat REST API",
+      "en": "Production Axum + SQLx REST API",
+      "tr": "Üretim Seviyesi Axum + SQLx REST API",
+      "ar": "واجهة REST API إنتاجية بـ Axum و SQLx",
+      "ru": "Продакшн REST API на Axum + SQLx"
+    },
+    "stack": [
+      "axum",
+      "tokio",
+      "sqlx",
+      "serde",
+      "tracing"
+    ],
+    "description": {
+      "az": "Ortaq connection pool (`State<PgPool>`), JSON validasiya, strukturlaşdırılmış `tracing` loglaması və graceful shutdown olan mikroservis.",
+      "en": "Async microservice with shared DB pool state, typed JSON extractors, structured tracing logs, and graceful shutdown.",
+      "tr": "Bağlantı havuzu, tip güvenli JSON ve yapılandırılmış tracing içeren mikroservis.",
+      "ar": "خدمة مصغرة مع تجمع اتصالات مشترك، تحقق JSON، وسجلات tracing منظمة.",
+      "ru": "Асинхронный микросервис с пулом БД, типизированным JSON и graceful shutdown."
+    },
+    "code": "use axum::{extract::State, routing::get, Json, Router};\nuse std::sync::Arc;\n\nstruct AppState { service_name: String }\n\nasync fn info(State(st): State<Arc<AppState>>) -> Json<serde_json::Value> {\n    Json(serde_json::json!({ \"service\": st.service_name, \"ok\": true }))\n}"
+  },
+  {
+    "id": "proj-wasm",
+    "difficulty": "advanced",
+    "title": {
+      "az": "Brauzerdə İşləyən WebAssembly Fayl Emal Modulu",
+      "en": "Client-Side WebAssembly Processing Module",
+      "tr": "Tarayıcı İçi WebAssembly İşleme Modülü",
+      "ar": "وحدة WebAssembly لمعالجة الملفات داخل المتصفح",
+      "ru": "Браузерный модуль WebAssembly для обработки файлов"
+    },
+    "stack": [
+      "wasm-bindgen",
+      "wasm32-unknown-unknown",
+      "sha2"
+    ],
+    "description": {
+      "az": "Faylı serverə yükləmədən birbaşa brauzerdə SHA-256 heşləmə və sıxma aparan məxfilik-yönümlü Rust WASM modulu.",
+      "en": "Privacy-first Rust-to-WASM module computing SHA-256 hashes or binary transforms directly in the browser with zero server upload.",
+      "tr": "Dosyaları sunucuya göndermeden tarayıcıda SHA-256 hesaplayan WASM modülü.",
+      "ar": "وحدة WASM تحسب التجزئة وتعالج الملفات محلياً في المتصفح دون رفعها للخادم.",
+      "ru": "Приватный WASM-модуль для вычисления хешей и обработки файлов прямо в браузере."
+    },
+    "code": "use wasm_bindgen::prelude::*;\n\n#[wasm_bindgen]\npub fn checksum_u32(bytes: &[u8]) -> u32 {\n    bytes.iter().fold(0u32, |acc, &b| acc.wrapping_add(b as u32))\n}"
+  },
+  {
+    "id": "proj-kv-sqlite",
+    "difficulty": "intermediate",
+    "title": {
+      "az": "Oflayn SQLite + WAL Açar-Dəyər (KV) Saxlama Mühərriki",
+      "en": "Offline SQLite WAL Key-Value Storage Engine",
+      "tr": "Çevrimdışı SQLite WAL Anahtar-Değer Motoru",
+      "ar": "محرك تخزين محلي (KV) عبر SQLite WAL",
+      "ru": "Оффлайн KV-хранилище на SQLite WAL"
+    },
+    "stack": [
+      "rusqlite",
+      "serde_json",
+      "thiserror"
+    ],
+    "description": {
+      "az": "Tək fayllı, ACID zəmanətli və WAL (Write-Ahead Logging) rejimli yerli məlumat saxlama kitabxanası.",
+      "en": "Single-file, ACID-compliant embedded KV store using SQLite WAL mode for high-concurrency local reads.",
+      "tr": "Tek dosyalı, ACID garantili ve WAL modlu gömülü veri motoru.",
+      "ar": "محرك تخزين مدمج بملف واحد مع دعم ACID ووضع WAL للقراءة السريعة.",
+      "ru": "Встраиваемое ACID-хранилище в одном файле с режимом SQLite WAL."
+    },
+    "code": "use rusqlite::{params, Connection, Result};\n\npub fn set_kv(conn: &Connection, key: &str, val: &str) -> Result<()> {\n    conn.execute(\n        \"INSERT INTO kv(k, v) VALUES (?1, ?2) ON CONFLICT(k) DO UPDATE SET v=excluded.v\",\n        params![key, val],\n    )?;\n    Ok(())\n}"
+  },
+  {
+    "id": "proj-tcp-chat",
+    "difficulty": "advanced",
+    "title": {
+      "az": "Tokio Broadcast Asinxron TCP Çat Serveri",
+      "en": "Async Multi-Client Tokio TCP Chat Server",
+      "tr": "Tokio Broadcast Asenkron TCP Sohbet Sunucusu",
+      "ar": "خادم دردشة TCP غير متزامن عبر Tokio Broadcast",
+      "ru": "Асинхронный TCP-чат на Tokio Broadcast"
+    },
+    "stack": [
+      "tokio",
+      "tokio::sync::broadcast",
+      "BufReader"
+    ],
+    "description": {
+      "az": "Yüzlərlə paralel TCP müştərisini `tokio::select!` və `broadcast::channel` ilə bloklamadan idarə edən çat serveri.",
+      "en": "Handles hundreds of concurrent TCP clients using `tokio::select!` and `tokio::sync::broadcast` without locks.",
+      "tr": "Yüzlerce TCP istemcisini `broadcast::channel` ve `select!` ile yöneten sunucu.",
+      "ar": "يدير مئات عملاء TCP بالتوازي عبر `tokio::select!` وقناة البث دون أقفال.",
+      "ru": "Обслуживает сотни TCP-клиентов через `tokio::select!` и `broadcast::channel`."
+    },
+    "code": "use tokio::sync::broadcast;\n\npub fn create_hub() -> broadcast::Sender<String> {\n    let (tx, _rx) = broadcast::channel::<String>(128);\n    tx\n}"
+  },
+  {
+    "id": "proj-file-watcher",
+    "difficulty": "intermediate",
+    "title": {
+      "az": "Canlı Fayl İzləyici və Avtomatik Əmr İcraçısı",
+      "en": "Live File Watcher & Debounced Command Runner",
+      "tr": "Canlı Dosya İzleyici ve Otomatik Komut Koşucusu",
+      "ar": "مراقب ملفات فوري ومشغّل أوامر تلقائي",
+      "ru": "Живой наблюдатель файлов с автозапуском команд"
+    },
+    "stack": [
+      "notify",
+      "clap",
+      "std::process",
+      "mpsc"
+    ],
+    "description": {
+      "az": "Layihə qovluğundakı fayl dəyişikliklərini OS hadisələri (inotify/FSEvents) ilə izləyib test və ya build əmrini avtomatik işə salan yüngül CLI aləti.",
+      "en": "Uses native OS filesystem events (inotify/FSEvents/ReadDirectoryChangesW) with debounce to re-run builds or tests instantly.",
+      "tr": "Yerel OS dosya olaylarıyla değişiklikleri izleyip build/test komutlarını anında çalıştırır.",
+      "ar": "يراقب تغييرات الملفات بأحداث النظام الأصلية ويعيد تشغيل الاختبارات فورياً.",
+      "ru": "Отслеживает события ОС (inotify/FSEvents) и автоматически перезапускает сборку или тесты."
+    },
+    "code": "use std::process::Command;\nuse std::sync::mpsc::channel;\nuse std::time::Duration;\n\nfn run_task(cmd: &str, args: &[&str]) {\n    let status = Command::new(cmd).args(args).status();\n    match status {\n        Ok(s) if s.success() => println!(\"[OK] {cmd} finished\"),\n        Ok(s) => eprintln!(\"[FAIL] exit code: {:?}\", s.code()),\n        Err(e) => eprintln!(\"[ERR] {e}\"),\n    }\n}\n\nfn main() {\n    let (tx, rx) = channel::<String>();\n    tx.send(\"src/main.rs\".into()).unwrap();\n    if let Ok(path) = rx.recv_timeout(Duration::from_millis(200)) {\n        println!(\"Changed: {path}\");\n        run_task(\"cargo\", &[\"check\"]);\n    }\n}"
+  },
+  {
+    "id": "proj-android-uniffi",
+    "difficulty": "advanced",
+    "title": {
+      "az": "Android (Kotlin) üçün Ortaq Rust Nüvəsi (cargo-ndk + UniFFI)",
+      "en": "Shared Rust Core for Android/Kotlin via cargo-ndk & UniFFI",
+      "tr": "cargo-ndk ve UniFFI ile Android/Kotlin için Ortak Rust Çekirdeği",
+      "ar": "نواة Rust مشتركة لتطبيقات أندرويد (Kotlin) عبر cargo-ndk وUniFFI",
+      "ru": "Общее ядро Rust для Android/Kotlin через cargo-ndk и UniFFI"
+    },
+    "stack": [
+      "uniffi",
+      "cargo-ndk",
+      "serde",
+      "aarch64-linux-android"
+    ],
+    "description": {
+      "az": "Oflayn mətn axtarışı, şifrələmə və ya PDF emalını saf Rust kitabxanasında yazıb Android tətbiqinə tip-təhlükəsiz Kotlin funksiyaları kimi bağlamaq.",
+      "en": "Write offline search, encryption, or document processing once in Rust and expose ergonomic Kotlin classes automatically via UniFFI.",
+      "tr": "Çevrimdışı arama veya belge işleme mantığını Rust'ta yazıp UniFFI ile Kotlin'e aktarma.",
+      "ar": "كتابة منطق البحث أو التشفير أو معالجة الملفات مرة واحدة في Rust وربطه بـ Kotlin تلقائياً.",
+      "ru": "Единая бизнес-логика на Rust с автоматической генерацией типобезопасных Kotlin-классов через UniFFI."
+    },
+    "code": "// Cargo.toml: crate-type = [\"cdylib\"], uniffi = \"0.28\"\n// uniffi::setup_scaffolding!();\n\npub struct SearchHit {\n    pub line_no: u32,\n    pub snippet: String,\n}\n\npub fn fast_search(text: String, query: String) -> Vec<SearchHit> {\n    let q = query.to_lowercase();\n    text.lines().enumerate()\n        .filter(|(_, l)| l.to_lowercase().contains(&q))\n        .map(|(i, l)| SearchHit { line_no: (i + 1) as u32, snippet: l.trim().to_string() })\n        .collect()\n}\n\nfn main() {\n    let hits = fast_search(\"Rust on Android\\nZero GC pauses\".into(), \"android\".into());\n    println!(\"Found {} hit(s): line {}\", hits.len(), hits[0].line_no);\n}"
+  },
+  {
+    "id": "proj-http-proxy",
+    "difficulty": "advanced",
+    "title": {
+      "az": "Asinxron Rate-Limited HTTP Reverse Proxy (Axum + Tokio)",
+      "en": "Async Rate-Limited HTTP Gateway & Health Monitor",
+      "tr": "Asenkron Hız Sınırlamalı HTTP Ağ Geçidi (Axum + Tokio)",
+      "ar": "بوابة HTTP غير متزامنة مع تحديد المعدّل (Axum + Tokio)",
+      "ru": "Асинхронный HTTP-шлюз с ограничением частоты запросов"
+    },
+    "stack": [
+      "tokio",
+      "axum",
+      "tower",
+      "tracing"
+    ],
+    "description": {
+      "az": "Token-bucket sürət limiti, `Semaphore` ilə eyni vaxtda bağlantı məhdudiyyəti və strukturlaşdırılmış `tracing` loqları olan yüksək məhsuldarlıqlı gateway.",
+      "en": "High-concurrency async gateway enforcing per-client concurrency limits via `tokio::sync::Semaphore`, timeouts, and structured tracing.",
+      "tr": "`tokio::sync::Semaphore` ile eşzamanlılık sınırı, zaman aşımı ve tracing logları sunan gateway.",
+      "ar": "بوابة غير متزامنة تفرض حدود التزامن عبر `Semaphore` مع مهلات زمنية وسجلات مهيكلة.",
+      "ru": "Высоконагруженный шлюз с ограничением параллелизма через `tokio::sync::Semaphore` и таймаутами."
+    },
+    "code": "use std::sync::Arc;\nuse std::time::Duration;\n\nstruct RateGate {\n    max_in_flight: usize,\n}\n\nimpl RateGate {\n    fn summary(&self) -> String {\n        format!(\"Gateway ready | max_in_flight={} | timeout=5s\", self.max_in_flight)\n    }\n}\n\nfn main() {\n    let gate = Arc::new(RateGate { max_in_flight: 128 });\n    let _timeout = Duration::from_secs(5);\n    println!(\"{}\", gate.summary());\n}"
+  }
+]

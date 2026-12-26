@@ -29,6 +29,7 @@ export const BAR = {
   logic: { az: "Sual qur", en: "Build questions", tr: "Soru kur", ar: "ابنِ أسئلة", ru: "Собрать вопросы" },
   unknown: { az: "Sirr", en: "Secret", tr: "Sır", ar: "سر", ru: "Тайна" },
   studio: { az: "Studio paneli", en: "Studio panel", tr: "Studio paneli", ar: "لوحة Studio", ru: "Панель Studio" },
+  rust: { az: "Rust Bilik Bazası", en: "Rust Knowledge Base", tr: "Rust Bilgi Bankası", ar: "قاعدة معرفة Rust", ru: "База знаний Rust" },
   xray: { az: "3D Kod Rentgeni", en: "3D Code X-Ray", tr: "3D Kod Röntgeni", ar: "أشعة الكود ثلاثية الأبعاد", ru: "3D-рентген кода" },
   learn: { az: "Dərslər", en: "Lessons", tr: "Dersler", ar: "الدروس", ru: "Уроки" },
   doctor: { az: "Sayt yoxla", en: "Site Doctor", tr: "Site kontrolü", ar: "فحص الموقع", ru: "Проверка сайта" },
@@ -234,6 +235,12 @@ export function barItems(lang: Lang): Record<BarGroup, ReactElement[]> {
               </a>,
   ],
     g3: [
+              <a key="/rust" className="nx-apk-bar nx-studio-bar" href={localeHref(lang, "/rust")} data-testid="home-rust">
+                <svg className="nx-apk" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 7l-5 5 5 5M15 7l5 5-5 5M13.5 5l-3 14" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>{" "}
+                <span>{BAR.rust[lang]}</span>
+              </a>,
               <a key="/learn" className="nx-apk-bar" href={localeHref(lang, "/learn")} data-testid="home-learn">
                 <svg className="nx-apk" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
