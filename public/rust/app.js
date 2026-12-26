@@ -186,7 +186,6 @@
       ).join('');
       const copyLabel = isCmd ? ui('copyCmd') : ui('copyCode');
       const isRustCode = !isCmd && (!lang || lang === 'rust');
-      const playgroundUrl = isRustCode ? 'https://play.rust-lang.org/?version=stable&mode=debug&edition=2021&code=' + encodeURIComponent(String(code)) : '';
       return `
         <div class="term-scene">
           <div class="term-box" data-code-raw="${encodeURIComponent(code)}">
@@ -203,7 +202,7 @@
               </div>
               <div class="flex items-center gap-1.5 shrink-0">
                 ${isLong ? `<button type="button" data-expand-target="${id}" class="expand-btn term-btn-3d px-2 py-1 text-[11px] font-mono rounded bg-[#181D27] border border-[#2C364A] text-slate-300 hover:text-white">${escHtml(ui('expand'))}</button>` : ''}
-                ${isRustCode ? `<a href="${playgroundUrl}" target="_blank" rel="noopener noreferrer" title="${escHtml(ui('runPlaygroundTitle'))}" class="term-btn-3d px-2 py-1 text-[11px] font-mono rounded bg-[#13221C] border border-emerald-500/40 text-emerald-300 hover:border-emerald-400 hover:text-emerald-200">▶ ${escHtml(ui('runPlayground'))}</a>` : ''}
+                ${isRustCode ? `<button type="button" data-run-rust="${encodeURIComponent(String(code))}" title="${escHtml(ui('runPlaygroundTitle'))}" class="term-btn-3d px-2 py-1 text-[11px] font-mono rounded bg-[#13221C] border border-emerald-500/40 text-emerald-300 hover:border-emerald-400 hover:text-emerald-200">▶ ${escHtml(ui('runPlayground'))}</button>` : ''}
                 <button type="button" data-copy-text="${encodeURIComponent(code)}" class="copy-btn term-btn-3d px-2.5 py-1 text-[11px] font-mono rounded bg-[#181D27] border border-[#2C364A] text-orange-300 hover:border-orange-500/60 hover:text-orange-200">${escHtml(copyLabel)}</button>
               </div>
             </div>
@@ -259,6 +258,10 @@
       const descEl = document.querySelector('meta[name="description"]');
       if (descEl) descEl.setAttribute('content', seo.description);
       document.getElementById('brand-sub').textContent = ui('brandSub');
+      document.querySelectorAll('.rust-playground-btn').forEach(btn => {
+        btn.textContent = '▶ ' + ui('runnerTitle');
+        btn.setAttribute('title', ui('runnerTitle'));
+      });
       document.getElementById('global-search').placeholder = ui('searchPlaceholder') + ' (/ , Ctrl+K)';
       const home = state.lang === 'az' ? '/' : '/' + state.lang;
       const brand = document.getElementById('brand-home-btn');
@@ -277,7 +280,7 @@
       }).join('');
     }
 
-    const NAV_KEYS = ['home','learn','docs','commands','examples','projects','exercises','errors','cheatsheets','reference','glossary','roadmap'];
+    const NAV_KEYS = ['home','learn','docs','commands','examples','projects','exercises','errors','cheatsheets','reference','glossary','roadmap','playground'];
     function renderSidebar() {
       const navHtml = NAV_KEYS.map(k => {
         const active = state.section === k;
@@ -804,6 +807,140 @@
       </section>`;
     }
 
+
+    const RUNNER_TEMPLATES = {
+      hello: 'fn main() {\n    println!("Salam, Rust!");\n}\n',
+      ownership: 'fn main() {\n    let s1 = String::from("nibras");\n    let s2 = s1.clone();\n    println!("{s1} -> {s2}");\n}\n',
+      struct: 'struct Point { x: i32, y: i32 }\n\nimpl Point {\n    fn sum(&self) -> i32 { self.x + self.y }\n}\n\nfn main() {\n    let p = Point { x: 3, y: 4 };\n    println!("sum={}", p.sum());\n}\n',
+      iterator: 'fn main() {\n    let nums = [1, 2, 3, 4, 5];\n    let total: i32 = nums.iter().filter(|n| *n % 2 == 1).sum();\n    println!("odd sum = {total}");\n}\n',
+      result: 'fn parse_port(raw: &str) -> Result<u16, String> {\n    raw.parse::<u16>().map_err(|e| e.to_string())\n}\n\nfn main() {\n    println!("{:?}", parse_port("8080"));\n    println!("{:?}", parse_port("nope"));\n}\n'
+    };
+
+    function prepareRustSource(code) {
+      const src = String(code || '').replace(/\r\n/g, '\n');
+      if (/\bfn\s+main\s*\(/.test(src)) return src;
+      const itemLine = /^\s*(pub\s+)?(async\s+)?(fn|struct|enum|impl|trait|mod|use|const|static|type|extern)\b/m;
+      if (itemLine.test(src)) return src.trimEnd() + '\n\nfn main() {}\n';
+      const indented = src.split('\n').map(line => line.length ? '    ' + line : line).join('\n');
+      return 'fn main() {\n' + indented + '\n}\n';
+    }
+
+    function runnerPanelHtml(code) {
+      const prepared = prepareRustSource(code);
+      return '<div class="rust-runner" data-original="' + encodeURIComponent(prepared) + '">' +
+        '<div class="rust-runner-bar">' +
+          '<strong>' + escHtml(ui('runnerTitle')) + '</strong>' +
+          '<label class="rust-runner-edition">' + escHtml(ui('runnerEdition')) +
+            '<select data-runner-edition><option value="2021">2021</option><option value="2024">2024</option></select>' +
+          '</label>' +
+          '<button type="button" data-runner-run>▶ ' + escHtml(ui('runnerRun')) + '</button>' +
+          '<button type="button" data-runner-reset>' + escHtml(ui('runnerReset')) + '</button>' +
+          '<button type="button" data-runner-copy>' + escHtml(ui('runnerCopy')) + '</button>' +
+        '</div>' +
+        '<textarea class="rust-runner-code" spellcheck="false" dir="ltr">' + escHtml(prepared) + '</textarea>' +
+        '<div class="rust-runner-status" hidden></div>' +
+        '<div class="rust-runner-out" dir="ltr">' +
+          '<div class="rust-runner-out-label">' + escHtml(ui('runnerOutput')) + '</div>' +
+          '<pre class="rust-runner-stdout"></pre>' +
+          '<pre class="rust-runner-stderr"></pre>' +
+        '</div>' +
+      '</div>';
+    }
+
+    function renderPlayground() {
+      const chips = [
+        ['hello', 'tplHello'],
+        ['ownership', 'tplOwnership'],
+        ['struct', 'tplStruct'],
+        ['iterator', 'tplIterator'],
+        ['result', 'tplResult']
+      ].map(function (pair) {
+        return '<button type="button" class="rust-tpl" data-runner-template="' + pair[0] + '">' + escHtml(ui(pair[1])) + '</button>';
+      }).join('');
+      return '<section class="space-y-4">' +
+        '<h1 class="text-2xl font-bold text-white">' + escHtml(ui('runnerTitle')) + '</h1>' +
+        '<p class="text-sm text-slate-400">' + escHtml(ui('runnerLead')) + '</p>' +
+        '<div class="rust-tpl-row"><span>' + escHtml(ui('runnerTemplates')) + '</span>' + chips + '</div>' +
+        runnerPanelHtml(RUNNER_TEMPLATES.hello) +
+      '</section>';
+    }
+
+    function okStderr(stderr, success) {
+      if (!success) return stderr;
+      return String(stderr || '').split('\n').filter(function (line) {
+        return !/^\s*(Compiling|Finished|Running)\b/.test(line);
+      }).join('\n').trim();
+    }
+
+    function setRunnerStatus(panel, kind, text) {
+      const el = panel.querySelector('.rust-runner-status');
+      if (!el) return;
+      el.hidden = false;
+      el.className = 'rust-runner-status is-' + kind;
+      el.textContent = text;
+    }
+
+    async function executeRunner(panel) {
+      const ta = panel.querySelector('.rust-runner-code');
+      const editionEl = panel.querySelector('[data-runner-edition]');
+      const edition = editionEl ? editionEl.value : '2021';
+      const stdoutEl = panel.querySelector('.rust-runner-stdout');
+      const stderrEl = panel.querySelector('.rust-runner-stderr');
+      const code = prepareRustSource(ta.value);
+      if (ta.value !== code && !/\bfn\s+main\s*\(/.test(ta.value)) ta.value = code;
+      setRunnerStatus(panel, 'loading', ui('runnerCompiling'));
+      stdoutEl.textContent = '';
+      stderrEl.textContent = '';
+      const runBtn = panel.querySelector('[data-runner-run]');
+      if (runBtn) runBtn.disabled = true;
+      try {
+        const res = await fetch('https://play.rust-lang.org/execute', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            channel: 'stable',
+            mode: 'debug',
+            edition: edition,
+            crateType: 'bin',
+            tests: false,
+            code: code,
+            backtrace: false
+          })
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const stdout = data.stdout || '';
+        const stderr = data.stderr || '';
+        stdoutEl.textContent = stdout || (data.success ? ui('runnerEmpty') : '');
+        const cleaned = okStderr(stderr, !!data.success);
+        stderrEl.textContent = cleaned;
+        const ok = !!data.success;
+        setRunnerStatus(panel, ok ? 'ok' : 'err', (ok ? ui('runnerSuccess') : ui('runnerError')) + (data.exitDetail ? ' · ' + data.exitDetail : ''));
+      } catch (err) {
+        setRunnerStatus(panel, 'err', ui('runnerNetwork'));
+        stderrEl.textContent = String(err && err.message ? err.message : err);
+      } finally {
+        if (runBtn) runBtn.disabled = false;
+      }
+    }
+
+    function openInlineRunner(btn) {
+      const code = decodeURIComponent(btn.getAttribute('data-run-rust') || '');
+      const scene = btn.closest('.term-scene');
+      if (!scene) return;
+      let panel = scene.nextElementSibling;
+      if (!panel || !panel.classList.contains('rust-runner')) {
+        scene.insertAdjacentHTML('afterend', runnerPanelHtml(code));
+        panel = scene.nextElementSibling;
+      } else {
+        const prepared = prepareRustSource(code);
+        panel.querySelector('.rust-runner-code').value = prepared;
+        panel.setAttribute('data-original', encodeURIComponent(prepared));
+      }
+      panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      executeRunner(panel);
+    }
+
     function renderMain() {
       applyLocaleMeta();
       renderLangSwitcher();
@@ -821,6 +958,7 @@
       else if (state.section === 'reference') main.innerHTML = renderReference();
       else if (state.section === 'glossary') main.innerHTML = renderGlossary();
       else if (state.section === 'roadmap') main.innerHTML = renderRoadmap();
+      else if (state.section === 'playground') main.innerHTML = renderPlayground();
 
       bindDynamicInputs();
       updateReadingProgress();
@@ -1006,6 +1144,40 @@
       if (solBtn) { const id = solBtn.getAttribute('data-toggle-sol'); state.revealedExercises[id] = !state.revealedExercises[id]; renderMain(); return; }
       const bmToggle = e.target.closest('[data-toggle-bm]');
       if (bmToggle) { const s = bmToggle.getAttribute('data-toggle-bm'); state.bookmarks[s] = !state.bookmarks[s]; savePrefs(); renderMain(); return; }
+      const runBtn = e.target.closest('[data-run-rust]');
+      if (runBtn) { openInlineRunner(runBtn); return; }
+      const runnerRun = e.target.closest('[data-runner-run]');
+      if (runnerRun) { const panel = runnerRun.closest('.rust-runner'); if (panel) executeRunner(panel); return; }
+      const runnerReset = e.target.closest('[data-runner-reset]');
+      if (runnerReset) {
+        const panel = runnerReset.closest('.rust-runner');
+        if (panel) {
+          panel.querySelector('.rust-runner-code').value = decodeURIComponent(panel.getAttribute('data-original') || '');
+          panel.querySelector('.rust-runner-stdout').textContent = '';
+          panel.querySelector('.rust-runner-stderr').textContent = '';
+          const st = panel.querySelector('.rust-runner-status');
+          if (st) st.hidden = true;
+        }
+        return;
+      }
+      const runnerCopy = e.target.closest('[data-runner-copy]');
+      if (runnerCopy) {
+        const panel = runnerCopy.closest('.rust-runner');
+        if (panel) copyText(panel.querySelector('.rust-runner-code').value);
+        return;
+      }
+      const tplBtn = e.target.closest('[data-runner-template]');
+      if (tplBtn) {
+        const panel = document.querySelector('#main-view .rust-runner');
+        const id = tplBtn.getAttribute('data-runner-template');
+        if (panel && RUNNER_TEMPLATES[id]) {
+          const prepared = prepareRustSource(RUNNER_TEMPLATES[id]);
+          panel.querySelector('.rust-runner-code').value = prepared;
+          panel.setAttribute('data-original', encodeURIComponent(prepared));
+          executeRunner(panel);
+        }
+        return;
+      }
       const copyBtn = e.target.closest('.copy-btn');
       if (copyBtn) { copyText(decodeURIComponent(copyBtn.getAttribute('data-copy-text'))); return; }
       const expBtn = e.target.closest('.expand-btn');
@@ -1056,6 +1228,15 @@
         state.term3d = !state.term3d;
         savePrefs();
         document.addEventListener('keydown', e => {
+      if (e.key === 'Tab' && e.target && e.target.classList && e.target.classList.contains('rust-runner-code')) {
+        e.preventDefault();
+        const ta = e.target;
+        const start = ta.selectionStart;
+        const end = ta.selectionEnd;
+        ta.value = ta.value.slice(0, start) + '    ' + ta.value.slice(end);
+        ta.selectionStart = ta.selectionEnd = start + 4;
+        return;
+      }
       if (((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') || (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA')) {
         e.preventDefault();
         searchInput.focus();

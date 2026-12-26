@@ -152,6 +152,13 @@
         "tr": "Yol Haritası",
         "ar": "خارطة الطريق",
         "ru": "Дорожная карта"
+      },
+      "playground": {
+        "az": "Kod Sınağı",
+        "en": "Playground",
+        "tr": "Kod Denemesi",
+        "ar": "تجربة الكود",
+        "ru": "Площадка кода"
       }
     },
     "heroBadge": {
@@ -477,18 +484,18 @@
       "ru": "Сбросить тест"
     },
     "runPlayground": {
-      "az": "Playground",
-      "en": "Playground",
-      "tr": "Playground",
-      "ar": "Playground",
-      "ru": "Playground"
+      "az": "İşlət",
+      "en": "Run",
+      "tr": "Çalıştır",
+      "ar": "تشغيل",
+      "ru": "Запуск"
     },
     "runPlaygroundTitle": {
-      "az": "Rust Playground-da işlət",
-      "en": "Run in Rust Playground",
-      "tr": "Rust Playground'da Çalıştır",
-      "ar": "تشغيل في Rust Playground",
-      "ru": "Запустить в Rust Playground"
+      "az": "Bu səhifədə işlət",
+      "en": "Run on this page",
+      "tr": "Bu sayfada çalıştır",
+      "ar": "تشغيل في هذه الصفحة",
+      "ru": "Запустить на этой странице"
     },
     "markDone": {
       "az": "Tamamlandı kimi işarələ",
@@ -552,6 +559,132 @@
       "tr": "Yol haritası",
       "ar": "خارطة الطريق",
       "ru": "Карта пути"
+    },
+    "runnerTitle": {
+      "az": "Kod Sınağı",
+      "en": "Code runner",
+      "tr": "Kod denemesi",
+      "ar": "تجربة الكود",
+      "ru": "Проверка кода"
+    },
+    "runnerRun": {
+      "az": "İşlət",
+      "en": "Run",
+      "tr": "Çalıştır",
+      "ar": "تشغيل",
+      "ru": "Запустить"
+    },
+    "runnerReset": {
+      "az": "Sıfırla",
+      "en": "Reset",
+      "tr": "Sıfırla",
+      "ar": "إعادة",
+      "ru": "Сброс"
+    },
+    "runnerCopy": {
+      "az": "Kopyala",
+      "en": "Copy",
+      "tr": "Kopyala",
+      "ar": "نسخ",
+      "ru": "Копировать"
+    },
+    "runnerEdition": {
+      "az": "Edition",
+      "en": "Edition",
+      "tr": "Edition",
+      "ar": "Edition",
+      "ru": "Edition"
+    },
+    "runnerOutput": {
+      "az": "Çıxış",
+      "en": "Output",
+      "tr": "Çıktı",
+      "ar": "المخرجات",
+      "ru": "Вывод"
+    },
+    "runnerCompiling": {
+      "az": "Kompilyasiya olunur…",
+      "en": "Compiling…",
+      "tr": "Derleniyor…",
+      "ar": "جارٍ الترجمة…",
+      "ru": "Компиляция…"
+    },
+    "runnerSuccess": {
+      "az": "Uğurlu",
+      "en": "Success",
+      "tr": "Başarılı",
+      "ar": "نجح",
+      "ru": "Успешно"
+    },
+    "runnerError": {
+      "az": "Kompilyasiya xətası",
+      "en": "Compile error",
+      "tr": "Derleme hatası",
+      "ar": "خطأ ترجمة",
+      "ru": "Ошибка компиляции"
+    },
+    "runnerNetwork": {
+      "az": "İcra xidmətinə qoşulmaq alınmadı. Bir az sonra yenidən yoxlayın.",
+      "en": "Could not reach the execution service. Try again shortly.",
+      "tr": "Çalıştırma servisine ulaşılamadı. Biraz sonra tekrar deneyin.",
+      "ar": "تعذر الوصول إلى خدمة التشغيل. حاول مرة أخرى بعد قليل.",
+      "ru": "Не удалось связаться со службой выполнения. Попробуйте чуть позже."
+    },
+    "runnerEmpty": {
+      "az": "Proqram heç nə çap etmədi.",
+      "en": "The program printed nothing.",
+      "tr": "Program bir şey yazdırmadı.",
+      "ar": "لم يطبع البرنامج شيئاً.",
+      "ru": "Программа ничего не вывела."
+    },
+    "runnerTemplates": {
+      "az": "Hazır nümunələr",
+      "en": "Starter templates",
+      "tr": "Hazır örnekler",
+      "ar": "أمثلة جاهزة",
+      "ru": "Готовые примеры"
+    },
+    "runnerLead": {
+      "az": "Rust kodunu bu səhifədə yazın və işlədin. Nəticə burada görünür, başqa sayta keçid yoxdur.",
+      "en": "Write and run Rust on this page. Output appears here, with no redirect to another site.",
+      "tr": "Rust kodunu bu sayfada yazıp çalıştırın. Sonuç burada görünür, başka siteye yönlendirme yoktur.",
+      "ar": "اكتب كود Rust وشغّله في هذه الصفحة. تظهر النتيجة هنا دون الانتقال إلى موقع آخر.",
+      "ru": "Пишите и запускайте Rust на этой странице. Результат появляется здесь, без перехода на другой сайт."
+    },
+    "tplHello": {
+      "az": "Salam, dünya",
+      "en": "Hello world",
+      "tr": "Merhaba dünya",
+      "ar": "مرحباً بالعالم",
+      "ru": "Привет, мир"
+    },
+    "tplOwnership": {
+      "az": "Ownership",
+      "en": "Ownership",
+      "tr": "Ownership",
+      "ar": "الملكية",
+      "ru": "Владение"
+    },
+    "tplStruct": {
+      "az": "Struct + Impl",
+      "en": "Struct + Impl",
+      "tr": "Struct + Impl",
+      "ar": "Struct + Impl",
+      "ru": "Struct + Impl"
+    },
+    "tplIterator": {
+      "az": "Iterator",
+      "en": "Iterator",
+      "tr": "Iterator",
+      "ar": "Iterator",
+      "ru": "Итератор"
+    },
+    "tplResult": {
+      "az": "Result",
+      "en": "Result",
+      "tr": "Result",
+      "ar": "Result",
+      "ru": "Result"
     }
   },
   "categories": {

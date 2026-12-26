@@ -472,3 +472,128 @@ html[data-theme="light"] .footer-faq:hover { color: #1d1d1f; }
   outline: 2px solid var(--nc-ice);
   outline-offset: 3px;
 }
+
+
+/* In-page Rust runner */
+.rust-runner {
+  margin: -0.4rem 0 1.4rem;
+  border: 1px solid var(--nc-line-strong, rgb(255 255 255 / 0.14));
+  border-radius: 16px;
+  background: var(--nc-surface, #0d101c);
+  overflow: hidden;
+  box-shadow: var(--nc-shadow, 0 18px 40px -24px rgb(0 0 0 / 0.7));
+}
+.rust-runner-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--nc-line, rgb(255 255 255 / 0.08));
+  color: var(--nc-fg, #f3f4fb);
+}
+.rust-runner-bar strong {
+  font-family: var(--font-display, "Syne", sans-serif);
+  margin-inline-end: auto;
+}
+.rust-runner-edition {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--nc-muted, #8a91aa);
+}
+.rust-runner-edition select {
+  border-radius: 999px;
+  border: 1px solid var(--nc-line-strong, rgb(255 255 255 / 0.14));
+  background: var(--nc-surface-2, #141828);
+  color: var(--nc-fg, #f3f4fb);
+  padding: 4px 8px;
+}
+.rust-runner-bar button,
+.rust-tpl,
+.rust-playground-btn {
+  border-radius: 999px;
+  border: 1px solid var(--nc-line-strong, rgb(255 255 255 / 0.14));
+  background: rgb(255 255 255 / 0.06);
+  color: var(--nc-fg, #f3f4fb);
+  padding: 5px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.rust-runner-bar button[data-runner-run] {
+  background: var(--nc-brand, #6d84ff);
+  border-color: transparent;
+  color: #fff;
+  font-weight: 650;
+}
+.rust-runner-bar button:disabled { opacity: 0.6; cursor: wait; }
+.rust-runner-code {
+  display: block;
+  width: 100%;
+  min-height: 180px;
+  resize: vertical;
+  border: 0;
+  outline: none;
+  padding: 12px 14px;
+  background: #070b16;
+  color: #e6eaf2;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.55;
+  tab-size: 4;
+  direction: ltr;
+  text-align: left;
+}
+html[data-theme="light"] .rust-runner-code {
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+.rust-runner-status {
+  padding: 8px 12px;
+  font-size: 12px;
+  border-top: 1px solid var(--nc-line, rgb(255 255 255 / 0.08));
+}
+.rust-runner-status.is-loading { color: var(--nc-ice, #7ee7ff); }
+.rust-runner-status.is-ok { color: #34d399; }
+.rust-runner-status.is-err { color: #fb7185; }
+html[data-theme="light"] .rust-runner-status.is-ok { color: #047857; }
+html[data-theme="light"] .rust-runner-status.is-err { color: #be123c; }
+.rust-runner-out {
+  padding: 10px 12px 12px;
+  background: #080d1a;
+  border-top: 1px solid var(--nc-line, rgb(255 255 255 / 0.08));
+}
+html[data-theme="light"] .rust-runner-out { background: #f8fafc; }
+.rust-runner-out-label {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--nc-muted, #8a91aa);
+  margin-bottom: 6px;
+}
+.rust-runner-stdout, .rust-runner-stderr {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.rust-runner-stdout { color: #6ee7b7; }
+.rust-runner-stderr { color: #fda4af; margin-top: 6px; }
+html[data-theme="light"] .rust-runner-stdout { color: #047857; }
+html[data-theme="light"] .rust-runner-stderr { color: #be123c; }
+.rust-tpl-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  color: var(--nc-muted, #8a91aa);
+  font-size: 12px;
+}
+.rust-playground-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+}
