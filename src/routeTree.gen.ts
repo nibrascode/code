@@ -65,6 +65,8 @@ import { Route as WifiRouteImport } from './routes/wifi'
 import { Route as WorkspaceRouteImport } from './routes/workspace'
 import { Route as XetaRouteImport } from './routes/xeta'
 import { Route as ZipRouteImport } from './routes/zip'
+import { Route as ZiruvRouteImport } from './routes/ziruv'
+import { Route as ApiZiruvRouteImport } from './routes/api/ziruv'
 import { Route as AppsIndexRouteImport } from './routes/apps/index'
 import { Route as AppsSlugRouteImport } from './routes/apps/$slug'
 import { Route as ArNibrasTubeRouteImport } from './routes/ar.NibrasTube'
@@ -632,6 +634,16 @@ const XetaRoute = XetaRouteImport.update({
 const ZipRoute = ZipRouteImport.update({
   id: '/zip',
   path: '/zip',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ZiruvRoute = ZiruvRouteImport.update({
+  id: '/ziruv',
+  path: '/ziruv',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiZiruvRoute = ApiZiruvRouteImport.update({
+  id: '/api/ziruv',
+  path: '/api/ziruv',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppsIndexRoute = AppsIndexRouteImport.update({
@@ -2133,7 +2145,9 @@ export interface FileRoutesByFullPath {
   '/workspace': typeof WorkspaceRoute
   '/xeta': typeof XetaRouteWithChildren
   '/zip': typeof ZipRoute
+  '/ziruv': typeof ZiruvRoute
   '/resources/$topic': typeof ResourcesTopicRouteRouteWithChildren
+  '/api/ziruv': typeof ApiZiruvRoute
   '/apps/$slug': typeof AppsSlugRoute
   '/ar/NibrasTube': typeof ArNibrasTubeRoute
   '/ar/about': typeof ArAboutRoute
@@ -2479,6 +2493,8 @@ export interface FileRoutesByTo {
   '/workspace': typeof WorkspaceRoute
   '/xeta': typeof XetaRouteWithChildren
   '/zip': typeof ZipRoute
+  '/ziruv': typeof ZiruvRoute
+  '/api/ziruv': typeof ApiZiruvRoute
   '/apps/$slug': typeof AppsSlugRoute
   '/ar/NibrasTube': typeof ArNibrasTubeRoute
   '/ar/about': typeof ArAboutRoute
@@ -2825,7 +2841,9 @@ export interface FileRoutesById {
   '/workspace': typeof WorkspaceRoute
   '/xeta': typeof XetaRouteWithChildren
   '/zip': typeof ZipRoute
+  '/ziruv': typeof ZiruvRoute
   '/resources/$topic': typeof ResourcesTopicRouteRouteWithChildren
+  '/api/ziruv': typeof ApiZiruvRoute
   '/apps/$slug': typeof AppsSlugRoute
   '/ar/NibrasTube': typeof ArNibrasTubeRoute
   '/ar/about': typeof ArAboutRoute
@@ -3173,7 +3191,9 @@ export interface FileRouteTypes {
     | '/workspace'
     | '/xeta'
     | '/zip'
+    | '/ziruv'
     | '/resources/$topic'
+    | '/api/ziruv'
     | '/apps/$slug'
     | '/ar/NibrasTube'
     | '/ar/about'
@@ -3519,6 +3539,8 @@ export interface FileRouteTypes {
     | '/workspace'
     | '/xeta'
     | '/zip'
+    | '/ziruv'
+    | '/api/ziruv'
     | '/apps/$slug'
     | '/ar/NibrasTube'
     | '/ar/about'
@@ -3864,7 +3886,9 @@ export interface FileRouteTypes {
     | '/workspace'
     | '/xeta'
     | '/zip'
+    | '/ziruv'
     | '/resources/$topic'
+    | '/api/ziruv'
     | '/apps/$slug'
     | '/ar/NibrasTube'
     | '/ar/about'
@@ -4211,7 +4235,9 @@ export interface RootRouteChildren {
   WorkspaceRoute: typeof WorkspaceRoute
   XetaRoute: typeof XetaRouteWithChildren
   ZipRoute: typeof ZipRoute
+  ZiruvRoute: typeof ZiruvRoute
   ResourcesTopicRouteRoute: typeof ResourcesTopicRouteRouteWithChildren
+  ApiZiruvRoute: typeof ApiZiruvRoute
   AppsSlugRoute: typeof AppsSlugRoute
   ArticlesSlugRoute: typeof ArticlesSlugRoute
   GuidesTopicRoute: typeof GuidesTopicRoute
@@ -4621,6 +4647,20 @@ declare module '@tanstack/react-router' {
       path: '/zip'
       fullPath: '/zip'
       preLoaderRoute: typeof ZipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ziruv': {
+      id: '/ziruv'
+      path: '/ziruv'
+      fullPath: '/ziruv'
+      preLoaderRoute: typeof ZiruvRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/ziruv': {
+      id: '/api/ziruv'
+      path: '/api/ziruv'
+      fullPath: '/api/ziruv'
+      preLoaderRoute: typeof ApiZiruvRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/apps/': {
@@ -7679,7 +7719,9 @@ const rootRouteChildren: RootRouteChildren = {
   WorkspaceRoute: WorkspaceRoute,
   XetaRoute: XetaRouteWithChildren,
   ZipRoute: ZipRoute,
+  ZiruvRoute: ZiruvRoute,
   ResourcesTopicRouteRoute: ResourcesTopicRouteRouteWithChildren,
+  ApiZiruvRoute: ApiZiruvRoute,
   AppsSlugRoute: AppsSlugRoute,
   ArticlesSlugRoute: ArticlesSlugRoute,
   GuidesTopicRoute: GuidesTopicRoute,
