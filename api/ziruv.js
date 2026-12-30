@@ -65,6 +65,7 @@ export default async function handler(req, res) {
       body: JSON.stringify({
         model,
         stream: true,
+        reasoning_effort: "none",
         messages: [{ role: "system", content: SYSTEM }, ...history],
       }),
       signal: AbortSignal.timeout(120000),

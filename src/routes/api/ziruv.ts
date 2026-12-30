@@ -51,6 +51,7 @@ async function handlePost(request: Request): Promise<Response> {
       body: JSON.stringify({
         model,
         stream: true,
+        reasoning_effort: "none",
         messages: [{ role: "system", content: SYSTEM }, ...history],
       }),
       signal: AbortSignal.timeout(120000),
