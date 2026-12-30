@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 // Ziruv: Google Colab-da işləyən Ollama modelinə (OpenAI-uyğun /v1) sorğu göndərir və cavabı axınla qaytarır.
-// Lazımi mühit dəyişənləri: ZIRUV_API_BASE_URL (məs. https://xxxx.trycloudflare.com/v1), ZIRUV_MODEL (məs. gemma4:31b)
+// Lazımi mühit dəyişənləri: ZIRUV_API_BASE_URL (məs. https://affirm-reexamine-sizzling.ngrok-free.dev/v1), ZIRUV_MODEL (məs. ziruv)
 
 const SYSTEM =
   "Sən Ziruvsan, nibrascode.com saytının köməkçi süni intellektisən. " +
@@ -47,7 +47,7 @@ async function handlePost(request: Request): Promise<Response> {
   try {
     upstream = await fetch(base + "/chat/completions", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "ngrok-skip-browser-warning": "true" },
       body: JSON.stringify({
         model,
         stream: true,
