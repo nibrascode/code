@@ -1,14 +1,12 @@
 // Ziruv: Google Colab-da (Ollama + sabit ngrok ünvanı) işləyən modelə sorğu göndərir və cavabı axınla qaytarır.
+// İnternet axtarışı və səhifə oxuma məntiqi: api/_ziruv-core.js
 // Vercel-də kökdəki api/ qovluğu /api/* sorğularını tutur, ona görə canlı saytda bu funksiya işləyir
 // (src/routes/api/ziruv.ts eyni məntiqi lokal/dev üçün saxlayır).
 // Lazımi mühit dəyişənləri: ZIRUV_API_BASE_URL (https://affirm-reexamine-sizzling.ngrok-free.dev/v1), ZIRUV_MODEL (ziruv)
 
-export const config = { maxDuration: 120 };
+import { runZiruv } from "./_ziruv-core.js";
 
-const SYSTEM =
-  "Sən Ziruvsan, nibrascode.com saytının köməkçi süni intellektisən. " +
-  "İstifadəçi hansı dildə yazırsa, o dildə cavab ver. Cavabların aydın, nəzakətli və faydalı olsun. " +
-  "Dəqiq bilmədiyin şeyi uydurma.";
+export const config = { maxDuration: 120 };
 
 function json(res, body, status) {
   res.statusCode = status;
@@ -25,6 +23,18 @@ async function readBody(req) {
   const chunks = [];
   for await (const c of req) chunks.push(c);
   return JSON.parse(Buffer.concat(chunks).toString("utf8"));
+}
+
+export function cleanHistory(messages) {
+  return (Array.isArray(messages) ? messages : [])
+    .filter(
+      (m) =>
+        (m.role === "user" || m.role === "assistant") &&
+        typeof m.content === "string" &&
+        m.content.trim().length > 0,
+    )
+    .slice(-20)
+    .map((m) => ({ role: m.role, content: String(m.content).slice(0, 8000) }));
 }
 
 export default async function handler(req, res) {
@@ -44,69 +54,26 @@ export default async function handler(req, res) {
   } catch {
     return json(res, { error: "Yanlış sorğu." }, 400);
   }
-  const history = (Array.isArray(body?.messages) ? body.messages : [])
-    .filter(
-      (m) =>
-        (m.role === "user" || m.role === "assistant") &&
-        typeof m.content === "string" &&
-        m.content.trim().length > 0,
-    )
-    .slice(-20)
-    .map((m) => ({ role: m.role, content: String(m.content).slice(0, 8000) }));
+  const history = cleanHistory(body?.messages);
   if (history.length === 0 || history[history.length - 1].role !== "user") {
     return json(res, { error: "Mesaj boşdur." }, 400);
   }
+  const webSearch = body?.webSearch !== false;
 
-  let upstream;
-  try {
-    upstream = await fetch(base + "/chat/completions", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "ngrok-skip-browser-warning": "true" },
-      body: JSON.stringify({
-        model,
-        stream: true,
-        reasoning_effort: "none",
-        messages: [{ role: "system", content: SYSTEM }, ...history],
-      }),
-      signal: AbortSignal.timeout(120000),
-    });
-  } catch {
-    return json(res, { error: "Ziruv modelinə qoşulmaq alınmadı. Colab sessiyasının işlədiyini yoxla." }, 502);
-  }
-  if (!upstream.ok || !upstream.body) {
-    return json(res, { error: "Ziruv modeli cavab vermədi (" + upstream.status + ")." }, 502);
-  }
-
-  res.statusCode = 200;
-  res.setHeader("Content-Type", "text/plain; charset=utf-8");
-  res.setHeader("Cache-Control", "no-store");
-  res.setHeader("X-Accel-Buffering", "no");
-
-  const decoder = new TextDecoder();
-  let buf = "";
-  const reader = upstream.body.getReader();
-  try {
-    for (;;) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      buf += decoder.decode(value, { stream: true });
-      const lines = buf.split("\n");
-      buf = lines.pop() ?? "";
-      for (const line of lines) {
-        const t = line.trim();
-        if (!t.startsWith("data:")) continue;
-        const data = t.slice(5).trim();
-        if (data === "[DONE]") continue;
-        try {
-          const piece = JSON.parse(data).choices?.[0]?.delta?.content;
-          if (piece) res.write(piece);
-        } catch {
-          /* natamam SSE sətri */
-        }
-      }
+  let started = false;
+  const write = (s) => {
+    if (!started) {
+      started = true;
+      res.statusCode = 200;
+      res.setHeader("Content-Type", "text/plain; charset=utf-8");
+      res.setHeader("Cache-Control", "no-store");
+      res.setHeader("X-Accel-Buffering", "no");
     }
-  } catch {
-    // bağlantı kəsildi: indiyə qədər gələn mətnlə bitir
-  }
+    res.write(s);
+  };
+
+  const result = await runZiruv({ base, model, history, webSearch, write });
+  if (!result.ok) return json(res, { error: result.error }, result.status);
+  if (!started) write("");
   res.end();
 }

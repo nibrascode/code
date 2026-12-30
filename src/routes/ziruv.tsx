@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/ziruv")({
@@ -18,8 +18,8 @@ body .zv-root.zv-root{position:fixed!important;inset:0;z-index:1000!important;ov
 .zv-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}
 .zv-bg svg{width:100%;height:100%;display:block}
 .zv-top{display:flex;justify-content:space-between;align-items:center;padding:max(18px,env(safe-area-inset-top)) 22px 0;flex:0 0 auto}
-.zv-round{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#e8eefc;background:radial-gradient(circle at 35% 25%,rgba(120,160,230,.18),rgba(20,35,70,.35) 60%,rgba(8,16,36,.5));border:1px solid rgba(150,185,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 6px 24px rgba(0,0,0,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);cursor:pointer;padding:0}
-.zv-round svg{width:26px;height:26px}
+.zv-round{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#e8eefc;background:radial-gradient(circle at 35% 25%,rgba(120,160,230,.18),rgba(20,35,70,.35) 60%,rgba(8,16,36,.5));border:1px solid rgba(150,185,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 6px 24px rgba(0,0,0,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);cursor:pointer;padding:0}
+.zv-round svg{width:18px;height:18px}
 .zv-main{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 20px;overflow:hidden}
 .zv-hero{display:flex;flex-direction:column;align-items:center;text-align:center;width:100%;margin-top:-4vh}
 .zv-icon{outline:none;width:min(92vw,420px);height:auto;display:block;margin-bottom:6px;filter:drop-shadow(0 0 30px rgba(30,110,255,.18))}
@@ -30,6 +30,7 @@ body .zv-root.zv-root{position:fixed!important;inset:0;z-index:1000!important;ov
 .zv-list{width:100%;max-width:560px;height:100%;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:18px 2px 12px;scrollbar-width:none}
 .zv-list::-webkit-scrollbar{display:none}
 .zv-msg{max-width:82%;padding:12px 16px;border-radius:22px;font-size:16px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.zv-msg.assistant{white-space:normal}
 .zv-msg.user{align-self:flex-end;color:#fff;background:linear-gradient(160deg,rgba(70,160,255,.85),rgba(25,95,240,.85));border:1px solid rgba(160,210,255,.45);box-shadow:0 0 22px rgba(40,120,255,.35),inset 0 1px 0 rgba(255,255,255,.25);border-bottom-right-radius:8px}
 .zv-msg.assistant{align-self:flex-start;color:#e6ecf8;background:linear-gradient(160deg,rgba(40,60,100,.45),rgba(12,22,46,.6));border:1px solid rgba(140,180,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.08);border-bottom-left-radius:8px}
 .zv-bottom{flex:0 0 auto;padding:10px 18px max(22px,calc(env(safe-area-inset-bottom) + 14px));display:flex;justify-content:center}
@@ -40,6 +41,36 @@ body .zv-root.zv-root{position:fixed!important;inset:0;z-index:1000!important;ov
 .zv-send{flex:0 0 auto;width:60px;height:60px;border-radius:50%;border:1px solid rgba(170,215,255,.7);display:grid;place-items:center;cursor:pointer;color:#fff;background:radial-gradient(circle at 35% 28%,#5cc0ff 0%,#2a8bff 40%,#1660f0 100%);box-shadow:0 0 22px rgba(40,130,255,.65),inset 0 1px 0 rgba(255,255,255,.45);padding:0}
 .zv-send:disabled{opacity:.85;cursor:default}
 .zv-send svg{width:28px;height:28px;margin-left:-2px}
+.zv-md p{margin:0 0 8px;white-space:pre-wrap}
+.zv-md p:last-child{margin-bottom:0}
+.zv-md ul,.zv-md ol{margin:4px 0 8px;padding-left:22px}
+.zv-md li{margin:2px 0}
+.zv-md h1,.zv-md h2,.zv-md h3,.zv-md h4{margin:8px 0 6px;font-size:1.05em;font-weight:700;color:#f2f6ff}
+.zv-md a{color:#7cc0ff;text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+.zv-md code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;background:rgba(120,160,230,.16);padding:1px 5px;border-radius:6px}
+.zv-md pre{margin:6px 0 8px;padding:10px 12px;border-radius:12px;background:rgba(4,10,24,.7);overflow-x:auto;white-space:pre}
+.zv-md pre code{background:none;padding:0}
+.zv-md strong{font-weight:700;color:#fff}
+.zv-status{display:inline-flex;align-items:center;gap:8px;color:#a9bce0;font-size:15px}
+.zv-status::before{content:"";width:8px;height:8px;border-radius:50%;background:#3d9bff;box-shadow:0 0 10px 2px rgba(61,155,255,.7);animation:zvPulse 1.1s ease-in-out infinite}
+@keyframes zvPulse{0%,100%{opacity:.35}50%{opacity:1}}
+.zv-sources{margin-top:10px;padding-top:8px;border-top:1px solid rgba(140,180,255,.18);font-size:14px}
+.zv-sources .zv-src-title{font-weight:700;color:#cfe0ff;margin-bottom:4px}
+.zv-sources ol{margin:0;padding-left:20px}
+.zv-sources li{margin:3px 0}
+.zv-sources a{color:#7cc0ff;text-decoration:none;word-break:break-word}
+.zv-overlay{position:absolute;inset:0;z-index:5;background:rgba(2,6,15,.35)}
+.zv-panel{position:absolute;z-index:6;top:calc(max(18px,env(safe-area-inset-top)) + 50px);min-width:220px;padding:8px;border-radius:18px;display:flex;flex-direction:column;gap:4px;background:linear-gradient(160deg,rgba(40,60,100,.62),rgba(10,20,42,.82));border:1px solid rgba(150,185,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 14px 40px rgba(0,0,0,.5);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.zv-panel.left{left:16px;animation:zvSlideL .18s ease-out}
+.zv-panel.right{right:16px;animation:zvSlideR .18s ease-out}
+@keyframes zvSlideL{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes zvSlideR{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.zv-panel button,.zv-panel a{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:11px 14px;border:0;border-radius:12px;background:transparent;color:#e8eefc;font:inherit;font-size:16px;text-align:left;text-decoration:none;cursor:pointer}
+.zv-panel button:hover,.zv-panel a:hover,.zv-panel button:active,.zv-panel a:active{background:rgba(120,160,230,.16)}
+.zv-switch{flex:0 0 auto;width:42px;height:24px;border-radius:999px;background:rgba(120,140,180,.35);position:relative;transition:background .15s}
+.zv-switch::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .15s}
+.zv-switch.on{background:linear-gradient(160deg,#4aa8ff,#1f6fff)}
+.zv-switch.on::after{transform:translateX(18px)}
 @media (min-width:700px){.zv-top{padding-left:32px;padding-right:32px}.zv-icon{width:440px}}
 `;
 
@@ -101,11 +132,167 @@ function Background() {
   );
 }
 
+
+const STATUS_MARK = String.fromCharCode(0x1e);
+const STATUS_RE = new RegExp(STATUS_MARK + "([^" + STATUS_MARK + "]*)" + STATUS_MARK + "\\n?", "g");
+
+function splitStatus(raw: string): { status: string; text: string } {
+  let status = "";
+  const text = raw.replace(STATUS_RE, (_m, s: string) => {
+    status = s;
+    return "";
+  });
+  const open = text.indexOf(STATUS_MARK);
+  return { status, text: open >= 0 ? text.slice(0, open) : text };
+}
+
+function safeHref(url: string): string | null {
+  const u = url.trim();
+  return /^https?:\/\//i.test(u) ? u : null;
+}
+
+function renderInline(text: string, keyBase: string): ReactNode[] {
+  const out: ReactNode[] = [];
+  const re = /(\*\*([^*]+)\*\*)|(`([^`]+?)`)|(\[([^\]]+)\]\(([^)\s]+)\))|(https?:\/\/[^\s<>()]+[^\s<>().,;:!?])|(\*([^*\n]+)\*)/g;
+  let last = 0;
+  let k = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    const key = keyBase + "-" + k++;
+    if (m[2] !== undefined) out.push(<strong key={key}>{renderInline(m[2], key)}</strong>);
+    else if (m[4] !== undefined) out.push(<code key={key}>{m[4]}</code>);
+    else if (m[6] !== undefined) {
+      const href = safeHref(m[7]);
+      out.push(href ? <a key={key} href={href} target="_blank" rel="noopener noreferrer">{m[6]}</a> : m[6]);
+    } else if (m[8] !== undefined) out.push(<a key={key} href={m[8]} target="_blank" rel="noopener noreferrer">{m[8]}</a>);
+    else if (m[10] !== undefined) out.push(<em key={key}>{m[10]}</em>);
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
+
+function Markdown({ text }: { text: string }) {
+  const lines = text.replace(/\r/g, "").split("\n");
+  const blocks: ReactNode[] = [];
+  let i = 0;
+  let para: string[] = [];
+  const flush = () => {
+    if (para.length) {
+      const idx = blocks.length;
+      blocks.push(<p key={"p" + idx}>{renderInline(para.join("\n"), "p" + idx)}</p>);
+      para = [];
+    }
+  };
+  while (i < lines.length) {
+    const line = lines[i];
+    if (line.trim().startsWith("```")) {
+      flush();
+      const buf: string[] = [];
+      i++;
+      while (i < lines.length && !lines[i].trim().startsWith("```")) buf.push(lines[i++]);
+      i++;
+      blocks.push(<pre key={"c" + blocks.length}><code>{buf.join("\n")}</code></pre>);
+      continue;
+    }
+    const h = line.match(/^\s{0,3}(#{1,4})\s+(.*)$/);
+    if (h) {
+      flush();
+      blocks.push(<h3 key={"h" + blocks.length}>{renderInline(h[2], "h" + blocks.length)}</h3>);
+      i++;
+      continue;
+    }
+    if (/^\s*([-*•]|\d+[.)])\s+/.test(line)) {
+      flush();
+      const ordered = /^\s*\d+[.)]\s+/.test(line);
+      const items: string[] = [];
+      while (i < lines.length && /^\s*([-*•]|\d+[.)])\s+/.test(lines[i]) && /^\s*\d+[.)]\s+/.test(lines[i]) === ordered) {
+        items.push(lines[i].replace(/^\s*([-*•]|\d+[.)])\s+/, ""));
+        i++;
+      }
+      const key = "l" + blocks.length;
+      const lis = items.map((it, j) => <li key={j}>{renderInline(it, key + "-" + j)}</li>);
+      blocks.push(ordered ? <ol key={key}>{lis}</ol> : <ul key={key}>{lis}</ul>);
+      continue;
+    }
+    if (!line.trim()) {
+      flush();
+      i++;
+      continue;
+    }
+    para.push(line);
+    i++;
+  }
+  flush();
+  return <div className="zv-md">{blocks}</div>;
+}
+
+function AssistantContent({ raw, pending }: { raw: string; pending: boolean }) {
+  const { status, text } = splitStatus(raw);
+  const body = text.replace(/^\n+/, "");
+  if (!body) {
+    if (status) return <span className="zv-status">{status}</span>;
+    return <>{pending ? "…" : ""}</>;
+  }
+  const idx = body.search(/\n*\*\*Mənbələr\*\*\s*\n/);
+  const main = idx >= 0 ? body.slice(0, idx) : body;
+  const srcBlock = idx >= 0 ? body.slice(idx) : "";
+  const srcs: { title: string; url: string }[] = [];
+  if (srcBlock) {
+    const re = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(srcBlock))) srcs.push({ title: m[1], url: m[2] });
+  }
+  return (
+    <>
+      <Markdown text={main.trim()} />
+      {srcs.length > 0 && (
+        <div className="zv-sources">
+          <div className="zv-src-title">Mənbələr</div>
+          <ol>
+            {srcs.map((s, j) => (
+              <li key={j}>
+                <a href={s.url} target="_blank" rel="noopener noreferrer">
+                  {s.title}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+    </>
+  );
+}
+
 function ZiruvPage() {
   const [messages, setMessages] = useState<Msg[]>([]);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
+  const [panel, setPanel] = useState<"menu" | "settings" | null>(null);
+  const [webSearch, setWebSearch] = useState(true);
   const listRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    try {
+      if (localStorage.getItem("ziruv-web-search") === "off") setWebSearch(false);
+    } catch { /* localStorage yoxdur */ }
+  }, []);
+
+  function toggleWebSearch() {
+    setWebSearch((v) => {
+      try {
+        localStorage.setItem("ziruv-web-search", v ? "off" : "on");
+      } catch { /* localStorage yoxdur */ }
+      return !v;
+    });
+  }
+
+  function clearChat() {
+    if (busy) return;
+    setMessages([]);
+    setPanel(null);
+  }
 
   useEffect(() => {
     listRef.current?.scrollTo({ top: listRef.current.scrollHeight });
@@ -124,7 +311,7 @@ function ZiruvPage() {
       const res = await fetch("/api/ziruv", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: history }),
+        body: JSON.stringify({ messages: history, webSearch }),
       });
       if (!res.ok || !res.body) {
         let msg = "";
@@ -170,18 +357,35 @@ function ZiruvPage() {
       <style>{CSS}</style>
       <Background />
       <div className="zv-top">
-        <button type="button" className="zv-round" aria-label="Menyu">
+        <button type="button" className="zv-round" aria-label="Menyu" aria-expanded={panel === "menu"} onClick={() => setPanel((p) => (p === "menu" ? null : "menu"))}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
             <path d="M4 7h16M4 12h16M4 17h16" />
           </svg>
         </button>
-        <button type="button" className="zv-round" aria-label="Ayarlar">
+        <button type="button" className="zv-round" aria-label="Ayarlar" aria-expanded={panel === "settings"} onClick={() => setPanel((p) => (p === "settings" ? null : "settings"))}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
             <circle cx="12" cy="12" r="3.2" />
             <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.11-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1.11 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34h.01a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87v.01a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.56 1.03z" />
           </svg>
         </button>
       </div>
+
+      {panel && <div className="zv-overlay" onClick={() => setPanel(null)} aria-hidden="true" />}
+      {panel === "menu" && (
+        <div className="zv-panel left" role="menu" aria-label="Menyu">
+          <button type="button" role="menuitem" onClick={clearChat}>Yeni söhbət</button>
+          <a role="menuitem" href="https://nibrascode.com">Ana səhifə</a>
+        </div>
+      )}
+      {panel === "settings" && (
+        <div className="zv-panel right" role="menu" aria-label="Ayarlar">
+          <button type="button" role="menuitem" onClick={clearChat}>Söhbəti təmizlə</button>
+          <button type="button" role="menuitemcheckbox" aria-checked={webSearch} onClick={toggleWebSearch}>
+            <span>İnternetdə axtarış</span>
+            <span className={"zv-switch" + (webSearch ? " on" : "")} aria-hidden="true" />
+          </button>
+        </div>
+      )}
 
       <div className="zv-main">
         {empty ? (
@@ -197,7 +401,11 @@ function ZiruvPage() {
           <div className="zv-list" ref={listRef} aria-live="polite">
             {messages.map((m, i) => (
               <div key={i} className={"zv-msg " + m.role}>
-                {m.content || (busy && i === messages.length - 1 ? "…" : "")}
+                {m.role === "assistant" ? (
+                  <AssistantContent raw={m.content} pending={busy && i === messages.length - 1} />
+                ) : (
+                  m.content
+                )}
               </div>
             ))}
           </div>
