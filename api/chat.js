@@ -1,3 +1,4 @@
+import { withPagesCors } from "./_pages-cors.js";
 import { AsyncLocalStorage } from "node:async_hooks";
 import { askProvider, aiConfig } from "./_ai.js";
 import { codePipeline } from "./_codepipe.js";
@@ -599,4 +600,4 @@ async function readJson(req) {
   const raw = Buffer.concat(chunks).toString("utf8");
   return raw ? JSON.parse(raw) : {};
 }
-export default watch5xx("chat", handler);
+export default withPagesCors(watch5xx("chat", handler));

@@ -1,3 +1,4 @@
+import { withPagesCors } from "./_pages-cors.js";
 import { publicUrl, parsePage, readRobots, readSitemap } from "./_seo-check.js";
 import { watch5xx } from "./_ops.js";
 import seoCheck from "./_seo-check.js";
@@ -315,4 +316,4 @@ function route(req, res) {
   return docHandler(req, res);
 }
 const docHandler = watch5xx("site-doctor", handler);
-export default route;
+export default withPagesCors(route);

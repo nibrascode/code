@@ -1,3 +1,4 @@
+import { withPagesCors } from "./_pages-cors.js";
 // POST /api/stats  {type: visit|mode|snippet|error, name}  -> hadisəni sayır
 // GET  /api/stats?key=STATS_KEY[&days=14]  (və ya x-stats-key başlığı) -> günlük say cədvəli
 import { createHash, timingSafeEqual } from "node:crypto";
@@ -91,9 +92,11 @@ async function handler(req, res) {
 }
 // /api/presence, /api/chats -> /api/stats?__fn=... (Hobby 12 funksiya limiti)
 const statsHandler = watch5xx("stats", handler);
-export default function route(req, res) {
+function route(req, res) {
   const fn = req.query?.__fn;
   if (fn === "presence") return presenceApi(req, res);
   if (fn === "chats") return chatsApi(req, res);
   return statsHandler(req, res);
 }
+
+export default withPagesCors(route);

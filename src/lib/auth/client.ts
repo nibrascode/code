@@ -100,8 +100,13 @@ export async function signIn(
   providerId: string,
   opts: { callbackURL?: string; errorCallbackURL?: string } = {},
 ): Promise<void> {
-  const callbackURL = opts.callbackURL ?? "/";
-  const errorCallbackURL = opts.errorCallbackURL ?? "/";
+  let callbackURL = opts.callbackURL ?? "/";
+  let errorCallbackURL = opts.errorCallbackURL ?? "/";
+  // Static GitHub Pages site: return to the frontend after signing in on the API subdomain.
+  if (typeof window !== "undefined" && (window as Window & { __nibrasPagesApi?: boolean }).__nibrasPagesApi) {
+    if (callbackURL.startsWith("/") && !callbackURL.startsWith("//")) callbackURL = window.location.origin + callbackURL;
+    if (errorCallbackURL.startsWith("/") && !errorCallbackURL.startsWith("//")) errorCallbackURL = window.location.origin + errorCallbackURL;
+  }
 
   // Open the popup SYNCHRONOUSLY on the user gesture — before any await
   // (including signOut). Awaiting first drops user-gesture privilege in some

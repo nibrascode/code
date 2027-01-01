@@ -39,6 +39,11 @@ export function assertSameSiteRequest(): void {
   // Non-browser client (no header), the app's own origin, or a direct
   // (address-bar/bookmark) load are all fine.
   if (!site || site === "same-origin" || site === "none") return;
+  // Allow only the static frontend to call the dedicated API subdomain.
+  const host = h.get("host") ?? new URL(request.url).host;
+  const origin = h.get("origin");
+  if (host === "api.nibrascode.com" &&
+      (origin === "https://nibrascode.com" || origin === "https://www.nibrascode.com")) return;
   // A top-level GET navigation (e.g. the broker's OAuth callback redirect) is
   // fine even when it's cross-site; scripted requests never set navigate mode.
   const dest = h.get("sec-fetch-dest");

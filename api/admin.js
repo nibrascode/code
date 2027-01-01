@@ -1,3 +1,5 @@
+import { withPagesCors } from "./_pages-cors.js";
+import { isPagesApiRequest } from "./_pages-cors.js";
 // /api/admin — NX Studio admin API
 //   POST ?op=login   {email,password}  -> {session}   (5 uğursuz cəhd / 15 dəq kilid, refresh token httpOnly cookie-də)
 //   POST ?op=refresh                   -> {session}   (cookie ilə)
@@ -56,6 +58,7 @@ function sameOrigin(req) {
   const origin = String(req.headers.origin || "");
   if (!origin) return true;
   try {
+    if (isPagesApiRequest(req.headers.host, origin)) return true;
     return new URL(origin).host === String(req.headers["x-forwarded-host"] || req.headers.host || "");
   } catch {
     return false;
@@ -178,4 +181,4 @@ async function handler(req, res) {
     return send(500, { ok: false, error: "server" });
   }
 }
-export default watch5xx("admin", handler);
+export default withPagesCors(watch5xx("admin", handler));

@@ -1,3 +1,4 @@
+import { withPagesCors } from "./_pages-cors.js";
 // Ziruv: Google Colab-da (Ollama + sabit ngrok ünvanı) işləyən modelə sorğu göndərir və cavabı axınla qaytarır.
 // İnternet axtarışı və səhifə oxuma məntiqi: api/_ziruv-core.js
 // Vercel-də kökdəki api/ qovluğu /api/* sorğularını tutur, ona görə canlı saytda bu funksiya işləyir
@@ -37,7 +38,7 @@ export function cleanHistory(messages) {
     .map((m) => ({ role: m.role, content: String(m.content).slice(0, 8000) }));
 }
 
-export default async function handler(req, res) {
+async function handler(req, res) {
   if (req.method !== "POST") {
     res.setHeader("Allow", "POST");
     return json(res, { error: "Yalnız POST." }, 405);
@@ -77,3 +78,5 @@ export default async function handler(req, res) {
   if (!started) write("");
   res.end();
 }
+
+export default withPagesCors(handler);

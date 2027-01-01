@@ -1,3 +1,4 @@
+import { withPagesCors } from "./_pages-cors.js";
 // Nibras Error Help: proqramçının xəta mesajını yeni başlayan üçün izah edir (mövcud Nibras AI provayderləri)
 import { askProvider, aiConfig, configuredProviders } from "./_ai.js";
 import { langDirective } from "./_lang.js";
@@ -77,4 +78,4 @@ async function handler(req, res) {
   }
   return res.status(503).json({ ok: false, error: "ai" });
 }
-export default watch5xx("error-help", handler);
+export default withPagesCors(watch5xx("error-help", handler));

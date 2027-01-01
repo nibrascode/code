@@ -1,3 +1,4 @@
+import { withPagesCors } from "./_pages-cors.js";
 import { watch5xx } from "./_ops.js";
 export const config = { maxDuration: 60 };
 
@@ -257,4 +258,4 @@ async function readJson(req) {
   const raw = Buffer.concat(chunks).toString("utf8");
   return raw ? JSON.parse(raw) : {};
 }
-export default watch5xx("image", handler);
+export default withPagesCors(watch5xx("image", handler));

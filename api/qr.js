@@ -1,3 +1,4 @@
+import { withPagesCors } from "./_pages-cors.js";
 import QRCode from "qrcode";
 import { watch5xx } from "./_ops.js";
 import { urlTextHandler } from "./_url-text.js";
@@ -32,4 +33,4 @@ async function handler(req, res) {
   res.setHeader("Cache-Control", "public, max-age=86400");
   res.status(200).end(png);
 }
-export default watch5xx("qr", handler);
+export default withPagesCors(watch5xx("qr", handler));
