@@ -307,10 +307,14 @@ function ZiruvPage() {
     setBusy(true);
     const setLast = (content: string) =>
       setMessages((prev) => [...prev.slice(0, -1), { role: "assistant", content }]);
+    const OFFLINE_MSG = "Ziruv hazırda oflayndır, bir az sonra yenidən cəhd edin.";
     try {
-      const res = await fetch("/api/ziruv", {
+      const res = await fetch("https://affirm-reexamine-sizzling.ngrok-free.dev/api/ziruv", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          "ngrok-skip-browser-warning": "1",
+        },
         body: JSON.stringify({ messages: history, webSearch }),
       });
       if (!res.ok || !res.body) {
@@ -319,7 +323,7 @@ function ZiruvPage() {
           const data = (await res.json()) as { error?: string };
           if (data.error) msg = data.error;
         } catch { /* JSON deyil */ }
-        setLast(msg);
+        setLast(msg || OFFLINE_MSG);
         return;
       }
       const reader = res.body.getReader();
@@ -331,8 +335,9 @@ function ZiruvPage() {
         acc += decoder.decode(value, { stream: true });
         setLast(acc);
       }
+      if (!acc.trim()) setLast(OFFLINE_MSG);
     } catch {
-      setLast("");
+      setLast(OFFLINE_MSG);
     } finally {
       setBusy(false);
     }
