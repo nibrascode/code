@@ -129,7 +129,7 @@ export const STORE: Partial<Record<AppSlug, StoreFacts>> = {
     minAndroid: "7.0",
     category: BOOKS,
     soon: false,
-    privacyUrl: "https://library.nibrascode.com/fatawa/privacy",
+    privacyUrl: "https://m.nibrascode.com/fatawa/",
     shots: { en: range("majmu-al-fatawa", 7) },
     permissions: {
       en: "No permissions at all — the app never connects to the internet. No accounts, ads or analytics.",
